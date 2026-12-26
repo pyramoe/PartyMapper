@@ -5481,6 +5481,11 @@
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Liga_Veneta",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -5492,14 +5497,36 @@
     "leaderAsOf": "2026-12-11",
     "results": [
       {
+        "date": "1985",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "1985 Veneto regional election",
+        "votes": 112275,
+        "voteShare": 3.73,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_1985",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1983 Italian general election",
         "date": "1983-06-26",
         "votes": 125311,
         "voteShare": 0.34,
         "seats": 1,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1983_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1980",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "1980 Veneto regional election",
+        "votes": 13236,
+        "voteShare": 0.47,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_1980",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -5570,6 +5597,11 @@
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Lega_Lombarda",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378508603",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -5584,14 +5616,25 @@
     ],
     "results": [
       {
+        "date": "1990",
+        "scope": "regional",
+        "region": "IT-25",
+        "election": "1990 Lombardy regional election",
+        "votes": 1183493,
+        "voteShare": 18.94,
+        "seats": 15,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Lombardia_del_1990",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1987 Italian general election",
         "date": "1987-06-14",
         "votes": 186255,
         "voteShare": 0.48,
         "seats": 1,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378508603",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1987_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -8088,6 +8131,30 @@
     "quality": "curated",
     "headquarters": [
       "Aosta"
+    ],
+    "results": [
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2008 Aosta Valley regional election",
+        "votes": 8370,
+        "voteShare": 11.39,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2008",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2003",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2003 Aosta Valley regional election",
+        "votes": 14817,
+        "voteShare": 19.83,
+        "seats": 7,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2003",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {

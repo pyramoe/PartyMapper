@@ -41,3 +41,49 @@ test('Italian regional chambers link to eligible parties in all 21 mapped areas'
     assert.ok(!partyIsAvailable(lookup(id), { country: 'IT', id: 'IT-62' }), id);
   }
 });
+
+test('Italian Chamber histories count tickets once and distinguish the Constituent Assembly', () => {
+  const results = italy.flatMap(p => p.results ?? []);
+  const early = [1897, 1900, 1904, 1909, 1913, 1919, 1921, 1924, 1929, 1934,
+    1946, 1948, 1953, 1958, 1963, 1968, 1972, 1976, 1979, 1983, 1987, 1992];
+  const sizes = [508, 508, 508, 508, 508, 508, 535, 535, 400, 400, 556, 574, 590, 596];
+  for (const [index, year] of early.entries()) {
+    const name = year + (year === 1946 ? ' Italian Constituent Assembly election'
+      : [1929, 1934].includes(year) ? ' Italian single-list plebiscite' : ' Italian general election');
+    const lists = results.filter(r => r.election === name);
+    assert.equal(lists.reduce((n, r) => n + (r.seats ?? 0), 0), sizes[index] ?? 630, String(year));
+  }
+  for (const year of [1994, 1996, 2001, 2006, 2008, 2013, 2018, 2022]) {
+    const lists = results.filter(r => r.election.startsWith(year + ' Italian Chamber of Deputies ·'));
+    assert.equal(lists.reduce((n, r) => n + (r.seats ?? 0), 0), year === 2022 ? 400 : 630, String(year));
+  }
+  assert.equal(lookup('it-historical-left').results.find(r => r.date.startsWith('1861')).seats, 62);
+  assert.equal(lookup('it-listone').results[0].seats, 355);
+  assert.equal(lookup('it-listone-bis').results[0].seats, 19);
+});
+
+test('Italian local ballot tables preserve list votes separately from candidate and bonus seats', async () => {
+  const { default: regions } = await import('../web/italy-results.js');
+  const ballots = regions.flatMap(r => r.areas);
+  assert.equal(new Set(regions.map(r => r.region)).size, 21);
+  assert.equal(ballots.length, 281);
+  assert.equal(ballots.flatMap(b => b.results).length, 3826);
+  for (const { region, areas } of regions) {
+    assert.equal(new Set(areas.map(b => b.name)).size, areas.length);
+    for (const { name, valid, results, listSeats, source } of areas) {
+      assert.match(source, /^https:\/\//);
+      assert.ok(results.every(([label, votes, seats]) => label && Number.isInteger(votes) && votes > 0 &&
+        Number.isInteger(seats) && seats >= 0));
+      const key = region + '-' + name;
+      const discrepancy = key === 'IT-36-2003' ? 32 : 0;
+      assert.equal(results.reduce((n, row) => n + row[1], 0) + discrepancy, valid, key);
+      assert.equal(results.reduce((n, row) => n + row[2], 0), listSeats, key);
+    }
+  }
+  const veneto = regions.find(r => r.region === 'IT-34').areas[0];
+  assert.equal(veneto.valid, 1672796);
+  assert.equal(veneto.listSeats, 49);
+  const local = lookup('it-rv').results.find(r => r.region === 'IT-34');
+  assert.equal(local.votes, 82976);
+  assert.equal(local.scope, 'regional');
+});

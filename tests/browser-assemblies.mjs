@@ -20,6 +20,22 @@ await withPage(async ({ call, run, query, click, change, errors }) => {
   const layer = '#map-canvas [data-geometry-id="SE-SAMI"]';
 
   await click('[data-region-choice="europe"]');
+  await click('[data-territory="IT"]');
+  await click('[data-party-detail="it-pd"]');
+  await click('.pm-italy-history summary');
+  await change('.pm-italy-history select', 'European Parliament');
+  await eventually(() => run(() => document.querySelector('.pm-italy-history').textContent.includes('2009-06-07')),
+    'earlier European Parliament results in Italian party history');
+  await click('[data-party-detail="it-pd"]');
+  await click('[data-party-detail="it-fdi"]');
+  await click('.pm-italy-results summary');
+  await eventually(() => query('.pm-italy-results tbody tr'), 'offline Italian regional election results');
+  await change('.pm-italy-results select', 'Veneto');
+  await change('.pm-italy-results select[aria-label="Election year"]', '1970');
+  await change('.pm-italy-results input', 'democrazia cristiana', 'input');
+  assert.deepEqual(await run(() => [...document.querySelector('.pm-italy-results tbody tr').cells]
+    .map(cell => cell.textContent).filter((_, i) => i !== 2)), ['Democrazia Cristiana (DC)', '1,287,167', '28']);
+  await click('[data-party-detail="it-fdi"]');
   await click('[data-territory="FI"]');
   await click('[data-party-detail="fi-kok"]');
   await click('.pm-nordic-results summary');

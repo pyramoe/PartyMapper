@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Italian election history and emblems, 26 December 2026
+
+Added an offline regional ballot browser to Italian profiles. Choose a region or autonomous province, then a year, and filter by list name. The 281 tables include unsuccessful tickets alongside seat winners. Separate list votes and regional scope keep presidential votes and council allocations out of national rankings.
+
+Added 47 historical tickets and 11 regional lists. Expanded Chamber and Constituent Assembly histories, distinguished the two plebiscites, labelled coalition totals, and preserved member seat notes without repeating joint votes. Tests cover 30 national allocations from 1897 to 2022 and every regional table. The browser test checks the 1970 Veneto ballot offline.
+
+Recorded dated leadership evidence for the 36 council groups from the previous Italy pass. Added 47 verified emblems from party websites, regional councils and ballot papers. Source links, hashes and rights notices are in the logo index. See COVERAGE.md for outstanding gaps.
+
 ## Spain follow-up, 26 December 2026
 
 Rechecked all 559 resolved Spain profiles. Added 48 founding dates, 35 ideology entries on previously empty profiles, 35 displayable local images and 11 first membership figures. Updated six existing membership records. Preserved attribution for the earlier Eivissa i Formentera al Senat stand-in. Moved membership evidence for two roster-only profiles to their defining records.

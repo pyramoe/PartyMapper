@@ -613,15 +613,17 @@ function ppdbDetails(party) {
 const ballotCountries = {
   US: "United States",
   SE: "Sweden", FI: "Finland", NO: "Norway", DK: "Denmark",
-  FO: "Faroe Islands", GL: "Greenland", IS: "Iceland", AX: "Åland"
+  FO: "Faroe Islands", GL: "Greenland", IS: "Iceland", AX: "Åland", IT: "Italy"
 };
 
 function ballotResults(country) {
   const swedish = country === "SE";
   const us = country === "US";
+  const italian = country === "IT";
   const label = swedish ? "Swedish election" : ballotCountries[country] + " election";
-  const panel = el("details", { className: "pm-local-results " + (swedish ? "pm-sweden-results" : us ? "pm-us-results" : "pm-nordic-results") },
-    el("summary", {}, swedish ? "Browse all Swedish ballots · 2022–2026" : us ? "Browse Senate, governor and presidential ballots by state" : "Browse election results by ballot"));
+  const panel = el("details", { className: "pm-local-results " + (swedish ? "pm-sweden-results" : us ? "pm-us-results" : italian ? "pm-italy-results" : "pm-nordic-results") },
+    el("summary", {}, italian ? "Browse regional list results · 1947–2025" :
+      swedish ? "Browse all Swedish ballots · 2022–2026" : us ? "Browse Senate, governor and presidential ballots by state" : "Browse election results by ballot"));
   const body = el("div", {}, "Loading results…");
   panel.append(body);
   panel.addEventListener("toggle", async function load() {
@@ -629,11 +631,12 @@ function ballotResults(country) {
     panel.removeEventListener("toggle", load);
     try {
       const usa = us && await import("./us-ballots.js");
-      const elections = us ? usa.default : swedish ? (await import("./sweden-results.js")).default
+      const elections = italian ? (await import("./italy-results.js")).default
+        : us ? usa.default : swedish ? (await import("./sweden-results.js")).default
         : (await import("./nordic-results.js")).default[country];
-      const election = el("select", { "aria-label": label },
+      const election = el("select", { "aria-label": italian ? "Italian region or province" : label },
         elections.map(item => el("option", {}, item.name)));
-      const area = el("select", { "aria-label": us ? "State and round" : "Council" });
+      const area = el("select", { "aria-label": us ? "State and round" : italian ? "Election year" : "Council" });
       const search = el("input", { type: "search", placeholder: "Find a ballot name", "aria-label": "Find a ballot name" });
       const summary = el("div", { "aria-live": "polite" });
       const rows = el("tbody", {});
@@ -655,8 +658,10 @@ function ballotResults(country) {
           if (selected.date < "2025") summary.append(" · ", sourceLink(usa.archive, "FiveThirtyEight"));
           if (query) summary.append(" · " + visible.length + " of " + results.length + " lines");
         } else summary.replaceChildren(visible.length + " of " + results.length + " lists · " +
-          valid.toLocaleString("en") + " valid votes · ", sourceLink(contest.source, "Votes"), " · ",
-          sourceLink(contest.seatsSource, "Seats"));
+          valid.toLocaleString("en") + (italian ? " valid list votes · " : " valid votes · "),
+          sourceLink(selected.votesSource ?? selected.source ?? contest.source, "Votes"), " · ",
+          sourceLink(selected.source ?? contest.seatsSource, "Seats"));
+        if (italian && selected.note) summary.append(" · " + selected.note);
         rows.replaceChildren(...visible.map(([name, votes, seats]) => el("tr", {},
           el("th", { scope: "row" }, name),
           el("td", {}, votes?.toLocaleString("en") ?? "—"),
@@ -816,7 +821,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Parliament", chamberSeats.length ? chamberSeats : hasRecordedRepresentation(party) ? "Representation recorded" : null);
   const seenResults = new Set();
   const allResults = [...array(party.results)].filter(Boolean).sort(byNewest).filter((entry) => {
-    const key = party.country === "US" ? JSON.stringify([entry.date, entry.election, entry.region, entry.votes, entry.voteShare, entry.seats])
+    const key = ["US", "IT"].includes(party.country) ? JSON.stringify([entry.date, entry.election, entry.region, entry.votes, entry.voteShare, entry.seats])
       : `${entry.date ?? ""}|${isEpElection(entry) ? "ep" : "nat"}|${entry.voteShare ?? ""}|${entry.seats ?? ""}`;
     if (seenResults.has(key)) return false;
     seenResults.add(key);
@@ -828,13 +833,15 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
       entry.seats != null ? `${entry.seats} ${entry.seats === 1 ? "seat" : "seats"}` : null].filter(Boolean).join(" · "),
     sourceLink(entry.source, "Source"), entry.seatSource && sourceLink(entry.seatSource, "Seats"),
   );
-  const recent = party.country === "US" && allResults.some(r => !regionalBallot(r))
+  const withHistory = ["US", "IT"].includes(party.country);
+  const recent = withHistory && allResults.some(r => !regionalBallot(r))
     ? allResults.filter(r => !regionalBallot(r)) : allResults;
   add(recent.length > 1 ? "Election results" : "Latest result", recent.length ? el("div", { className: "pm-result-list" }, recent.slice(0, 6).map(resultRow)) : null);
-  if (party.country === "US" && allResults.length > Math.min(6, recent.length)) {
+  if (withHistory && allResults.length > Math.min(6, recent.length)) {
     const groups = new Map();
     for (const entry of allResults) {
       const group = entry.region ? regionNames?.[entry.region] ?? entry.region : regionalBallot(entry) ? "Regional results"
+        : party.country === "IT" ? (isEpElection(entry) ? "European Parliament" : "National elections")
         : isPresidentialElection(entry) ? "President" : /\bSenate\b/i.test(entry.election) ? "U.S. Senate"
         : /House of Representatives/i.test(entry.election) ? "U.S. House" : "Other elections";
       if (!groups.has(group)) groups.set(group, []);
@@ -843,8 +850,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     const select = el("select", { "aria-label": "Party election history" },
       [...groups.keys()].sort().map(name => el("option", {}, name)));
     const list = el("div", { className: "pm-result-list pm-council-scroll" });
-    const history = el("details", { className: "pm-local-results pm-us-results" },
-      el("summary", {}, "Party results by office or state · " + allResults.length), el("div", {}, select, list));
+    const history = el("details", { className: party.country === "IT" ? "pm-local-results pm-italy-history" : "pm-local-results pm-us-results" },
+      el("summary", {}, (party.country === "IT" ? "Party results by election or region · " : "Party results by office or state · ") + allResults.length), el("div", {}, select, list));
     const render = () => {
       list.replaceChildren(...groups.get(select.value).map(resultRow));
       list.scrollTop = 0;
@@ -2051,8 +2058,3 @@ export function sanitizeLogo(logo) {
   if (!signature[format]) throw new Error("An inline logo does not match its stated image format.");
   return "data:image/" + format + ";base64," + body;
 }
-
-
-
-
-

@@ -12823,13 +12823,14 @@
     "results": [
       {
         "date": "2018-03-04",
-        "election": "2018 Italian general election",
+        "election": "2018 Italian Chamber of Deputies · general election · list vote",
         "scope": "national",
         "votes": 106816,
         "voteShare": 0.33,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/wiki/2018_Italian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2018_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -12907,13 +12908,14 @@
     "results": [
       {
         "date": "2022-09-25",
-        "election": "2022 Italian general election",
+        "election": "2022 Italian Chamber of Deputies · general election · list vote",
         "scope": "national",
         "votes": 24549,
         "voteShare": 0.09,
         "seats": 0,
         "totalSeats": 400,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392895749"
+        "source": "https://en.wikipedia.org/wiki/2022_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -56040,14 +56042,14 @@
         "checkedAt": "2026-12-24"
       },
       {
-        "election": "2006 Italian general election",
-        "date": "2006-04-10",
-        "voteShare": 2.3,
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "date": "2006-04-09",
+        "voteShare": 2.32,
         "votes": 884127,
         "seats": 16,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2004 European Parliament election in Italy",
@@ -56061,14 +56063,14 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "election": "2001 Italian general election",
+        "election": "2001 Italian Chamber of Deputies · general election · list vote",
         "date": "2001-05-13",
-        "voteShare": 1.7,
+        "voteShare": 1.67,
         "votes": 620859,
         "seats": 10,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1999 European Parliament election in Italy",
@@ -92652,6 +92654,16 @@
       {
         "url": "https://www.wikidata.org/wiki/Q2712694?oldid=1519218977",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378507709",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378507797",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -92670,7 +92682,66 @@
         "scope": "regional",
         "seats": 1,
         "totalSeats": 49,
-        "source": "https://en.wikipedia.org/wiki/2023_Friuli-Venezia_Giulia_regional_election"
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2023",
+        "region": "IT-36",
+        "votes": 4017,
+        "voteShare": 1.02,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2018 Friuli-Venezia Giulia regional election",
+        "votes": 4895,
+        "voteShare": 1.16,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2013 Friuli-Venezia Giulia regional election",
+        "votes": 5431,
+        "voteShare": 1.36,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2008 Friuli-Venezia Giulia regional election",
+        "votes": 7008,
+        "voteShare": 1.24,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2008",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1993",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1993 Friuli-Venezia Giulia regional election",
+        "votes": 9673,
+        "voteShare": 1.21,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1993",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1988",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1988 Friuli-Venezia Giulia regional election",
+        "votes": 8678,
+        "voteShare": 1.05,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1988",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1983 Italian general election",
@@ -92683,14 +92754,69 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "date": "1983",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1983 Friuli-Venezia Giulia regional election",
+        "votes": 10467,
+        "voteShare": 1.23,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1983",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1978 Friuli-Venezia Giulia regional election",
+        "votes": 9481,
+        "voteShare": 1.13,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1978",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1973 Friuli-Venezia Giulia regional election",
+        "votes": 10185,
+        "voteShare": 1.28,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1973",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1968 Italian general election",
         "date": "1968-05-19",
         "votes": 6142,
         "voteShare": 0.02,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378507797",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1968_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1968",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1968 Friuli-Venezia Giulia regional election",
+        "votes": 10841,
+        "voteShare": 1.42,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1968",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1964",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1964 Friuli-Venezia Giulia regional election",
+        "votes": 10009,
+        "voteShare": 1.32,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1964",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1963 Italian general election",
@@ -92699,8 +92825,8 @@
         "voteShare": 0.02,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378507709",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1963_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "color": "#9D174D",

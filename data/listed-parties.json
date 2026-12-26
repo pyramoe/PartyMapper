@@ -226204,6 +226204,19 @@
     ],
     "historicalEvents": [
       "National affiliation: Brothers of Italy (2018–2020)."
+    ],
+    "results": [
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "2013 South Tyrol / Südtirol provincial election",
+        "votes": 6057,
+        "voteShare": 2.11,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2013",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -226270,6 +226283,17 @@
         "totalSeats": 630,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391003509",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "date": "1990",
+        "scope": "regional",
+        "region": "IT-25",
+        "election": "1990 Lombardy regional election",
+        "votes": 76516,
+        "voteShare": 1.22,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Lombardia_del_1990",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -226398,6 +226422,19 @@
     ],
     "historicalEvents": [
       "Merged into Brothers of Italy in 2020."
+    ],
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2018 Trentino provincial election",
+        "votes": 5458,
+        "voteShare": 2.14,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2018",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -226458,17 +226495,21 @@
     "results": [
       {
         "election": "1865 Italian general election",
-        "date": "1865",
+        "date": "1865-10-22",
         "voteShare": 3.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389020264",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1865_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 14,
+        "totalSeats": 443
       },
       {
         "election": "1861 Italian general election",
-        "date": "1861",
+        "date": "1861-01-27",
         "voteShare": 2.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389020264",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1861_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 14,
+        "totalSeats": 443
       }
     ],
     "distinctOrganization": true
@@ -226512,6 +226553,30 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4683399?oldid=2171594319",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2013 Trentino provincial election",
+        "votes": 5060,
+        "voteShare": 2.13,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2008 Trentino provincial election",
+        "votes": 4429,
+        "voteShare": 1.62,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2008",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -226560,6 +226625,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader, founded",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153077355",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Epicarmo Corbino",
@@ -226569,8 +226639,10 @@
         "date": "1953-06-07",
         "votes": 120685,
         "voteShare": 0.45,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1953_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 590
       }
     ]
   },
@@ -226671,8 +226743,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q136773858?oldid=2544314749",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://aduvda.eu/segreteria-politica-e-coordinamento/",
+        "label": "ADU Valle d’Aosta · members of the political secretariat",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "website": "https://aduvda.eu/",
+    "leader": "Carola Carpinello, Alex Glarey, Chiara Giordano, Massimo Valenti (political secretariat)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "it-aed",
@@ -226754,12 +226834,14 @@
     ],
     "results": [
       {
-        "election": "2013 Italian general election",
-        "date": "2013",
-        "votes": 64732,
-        "voteShare": 0.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389027079",
-        "checkedAt": "2026-12-24"
+        "election": "2013 Italian Chamber of Deputies · general election · list vote",
+        "date": "2013-02-24",
+        "votes": 65022,
+        "voteShare": 0.19,
+        "source": "https://en.wikipedia.org/wiki/2013_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       }
     ],
     "historicalEvents": [
@@ -226894,18 +226976,34 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153063974",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385519309",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Luigi Pallaro",
     "results": [
       {
-        "election": "2006 Italian general election",
+        "date": "2008-04-13",
+        "election": "2008 Italian Chamber of Deputies · general election · overseas vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 64325,
+        "voteShare": 6.16
+      },
+      {
+        "election": "2006 Italian Chamber of Deputies · general election · overseas vote",
         "date": "2006-04-09",
         "votes": 99817,
         "seats": 1,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1385519309",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "voteShare": 10.28
       }
     ]
   },
@@ -227015,12 +227113,14 @@
     ],
     "results": [
       {
-        "election": "2018 Italian general election",
-        "date": "2018",
+        "election": "2018 Italian Chamber of Deputies · general election · list vote",
+        "date": "2018-03-04",
         "votes": 20943,
         "voteShare": 0.06,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389021050",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2018_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       }
     ]
   },
@@ -227204,6 +227304,19 @@
     ],
     "historicalEvents": [
       "Merged into Valdostan Alliance in 2019."
+    ],
+    "results": [
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2013 Aosta Valley regional election",
+        "votes": 8943,
+        "voteShare": 12.41,
+        "seats": 5,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2013",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -227244,6 +227357,19 @@
       {
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Alternative_Greens",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "1993",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1993 Aosta Valley regional election",
+        "votes": 5816,
+        "voteShare": 7.15,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1993",
         "checkedAt": "2026-12-26"
       }
     ]
@@ -227301,8 +227427,8 @@
     ],
     "results": [
       {
-        "election": "1921 Italian general election",
-        "date": "1921",
+        "election": "1921 · seats within Blocco Nazionale",
+        "date": "1921-05-15",
         "seats": 11,
         "totalSeats": 535,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389268218",
@@ -227365,7 +227491,20 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "website": "https://azionepolitica.it/"
+    "website": "https://azionepolitica.it/",
+    "results": [
+      {
+        "date": "2019",
+        "scope": "regional",
+        "region": "IT-65",
+        "election": "2019 Abruzzo regional election",
+        "votes": 19446,
+        "voteShare": 3.24,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Abruzzo_del_2019",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-apa",
@@ -227416,7 +227555,20 @@
         "checkedAt": "2026-12-26"
       }
     ],
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "date": "1993",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1993 Aosta Valley regional election",
+        "votes": 3234,
+        "voteShare": 3.98,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-ape",
@@ -227511,6 +227663,41 @@
         "url": "https://www.wikidata.org/wiki/Q25348988?oldid=1384948893",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2023-04-02",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2023 Friuli-Venezia Giulia regional election",
+        "votes": 7762,
+        "voteShare": 1.97,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2018 Friuli-Venezia Giulia regional election",
+        "votes": 16802,
+        "voteShare": 3.97,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2013 Friuli-Venezia Giulia regional election",
+        "votes": 42851,
+        "voteShare": 10.73,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2013",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -227604,6 +227791,19 @@
       {
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Autonomist_Democrats",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2008 Sicily regional election",
+        "votes": 101449,
+        "voteShare": 3.77,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2008",
         "checkedAt": "2026-12-26"
       }
     ]
@@ -227708,7 +227908,20 @@
       }
     ],
     "leader": "Enrico Bich",
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "date": "2003",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2003 Aosta Valley regional election",
+        "votes": 3539,
+        "voteShare": 4.74,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2003",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-avda",
@@ -227921,6 +228134,16 @@
         "checkedAt": "2026-12-26"
       },
       {
+        "date": "2001-05-13",
+        "election": "2001 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 832213,
+        "voteShare": 2.24
+      },
+      {
         "election": "1999 European Parliament election in Italy",
         "date": "1999-06-13",
         "scope": "national",
@@ -227975,6 +228198,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7131394?oldid=2288513291",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://it.wikipedia.org/wiki/Lista_Marco_Pannella",
+        "label": "Lista Marco Pannella · electoral names · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -227989,6 +228217,9 @@
         "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
         "checkedAt": "2026-12-26"
       }
+    ],
+    "historicalEvents": [
+      "The electoral association used the Bonino–Pannella name from 2009 to 2012 and the Amnistia Giustizia Libertà label in 2013."
     ]
   },
   {
@@ -228052,6 +228283,39 @@
         "url": "https://en.wikipedia.org/wiki/Citizens'_Union_for_South_Tyrol",
         "checkedAt": "2026-12-26"
       }
+    ],
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "2018 South Tyrol / Südtirol provincial election",
+        "votes": 3664,
+        "voteShare": 1.29,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2008-04-13",
+        "election": "2008 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 12981,
+        "voteShare": 0.04
+      },
+      {
+        "date": "1996-04-21",
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 55548,
+        "voteShare": 0.15
+      }
     ]
   },
   {
@@ -228091,6 +228355,30 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q123509366?oldid=2016880644",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2023-06-25",
+        "scope": "regional",
+        "region": "IT-67",
+        "election": "2023 Molise regional election",
+        "votes": 8105,
+        "voteShare": 5.73,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Molise_del_2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-67",
+        "election": "2013 Molise regional election",
+        "votes": 8503,
+        "voteShare": 5.07,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Molise_del_2013",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -228200,14 +228488,14 @@
     ],
     "results": [
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 97690,
         "voteShare": 0.42,
         "seats": 2,
         "totalSeats": 556,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389667940",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -228625,7 +228913,53 @@
         "checkedAt": "2026-12-26"
       }
     ],
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2018 Friuli-Venezia Giulia regional election",
+        "votes": 17297,
+        "voteShare": 4.09,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2013 Friuli-Venezia Giulia regional election",
+        "votes": 21170,
+        "voteShare": 5.3,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2008 Friuli-Venezia Giulia regional election",
+        "votes": 28855,
+        "voteShare": 5.09,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2008",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2003",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2003 Friuli-Venezia Giulia regional election",
+        "votes": 37440,
+        "voteShare": 7.53,
+        "seats": 5,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2003",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-civic-commitment",
@@ -228681,7 +229015,20 @@
         "checkedAt": "2026-12-26"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2018 Aosta Valley regional election",
+        "votes": 4806,
+        "voteShare": 7.54,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2018",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-civic-sardinia",
@@ -228734,6 +229081,19 @@
     ],
     "historicalEvents": [
       "Merged into Shared Horizon in 2023."
+    ],
+    "results": [
+      {
+        "date": "2019",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2019 Sardinia regional election",
+        "votes": 11671,
+        "voteShare": 1.63,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2019",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -228788,13 +229148,13 @@
     "results": [
       {
         "election": "1913 Italian general election",
-        "date": "1913",
+        "date": "1913-10-26",
         "votes": 89630,
-        "voteShare": 1.8,
+        "voteShare": 1.79,
         "seats": 9,
         "totalSeats": 508,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389019897",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1913_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -228850,6 +229210,19 @@
     "website": "https://www.ilcentropopolare.it",
     "historicalEvents": [
       "National affiliation: Christian Democracy (2023–)."
+    ],
+    "results": [
+      {
+        "date": "2003",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2003 Trentino provincial election",
+        "votes": 6002,
+        "voteShare": 2.22,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2003",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -228888,6 +229261,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7307420?oldid=1928446504",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "1998",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1998 Friuli-Venezia Giulia regional election",
+        "votes": 72420,
+        "voteShare": 11.01,
+        "seats": 7,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1998",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -229035,6 +229421,30 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q16979288?oldid=2171594839",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2018 Trentino provincial election",
+        "votes": 11769,
+        "voteShare": 4.61,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2013 Trentino provincial election",
+        "votes": 8806,
+        "voteShare": 3.71,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2013",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -229206,7 +229616,31 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "leader": "Lorenzo Dellai"
+    "leader": "Lorenzo Dellai",
+    "results": [
+      {
+        "date": "2003",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2003 Trentino provincial election",
+        "votes": 69856,
+        "voteShare": 25.89,
+        "seats": 11,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2003",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1998",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1998 Trentino provincial election",
+        "votes": 62684,
+        "voteShare": 22.02,
+        "seats": 8,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1998",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-dcu",
@@ -229260,6 +229694,19 @@
     ],
     "historicalEvents": [
       "National affiliation: The Union (2006-2008)."
+    ],
+    "results": [
+      {
+        "date": "2005",
+        "scope": "regional",
+        "region": "IT-75",
+        "election": "2005 Apulia regional election",
+        "votes": 8397,
+        "voteShare": 0.39,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Puglia_del_2005",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -229315,14 +229762,14 @@
     ],
     "results": [
       {
-        "election": "2001 Italian general election",
-        "date": "2001",
+        "election": "2001 Italian Chamber of Deputies · general election · list vote",
+        "date": "2001-05-13",
         "votes": 888269,
-        "voteShare": 2.4,
+        "voteShare": 2.39,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388988954",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -229410,7 +229857,7 @@
     "color": "#F0002C",
     "status": "active",
     "manualSelectable": true,
-    "founded": "2018",
+    "founded": "2018-06",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "ideologies": [
@@ -229441,8 +229888,15 @@
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Democratic_Area_%E2%80%93_Autonomist_Left",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ansa.it/valledaosta/notizie/2018/06/27/nasce-area-democratica-gauche-autonomist_9206d392-6116-49ac-8397-bba3da408071.html",
+        "label": "ANSA · launch of the Democratic Party grouping",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "leader": "Raimondo Donzel, Gianni Champion (launch coordinators)",
+    "leaderAsOf": "2018-06-27"
   },
   {
     "id": "it-democratic-fascist-party",
@@ -229545,12 +229999,13 @@
     "results": [
       {
         "election": "1913 Italian general election",
-        "date": "1913",
-        "voteShare": 2.8,
+        "date": "1913-10-26",
+        "voteShare": 2.77,
         "seats": 11,
         "totalSeats": 508,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389019880",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1913_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 138967
       }
     ],
     "distinctOrganization": true,
@@ -229897,34 +230352,46 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q21015676?oldid=2401919119",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · electoral leadership (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1880_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
         "election": "1886 Italian general election",
-        "date": "1886",
-        "voteShare": 5.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389020056",
-        "checkedAt": "2026-12-24"
+        "date": "1886-05-23",
+        "source": "https://en.wikipedia.org/wiki/1886_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 26,
+        "totalSeats": 508
       },
       {
         "election": "1882 Italian general election",
-        "date": "1882",
-        "voteShare": 3.7,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389020056",
-        "checkedAt": "2026-12-24"
+        "date": "1882-10-29",
+        "source": "https://en.wikipedia.org/wiki/1882_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 19,
+        "totalSeats": 508
       },
       {
         "election": "1880 Italian general election",
-        "date": "1880",
-        "voteShare": 19.7,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389020056",
-        "checkedAt": "2026-12-24"
+        "date": "1880-05-16",
+        "voteShare": 19.66,
+        "source": "https://en.wikipedia.org/wiki/1880_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 119,
+        "totalSeats": 508,
+        "votes": 70479
       }
     ],
     "historicalEvents": [
       "Merged into Historical Left in 1887."
-    ]
+    ],
+    "leader": "Giuseppe Zanardelli",
+    "leaderAsOf": "1880"
   },
   {
     "id": "it-diventera-bellissima",
@@ -230003,6 +230470,17 @@
         "totalSeats": 630,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389026295",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "2017",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2017 Sicily regional election",
+        "votes": 114708,
+        "voteShare": 5.96,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2017",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -230100,12 +230578,14 @@
     ],
     "results": [
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 40633,
         "voteShare": 0.18,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389658926",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 556
       }
     ],
     "historicalEvents": [
@@ -230227,11 +230707,13 @@
       },
       {
         "election": "1979 Italian general election",
-        "date": "1979",
+        "date": "1979-06-03",
         "votes": 229205,
         "voteShare": 0.63,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390160414",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1979_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       }
     ]
   },
@@ -230371,10 +230853,13 @@
     "results": [
       {
         "election": "1924 Italian general election",
-        "date": "1924",
-        "voteShare": 1.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388984899",
-        "checkedAt": "2026-12-24"
+        "date": "1924-04-06",
+        "voteShare": 1.55,
+        "source": "https://en.wikipedia.org/wiki/1924_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 10,
+        "totalSeats": 535,
+        "votes": 111035
       }
     ],
     "historicalEvents": [
@@ -230624,7 +231109,20 @@
       "Merged into UV in 2014.",
       "National affiliation: Aosta Valley."
     ],
-    "leader": "Leonardo La Torre, Claudio Lavoyer"
+    "leader": "Leonardo La Torre, Claudio Lavoyer",
+    "results": [
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2008 Aosta Valley regional election",
+        "votes": 4536,
+        "voteShare": 6.17,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2008",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-fasci-italiani-di-combattimento",
@@ -230688,11 +231186,13 @@
     "results": [
       {
         "election": "1921 Italian general election",
-        "date": "1921",
+        "date": "1921-05-15",
         "votes": 29549,
         "voteShare": 0.45,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392257161",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1921_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 2,
+        "totalSeats": 535
       }
     ],
     "historicalEvents": [
@@ -230797,7 +231297,20 @@
       }
     ],
     "leader": "Antonello Cabras",
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "date": "1999",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "1999 Sardinia regional election",
+        "votes": 49584,
+        "voteShare": 5.75,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_1999",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-fdcp",
@@ -231097,7 +231610,19 @@
       "Merged into Movement for Autonomy in 2008.",
       "National affiliation: Pole for Freedoms."
     ],
-    "abbreviation": "PF"
+    "abbreviation": "PF",
+    "results": [
+      {
+        "date": "1996-04-21",
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 3743,
+        "voteShare": 0.01
+      }
+    ]
   },
   {
     "id": "it-ff",
@@ -231188,12 +231713,14 @@
     ],
     "results": [
       {
-        "election": "2013 Italian general election",
-        "date": "2013",
-        "votes": 380937,
-        "voteShare": 1.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389014221",
-        "checkedAt": "2026-12-24"
+        "election": "2013 Italian Chamber of Deputies · general election · list vote",
+        "date": "2013-02-24",
+        "votes": 380044,
+        "voteShare": 1.12,
+        "source": "https://en.wikipedia.org/wiki/2013_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       }
     ],
     "historicalEvents": [
@@ -231247,7 +231774,19 @@
     "historicalEvents": [
       "National affiliation: House of Freedoms."
     ],
-    "position": "centre-right"
+    "position": "centre-right",
+    "results": [
+      {
+        "date": "2006-04-09",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 27550,
+        "voteShare": 0.07
+      }
+    ]
   },
   {
     "id": "it-fld",
@@ -231350,6 +231889,19 @@
     ],
     "historicalEvents": [
       "Merged into Liga Fronte Veneto in 2001."
+    ],
+    "results": [
+      {
+        "date": "2000",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2000 Veneto regional election",
+        "votes": 28568,
+        "voteShare": 1.25,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2000",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -231526,7 +232078,42 @@
     "historicalEvents": [
       "National affiliation: Centre-right coalition."
     ],
-    "position": "centre-right"
+    "position": "centre-right",
+    "results": [
+      {
+        "date": "2024-02-25",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2024 Sardinia regional election",
+        "votes": 6068,
+        "voteShare": 0.88,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2019 Sardinia regional election",
+        "votes": 11611,
+        "voteShare": 1.63,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2004 Sardinia regional election",
+        "votes": 39086,
+        "voteShare": 4.56,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2004",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-fps",
@@ -231586,6 +232173,19 @@
     ],
     "historicalEvents": [
       "Merged into Union for South Tyrol in 1989."
+    ],
+    "results": [
+      {
+        "date": "1988",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1988 South Tyrol / Südtirol provincial election",
+        "votes": 4133,
+        "voteShare": 1.35,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1988",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -231638,12 +232238,14 @@
     ],
     "results": [
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 1211956,
         "voteShare": 5.27,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389656158",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 30,
+        "totalSeats": 556
       }
     ],
     "historicalEvents": [
@@ -231872,12 +232474,14 @@
     ],
     "results": [
       {
-        "election": "2018 Italian general election",
-        "date": "2018",
+        "election": "2018 Italian Chamber of Deputies · general election · list vote",
+        "date": "2018-03-04",
         "votes": 19846,
         "voteShare": 0.06,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390347302",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2018_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       }
     ],
     "historicalEvents": [
@@ -231974,6 +232578,70 @@
     ],
     "results": [
       {
+        "date": "2014",
+        "scope": "regional",
+        "region": "IT-21",
+        "election": "2014 Piedmont regional election",
+        "votes": 5435,
+        "voteShare": 0.28,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Piemonte_del_2014",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2010",
+        "scope": "regional",
+        "region": "IT-21",
+        "election": "2010 Piedmont regional election",
+        "votes": 33411,
+        "voteShare": 1.76,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Piemonte_del_2010",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2001-05-13",
+        "election": "2001 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 18262,
+        "voteShare": 0.05
+      },
+      {
+        "date": "2000",
+        "scope": "regional",
+        "region": "IT-21",
+        "election": "2000 Piedmont regional election",
+        "votes": 8498,
+        "voteShare": 0.42,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Piemonte_del_2000",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1996-04-21",
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 25788,
+        "voteShare": 0.07
+      },
+      {
+        "date": "1995",
+        "scope": "regional",
+        "region": "IT-21",
+        "election": "1995 Piedmont regional election",
+        "votes": 31145,
+        "voteShare": 1.41,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Piemonte_del_1995",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1992 Italian general election",
         "date": "1992-04-05",
         "votes": 25862,
@@ -232040,6 +232708,19 @@
     ],
     "historicalEvents": [
       "Merged into Forza Italia in 2013."
+    ],
+    "results": [
+      {
+        "date": "2012",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2012 Sicily regional election",
+        "votes": 115444,
+        "voteShare": 6.03,
+        "seats": 5,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2012",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -232103,52 +232784,67 @@
     "results": [
       {
         "election": "1900 Italian general election",
-        "date": "1900",
-        "voteShare": 26.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389004638",
-        "checkedAt": "2026-12-24"
+        "date": "1900-06-03",
+        "voteShare": 7.08,
+        "source": "https://en.wikipedia.org/wiki/1900_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 34,
+        "totalSeats": 508,
+        "votes": 89872
       },
       {
         "election": "1897 Italian general election",
-        "date": "1897",
+        "date": "1897-03-21",
         "voteShare": 16.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389004638",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1897_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 42,
+        "totalSeats": 508
       },
       {
         "election": "1895 Italian general election",
-        "date": "1895",
-        "voteShare": 18.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389004638",
-        "checkedAt": "2026-12-24"
+        "date": "1895-05-26",
+        "voteShare": 11.68,
+        "source": "https://en.wikipedia.org/wiki/1895_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 47,
+        "totalSeats": 508,
+        "votes": 142356
       },
       {
         "election": "1892 Italian general election",
-        "date": "1892",
-        "voteShare": 11,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389004638",
-        "checkedAt": "2026-12-24"
+        "date": "1892-11-06",
+        "source": "https://en.wikipedia.org/wiki/1892_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 56,
+        "totalSeats": 508
       },
       {
         "election": "1890 Italian general election",
-        "date": "1890",
+        "date": "1890-11-23",
         "voteShare": 6.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389004638",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1890_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 42,
+        "totalSeats": 508
       },
       {
         "election": "1886 Italian general election",
-        "date": "1886",
+        "date": "1886-05-23",
         "voteShare": 5.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389004638",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1886_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 45,
+        "totalSeats": 508
       },
       {
         "election": "1882 Italian general election",
-        "date": "1882",
+        "date": "1882-10-29",
         "voteShare": 8.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389004638",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1882_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 44,
+        "totalSeats": 508
       },
       {
         "election": "1880 Italian general election",
@@ -232210,125 +232906,173 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2949890?oldid=2346471567",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · electoral leadership (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1876_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://it.wikipedia.org/wiki/Sinistra_storica",
+        "label": "Sinistra storica · parliamentary leadership · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
         "election": "1909 Italian general election",
-        "date": "1909",
-        "voteShare": 54.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1909-03-07",
+        "voteShare": 54.45,
+        "source": "https://en.wikipedia.org/wiki/1909_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 336,
+        "totalSeats": 508,
+        "votes": 995290
       },
       {
         "election": "1904 Italian general election",
-        "date": "1904",
+        "date": "1904-11-06",
         "voteShare": 50.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1904_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 339,
+        "totalSeats": 508,
+        "votes": 777345
       },
       {
         "election": "1900 Italian general election",
-        "date": "1900",
-        "voteShare": 52.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1900-06-03",
+        "voteShare": 52.28,
+        "source": "https://en.wikipedia.org/wiki/1900_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 296,
+        "totalSeats": 508,
+        "votes": 663418
       },
       {
         "election": "1897 Italian general election",
-        "date": "1897",
+        "date": "1897-03-21",
         "voteShare": 64.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1897_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 327,
+        "totalSeats": 508
       },
       {
         "election": "1895 Italian general election",
-        "date": "1895",
-        "voteShare": 58.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1895-05-26",
+        "voteShare": 58.57,
+        "source": "https://en.wikipedia.org/wiki/1895_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 334,
+        "totalSeats": 508,
+        "votes": 713812
       },
       {
         "election": "1892 Italian general election",
-        "date": "1892",
+        "date": "1892-11-06",
         "voteShare": 63.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1892_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 323,
+        "totalSeats": 508
       },
       {
         "election": "1890 Italian general election",
-        "date": "1890",
-        "voteShare": 78.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1890-11-23",
+        "source": "https://en.wikipedia.org/wiki/1890_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 401,
+        "totalSeats": 508
       },
       {
         "election": "1886 Italian general election",
-        "date": "1886",
-        "voteShare": 57.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1886-05-23",
+        "source": "https://en.wikipedia.org/wiki/1886_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 292,
+        "totalSeats": 508
       },
       {
         "election": "1882 Italian general election",
-        "date": "1882",
+        "date": "1882-10-29",
         "voteShare": 56.8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1882_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 289,
+        "totalSeats": 508
       },
       {
         "election": "1880 Italian general election",
-        "date": "1880",
-        "voteShare": 40.7,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1880-05-16",
+        "voteShare": 40.76,
+        "source": "https://en.wikipedia.org/wiki/1880_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 218,
+        "totalSeats": 508,
+        "votes": 146096
       },
       {
         "election": "1876 Italian general election",
-        "date": "1876",
-        "voteShare": 70.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1876-11-05",
+        "voteShare": 70.21,
+        "source": "https://en.wikipedia.org/wiki/1876_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 414,
+        "totalSeats": 508,
+        "votes": 243319
       },
       {
         "election": "1874 Italian general election",
-        "date": "1874",
+        "date": "1874-11-08",
         "voteShare": 46.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1874_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 232,
+        "totalSeats": 508
       },
       {
         "election": "1870 Italian general election",
-        "date": "1870",
+        "date": "1870-11-20",
         "voteShare": 28.8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1870_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 195,
+        "totalSeats": 508
       },
       {
         "election": "1867 Italian general election",
-        "date": "1867",
+        "date": "1867-03-10",
         "voteShare": 43,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1867_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 225,
+        "totalSeats": 493
       },
       {
         "election": "1865 Italian general election",
-        "date": "1865",
-        "voteShare": 35.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "date": "1865-10-22",
+        "source": "https://en.wikipedia.org/wiki/1865_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 156,
+        "totalSeats": 443
       },
       {
         "election": "1861 Italian general election",
-        "date": "1861",
+        "date": "1861-01-27",
         "voteShare": 20.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015135",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1861_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 62,
+        "totalSeats": 443
       }
     ],
     "historicalEvents": [
-      "Merged into Liberals in 1913."
-    ]
+      "Merged into Liberals in 1913.",
+      "Rattazzi and Cavour formed the parliamentary alliance known as the Connubio in 1852."
+    ],
+    "leader": "Urbano Rattazzi (early leader)",
+    "leaderAsOf": "1852"
   },
   {
     "id": "it-historical-right",
@@ -232385,125 +233129,173 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2949884?oldid=2462252590",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · electoral leadership (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1876_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://it.wikipedia.org/wiki/Sinistra_storica",
+        "label": "Connubio · parliamentary leadership · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
         "election": "1909 Italian general election",
-        "date": "1909",
-        "voteShare": 5.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1909-03-07",
+        "voteShare": 5.91,
+        "source": "https://en.wikipedia.org/wiki/1909_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 36,
+        "totalSeats": 508,
+        "votes": 108029
       },
       {
         "election": "1904 Italian general election",
-        "date": "1904",
-        "voteShare": 13.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1904-11-06",
+        "voteShare": 13.92,
+        "source": "https://en.wikipedia.org/wiki/1904_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 76,
+        "totalSeats": 508,
+        "votes": 212584
       },
       {
         "election": "1900 Italian general election",
-        "date": "1900",
-        "voteShare": 21.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1900-06-03",
+        "voteShare": 21.41,
+        "source": "https://en.wikipedia.org/wiki/1900_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 116,
+        "totalSeats": 508,
+        "votes": 271698
       },
       {
         "election": "1897 Italian general election",
-        "date": "1897",
+        "date": "1897-03-21",
         "voteShare": 19.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1897_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 99,
+        "totalSeats": 508
       },
       {
         "election": "1895 Italian general election",
-        "date": "1895",
-        "voteShare": 21.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1895-05-26",
+        "voteShare": 21.61,
+        "source": "https://en.wikipedia.org/wiki/1895_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 104,
+        "totalSeats": 508,
+        "votes": 263315
       },
       {
         "election": "1892 Italian general election",
-        "date": "1892",
-        "voteShare": 18.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1892-11-06",
+        "source": "https://en.wikipedia.org/wiki/1892_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 93,
+        "totalSeats": 508
       },
       {
         "election": "1890 Italian general election",
-        "date": "1890",
-        "voteShare": 9.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1890-11-23",
+        "source": "https://en.wikipedia.org/wiki/1890_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 48,
+        "totalSeats": 508
       },
       {
         "election": "1886 Italian general election",
-        "date": "1886",
+        "date": "1886-05-23",
         "voteShare": 27.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1886_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 145,
+        "totalSeats": 508
       },
       {
         "election": "1882 Italian general election",
-        "date": "1882",
-        "voteShare": 28.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1882-10-29",
+        "source": "https://en.wikipedia.org/wiki/1882_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 147,
+        "totalSeats": 508
       },
       {
         "election": "1880 Italian general election",
-        "date": "1880",
-        "voteShare": 37.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "date": "1880-05-16",
+        "voteShare": 37.86,
+        "source": "https://en.wikipedia.org/wiki/1880_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 171,
+        "totalSeats": 508,
+        "votes": 135717
       },
       {
         "election": "1876 Italian general election",
-        "date": "1876",
+        "date": "1876-11-05",
         "voteShare": 28.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1876_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 94,
+        "totalSeats": 508,
+        "votes": 97726
       },
       {
         "election": "1874 Italian general election",
-        "date": "1874",
+        "date": "1874-11-08",
         "voteShare": 53.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1874_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 276,
+        "totalSeats": 508
       },
       {
         "election": "1870 Italian general election",
-        "date": "1870",
+        "date": "1870-11-20",
         "voteShare": 37.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1870_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 233,
+        "totalSeats": 508
       },
       {
         "election": "1867 Italian general election",
-        "date": "1867",
+        "date": "1867-03-10",
         "voteShare": 39.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1867_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 151,
+        "totalSeats": 493
       },
       {
         "election": "1865 Italian general election",
-        "date": "1865",
+        "date": "1865-10-22",
         "voteShare": 41.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1865_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 183,
+        "totalSeats": 443
       },
       {
         "election": "1861 Italian general election",
-        "date": "1861",
+        "date": "1861-01-27",
         "voteShare": 46.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389015130",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1861_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 342,
+        "totalSeats": 443
       }
     ],
     "historicalEvents": [
-      "Merged into Liberals in 1913."
-    ]
+      "Merged into Liberals in 1913.",
+      "Cavour and Rattazzi formed the parliamentary alliance known as the Connubio in 1852."
+    ],
+    "leader": "Camillo Benso, Count of Cavour (early leader)",
+    "leaderAsOf": "1852"
   },
   {
     "id": "it-ic",
@@ -232556,12 +233348,14 @@
     ],
     "results": [
       {
-        "election": "2022 Italian general election",
-        "date": "2022",
-        "votes": 185163,
+        "election": "2022 Italian Chamber of Deputies · general election · list vote",
+        "date": "2022-09-25",
+        "votes": 169165,
         "voteShare": 0.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389033982",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2022_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 400
       }
     ],
     "historicalEvents": [
@@ -233042,7 +233836,20 @@
       }
     ],
     "leader": "Enrico Pruner",
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "date": "1983",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1983 Trentino provincial election",
+        "votes": 17414,
+        "voteShare": 6.02,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1983",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-internationalist-communist-party",
@@ -233114,19 +233921,23 @@
     "results": [
       {
         "election": "1948 Italian general election",
-        "date": "1948",
+        "date": "1948-04-18",
         "votes": 20736,
         "voteShare": 0.08,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389666717",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1948_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 574
       },
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 22644,
         "voteShare": 0.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389666717",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 556
       }
     ],
     "distinctOrganization": true,
@@ -233186,6 +233997,19 @@
     ],
     "historicalEvents": [
       "Merged into Great North in 2017."
+    ],
+    "results": [
+      {
+        "date": "2015",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2015 Veneto regional election",
+        "votes": 49929,
+        "voteShare": 2.7,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2015",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -233290,6 +234114,18 @@
     ],
     "historicalEvents": [
       "National affiliation: Centre-right coalition (2013)."
+    ],
+    "results": [
+      {
+        "date": "2013-02-24",
+        "election": "2013 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2013_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 26120,
+        "voteShare": 0.08
+      }
     ]
   },
   {
@@ -233336,6 +234172,19 @@
       {
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Io_Resto_in_Calabria",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2020",
+        "scope": "regional",
+        "region": "IT-78",
+        "election": "2020 Calabria regional election",
+        "votes": 61699,
+        "voteShare": 7.92,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Calabria_del_2020",
         "checkedAt": "2026-12-26"
       }
     ]
@@ -233399,7 +234248,52 @@
     "historicalEvents": [
       "National affiliation: The Other Europe (2014)."
     ],
-    "dissolved": "2024"
+    "dissolved": "2024",
+    "results": [
+      {
+        "date": "2014",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2014 Sardinia regional election",
+        "votes": 5635,
+        "voteShare": 0.82,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2014",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2009 Sardinia regional election",
+        "votes": 17141,
+        "voteShare": 2.08,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2009",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2006-04-09",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 11648,
+        "voteShare": 0.03
+      },
+      {
+        "date": "2004",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2004 Sardinia regional election",
+        "votes": 9724,
+        "voteShare": 1.13,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2004",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-italian-democratic-socialist-party",
@@ -233519,27 +234413,33 @@
     "results": [
       {
         "election": "1924 Italian general election",
-        "date": "1924",
+        "date": "1924-04-06",
         "votes": 645789,
-        "voteShare": 9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388996254",
-        "checkedAt": "2026-12-24"
+        "voteShare": 9.01,
+        "source": "https://en.wikipedia.org/wiki/1924_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 39,
+        "totalSeats": 535
       },
       {
         "election": "1921 Italian general election",
-        "date": "1921",
+        "date": "1921-05-15",
         "votes": 1347305,
-        "voteShare": 20.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388996254",
-        "checkedAt": "2026-12-24"
+        "voteShare": 20.39,
+        "source": "https://en.wikipedia.org/wiki/1921_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 108,
+        "totalSeats": 535
       },
       {
         "election": "1919 Italian general election",
-        "date": "1919",
+        "date": "1919-11-16",
         "votes": 1167354,
-        "voteShare": 20.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388996254",
-        "checkedAt": "2026-12-24"
+        "voteShare": 20.53,
+        "source": "https://en.wikipedia.org/wiki/1919_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 100,
+        "totalSeats": 508
       }
     ],
     "distinctOrganization": true,
@@ -233595,35 +234495,43 @@
     "results": [
       {
         "election": "1919 Italian general election",
-        "date": "1919",
+        "date": "1919-11-16",
         "votes": 110697,
-        "voteShare": 2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005922",
-        "checkedAt": "2026-12-24"
+        "voteShare": 1.95,
+        "source": "https://en.wikipedia.org/wiki/1919_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 12,
+        "totalSeats": 508
       },
       {
         "election": "1913 Italian general election",
-        "date": "1913",
+        "date": "1913-10-26",
         "votes": 522522,
-        "voteShare": 10.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005922",
-        "checkedAt": "2026-12-24"
+        "voteShare": 10.42,
+        "source": "https://en.wikipedia.org/wiki/1913_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 62,
+        "totalSeats": 508
       },
       {
         "election": "1909 Italian general election",
-        "date": "1909",
+        "date": "1909-03-07",
         "votes": 181242,
-        "voteShare": 9.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005922",
-        "checkedAt": "2026-12-24"
+        "voteShare": 9.92,
+        "source": "https://en.wikipedia.org/wiki/1909_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 45,
+        "totalSeats": 508
       },
       {
         "election": "1904 Italian general election",
-        "date": "1904",
+        "date": "1904-11-06",
         "votes": 128002,
-        "voteShare": 8.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005922",
-        "checkedAt": "2026-12-24"
+        "voteShare": 8.38,
+        "source": "https://en.wikipedia.org/wiki/1904_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 37,
+        "totalSeats": 508
       }
     ],
     "historicalEvents": [
@@ -233967,7 +234875,20 @@
       }
     ],
     "leader": "Carlo Willeit",
-    "dissolved": "2008"
+    "dissolved": "2008",
+    "results": [
+      {
+        "date": "2003",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "2003 South Tyrol / Südtirol provincial election",
+        "votes": 4112,
+        "voteShare": 1.37,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2003",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-laf",
@@ -234013,6 +234934,30 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q105615476?oldid=2171627544",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "1998",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1998 Friuli-Venezia Giulia regional election",
+        "votes": 10680,
+        "voteShare": 1.62,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1998",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1993",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1993 Friuli-Venezia Giulia regional election",
+        "votes": 37447,
+        "voteShare": 4.7,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1993",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -234073,6 +235018,16 @@
       "Merged into Lega per l'Autonomia – Alleanza Lombarda in 1996."
     ],
     "results": [
+      {
+        "date": "1994-03-27",
+        "election": "1994 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1994_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 136782,
+        "voteShare": 0.35
+      },
       {
         "election": "1992 Italian general election",
         "date": "1992-04-05",
@@ -234136,6 +235091,16 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · headquarters",
         "url": "https://it.wikipedia.org/w/index.php?oldid=151673492",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379033941",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381736866",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -234146,18 +235111,56 @@
     ],
     "results": [
       {
-        "election": "1996 Italian general election",
-        "date": "1996-04-21",
-        "votes": 72062,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1379033941",
-        "checkedAt": "2026-12-25"
+        "date": "2001-05-13",
+        "election": "2001 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 23779,
+        "voteShare": 0.06
       },
       {
-        "election": "1994 Italian general election",
+        "date": "2000",
+        "scope": "regional",
+        "region": "IT-75",
+        "election": "2000 Apulia regional election",
+        "votes": 18839,
+        "voteShare": 0.92,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Puglia_del_2000",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "date": "1996-04-21",
+        "votes": 72062,
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 630,
+        "voteShare": 0.19
+      },
+      {
+        "date": "1995",
+        "scope": "regional",
+        "region": "IT-75",
+        "election": "1995 Apulia regional election",
+        "votes": 28613,
+        "voteShare": 1.47,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Puglia_del_1995",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1994 Italian Chamber of Deputies · general election · list vote",
         "date": "1994-03-27",
         "votes": 59873,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1381736866",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1994_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 630,
+        "voteShare": 0.15
       },
       {
         "election": "1992 Italian general election",
@@ -234370,6 +235373,28 @@
         "url": "https://www.wikidata.org/wiki/Q1059756?oldid=2017746984",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2008-04-13",
+        "election": "2008 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 13992,
+        "voteShare": 0.04
+      },
+      {
+        "date": "2006-04-09",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 44589,
+        "voteShare": 0.12
+      }
     ]
   },
   {
@@ -234402,6 +235427,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1799256?oldid=1593455599",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2008-04-13",
+        "election": "2008 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 4399,
+        "voteShare": 0.01
       }
     ]
   },
@@ -234663,6 +235700,16 @@
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/List_for_Trieste",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385893399",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -234672,14 +235719,47 @@
     "leader": "Manlio Cecovini, Giulio Camber",
     "results": [
       {
+        "date": "1993",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1993 Friuli-Venezia Giulia regional election",
+        "votes": 26316,
+        "voteShare": 3.3,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1993",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1988",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1988 Friuli-Venezia Giulia regional election",
+        "votes": 23476,
+        "voteShare": 2.85,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1988",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1983 Italian general election",
         "date": "1983-06-26",
         "votes": 92101,
         "voteShare": 0.25,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1983_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1983",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1983 Friuli-Venezia Giulia regional election",
+        "votes": 48505,
+        "voteShare": 5.71,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1983",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1979 Italian general election",
@@ -234687,8 +235767,20 @@
         "votes": 65505,
         "seats": 1,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1385893399",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1979_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "voteShare": 0.18
+      },
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1978 Friuli-Venezia Giulia regional election",
+        "votes": 54682,
+        "voteShare": 6.51,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1978",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -234849,12 +235941,14 @@
     ],
     "results": [
       {
-        "election": "1996 Italian general election",
-        "date": "1996",
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "date": "1996-04-21",
         "votes": 702988,
         "voteShare": 1.88,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388997047",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       },
       {
         "election": "1994 European Parliament election in Italy",
@@ -234868,20 +235962,24 @@
         "checkedAt": "2026-12-26"
       },
       {
-        "election": "1994 Italian general election",
-        "date": "1994",
+        "election": "1994 Italian Chamber of Deputies · general election · list vote",
+        "date": "1994-03-27",
         "votes": 1359283,
         "voteShare": 3.51,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388997047",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1994_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       },
       {
         "election": "1992 Italian general election",
-        "date": "1992",
-        "votes": 485694,
+        "date": "1992-04-05",
+        "votes": 486344,
         "voteShare": 1.24,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388997047",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1992_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 7,
+        "totalSeats": 630
       }
     ],
     "historicalEvents": [
@@ -234936,7 +236034,20 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "date": "2001",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2001 Sicily regional election",
+        "votes": 24110,
+        "voteShare": 0.97,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-ltv",
@@ -234993,6 +236104,19 @@
     "historicalEvents": [
       "Merged into Forza Italia in 2022.",
       "National affiliation: Act!."
+    ],
+    "results": [
+      {
+        "date": "2015",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2015 Veneto regional election",
+        "votes": 105836,
+        "voteShare": 5.72,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2015",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -235051,7 +236175,60 @@
       }
     ],
     "website": "http://ligaveneta.com",
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "date": "2025-11-23",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2025 Veneto regional election",
+        "votes": 30970,
+        "voteShare": 1.85,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-02-24",
+        "election": "2013 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2013_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 15838,
+        "voteShare": 0.05
+      },
+      {
+        "date": "2008-04-13",
+        "election": "2008 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 31353,
+        "voteShare": 0.09
+      },
+      {
+        "date": "2006-04-09",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 21999,
+        "voteShare": 0.06
+      },
+      {
+        "date": "2001-05-13",
+        "election": "2001 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 74353,
+        "voteShare": 0.2
+      }
+    ]
   },
   {
     "id": "it-lvs",
@@ -235095,6 +236272,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6545809?oldid=2402542814",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "1985",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "1985 Veneto regional election",
+        "votes": 6533,
+        "voteShare": 0.22,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_1985",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -235276,6 +236466,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6926682?oldid=2447645203",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378507569",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -235284,8 +236479,10 @@
         "date": "1958-05-25",
         "votes": 70589,
         "voteShare": 0.24,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378507569",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1958_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 596
       }
     ]
   },
@@ -235342,6 +236539,27 @@
     ],
     "website": "https://www.mat-toscanalibera.org/index.php",
     "results": [
+      {
+        "date": "2000",
+        "scope": "regional",
+        "region": "IT-52",
+        "election": "2000 Tuscany regional election",
+        "votes": 2176,
+        "voteShare": 0.11,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Toscana_del_2000",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1996-04-21",
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 8627,
+        "voteShare": 0.02
+      },
       {
         "election": "1992 Italian general election",
         "date": "1992-04-05",
@@ -235489,9 +236707,41 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1404609?oldid=2017750421",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385893399",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
+      {
+        "date": "1993",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1993 Friuli-Venezia Giulia regional election",
+        "votes": 12568,
+        "voteShare": 1.58,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1993",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1988",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1988 Friuli-Venezia Giulia regional election",
+        "votes": 14144,
+        "voteShare": 1.72,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1988",
+        "checkedAt": "2026-12-26"
+      },
       {
         "election": "1987 Italian general election",
         "date": "1987-06-14",
@@ -235509,8 +236759,19 @@
         "voteShare": 0.07,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1983_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1983",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1983 Friuli-Venezia Giulia regional election",
+        "votes": 36820,
+        "voteShare": 4.33,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1983",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1979 Italian general election",
@@ -235518,8 +236779,42 @@
         "votes": 35254,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1385893399",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1979_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "voteShare": 0.1
+      },
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1978 Friuli-Venezia Giulia regional election",
+        "votes": 38238,
+        "voteShare": 4.55,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1978",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1973 Friuli-Venezia Giulia regional election",
+        "votes": 23648,
+        "voteShare": 2.98,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1973",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1968",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "1968 Friuli-Venezia Giulia regional election",
+        "votes": 38879,
+        "voteShare": 5.08,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_1968",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -235664,6 +236959,18 @@
         "url": "https://www.wikidata.org/wiki/Q16579117?oldid=2171595312",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2013-02-24",
+        "election": "2013 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2013_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 82557,
+        "voteShare": 0.24
+      }
     ]
   },
   {
@@ -235711,16 +237018,34 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2575707?oldid=2574333941",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392100583",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
-        "election": "1946 Italian general election",
+        "date": "1947",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "1947 Sicily regional election",
+        "votes": 171470,
+        "voteShare": 8.8,
+        "seats": 8,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_1947",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1946 Italian Constituent Assembly election",
         "date": "1946-06-02",
         "votes": 171201,
         "voteShare": 0.74,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392100583",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 4,
+        "totalSeats": 556
       }
     ]
   },
@@ -235940,11 +237265,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1408232?oldid=1901041041",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://moderati.eu/",
+        "label": "Moderati · official site",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
       "National affiliation: Democratic Party (2008–2019), Italia Viva (2019–2022)."
-    ]
+    ],
+    "website": "https://moderati.eu/"
   },
   {
     "id": "it-mouv",
@@ -236015,7 +237346,20 @@
     "historicalEvents": [
       "Merged into Valdostan Union in 2024."
     ],
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2018 Aosta Valley regional election",
+        "votes": 4545,
+        "voteShare": 7.13,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2018",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-movement-for-the-independence-of-the-free",
@@ -236062,6 +237406,18 @@
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Movement_for_the_Independence_of_the_Free_Territory_of_Trieste",
         "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "1963-04-28",
+        "election": "1963 Italian general election",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1963_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 4261,
+        "voteShare": 0.01
       }
     ]
   },
@@ -236253,6 +237609,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3866603?oldid=2576963036",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378507869",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -236262,8 +237623,9 @@
         "votes": 120251,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378507869",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1972_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "voteShare": 0.36
       }
     ]
   },
@@ -236460,14 +237822,14 @@
     ],
     "results": [
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 71021,
         "voteShare": 0.31,
         "seats": 1,
         "totalSeats": 556,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389660779",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -236699,12 +238061,13 @@
     "results": [
       {
         "election": "1924 Italian general election",
-        "date": "1924",
+        "date": "1924-04-06",
         "voteShare": 0.25,
         "seats": 1,
         "totalSeats": 535,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389039211",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1924_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 18062
       }
     ],
     "founders": [
@@ -236834,12 +238197,14 @@
     ],
     "results": [
       {
-        "election": "2022 Italian general election",
-        "date": "2022",
-        "votes": 46109,
+        "election": "2022 Italian Chamber of Deputies · general election · list vote",
+        "date": "2022-09-25",
+        "votes": 46230,
         "voteShare": 0.16,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389413392",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2022_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 400
       }
     ],
     "historicalEvents": [
@@ -236880,6 +238245,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q107324519?oldid=2171627168",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "1999",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "1999 Sardinia regional election",
+        "votes": 28771,
+        "voteShare": 3.34,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_1999",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -236936,7 +238314,28 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "position": "centre-right"
+    "position": "centre-right",
+    "results": [
+      {
+        "date": "2001-05-13",
+        "election": "2001 Italian Chamber of Deputies · general election · seat allocation",
+        "seats": 1,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2001",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2001 Sicily regional election",
+        "votes": 101368,
+        "voteShare": 4.06,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-nl-ns",
@@ -236982,11 +238381,28 @@
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/New_Left_(Trentino-Alto_Adige/S%C3%BCdtirol)",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Regional election · previous result source",
+        "url": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1978"
       }
     ],
     "leader": "Alexander Langer",
     "founded": "1978",
-    "dissolved": "1983"
+    "dissolved": "1983",
+    "results": [
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1978 Trentino provincial election",
+        "votes": 12315,
+        "voteShare": 4.38,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1978",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-north-east-movement",
@@ -237479,7 +238895,20 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "website": "https://paysdaostesouverain.com/"
+    "website": "https://paysdaostesouverain.com/",
+    "results": [
+      {
+        "date": "2020",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2020 Aosta Valley regional election",
+        "votes": 1876,
+        "voteShare": 2.83,
+        "seats": 0,
+        "source": "https://www.cittametropolitana.mi.it/export/sites/default/statistica/doc/Annuario-Elettorale-2020.pdf#page=41",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pcd-i",
@@ -237698,12 +239127,14 @@
     ],
     "results": [
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 334748,
         "voteShare": 1.45,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389659414",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 7,
+        "totalSeats": 556
       }
     ],
     "historicalEvents": [
@@ -237817,17 +239248,23 @@
     "results": [
       {
         "election": "1921 Italian general election",
-        "date": "1921",
-        "voteShare": 1.7,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389019759",
-        "checkedAt": "2026-12-24"
+        "date": "1921-05-15",
+        "voteShare": 1.72,
+        "source": "https://en.wikipedia.org/wiki/1921_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 10,
+        "totalSeats": 535,
+        "votes": 113839
       },
       {
         "election": "1919 Italian general election",
-        "date": "1919",
+        "date": "1919-11-16",
         "voteShare": 4.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389019759",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1919_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 20,
+        "totalSeats": 508,
+        "votes": 232923
       }
     ]
   },
@@ -237891,12 +239328,13 @@
     "results": [
       {
         "election": "1913 Italian general election",
-        "date": "1913",
-        "voteShare": 5.5,
+        "date": "1913-10-26",
+        "voteShare": 5.53,
         "seats": 29,
         "totalSeats": 508,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005976",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1913_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 277251
       }
     ],
     "historicalEvents": [
@@ -238014,19 +239452,23 @@
     "results": [
       {
         "election": "1968 Italian general election",
-        "date": "1968",
+        "date": "1968-05-19",
         "votes": 414507,
         "voteShare": 1.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389044586",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1968_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 6,
+        "totalSeats": 630
       },
       {
         "election": "1963 Italian general election",
-        "date": "1963",
+        "date": "1963-04-28",
         "votes": 536948,
         "voteShare": 1.75,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389044586",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1963_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 8,
+        "totalSeats": 630
       }
     ],
     "historicalEvents": [
@@ -238175,6 +239617,40 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q16262908?oldid=2419930405",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Party_of_Sardinians",
+        "label": "Party of Sardinians · leadership · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "historicalEvents": [
+      "Paolo Maninchedda succeeded Franciscu Sedda as secretary in 2017."
+    ],
+    "leader": "Paolo Maninchedda (secretary)",
+    "leaderAsOf": "2017",
+    "results": [
+      {
+        "date": "2019",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2019 Sardinia regional election",
+        "votes": 26216,
+        "voteShare": 3.67,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2014 Sardinia regional election",
+        "votes": 18328,
+        "voteShare": 2.67,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2014",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -238289,6 +239765,41 @@
         "url": "https://en.wikipedia.org/wiki/Party_of_Independents_(South_Tyrol)",
         "checkedAt": "2026-12-26"
       }
+    ],
+    "results": [
+      {
+        "date": "1983",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1983 South Tyrol / Südtirol provincial election",
+        "votes": 6960,
+        "voteShare": 2.43,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1983",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1978 South Tyrol / Südtirol provincial election",
+        "votes": 3539,
+        "voteShare": 1.33,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1978",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1973 South Tyrol / Südtirol provincial election",
+        "votes": 2615,
+        "voteShare": 1.12,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1973",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -238358,11 +239869,13 @@
       },
       {
         "election": "1979 Italian general election",
-        "date": "1979",
+        "date": "1979-06-03",
         "votes": 502247,
-        "voteShare": 1.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388990652",
-        "checkedAt": "2026-12-24"
+        "voteShare": 1.37,
+        "source": "https://en.wikipedia.org/wiki/1979_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 6,
+        "totalSeats": 630
       }
     ],
     "historicalEvents": [
@@ -238419,7 +239932,20 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "website": "https://partitodeiveneti.com/"
+    "website": "https://partitodeiveneti.com/",
+    "results": [
+      {
+        "date": "2020",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2020 Veneto regional election",
+        "votes": 19756,
+        "voteShare": 0.96,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2020",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pe",
@@ -238469,17 +239995,23 @@
     "results": [
       {
         "election": "1921 Italian general election",
-        "date": "1921",
-        "voteShare": 0.8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389018717",
-        "checkedAt": "2026-12-24"
+        "date": "1921-05-15",
+        "voteShare": 0.81,
+        "source": "https://en.wikipedia.org/wiki/1921_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 5,
+        "totalSeats": 535,
+        "votes": 53382
       },
       {
         "election": "1919 Italian general election",
-        "date": "1919",
-        "voteShare": 1.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389018717",
-        "checkedAt": "2026-12-24"
+        "date": "1919-11-16",
+        "voteShare": 1.54,
+        "source": "https://en.wikipedia.org/wiki/1919_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 7,
+        "totalSeats": 508,
+        "votes": 87450
       }
     ]
   },
@@ -238535,27 +240067,33 @@
     "results": [
       {
         "election": "1948 Italian general election",
-        "date": "1948",
+        "date": "1948-04-18",
         "votes": 95914,
         "voteShare": 0.37,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389043275",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1948_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 574
       },
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 102393,
         "voteShare": 0.44,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389043275",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 556
       },
       {
         "election": "1924 Italian general election",
-        "date": "1924",
+        "date": "1924-04-06",
         "votes": 73569,
         "voteShare": 1.03,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389043275",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1924_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 4,
+        "totalSeats": 535
       }
     ],
     "historicalEvents": [
@@ -238737,6 +240275,19 @@
     ],
     "historicalEvents": [
       "Merged into Fedriga for President in 2023."
+    ],
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-36",
+        "election": "2018 Friuli-Venezia Giulia regional election",
+        "votes": 26596,
+        "voteShare": 6.29,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Friuli-Venezia_Giulia_del_2018",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -238790,6 +240341,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader, position",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153106986",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1378508603",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Roberto Gremmo",
@@ -238806,14 +240362,25 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "date": "1990",
+        "scope": "regional",
+        "region": "IT-21",
+        "election": "1990 Piedmont regional election",
+        "votes": 66904,
+        "voteShare": 2.3,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Piemonte_del_1990",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1987 Italian general election",
         "date": "1987-06-14",
         "votes": 61701,
         "voteShare": 0.16,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378508603",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1987_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -238876,27 +240443,33 @@
     "results": [
       {
         "election": "1921 Italian general election",
-        "date": "1921",
+        "date": "1921-05-15",
         "votes": 470605,
-        "voteShare": 7.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389018985",
-        "checkedAt": "2026-12-24"
+        "voteShare": 7.12,
+        "source": "https://en.wikipedia.org/wiki/1921_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 43,
+        "totalSeats": 535
       },
       {
         "election": "1919 Italian general election",
-        "date": "1919",
+        "date": "1919-11-16",
         "votes": 490384,
-        "voteShare": 8.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389018985",
-        "checkedAt": "2026-12-24"
+        "voteShare": 8.63,
+        "source": "https://en.wikipedia.org/wiki/1919_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 41,
+        "totalSeats": 508
       },
       {
         "election": "1913 Italian general election",
-        "date": "1913",
+        "date": "1913-10-26",
         "votes": 2387947,
-        "voteShare": 47.6,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389018985",
-        "checkedAt": "2026-12-24"
+        "voteShare": 47.62,
+        "source": "https://en.wikipedia.org/wiki/1913_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 270,
+        "totalSeats": 508
       }
     ],
     "coalition": {
@@ -238924,7 +240497,7 @@
     "status": "merged",
     "manualSelectable": true,
     "founded": "1921-04-14",
-    "dissolved": "1922-10-08",
+    "dissolved": "1926-11-06",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "headquarters": [
@@ -238963,15 +240536,33 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153052857",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 1926 party ban (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Italian_Democratic_Liberal_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
+        "date": "1924-04-06",
+        "election": "1924 Italian general election",
+        "seats": 14,
+        "totalSeats": 535,
+        "source": "https://en.wikipedia.org/wiki/1924_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 157932,
+        "voteShare": 2.2
+      },
+      {
         "election": "1921 Italian general election",
-        "date": "1921",
-        "voteShare": 10.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389005915",
-        "checkedAt": "2026-12-24"
+        "date": "1921-05-15",
+        "voteShare": 10.36,
+        "source": "https://en.wikipedia.org/wiki/1921_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 68,
+        "totalSeats": 535,
+        "votes": 684855
       }
     ],
     "historicalEvents": [
@@ -239036,11 +240627,13 @@
     "results": [
       {
         "election": "1958 Italian general election",
-        "date": "1958",
+        "date": "1958-05-25",
         "votes": 776919,
         "voteShare": 2.63,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389044319",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1958_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 14,
+        "totalSeats": 596
       }
     ],
     "historicalEvents": [
@@ -239105,7 +240698,30 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "leader": "Mariangelo Foggiato"
+    "leader": "Mariangelo Foggiato",
+    "results": [
+      {
+        "date": "2006-04-09",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 92002,
+        "voteShare": 0.24
+      },
+      {
+        "date": "2005",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2005 Veneto regional election",
+        "votes": 125690,
+        "voteShare": 5.45,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2005",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pnf",
@@ -239161,32 +240777,43 @@
         "label": "Wikipedia (pt, CC BY-SA 4.0) · founders",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73722639",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1929_Italian_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Camera dei deputati · sistema plebiscitario",
+        "url": "https://storia.camera.it/legislature/sistema-sistema-plebiscitario-1929-1934",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1934_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
-        "election": "1934 Italian general election",
-        "date": "1934",
-        "votes": 10043875,
-        "voteShare": 99.8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390009137",
-        "checkedAt": "2026-12-24"
+        "election": "1934 Italian single-list plebiscite",
+        "date": "1934-03-25",
+        "votes": 10025513,
+        "voteShare": 99.84,
+        "source": "https://storia.camera.it/legislature/sistema-sistema-plebiscitario-1929-1934",
+        "checkedAt": "2026-12-26",
+        "seats": 400,
+        "totalSeats": 400
       },
       {
-        "election": "1929 Italian general election",
-        "date": "1929",
-        "votes": 8517838,
-        "voteShare": 98.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390009137",
-        "checkedAt": "2026-12-24"
-      },
-      {
-        "election": "1924 Italian general election",
-        "date": "1924",
-        "votes": 4653488,
-        "voteShare": 64.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390009137",
-        "checkedAt": "2026-12-24"
+        "election": "1929 Italian single-list plebiscite",
+        "date": "1929-03-24",
+        "votes": 8519559,
+        "voteShare": 98.43,
+        "source": "https://storia.camera.it/legislature/sistema-sistema-plebiscitario-1929-1934",
+        "checkedAt": "2026-12-26",
+        "seats": 400,
+        "totalSeats": 400
       }
     ],
     "founders": [
@@ -239238,6 +240865,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q67212713?oldid=2529506254",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -239246,8 +240878,10 @@
         "date": "1953-06-07",
         "votes": 4305,
         "voteShare": 0.02,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1953_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 590
       }
     ]
   },
@@ -239304,27 +240938,33 @@
     "results": [
       {
         "election": "1958 Italian general election",
-        "date": "1958",
+        "date": "1958-05-25",
         "votes": 659997,
         "voteShare": 2.23,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389042858",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1958_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 11,
+        "totalSeats": 596
       },
       {
         "election": "1953 Italian general election",
-        "date": "1953",
+        "date": "1953-06-07",
         "votes": 1854850,
         "voteShare": 6.85,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389042858",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1953_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 40,
+        "totalSeats": 590
       },
       {
         "election": "1948 Italian general election",
-        "date": "1948",
+        "date": "1948-04-18",
         "votes": 729078,
         "voteShare": 2.78,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389042858",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1948_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 14,
+        "totalSeats": 574
       }
     ],
     "historicalEvents": [
@@ -239383,13 +241023,13 @@
       },
       {
         "election": "1983 Italian general election",
-        "date": "1983",
+        "date": "1983-06-26",
         "votes": 503461,
-        "voteShare": 1.4,
+        "voteShare": 1.36,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389032057",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1983_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -239653,6 +241293,19 @@
     ],
     "historicalEvents": [
       "Merged into Trentino Tyrolean Autonomist Party in 2023."
+    ],
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2018 Trentino provincial election",
+        "votes": 7627,
+        "voteShare": 2.99,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2018",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -239740,6 +241393,30 @@
       {
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Popular_Democrats",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1978 Aosta Valley regional election",
+        "votes": 8702,
+        "voteShare": 11.76,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1978",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1973 Aosta Valley regional election",
+        "votes": 15643,
+        "voteShare": 22.35,
+        "seats": 8,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1973",
         "checkedAt": "2026-12-26"
       }
     ]
@@ -239982,7 +241659,31 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "position": "centre-right"
+    "position": "centre-right",
+    "results": [
+      {
+        "date": "2010",
+        "scope": "regional",
+        "region": "IT-75",
+        "election": "2010 Apulia regional election",
+        "votes": 139379,
+        "voteShare": 7.05,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Puglia_del_2010",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2005",
+        "scope": "regional",
+        "region": "IT-75",
+        "election": "2005 Apulia regional election",
+        "votes": 196281,
+        "voteShare": 9.15,
+        "seats": 5,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Puglia_del_2005",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pptt",
@@ -240027,17 +241728,111 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · position",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153545076",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre",
     "results": [
       {
+        "date": "1983-06-26",
+        "election": "1983 Italian general election",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1983_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 18656,
+        "voteShare": 0.05
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1973 Trentino provincial election",
+        "votes": 23080,
+        "voteShare": 9.02,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1973",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1968",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1968 Trentino provincial election",
+        "votes": 18182,
+        "voteShare": 7.39,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1968",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1964",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1964 Trentino provincial election",
+        "votes": 13756,
+        "voteShare": 5.74,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1964",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1960",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1960 Trentino provincial election",
+        "votes": 9008,
+        "voteShare": 3.84,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1960",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1956",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1956 Trentino provincial election",
+        "votes": 9541,
+        "voteShare": 4.34,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1956",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1953 Italian general election",
         "date": "1953-06-07",
         "votes": 1714,
         "voteShare": 0.01,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1953_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 590
+      },
+      {
+        "date": "1952",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1952 Trentino provincial election",
+        "votes": 12906,
+        "voteShare": 6.17,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1952",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1948",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1948 Trentino provincial election",
+        "votes": 33137,
+        "voteShare": 16.83,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1948",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -240315,6 +242110,19 @@
         "url": "https://www.wikidata.org/wiki/Q30592144?oldid=1877742946",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "1995",
+        "scope": "regional",
+        "region": "IT-67",
+        "election": "1995 Molise regional election",
+        "votes": 5611,
+        "voteShare": 2.96,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Molise_del_1995",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -240382,6 +242190,30 @@
     "historicalEvents": [
       "Merged into Valdostan Alliance in 2019.",
       "National affiliation: Centre-left coalition."
+    ],
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2018 Aosta Valley regional election",
+        "votes": 6750,
+        "voteShare": 10.59,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "2013 Aosta Valley regional election",
+        "votes": 13843,
+        "voteShare": 19.21,
+        "seats": 7,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_2013",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -240445,6 +242277,19 @@
     "historicalEvents": [
       "Merged into Democratic Party in 2007.",
       "National affiliation: The Union."
+    ],
+    "results": [
+      {
+        "date": "2004",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2004 Sardinia regional election",
+        "votes": 66690,
+        "voteShare": 7.78,
+        "seats": 7,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2004",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -240508,7 +242353,20 @@
     "historicalEvents": [
       "Merged into Italian Socialist Party in 1949."
     ],
-    "leader": "Emilio Lussu"
+    "leader": "Emilio Lussu",
+    "results": [
+      {
+        "date": "1949",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "1949 Sardinia regional election",
+        "votes": 38081,
+        "voteShare": 6.57,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_1949",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pse",
@@ -240605,11 +242463,13 @@
     "results": [
       {
         "election": "1968 Italian general election",
-        "date": "1968",
+        "date": "1968-05-19",
         "votes": 4603192,
         "voteShare": 14.48,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389044932",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1968_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 91,
+        "totalSeats": 630
       }
     ],
     "leader": "Pietro Nenni, Giuseppe Saragat",
@@ -240794,19 +242654,23 @@
     "results": [
       {
         "election": "1972 Italian general election",
-        "date": "1972",
+        "date": "1972-05-07",
         "votes": 648591,
-        "voteShare": 1.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389045225",
-        "checkedAt": "2026-12-24"
+        "voteShare": 1.94,
+        "source": "https://en.wikipedia.org/wiki/1972_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 630
       },
       {
         "election": "1968 Italian general election",
-        "date": "1968",
+        "date": "1968-05-19",
         "votes": 1414697,
-        "voteShare": 4.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389045225",
-        "checkedAt": "2026-12-24"
+        "voteShare": 4.45,
+        "source": "https://en.wikipedia.org/wiki/1968_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 23,
+        "totalSeats": 630
       }
     ],
     "historicalEvents": [
@@ -240936,17 +242800,23 @@
     "results": [
       {
         "election": "1919 Italian general election",
-        "date": "1919",
-        "voteShare": 1.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388993413",
-        "checkedAt": "2026-12-24"
+        "date": "1919-11-16",
+        "voteShare": 1.45,
+        "source": "https://en.wikipedia.org/wiki/1919_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 6,
+        "totalSeats": 508,
+        "votes": 82157
       },
       {
         "election": "1913 Italian general election",
-        "date": "1913",
-        "voteShare": 3.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388993413",
-        "checkedAt": "2026-12-24"
+        "date": "1913-10-26",
+        "voteShare": 3.92,
+        "source": "https://en.wikipedia.org/wiki/1913_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 19,
+        "totalSeats": 508,
+        "votes": 196406
       }
     ],
     "historicalEvents": [
@@ -241076,10 +242946,13 @@
     "results": [
       {
         "election": "1924 Italian general election",
-        "date": "1924",
+        "date": "1924-04-06",
         "voteShare": 5.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388996507",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1924_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 24,
+        "totalSeats": 535,
+        "votes": 422957
       }
     ],
     "historicalEvents": [
@@ -241142,6 +243015,30 @@
     ],
     "historicalEvents": [
       "Merged into Trentino Tyrolean Autonomist Party in 2025."
+    ],
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2018 Trentino provincial election",
+        "votes": 8251,
+        "voteShare": 3.23,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2013 Trentino provincial election",
+        "votes": 21450,
+        "voteShare": 9.03,
+        "seats": 4,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2013",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -241194,7 +243091,20 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "date": "2010",
+        "scope": "regional",
+        "region": "IT-77",
+        "election": "2010 Basilicata regional election",
+        "votes": 19045,
+        "voteShare": 5.93,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Basilicata_del_2010",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pvda",
@@ -241673,6 +243583,30 @@
         "url": "https://www.wikidata.org/wiki/Q7304616?oldid=2392739363",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2014",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2014 Sardinia regional election",
+        "votes": 18030,
+        "voteShare": 2.63,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2014",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2009 Sardinia regional election",
+        "votes": 21034,
+        "voteShare": 2.55,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2009",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -241761,6 +243695,19 @@
     "website": "https://www.resistereveneto.it/",
     "headquarters": [
       "San Vendemiano"
+    ],
+    "results": [
+      {
+        "date": "2025-11-23",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2025 Veneto regional election",
+        "votes": 82976,
+        "voteShare": 4.96,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2025",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -241803,6 +243750,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1628215?oldid=2130559221",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2006-04-09",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 6781,
+        "voteShare": 0.02
       }
     ]
   },
@@ -241957,14 +243916,14 @@
     ],
     "results": [
       {
-        "election": "2008 Italian general election",
-        "date": "2008",
+        "election": "2008 Italian Chamber of Deputies · general election · list vote",
+        "date": "2008-04-13",
         "votes": 168916,
-        "voteShare": 0.5,
+        "voteShare": 0.46,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389001081",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -242178,7 +244137,42 @@
     "historicalEvents": [
       "Merged into Social Democratic Party of South Tyrol in 1978."
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "results": [
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1978 South Tyrol / Südtirol provincial election",
+        "votes": 2047,
+        "voteShare": 0.77,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1978",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1973 South Tyrol / Südtirol provincial election",
+        "votes": 4012,
+        "voteShare": 1.71,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1973",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1968",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1968 South Tyrol / Südtirol provincial election",
+        "votes": 5332,
+        "voteShare": 2.35,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1968",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-shb",
@@ -242238,7 +244232,20 @@
     "historicalEvents": [
       "Merged into Union for South Tyrol in 1989."
     ],
-    "website": "https://www.suedtiroler-freiheitskampf.net/"
+    "website": "https://www.suedtiroler-freiheitskampf.net/",
+    "results": [
+      {
+        "date": "1988",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1988 South Tyrol / Südtirol provincial election",
+        "votes": 7003,
+        "voteShare": 2.29,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1988",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-sicilia-vera",
@@ -242290,6 +244297,19 @@
     ],
     "historicalEvents": [
       "National affiliation: South calls North."
+    ],
+    "results": [
+      {
+        "date": "2022-09-25",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2022 Sicily regional election",
+        "votes": 51337,
+        "voteShare": 2.71,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2022",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -242347,6 +244367,19 @@
     ],
     "historicalEvents": [
       "Merged into The Right in 2008."
+    ],
+    "results": [
+      {
+        "date": "2006",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2006 Sicily regional election",
+        "votes": 59380,
+        "voteShare": 2.41,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2006",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -242386,6 +244419,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q108084253?oldid=1516052312",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2001",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2001 Sicily regional election",
+        "votes": 29564,
+        "voteShare": 1.18,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2001",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -242473,6 +244519,60 @@
         "url": "https://www.wikidata.org/wiki/Q2707510?oldid=2430864625",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2008-04-13",
+        "election": "2008 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 7176,
+        "voteShare": 0.02
+      },
+      {
+        "date": "2006-04-09",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 11000,
+        "voteShare": 0.03
+      },
+      {
+        "date": "2004",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2004 Sardinia regional election",
+        "votes": 5031,
+        "voteShare": 0.59,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2004",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1996-04-21",
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 23355,
+        "voteShare": 0.06
+      },
+      {
+        "date": "1994",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "1994 Sardinia regional election",
+        "votes": 10984,
+        "voteShare": 1.19,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_1994",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -242530,19 +244630,23 @@
     "results": [
       {
         "election": "1948 Italian general election",
-        "date": "1948",
+        "date": "1948-04-18",
         "votes": 72854,
         "voteShare": 0.28,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389662915",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1948_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 574
       },
       {
-        "election": "1946 Italian general election",
-        "date": "1946",
+        "election": "1946 Italian Constituent Assembly election",
+        "date": "1946-06-02",
         "votes": 51088,
         "voteShare": 0.22,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389662915",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1946_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 556
       }
     ],
     "abbreviation": "PCS"
@@ -242813,7 +244917,42 @@
       }
     ],
     "distinctOrganization": true,
-    "leader": "Hans Dietl, Wilhelm Erschbaumer"
+    "leader": "Hans Dietl, Wilhelm Erschbaumer",
+    "results": [
+      {
+        "date": "1983",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1983 South Tyrol / Südtirol provincial election",
+        "votes": 3853,
+        "voteShare": 1.35,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1983",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1978 South Tyrol / Südtirol provincial election",
+        "votes": 5928,
+        "voteShare": 2.22,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1978",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1973 South Tyrol / Südtirol provincial election",
+        "votes": 12037,
+        "voteShare": 5.14,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1973",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-sr",
@@ -243074,6 +245213,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q110745772?oldid=2171627218",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2014",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2014 Sardinia regional election",
+        "votes": 4931,
+        "voteShare": 0.72,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2014",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -243384,6 +245536,19 @@
         "url": "https://en.wikipedia.org/wiki/Tyrolean_Homeland_Party",
         "checkedAt": "2026-12-26"
       }
+    ],
+    "results": [
+      {
+        "date": "1964",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "1964 South Tyrol / Südtirol provincial election",
+        "votes": 5258,
+        "voteShare": 2.4,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1964",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -243417,6 +245582,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3998332?oldid=2171595262",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "1998",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1998 Trentino provincial election",
+        "votes": 14685,
+        "voteShare": 5.16,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1998",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -243464,7 +245642,20 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "leader": "Franco Tretter"
+    "leader": "Franco Tretter",
+    "results": [
+      {
+        "date": "1983",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "1983 Trentino provincial election",
+        "votes": 23741,
+        "voteShare": 8.21,
+        "seats": 3,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_1983",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-uci",
@@ -243517,7 +245708,19 @@
       }
     ],
     "leader": "Aldo Brandirali",
-    "position": "far-left"
+    "position": "far-left",
+    "results": [
+      {
+        "date": "1972-05-07",
+        "election": "1972 Italian general election",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1972_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 86038,
+        "voteShare": 0.26
+      }
+    ]
   },
   {
     "id": "it-udnr",
@@ -243571,13 +245774,13 @@
     "results": [
       {
         "election": "1968 Italian general election",
-        "date": "1968",
+        "date": "1968-05-19",
         "votes": 63402,
         "voteShare": 0.2,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389010258",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1968_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -243634,7 +245837,19 @@
       }
     ],
     "position": "centre",
-    "website": "https://udconsumatori.it/"
+    "website": "https://udconsumatori.it/",
+    "results": [
+      {
+        "date": "2008-04-13",
+        "election": "2008 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2008_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 91106,
+        "voteShare": 0.25
+      }
+    ]
   },
   {
     "id": "it-udr",
@@ -243739,7 +245954,42 @@
       }
     ],
     "position": "centre",
-    "website": "https://www.uds-unionedeisardi.it/"
+    "website": "https://www.uds-unionedeisardi.it/",
+    "results": [
+      {
+        "date": "2019",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2019 Sardinia regional election",
+        "votes": 7828,
+        "voteShare": 1.1,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2014 Sardinia regional election",
+        "votes": 17751,
+        "voteShare": 2.59,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2014",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2004 Sardinia regional election",
+        "votes": 33302,
+        "voteShare": 3.88,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2004",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-ueci",
@@ -243795,19 +246045,23 @@
     "results": [
       {
         "election": "1913 Italian general election",
-        "date": "1913",
+        "date": "1913-10-26",
         "votes": 212319,
-        "voteShare": 4.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389012805",
-        "checkedAt": "2026-12-24"
+        "voteShare": 4.23,
+        "source": "https://en.wikipedia.org/wiki/1913_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 20,
+        "totalSeats": 508
       },
       {
         "election": "1909 Italian general election",
-        "date": "1909",
+        "date": "1909-03-07",
         "votes": 73015,
-        "voteShare": 4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389012805",
-        "checkedAt": "2026-12-24"
+        "voteShare": 3.99,
+        "source": "https://en.wikipedia.org/wiki/1909_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 16,
+        "totalSeats": 508
       }
     ],
     "historicalEvents": [
@@ -243853,6 +246107,30 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q17141748?oldid=2585696469",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2015",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2015 Veneto regional election",
+        "votes": 11173,
+        "voteShare": 0.6,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2015",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2010",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2010 Veneto regional election",
+        "votes": 34697,
+        "voteShare": 1.55,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2010",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -243904,6 +246182,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q20949745?oldid=2241817883",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "2014",
+        "scope": "regional",
+        "region": "IT-88",
+        "election": "2014 Sardinia regional election",
+        "votes": 19771,
+        "voteShare": 2.88,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2014",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -244008,6 +246299,41 @@
       {
         "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Unitalia",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2013",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "2013 South Tyrol / Südtirol provincial election",
+        "votes": 4831,
+        "voteShare": 1.68,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "2008 South Tyrol / Südtirol provincial election",
+        "votes": 5688,
+        "voteShare": 1.87,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2008",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2003",
+        "scope": "regional",
+        "region": "IT-BZ",
+        "election": "2003 South Tyrol / Südtirol provincial election",
+        "votes": 4499,
+        "voteShare": 1.5,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2003",
         "checkedAt": "2026-12-26"
       }
     ]
@@ -244214,6 +246540,19 @@
         "url": "https://www.wikidata.org/wiki/Q4008237?oldid=2171626764",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2008 Trentino provincial election",
+        "votes": 5846,
+        "voteShare": 2.13,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2008",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -244313,6 +246652,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4005684?oldid=2171595278",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · historical results (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -244324,8 +246668,10 @@
         "date": "1953-06-07",
         "votes": 171099,
         "voteShare": 0.63,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389010978",
-        "checkedAt": "2026-12-25"
+        "source": "https://en.wikipedia.org/wiki/1953_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 590
       }
     ]
   },
@@ -244498,7 +246844,31 @@
       "National affiliation: Alliance for Italy (2009–12), Civic Choice (2012–13), Populars for Italy (2013–14), Solidary Democracy (2014–16), Popular Civic List (2018)."
     ],
     "leader": "Annalisa Caumo",
-    "position": "centre"
+    "position": "centre",
+    "results": [
+      {
+        "date": "2018",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2018 Trentino provincial election",
+        "votes": 10137,
+        "voteShare": 3.97,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2008",
+        "scope": "regional",
+        "region": "IT-TN",
+        "election": "2008 Trentino provincial election",
+        "votes": 49077,
+        "voteShare": 17.92,
+        "seats": 6,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Trentino-Alto_Adige_del_2008",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-upv",
@@ -244552,6 +246922,19 @@
     ],
     "historicalEvents": [
       "Merged into Liga Veneta in 1995."
+    ],
+    "results": [
+      {
+        "date": "1990",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "1990 Veneto regional election",
+        "votes": 58093,
+        "voteShare": 1.9,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_1990",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -244606,6 +246989,30 @@
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q4004931",
         "checkedAt": "2026-12-25"
+      }
+    ],
+    "results": [
+      {
+        "date": "1963",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "1963 Sicily regional election",
+        "votes": 17569,
+        "voteShare": 0.75,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_1963",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1959",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "1959 Sicily regional election",
+        "votes": 257023,
+        "voteShare": 10.58,
+        "seats": 9,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_1959",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -244662,13 +247069,13 @@
     "results": [
       {
         "election": "1953 Italian general election",
-        "date": "1953",
+        "date": "1953-06-07",
         "votes": 225409,
-        "voteShare": 0.8,
+        "voteShare": 0.83,
         "seats": 0,
         "totalSeats": 590,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391138609",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/1953_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -244731,7 +247138,31 @@
     "historicalEvents": [
       "Merged into Progressive Democratic Autonomists in 1984."
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "results": [
+      {
+        "date": "1978",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1978 Aosta Valley regional election",
+        "votes": 2316,
+        "voteShare": 3.13,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1978",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1973 Aosta Valley regional election",
+        "votes": 4707,
+        "voteShare": 6.73,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1973",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-valdostan-alliance",
@@ -244864,7 +247295,31 @@
     ],
     "distinctOrganization": true,
     "leader": "Maria Ida Viglino",
-    "position": "centre-right"
+    "position": "centre-right",
+    "results": [
+      {
+        "date": "1973",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1973 Aosta Valley regional election",
+        "votes": 1149,
+        "voteShare": 1.64,
+        "seats": 1,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1973",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1968",
+        "scope": "regional",
+        "region": "IT-23",
+        "election": "1968 Aosta Valley regional election",
+        "votes": 3627,
+        "voteShare": 5.38,
+        "seats": 2,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Valle_d'Aosta_del_1968",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-valdostan-renewal",
@@ -245033,7 +247488,20 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "website": "http://www.indipendenzaveneta.com"
+    "website": "http://www.indipendenzaveneta.com",
+    "results": [
+      {
+        "date": "2015",
+        "scope": "regional",
+        "region": "IT-34",
+        "election": "2015 Veneto regional election",
+        "votes": 46578,
+        "voteShare": 2.52,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Veneto_del_2015",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-venetian-national-party",
@@ -245234,6 +247702,18 @@
         "url": "https://www.wikidata.org/wiki/Q7919759?oldid=1540601345",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2013-02-24",
+        "election": "2013 Italian Chamber of Deputies · general election · list vote",
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2013_Italian_general_election",
+        "checkedAt": "2026-12-26",
+        "votes": 11398,
+        "voteShare": 0.03
+      }
     ]
   },
   {
@@ -245326,34 +247806,45 @@
     ],
     "results": [
       {
-        "election": "2006 Italian general election",
-        "date": "2006",
+        "election": "2006 Italian Chamber of Deputies · general election · list vote",
+        "date": "2006-04-09",
         "votes": 5003,
         "voteShare": 0.01,
         "seats": 0,
         "totalSeats": 630,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389031740",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/wiki/2006_Italian_general_election",
+        "checkedAt": "2026-12-26"
       },
       {
-        "election": "2001 Italian general election",
-        "date": "2001",
+        "election": "2001 Italian Chamber of Deputies · general election · list vote",
+        "date": "2001-05-13",
         "votes": 7637,
         "voteShare": 0.02,
         "seats": 0,
-        "totalSeats": 155,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389031740",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2001_Italian_general_election",
+        "checkedAt": "2026-12-26"
       },
       {
-        "election": "1996 Italian general election",
-        "date": "1996",
+        "date": "2001",
+        "scope": "regional",
+        "region": "IT-82",
+        "election": "2001 Sicily regional election",
+        "votes": 2382,
+        "voteShare": 0.1,
+        "seats": 0,
+        "source": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sicilia_del_2001",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1996 Italian Chamber of Deputies · general election · list vote",
+        "date": "1996-04-21",
         "votes": 41001,
         "voteShare": 0.11,
         "seats": 0,
-        "totalSeats": 155,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389031740",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/1996_Italian_general_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },

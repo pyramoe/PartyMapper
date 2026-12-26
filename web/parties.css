@@ -560,6 +560,6 @@
 
 .pm-party-mark.is-transparent { background: transparent; }
 
-:is(.pm-sweden-results, .pm-nordic-results, .pm-us-results) > div { display: grid; gap: .45rem; grid-template-columns: minmax(0, 1fr); }
-:is(.pm-sweden-results, .pm-nordic-results, .pm-us-results) :is(select, input) { width: 100%; min-width: 0; }
-:is(.pm-sweden-results, .pm-nordic-results, .pm-us-results) th[scope="row"] { white-space: normal; overflow-wrap: anywhere; }
+:is(.pm-sweden-results, .pm-nordic-results, .pm-us-results, .pm-italy-results, .pm-italy-history) > div { display: grid; gap: .45rem; grid-template-columns: minmax(0, 1fr); }
+:is(.pm-sweden-results, .pm-nordic-results, .pm-us-results, .pm-italy-results, .pm-italy-history) :is(select, input) { width: 100%; min-width: 0; }
+:is(.pm-sweden-results, .pm-nordic-results, .pm-us-results, .pm-italy-results, .pm-italy-history) th[scope="row"] { white-space: normal; overflow-wrap: anywhere; }
