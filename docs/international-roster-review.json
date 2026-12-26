@@ -1,0 +1,5164 @@
+{
+ "checkedAt": "2026-12-26",
+ "scope": "3,060 party and international pairs with an affiliation label alone in the 26 December 2026 audit. Documented IDs refer to dated relationships in data/ideology-evidence.json. A documented relationship may be historical, informal or explicitly not membership.",
+ "groups": [
+  {
+   "international": "imcwp",
+   "documented": [
+    "kr-wpk",
+    "lt-slf",
+    "np-ncp-2018",
+    "ru-rcwp",
+    "tw-ccp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.solidnet.org/article/f321204a-e2c1-11e8-a7f8-42723ed76c54/",
+     "reason": "The roster identifies the Communist Party of Argentina, not the United Left electoral alliance.",
+     "parties": [
+      "ar-united-left"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/20-IMCWP-Participants-List/",
+     "reason": "The 20th meeting lists the Communist Party of Bulgaria and Party of the Bulgarian Communists. The Union’s separate Balkan meeting is not IMCWP evidence.",
+     "parties": [
+      "bg-skb"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/23rd-IMCWP-Participant-Parties/",
+     "reason": "Delegation 11 is the Communist Party of Canada. No separate Quebec participation established.",
+     "parties": [
+      "ca-qc-pcq"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/23rd-IMCWP-Participant-Parties/",
+     "reason": "Delegations 59 and 60 are the Swiss Communist Party and Communist Party (Switzerland). Neither is named as the Swiss Party of Labour.",
+     "parties": [
+      "ch-parti-du-travail"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/20-IMCWP-Participants-List/",
+     "reason": "The meeting names the Communist Party in Denmark and the Communist Party of Denmark, not the separate Kommunistisk Parti founded in 2006.",
+     "parties": [
+      "dk-kommunistisk-parti"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/23rd-IMCWP-Participant-Parties/",
+     "reason": "The listed Finnish delegation is the Communist Party of Finland, distinct from the Communist Workers’ Party.",
+     "parties": [
+      "fi-ktp"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/f321204a-e2c1-11e8-a7f8-42723ed76c54/",
+     "reason": "The New Delhi participant list names CPI and CPI(M). No All India Forward Bloc delegation was identified.",
+     "parties": [
+      "in-aifb"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/contact/Kuwait-Kuwaiti-Progressive-Movement--00001/",
+     "reason": "A Solidnet contact entry and correspondence do not establish an IMCWP delegation.",
+     "parties": [
+      "kw-kpm"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/21-IMCWP-Participants-List/",
+     "reason": "The listed Sri Lankan party is the Communist Party of Sri Lanka, distinct from JVP.",
+     "parties": [
+      "lk-jvp"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/meetings-and-statements/imcwp/",
+     "reason": "No exact Lesotho delegation or meeting contribution identified in the published Solidnet meeting archive.",
+     "parties": [
+      "ls-cpl"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/meetings-and-statements/imcwp/",
+     "reason": "No exact SADI delegation or meeting contribution identified for Mali in the published meeting archive.",
+     "parties": [
+      "ml-sadi"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/.galleries/documents/Participants-List.pdf#page=18",
+     "reason": "The meeting names the PCM delegation led by Pavel Blanco. It does not establish participation by the distinct PC record.",
+     "parties": [
+      "mx-pc"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/meetings-and-statements/imcwp/",
+     "reason": "The Socialist Party of Aotearoa could not be matched to an IMCWP delegation. Similarly named communist parties do not suffice.",
+     "parties": [
+      "nz-socialist-party-of-aotearoa"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/21-IMCWP-Contribution-of-CP-of-the-Soviet-Union/",
+     "reason": "The 2019 contribution identifies Sergey Alexandrov, who leads the separate 2001 CPSU record. The 1992 organization is unconfirmed.",
+     "parties": [
+      "ru-cpsu"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/meetings-and-statements/imcwp/",
+     "reason": "No exact Tunisian Democratic Patriots’ Unified Party delegation or intervention identified in the Solidnet meeting archive.",
+     "parties": [
+      "tn-watad"
+     ]
+    },
+    {
+     "url": "https://www.solidnet.org/article/23rd-IMCWP-Participant-Parties/",
+     "reason": "The Turkish Communist Party (TKP) listed at İzmir is distinct from the Communist Movement of Turkey (TKH).",
+     "parties": [
+      "tr-tkh"
+     ]
+    },
+    {
+     "url": "https://zimcommunists.org/constitution",
+     "reason": "The constitution states an intention to seek affiliation. No published IMCWP delegation or contribution verified.",
+     "parties": [
+      "zw-zcp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "icor",
+   "documented": [
+    "gb-nir-red-network-ireland",
+    "np-communist-party-of-nepal-2012",
+    "np-communist-party-of-nepal-masal"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "rci",
+   "documented": [
+    "gb-nir-rci",
+    "gr-eko",
+    "me-rks",
+    "no-revolution-rci",
+    "sk-vanguard"
+   ],
+   "unresolved": [
+    {
+     "url": "https://marxist.com/sections",
+     "reason": "No unambiguous separate match in the reviewed organizational material. Historical evidence may be needed.",
+     "parties": [
+      "bo-ldc",
+      "ec-rci",
+      "id-militan",
+      "kr-rci",
+      "pe-fis",
+      "tl-mr"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wap",
+   "documented": [
+    "ar-cnp"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "fi-usfi",
+   "documented": [
+    "br-centelhas",
+    "br-psol-ecossocialistas",
+    "ec-rfe",
+    "epm-fr-ges",
+    "fr-npa-revolutionnaires",
+    "gb-img",
+    "gb-nir-rise",
+    "id-pm",
+    "it-fourth-network",
+    "lk-lanka-sama-samaja-party-1964",
+    "mx-mspp",
+    "pa-mas",
+    "pe-sumate",
+    "pk-jkawp",
+    "pt-psr"
+   ],
+   "unresolved": [
+    {
+     "url": "https://fourth.international/en/organisations",
+     "reason": "The directory does not establish this identity. A former organization or faction needs a dated source.",
+     "parties": [
+      "ca-lso",
+      "gb-revolutionary-communist-party",
+      "gb-revolutionary-socialist-party",
+      "id-acoma-party",
+      "it-sc",
+      "lk-lanka-sama-samaja-party",
+      "lu-revolutionary-socialist-party",
+      "pt-pous",
+      "se-rsp",
+      "tn-lgo"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "isl",
+   "documented": [
+    "pa-lis"
+   ],
+   "unresolved": [
+    {
+     "url": "https://lis-isl.org/en/onda-estamos/",
+     "reason": "No unambiguous separate match in the reviewed organizational material. Historical evidence may be needed.",
+     "parties": [
+      "lb-pps"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "cipoml",
+   "documented": [
+    "pe-pcml"
+   ],
+   "unresolved": [
+    {
+     "url": "https://cipoml.net/en/members/",
+     "reason": "No unambiguous separate match in the reviewed organizational material. Historical evidence may be needed.",
+     "parties": [
+      "gr-movement-for-a-united-communist-party",
+      "in-rdo"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ist",
+   "documented": [
+    "bw-international-socialist-organization",
+    "gb-nir-swn"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "iwl-fi",
+   "documented": [
+    "ec-art",
+    "in-mazdoor-inqilab",
+    "mx-cst-lit",
+    "pk-mehnat-kash-tehreek",
+    "ru-poi",
+    "tr-marxism-now"
+   ],
+   "unresolved": [
+    {
+     "url": "https://litci.org/en/",
+     "reason": "No unambiguous separate match in the reviewed organizational material. Historical evidence may be needed.",
+     "parties": [
+      "es-pst"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "cwi",
+   "documented": [
+    "gb-militant-tendency",
+    "gb-nir-militant-left",
+    "gb-sml"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.socialistworld.net/sections-of-cwi/",
+     "reason": "No unambiguous separate match in the reviewed organizational material. Historical evidence may be needed.",
+     "parties": [
+      "pk-smp",
+      "ru-cwdis",
+      "ru-socsopr"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "icc",
+   "documented": [
+    "ec-icc",
+    "int-icc",
+    "pe-icc"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "uit-ci",
+   "documented": [
+    "it-mlmr"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "ucp-cpsu",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://skpkpss.ru/",
+     "reason": "The public site did not yield an identifiable dated roster entry for this party.",
+     "parties": [
+      "lv-league-of-communists-of-latvia",
+      "tm-cpt",
+      "uz-cpu"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "isa",
+   "documented": [
+    "cl-as",
+    "cn-isa",
+    "hk-socialist-action",
+    "ng-msa",
+    "tw-isa"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "icfi",
+   "documented": [
+    "nz-seg"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.wsws.org/en/special/pages/icfi/about.html",
+     "reason": "The national section material does not establish this identity. A historical split requires separate evidence.",
+     "parties": [
+      "ca-lso",
+      "es-communist-workers-league",
+      "mx-sep"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "uci",
+   "documented": [
+    "gp-co"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "ict",
+   "documented": [
+    "fi-vaskom",
+    "int-ict",
+    "se-kompassgruppen"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.leftcom.org/en",
+     "reason": "No exact section match. A local contact or historical predecessor is insufficient.",
+     "parties": [
+      "au-ico",
+      "it-internationalist-communist-party",
+      "mx-nci"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wsm",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://www.wspus.org/world-socialist-movement/",
+     "reason": "The current directory does not establish the identity of this historical organization.",
+     "parties": [
+      "ca-socialist-party-of-canada",
+      "gb-world-socialist-party"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ibt",
+   "documented": [
+    "gb-org-1311"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "bt",
+   "documented": [
+    "int-bt"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "itc",
+   "documented": [
+    "int-itc"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "icp-programma",
+   "documented": [
+    "int-icp-programma-comunista"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.internationalcommunistparty.org/",
+     "reason": "The party site does not confirm a separate section. A language edition is insufficient.",
+     "parties": [
+      "de-icp-programma-comunista",
+      "fr-icp-programma-comunista",
+      "us-icp-programma-comunista"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "icp-proletaire",
+   "documented": [
+    "ch-icp-le-proletaire",
+    "es-icp-el-proletario",
+    "int-icp-il-comunista"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "icp-el-comunista",
+   "documented": [
+    "int-icp-el-comunista"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.pcielcomunista.org/",
+     "reason": "The party site does not confirm a separate section. A language edition is insufficient.",
+     "parties": [
+      "cl-pci-el-comunista",
+      "it-pci-el-comunista",
+      "ve-pci-el-comunista"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "icp-partito",
+   "documented": [
+    "int-icp-intcp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.intcp.org/en/contact/",
+     "reason": "The party contact list does not confirm a separate section here.",
+     "parties": [
+      "gb-intcp",
+      "us-intcp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "icp-icp-org",
+   "documented": [
+    "int-icp-florence",
+    "us-icp-florence"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.international-communist-party.org/",
+     "reason": "The international site does not confirm a separate section. A language edition is insufficient.",
+     "parties": [
+      "es-icp-florence",
+      "gb-icp",
+      "tr-icp-florence"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "sovintern",
+   "documented": [
+    "ar-cp17a",
+    "ar-ljs",
+    "ar-mpa",
+    "ar-octubres",
+    "ar-pj",
+    "bj-pcb",
+    "bo-mgb",
+    "ci-fpp",
+    "cl-ah",
+    "cl-msa",
+    "cl-pi",
+    "cm-purs",
+    "co-ph",
+    "cr-pvp",
+    "do-js",
+    "do-ppp",
+    "ec-mupp",
+    "ec-pcc",
+    "ec-pce",
+    "ec-puede",
+    "ec-rc",
+    "es-green-left",
+    "gt-urng",
+    "gt-winaq",
+    "hn-libre",
+    "hn-mpp",
+    "hn-pch",
+    "hn-prm",
+    "lk-cpsl",
+    "lr-dna",
+    "mx-morena",
+    "mx-pc",
+    "mx-pcm",
+    "mx-pt",
+    "np-sscp",
+    "np-uml",
+    "pa-fad",
+    "pe-ge",
+    "pe-jp",
+    "pe-np",
+    "pe-ppc-sov",
+    "pe-pr",
+    "sn-pit",
+    "sn-urs",
+    "sv-fmln",
+    "ua-borotba",
+    "ye-houthis",
+    "za-anc"
+   ],
+   "unresolved": [
+    {
+     "url": "https://sovintern.org/en/comrades",
+     "reason": "The incomplete Comrades directory does not establish this identity and country.",
+     "parties": [
+      "am-constitutional-rights-union",
+      "ar-eps",
+      "ar-pds",
+      "bf-mlpr",
+      "ca-american-communist-party",
+      "co-pda",
+      "de-ko",
+      "ec-pse",
+      "eg-spap",
+      "gr-ee",
+      "kg-yntymak",
+      "np-nsn",
+      "pk-mkp",
+      "tn-watad",
+      "ve-psuv"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "igcl",
+   "documented": [
+    "int-igcl"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.igcl.org/",
+     "reason": "No unambiguous separate match in the reviewed organizational material. Historical evidence may be needed.",
+     "parties": [
+      "fr-igcl"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "a-aprp",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://aaprp-intl.org/contact/",
+     "reason": "The public contact page does not confirm the territorial chapter. The separately organized GC group has its own chapters.",
+     "parties": [
+      "ca-aaprp",
+      "fr-aaprp",
+      "gh-aaprp",
+      "gn-aaprp",
+      "gw-aaprp",
+      "ke-aaprp",
+      "tt-aaprp",
+      "tz-aaprp",
+      "us-aaprp",
+      "vi-aaprp",
+      "za-aaprp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ip",
+   "documented": [
+    "int-internationalist-perspective"
+   ],
+   "unresolved": [
+    {
+     "url": "https://internationalistperspective.org/about-us/",
+     "reason": "No unambiguous separate match in the reviewed organizational material. Historical evidence may be needed.",
+     "parties": [
+      "us-internationalist-perspective"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "pel",
+   "documented": [
+    "ee-evp",
+    "gr-org-3128",
+    "sm-rc"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.european-left.org/about-us/our-parties/",
+     "reason": "No separate match for this organization in the party, observer and partner lists.",
+     "parties": [
+      "ch-pda",
+      "fr-fdg",
+      "fr-org-510",
+      "gr-renewing-communist-ecological-left",
+      "it-movement-for-the-left",
+      "rs-we-must",
+      "si-ids",
+      "si-levica-and-vesna",
+      "si-united-left",
+      "sm-united-left"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ela",
+   "documented": [
+    "ee-vl",
+    "gf-lfi",
+    "gp-lfi",
+    "re-lfi"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "pi",
+   "documented": [
+    "al-lb",
+    "co-cdp",
+    "hn-luchemos",
+    "it-officine",
+    "us-sunrise",
+    "za-abm"
+   ],
+   "unresolved": [
+    {
+     "url": "https://progressive.international/members/",
+     "reason": "No exact match in the network’s directory. A similarly named party in another country is insufficient.",
+     "parties": [
+      "cl-fa",
+      "rs-zlf"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "fsp",
+   "documented": [
+    "ar-lacampora",
+    "ar-pj",
+    "br-pco",
+    "cl-citizen-left",
+    "cl-fa",
+    "cl-pi",
+    "co-ptc",
+    "cw-ps",
+    "dm-dlp",
+    "do-mpd",
+    "do-ppt",
+    "do-ptd",
+    "ec-pce-2012",
+    "gt-ann",
+    "gt-convergencia",
+    "hn-ud",
+    "mq-cncp",
+    "mq-pkls",
+    "mx-pcm",
+    "mx-prd",
+    "pa-fad",
+    "pa-ppp",
+    "pe-pueblo",
+    "pr-pnpr",
+    "py-ppl",
+    "us-psl",
+    "uy-mlnt",
+    "ve-apc",
+    "ve-fifth-republic-movement",
+    "ve-mep",
+    "ve-ora",
+    "ve-podemos",
+    "ve-tupamaro",
+    "ve-upv"
+   ],
+   "unresolved": [
+    {
+     "url": "https://secretariaeuropeafsp.wordpress.com/integrantes-fsp/",
+     "reason": "The directory lists Partido Socialista. This does not establish membership of the alliance.",
+     "parties": [
+      "ar-fpcys"
+     ]
+    },
+    {
+     "url": "https://secretariaeuropeafsp.wordpress.com/integrantes-fsp/",
+     "reason": "Frente Grande and Frente Patria Grande are distinct parties. The directory lists the former.",
+     "parties": [
+      "ar-fpg"
+     ]
+    },
+    {
+     "url": "https://www.tiempoar.com.ar/ta_article/la-cumbre-de-los-pueblos-elevara-un-documento-y-se-movilizara-en-el-marco-del-encuentro-de-la-celac/amp/",
+     "reason": "The reported participation of Somos Barrios de Pie concerns a separate CELAC Peoples’ Summit.",
+     "parties": [
+      "ar-somos"
+     ]
+    },
+    {
+     "url": "https://www.tiempoar.com.ar/ta_article/la-cumbre-de-los-pueblos-elevara-un-documento-y-se-movilizara-en-el-marco-del-encuentro-de-la-celac/amp/",
+     "reason": "The report names Somos Barrios de Pie at a separate summit and does not document a direct Forum tie for Somos.",
+     "parties": [
+      "ar-somos-2018"
+     ]
+    },
+    {
+     "url": "https://cronologia.github.io/fsp/archive/primary/declaracion-xxv-2019.html",
+     "reason": "The PSol listed in section 11.1 is Argentina’s Partido Solidario. Brazilian PSOL membership remains unconfirmed.",
+     "parties": [
+      "br-psol"
+     ]
+    },
+    {
+     "url": "https://secretariaeuropeafsp.wordpress.com/integrantes-fsp/",
+     "reason": "The historical list names Movimiento Popular Democrático. It does not document membership of Unidad Popular.",
+     "parties": [
+      "ec-up"
+     ]
+    },
+    {
+     "url": "https://fpabramo.org.br/wp-content/uploads/2025/07/17-nuestraamerica_umestudodeeconomiapoliticadoforodesaopaulo.pdf#page=206",
+     "reason": "The 1991 list names the original Lavalas movement and predates the formation of Fanmi Lavalas.",
+     "parties": [
+      "ht-fl"
+     ]
+    },
+    {
+     "url": "https://fpabramo.org.br/wp-content/uploads/2025/07/17-nuestraamerica_umestudodeeconomiapoliticadoforodesaopaulo.pdf#page=229",
+     "reason": "The 2023 delegation list identifies individual Peruvian parties without confirming membership of the Juntos por el Perú alliance.",
+     "parties": [
+      "pe-jp"
+     ]
+    },
+    {
+     "url": "https://fpabramo.org.br/wp-content/uploads/2025/07/17-nuestraamerica_umestudodeeconomiapoliticadoforodesaopaulo.pdf#page=229",
+     "reason": "The 2023 delegation list does not directly identify Nuevo Perú among the Peruvian parties.",
+     "parties": [
+      "pe-np"
+     ]
+    },
+    {
+     "url": "https://fpabramo.org.br/wp-content/uploads/2025/07/17-nuestraamerica_umestudodeeconomiapoliticadoforodesaopaulo.pdf#page=228",
+     "reason": "The 2019 Paraguayan delegation list does not identify Paraguay Pyahurã. The PPP listed for Panama is a different party.",
+     "parties": [
+      "py-ppp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ipa",
+   "documented": [
+    "ar-cnp",
+    "ar-fpds",
+    "ar-fpg",
+    "ar-marabunta",
+    "ar-nmp",
+    "ar-olp",
+    "be-pvda-ptb",
+    "bj-pcb",
+    "br-mbp",
+    "br-mst",
+    "br-psol",
+    "ci-pcrci",
+    "cl-il",
+    "cl-msa",
+    "co-cdp",
+    "co-mp",
+    "co-pupsoc",
+    "cu-pcc",
+    "cy-uoc",
+    "ec-meab",
+    "eg-bread-freedom",
+    "eg-spap",
+    "es-iu",
+    "es-pce",
+    "es-s21",
+    "fr-pardem",
+    "gw-paigc",
+    "jo-jcp",
+    "ke-cpmk",
+    "lb-lcp",
+    "ma-annahj",
+    "mr-nastatii",
+    "pa-frenadeso",
+    "ru-rotfront",
+    "sz-pudemo",
+    "ua-borotba",
+    "us-aaprp",
+    "za-abm"
+   ],
+   "unresolved": [
+    {
+     "url": "https://ipa-aip.org/regions/",
+     "reason": "No direct match in the selected regional profiles. Membership of a partner network alone is insufficient.",
+     "parties": [
+      "ar-evita",
+      "br-semear",
+      "cl-pcch",
+      "cl-pp",
+      "ec-rc",
+      "in-cpim",
+      "mq-cncp",
+      "mx-morena",
+      "np-ncp",
+      "py-ppt",
+      "sv-fmln",
+      "sv-org-2757",
+      "tt-msj",
+      "us-mxgm",
+      "uy-mpp",
+      "ve-fpav",
+      "ve-msv",
+      "ve-pvv"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ilps",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://peoplesstruggle.org/en/organizations/",
+     "reason": "The sixth assembly list covers participating organizations only. No unambiguous match for this party and country.",
+     "parties": [
+      "ec-pcmle",
+      "gb-aif",
+      "gr-koe",
+      "ie-32csm",
+      "ke-cpmk",
+      "lb-ash",
+      "mx-fcpch",
+      "mx-mult",
+      "mx-pcmlm",
+      "ph-bayanmuna",
+      "ph-gabriela",
+      "ph-makabayan",
+      "ph-milf",
+      "ph-ndfp",
+      "ps-pflp",
+      "us-african-people-s-socialist-party",
+      "us-apl",
+      "us-frso",
+      "us-fsp",
+      "us-lr",
+      "us-psl"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ail",
+   "documented": [
+    "br-frddp",
+    "cl-fa-ail",
+    "de-roter-bund",
+    "ec-fdlp",
+    "mx-red-sun-people-s-movement",
+    "no-kampkomiteen",
+    "us-cpdg"
+   ],
+   "unresolved": [
+    {
+     "url": "https://ail-red.com/ail-successful-i-congress-of-the-international-antiimperialist-league/",
+     "reason": "Reviewed congress material does not identify this organization as a member.",
+     "parties": [
+      "br-adp",
+      "co-clp",
+      "co-ja",
+      "co-unios",
+      "dk-aa",
+      "ec-fae",
+      "es-crv",
+      "es-pcpe",
+      "fr-crpcc",
+      "no-nkp",
+      "re-ka-ubuntu",
+      "us-rf"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ifa",
+   "documented": [
+    "iq-kaf"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "anarkismo",
+   "documented": [
+    "be-ucl",
+    "ch-ucl",
+    "dk-ls",
+    "es-embat",
+    "fr-ucl",
+    "gb-acg",
+    "gr-ao",
+    "us-brrn"
+   ],
+   "unresolved": [
+    {
+     "url": "https://theanarchistlibrary.org/library/miguel-g-gomez-anarkismo-net-20-years-of-networking",
+     "reason": "The network history does not establish this identity. Participation in the later ICOA alone is insufficient.",
+     "parties": [
+      "ar-cafa",
+      "ch-midada",
+      "cl-fas",
+      "de-dieplattform",
+      "es-liza",
+      "kr-ay"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wfdy",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://www.wfdy.org/",
+     "reason": "No party-level membership could be established from the federation site.",
+     "parties": [
+      "na-ar"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "alba-movimientos",
+   "documented": [
+    "br-mst",
+    "br-semear",
+    "co-mp",
+    "pa-frenadeso"
+   ],
+   "unresolved": [
+    {
+     "url": "https://albamovimientos.net/organica/",
+     "reason": "No direct match in the partial network list. A related institute, union or movement does not establish a party affiliation.",
+     "parties": [
+      "ar-marabunta",
+      "ar-quebracho",
+      "cl-mir",
+      "cl-msa",
+      "cu-pcc",
+      "ec-meab",
+      "mx-morena",
+      "tt-msj",
+      "uy-fa",
+      "ve-fpav",
+      "ve-msv",
+      "ve-pvv"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "si",
+   "documented": [
+    "ar-popular-socialist-party",
+    "be-bsp",
+    "bf-pdp-ps",
+    "ca-fcc",
+    "cl-radical-party-of-chile",
+    "cm-sdf",
+    "fr-sfio",
+    "ge-union-of-citizens-of-georgia",
+    "il-israeli-labor-party",
+    "il-mapai",
+    "il-mapam",
+    "il-meretz",
+    "is-social-democratic-party",
+    "it-democratic-party-of-the-left",
+    "it-democrats-of-the-left",
+    "it-italian-socialist-party",
+    "it-psdi",
+    "it-sdi",
+    "it-si",
+    "jp-democratic-socialist-party",
+    "jp-japan-socialist-party",
+    "nl-pvda",
+    "pl-social-democracy-of-the-republic-of-poland",
+    "ro-pd-fsn",
+    "ro-psdr",
+    "rs-social-democratic-party",
+    "ru-social-democratic-party-of-russia",
+    "sk-party-of-the-democratic-left",
+    "sk-sdss",
+    "sm-sammarinese-socialist-party",
+    "tr-bdp",
+    "tr-dtp",
+    "tr-social-democratic-populist-party"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.socialistinternational.org/about-us/members",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "ar-alianza",
+      "ar-argentine-socialist-party",
+      "ar-fpcys",
+      "ba-social-democratic-union-of-bosnia",
+      "by-bpt",
+      "ca-co-operative-commonwealth-federation-1932",
+      "cz-sdl",
+      "ee-edte",
+      "es-psp",
+      "il-alignment",
+      "ir-kdp",
+      "it-psi-psdi",
+      "it-unitary-socialist-party",
+      "kr-united-socialist-party-of-korea",
+      "lv-sds",
+      "my-lab",
+      "np-sadbhavana-party",
+      "pe-alp",
+      "ru-sdpr",
+      "ru-usd",
+      "sm-pd",
+      "tn-socialist-destourian-party",
+      "tr-bp",
+      "tr-dshp",
+      "tr-hep",
+      "tr-sodep",
+      "vn-socialist-party-of-vietnam",
+      "xk-ppk",
+      "zw-movement-for-democratic-change"
+     ]
+    },
+    {
+     "url": "https://www.socialistinternational.org/about-us/members",
+     "reason": "A parent party or related organization is named. Separate affiliation of this territorial party is not established.",
+     "parties": [
+      "epm-az-arf",
+      "gb-lpni",
+      "gp-ps",
+      "lb-arf",
+      "re-ps",
+      "wf-ps",
+      "yt-ps"
+     ]
+    },
+    {
+     "url": "https://www.socialistinternational.org/about-us/members",
+     "reason": "The historical Lavalas Political Organisation is distinct from Fanmi Lavalas.",
+     "parties": [
+      "ht-fl"
+     ]
+    },
+    {
+     "url": "https://www.socialistinternational.org/about-us/members",
+     "reason": "The directory names Future Movement. The Arabic name differs from that of the catalogued party.",
+     "parties": [
+      "ly-future"
+     ]
+    },
+    {
+     "url": "https://www.socialistinternational.org/about-us/members",
+     "reason": "The SI roster names SDPU without the United qualifier.",
+     "parties": [
+      "ua-social-democratic-party-of-ukraine-united"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "progressive-alliance",
+   "documented": [
+    "ar-gen",
+    "ar-ps",
+    "at-spo",
+    "au-alp",
+    "ba-sdp-bih",
+    "be-ps",
+    "be-vooruit",
+    "bf-mpp",
+    "bf-pdp-ps",
+    "bg-bsp",
+    "bh-waad",
+    "bj-ld",
+    "bo-mas",
+    "br-psb",
+    "br-pt",
+    "by-bsdp-h",
+    "by-bwp-nadzieja",
+    "ca-ndp",
+    "cd-udps",
+    "cf-mlpc",
+    "cg-cc",
+    "cg-upads",
+    "ch-sp",
+    "ci-lider",
+    "cl-ppd",
+    "cl-ps",
+    "cm-sdf",
+    "cr-pac",
+    "cy-edek",
+    "cy-nc-ctp",
+    "cz-socdem",
+    "de-spd",
+    "dk-a",
+    "do-prd",
+    "do-prm",
+    "dz-ffs",
+    "ee-sde",
+    "eg-esdp",
+    "eh-polisario",
+    "epm-me-sdp",
+    "epm-rs-sds",
+    "er-epdp",
+    "es-psoe",
+    "fi-sdp",
+    "fr-ps",
+    "gb-lab",
+    "gd-ndc",
+    "gh-ndc",
+    "gn-rpg",
+    "gq-cpds",
+    "gr-pasok",
+    "gt-raices",
+    "hr-sdp",
+    "hu-mszp",
+    "id-nasdem",
+    "id-pdip",
+    "ie-lab",
+    "il-democrats",
+    "il-israeli-labor-party",
+    "il-meretz",
+    "in-inc",
+    "in-sp",
+    "iq-ksdp",
+    "iq-puk",
+    "ir-kpik",
+    "ir-pdki",
+    "it-pd",
+    "jo-jsdp",
+    "ke-lpk",
+    "kg-sdk",
+    "kr-democratic-party-2011",
+    "kr-dpk",
+    "lb-psp",
+    "lc-slp",
+    "lt-lsdp",
+    "lu-lsap",
+    "lv-sc",
+    "ma-usfp",
+    "md-psde",
+    "me-dps",
+    "mk-sdsm",
+    "ml-adema",
+    "mm-dpns",
+    "mm-nld",
+    "mm-snld",
+    "mn-mpp",
+    "mr-rfd",
+    "mu-mmm",
+    "mx-mc",
+    "mx-prd",
+    "my-dap",
+    "ne-pnds",
+    "ni-unamos",
+    "nl-pvda",
+    "no-ap",
+    "np-jsp",
+    "np-nc",
+    "nz-lab",
+    "ph-akbayan",
+    "pl-lewica",
+    "ps-fatah",
+    "ps-pni",
+    "ps-ppsf",
+    "pt-ps",
+    "py-fg",
+    "py-pps",
+    "ro-psd",
+    "rs-ds",
+    "se-s",
+    "si-sd",
+    "sn-ps",
+    "ss-ndm",
+    "st-mlstp",
+    "sy-sdpp",
+    "sz-pudemo",
+    "sz-swadepa",
+    "th-ffp",
+    "th-pple",
+    "tl-fretilin",
+    "tn-ettakatol",
+    "tr-chp",
+    "tr-dem",
+    "tz-ccm",
+    "us-dem",
+    "uy-ps",
+    "ve-ap",
+    "ve-cambiemos",
+    "ve-mas",
+    "xk-lvv",
+    "ye-ysp",
+    "zw-ccc",
+    "zw-mdc-alliance",
+    "zw-mdct",
+    "zw-pdp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "ar-fpcys",
+      "ml-urd",
+      "np-sadbhavana-party",
+      "xk-ppk"
+     ]
+    },
+    {
+     "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+     "reason": "A parent party or related organization is named. Separate affiliation of this territorial party is not established.",
+     "parties": [
+      "gb-lpni",
+      "gp-ps",
+      "re-ps",
+      "wf-ps",
+      "yt-ps"
+     ]
+    },
+    {
+     "url": "https://progressive-alliance.info/network/parties-and-organisations/",
+     "reason": "No unambiguous entry in the reviewed directory. A missing entry alone does not establish withdrawal.",
+     "parties": [
+      "ht-fl",
+      "jp-sdp",
+      "nl-pro",
+      "tn-movement-party"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "pes",
+   "documented": [
+    "ad-ps",
+    "al-ps",
+    "am-arf",
+    "at-spo",
+    "ba-sdp-bih",
+    "be-ps",
+    "be-vooruit",
+    "bg-bsp",
+    "bg-pbs",
+    "by-bsdp-h",
+    "by-bsdp-nh",
+    "ch-sp",
+    "cy-edek",
+    "cy-nc-ctp",
+    "cz-socdem",
+    "de-spd",
+    "dk-a",
+    "ee-sde",
+    "eg-esdp",
+    "epm-es-psc",
+    "epm-fr-pp",
+    "epm-me-sdp",
+    "epm-ro-proro",
+    "epm-rs-ssp",
+    "es-psoe",
+    "fi-sdp",
+    "fr-ps",
+    "gb-lab",
+    "gb-sdlp",
+    "gr-pasok",
+    "hr-sdp",
+    "hu-dk",
+    "hu-mszp",
+    "ie-lab",
+    "il-democrats",
+    "il-israeli-labor-party",
+    "il-meretz",
+    "is-s",
+    "it-art-1",
+    "it-democratic-party-of-the-left",
+    "it-democrats-of-the-left",
+    "it-italian-socialist-party",
+    "it-pd",
+    "it-psdi",
+    "it-psi",
+    "it-sdi",
+    "lt-lsdp",
+    "lu-lsap",
+    "lv-lsdsp",
+    "lv-sc",
+    "ma-usfp",
+    "md-psde",
+    "me-dps",
+    "mk-sdsm",
+    "mt-pl",
+    "nl-pro",
+    "nl-pvda",
+    "no-ap",
+    "pl-lewica",
+    "ps-fatah",
+    "pt-ps",
+    "ro-pd-fsn",
+    "ro-psd",
+    "ro-psdr",
+    "rs-ds",
+    "se-s",
+    "si-sd",
+    "sk-hlas",
+    "sk-party-of-the-democratic-left",
+    "sm-psd",
+    "tn-ettakatol",
+    "tr-bdp",
+    "tr-chp",
+    "tr-dem",
+    "tr-yeni-parti",
+    "xk-lvv"
+   ],
+   "unresolved": [
+    {
+     "url": "https://pes.eu/members/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "ba-social-democratic-union-of-bosnia",
+      "ge-union-of-citizens-of-georgia",
+      "tr-dtp",
+      "ua-justice-party"
+     ]
+    },
+    {
+     "url": "https://pes.eu/members/",
+     "reason": "A parent party or related organization is named. Separate affiliation of this territorial party is not established.",
+     "parties": [
+      "gb-lpni",
+      "gp-ps",
+      "re-ps",
+      "wf-ps",
+      "yt-ps"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "samak",
+   "documented": [
+    "ax-s",
+    "dk-a",
+    "dk-gl-s",
+    "dk-jf",
+    "fi-sdp",
+    "is-s",
+    "no-ap",
+    "se-s"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "socdem-asia",
+   "documented": [
+    "au-alp",
+    "id-nasdem",
+    "id-pdip",
+    "kr-jp",
+    "mm-dpns",
+    "mm-snld",
+    "mn-mpp",
+    "my-dap",
+    "np-jsp",
+    "np-nc",
+    "nz-lab",
+    "ph-akbayan",
+    "th-comm",
+    "th-mfp",
+    "tl-fretilin"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "csl",
+   "documented": [
+    "ar-ps",
+    "bo-mas",
+    "br-psb",
+    "br-pt",
+    "cl-ps",
+    "co-ch",
+    "ec-pse",
+    "mx-prd",
+    "pa-prd",
+    "pe-ps",
+    "py-prf",
+    "uy-ps"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "li",
+   "documented": [
+    "ci-rdr",
+    "cy-united-democrats",
+    "ge-republican-party-of-georgia",
+    "gh-ppp",
+    "hr-ids",
+    "hu-szdsz",
+    "is-b",
+    "it-italian-liberal-party",
+    "md-our-moldova-alliance",
+    "mg-mfm",
+    "mn-iznn",
+    "mx-panal",
+    "ro-pnl",
+    "xk-independent-liberal-party",
+    "za-dp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://liberal-international.org/our-members/regions/latin-america/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "ar-recreate-for-growth",
+      "cu-liberal-party-of-cuba",
+      "ec-plre",
+      "gt-pp",
+      "pa-national-liberal-party"
+     ]
+    },
+    {
+     "url": "https://liberal-international.org/our-members/regions/europe/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "at-liberal-forum",
+      "ba-liberal-democratic-party",
+      "be-liberal-reformist-party",
+      "be-party-for-freedom-and-progress",
+      "ch-free-democratic-party-of-switzerland",
+      "ch-liberal-party-of-switzerland",
+      "cz-civic-movement",
+      "cz-lds",
+      "es-ciu",
+      "es-converxencia-xxi",
+      "es-democratic-and-social-centre",
+      "es-edc",
+      "es-forum",
+      "es-lc-plc",
+      "fi-kp",
+      "fi-liberals",
+      "fi-national-progressive-party",
+      "fr-udsr",
+      "gb-lib",
+      "hr-liberal-party",
+      "ie-pd",
+      "it-fdl",
+      "lt-new-union",
+      "lv-latvian-way",
+      "lv-lpp-lc",
+      "me-liberal-alliance-of-montenegro",
+      "nl-pvdv",
+      "ro-alde",
+      "rs-liberals-of-serbia",
+      "ru-parnas",
+      "si-concretely",
+      "si-modern-centre-party",
+      "si-zares",
+      "sk-coex",
+      "sk-mos",
+      "xk-ppk"
+     ]
+    },
+    {
+     "url": "https://liberal-international.org/our-members/regions/asia/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "au-australia-party",
+      "hk-dp",
+      "jp-liberal-party",
+      "mn-cwp"
+     ]
+    },
+    {
+     "url": "https://liberal-international.org/our-members/regions/europe/",
+     "reason": "A parent party or related organization is named. Separate affiliation of this territorial party is not established.",
+     "parties": [
+      "gb-nir-ff"
+     ]
+    },
+    {
+     "url": "https://liberal-international.org/our-members/regions/middle-east-and-north-africa/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "il-independence",
+      "il-independent-liberals",
+      "il-israeli-liberal-party",
+      "il-national-list",
+      "il-shinui"
+     ]
+    },
+    {
+     "url": "https://liberal-international.org/our-members/regions/middle-east-and-north-africa/",
+     "reason": "No unambiguous entry in the reviewed directory. A missing entry alone does not establish withdrawal.",
+     "parties": [
+      "ma-pml"
+     ]
+    },
+    {
+     "url": "https://liberal-international.org/our-members/regions/africa/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "ml-pdes",
+      "sn-bby"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "alde",
+   "documented": [
+    "ad-axa",
+    "am-pan-armenian-national-movement",
+    "at-liberal-forum",
+    "at-neos",
+    "ba-liberal-democratic-party",
+    "ba-ns",
+    "be-mr",
+    "be-open-vld",
+    "bg-pp",
+    "ch-fdp",
+    "ch-glp",
+    "cy-dipa",
+    "de-fdp",
+    "dk-b",
+    "dk-m",
+    "dk-v",
+    "ee-ref",
+    "epm-ad-lda",
+    "epm-es-cs",
+    "epm-fr-rad",
+    "epm-hr-glas",
+    "epm-hr-hsls",
+    "epm-it-teamk",
+    "epm-me-lp",
+    "epm-mk-ldp",
+    "epm-rs-ldp",
+    "epm-rs-psg",
+    "es-cdc",
+    "fi-kesk",
+    "fi-sfp",
+    "fr-republican-party",
+    "fr-udi",
+    "gb-apni",
+    "gb-ld",
+    "gb-lib",
+    "ge-droa",
+    "ge-girchi-mf",
+    "ge-lelo-for-georgia",
+    "ge-republican-party-of-georgia",
+    "ge-strategy-aghmashenebeli",
+    "gi-liberal",
+    "gr-drassi",
+    "hr-centar",
+    "hr-hns",
+    "hr-ids",
+    "hu-mm",
+    "hu-szdsz",
+    "ie-ff",
+    "is-bright-future",
+    "is-c",
+    "it-a",
+    "it-europa",
+    "it-italian-radicals",
+    "it-pld",
+    "lt-lp",
+    "lt-ls",
+    "lu-dp",
+    "lv-kp",
+    "lv-la",
+    "lv-lpp-lc",
+    "md-our-moldova-alliance",
+    "mt-pd",
+    "nl-d66",
+    "nl-vvd",
+    "no-v",
+    "pl-modern",
+    "pt-il",
+    "ro-alde",
+    "ro-usr",
+    "ru-parnas",
+    "se-c",
+    "se-l",
+    "si-civic-list",
+    "si-gs",
+    "si-list-of-marjan-sarec",
+    "si-modern-centre-party",
+    "si-party-of-alenka-bratusek",
+    "sk-ps",
+    "ua-civil-position",
+    "ua-epu",
+    "ua-holos",
+    "ua-sl",
+    "ua-sn",
+    "xk-pdk"
+   ],
+   "unresolved": [
+    {
+     "url": "https://portal.aldeparty.eu/web/content/46361?download=true&unique=577a048c1f4f92822a99f847421c9a5e99c41245#page=1",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "be-liberal-reformist-party",
+      "be-party-for-freedom-and-progress",
+      "ch-free-democratic-party-of-switzerland",
+      "ch-liberal-party-of-switzerland",
+      "cz-civic-democratic-alliance",
+      "cz-cz",
+      "cz-skp-rn",
+      "es-ciu",
+      "es-converxencia-xxi",
+      "fi-liberals",
+      "gr-democratic-alliance",
+      "gr-the-liberals",
+      "hr-liberal-party",
+      "hr-party-of-liberal-democrats",
+      "ie-pd",
+      "it-european-republicans-movement",
+      "it-lde",
+      "it-the-democrats",
+      "lt-new-union",
+      "lv-for-a-good-latvia",
+      "lv-latvian-way",
+      "md-acum",
+      "me-liberal-alliance-of-montenegro",
+      "mk-liberal-party-of-macedonia",
+      "pl-democratic-party-demokraci-pl",
+      "ro-usr-plus",
+      "rs-civic-alliance-of-serbia",
+      "rs-liberals-of-serbia",
+      "ru-people-s-freedom-party-for-russia-without",
+      "ru-rnds",
+      "si-positive-slovenia",
+      "si-zares",
+      "sk-ano"
+     ]
+    },
+    {
+     "url": "https://portal.aldeparty.eu/web/content/46361?download=true&unique=577a048c1f4f92822a99f847421c9a5e99c41245#page=1",
+     "reason": "A parent party or related organization is named. Separate affiliation of this territorial party is not established.",
+     "parties": [
+      "gb-nir-ff"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "edp",
+   "documented": [
+    "at-fritz",
+    "be-le",
+    "cy-alma",
+    "de-fw",
+    "de-pdf",
+    "epm-cz-sen21",
+    "epm-es-cxg",
+    "epm-fr-modem",
+    "epm-gr-dem",
+    "epm-hr-nsr",
+    "epm-hu-mmm",
+    "epm-it-spazio",
+    "epm-it-tempinuovi",
+    "es-cc",
+    "es-junts",
+    "es-pnv",
+    "fr-udf",
+    "ie-ii",
+    "it-democracy-is-freedom-the-daisy",
+    "it-iv",
+    "mt-m",
+    "nl-50",
+    "pl-democratic-party",
+    "pt-jpp",
+    "sm-rf"
+   ],
+   "unresolved": [
+    {
+     "url": "https://democrats.eu/parties/",
+     "reason": "No unambiguous entry in the reviewed directory. A missing entry alone does not establish withdrawal.",
+     "parties": [
+      "be-mr"
+     ]
+    },
+    {
+     "url": "https://democrats.eu/parties/",
+     "reason": "Ended or inactive organization. The current directory cannot establish a past membership.",
+     "parties": [
+      "cy-citizens-alliance",
+      "cy-european-party",
+      "cz-cz",
+      "cz-sos",
+      "hu-uk",
+      "it-alliance-for-italy",
+      "sk-ls-hzds",
+      "sm-popular-alliance"
+     ]
+    },
+    {
+     "url": "https://democrats.eu/parties/",
+     "reason": "A parent party or related organization is named. Separate affiliation of this territorial party is not established.",
+     "parties": [
+      "fr-pnv"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "aln",
+   "documented": [
+    "ao-pld",
+    "bf-adf-rda",
+    "bf-fa",
+    "bf-upc",
+    "bi-adr",
+    "bw-bmd",
+    "cd-anader",
+    "cd-arc",
+    "cd-ensemble",
+    "cd-pnr",
+    "cd-psn",
+    "cd-umr",
+    "cd-urec",
+    "cg-mcddi",
+    "cg-mr",
+    "cg-udh-yuki",
+    "ci-rhdp",
+    "et-edp",
+    "gh-lpg",
+    "gh-ppp",
+    "gn-pades",
+    "gn-puls",
+    "gn-ufdg",
+    "gn-ufr",
+    "gq-udena",
+    "ke-odm",
+    "km-anc",
+    "ma-mp",
+    "ma-rni",
+    "ma-uc",
+    "mg-adn",
+    "mg-mfm",
+    "ml-pcr",
+    "ml-pdes",
+    "ml-urd",
+    "mr-tammam",
+    "mw-fdd",
+    "mw-udf",
+    "mz-pdd",
+    "ne-mrn-niya",
+    "sc-snp",
+    "sd-ftp",
+    "sd-liberal",
+    "sd-sfp",
+    "sl-pmdc",
+    "sn-apr",
+    "sn-pds",
+    "sn-plc",
+    "sn-rewmi",
+    "so-cahdi-party",
+    "ss-south-sudan-liberal-party",
+    "sz-audp",
+    "tg-pt",
+    "tn-psl",
+    "tz-act",
+    "tz-cuf",
+    "tz-udp",
+    "ug-ldtp",
+    "xs-kulmiye",
+    "za-da",
+    "zm-pac",
+    "zm-upnd"
+   ],
+   "unresolved": [
+    {
+     "url": "https://africaliberalnetwork.org/our-member-parties/",
+     "reason": "No unambiguous entry in the reviewed directory. A missing entry alone does not establish withdrawal.",
+     "parties": [
+      "cd-ccrs",
+      "eg-adl",
+      "eg-dostour",
+      "eg-fep",
+      "eg-ghad-thawra",
+      "eg-wafd",
+      "et-ezema",
+      "gq-udnge",
+      "mz-national-alliance-for-a-free-and-autonom",
+      "na-ipc",
+      "na-rp",
+      "sc-lds",
+      "tg-anc",
+      "tz-chadema",
+      "xs-ucid",
+      "zm-united-liberal-party",
+      "zw-mdct"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "relial",
+   "documented": [
+    "ar-ru",
+    "br-livres",
+    "br-novo",
+    "cl-evopoli",
+    "cr-plp",
+    "hn-plh",
+    "ni-cxl",
+    "ni-rdc",
+    "pe-lp",
+    "ve-vente"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "alf",
+   "documented": [
+    "eg-congress",
+    "lb-fm",
+    "lb-nlp",
+    "sd-liberal"
+   ],
+   "unresolved": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Arab_Liberal_Federation",
+     "reason": "The old official domain is parked. The secondary roster does not establish a current membership grade.",
+     "parties": [
+      "eg-fep",
+      "eg-freedom-egypt",
+      "jo-jcdp",
+      "lb-nb",
+      "ma-mp",
+      "ma-pam",
+      "ma-pml",
+      "ma-uc",
+      "mr-tammam",
+      "sd-sfp",
+      "so-cahdi-party",
+      "sy-ahrar-lib",
+      "tn-afek",
+      "tn-psl"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "cald",
+   "documented": [
+    "kh-cnrp",
+    "mn-iznn"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "iflry",
+   "documented": [
+    "ru-vesna"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "lymec",
+   "documented": [
+    "ru-vesna"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "idu",
+   "documented": [
+    "bo-adn",
+    "bo-cp",
+    "br-dem",
+    "ca-pc",
+    "do-national-progressive-force",
+    "es-pdp",
+    "es-people-s-alliance",
+    "fr-rpr",
+    "fr-ump",
+    "gt-pan",
+    "rs-urs",
+    "sv-arena",
+    "ve-pvzla",
+    "za-nnp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://idu.org/members/",
+     "reason": "No separate match in the IDU directory. Regional membership alone cannot establish direct IDU membership.",
+     "parties": [
+      "aw-pdr",
+      "bo-mds",
+      "bo-podemos",
+      "bo-ucs",
+      "cl-alliance",
+      "cl-coalition-for-change",
+      "co-pcc-con",
+      "ee-pro-patria-union",
+      "ee-res-publica-party",
+      "kr-new-korea-party",
+      "mn-mndp",
+      "ng-pdp",
+      "pa-cd",
+      "pe-alp",
+      "pe-ppc",
+      "pl-pc",
+      "pt-coalition-psd-cds",
+      "ru-rost"
+     ]
+    },
+    {
+     "url": "https://idu.org/members/",
+     "reason": "The IDU lists Taiwan’s KMT. A separate mainland record is not named.",
+     "parties": [
+      "cn-kmt"
+     ]
+    },
+    {
+     "url": "https://idu.org/members/",
+     "reason": "The IDU lists CDU and CSU separately. No joint CDU/CSU membership was identified.",
+     "parties": [
+      "de-union"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "cdi",
+   "documented": [
+    "ad-nc",
+    "al-pd",
+    "ao-unita",
+    "ar-pdc",
+    "ar-pro",
+    "aw-avp",
+    "az-yap",
+    "bd-bnp",
+    "be-cd-v",
+    "be-cdh",
+    "be-le",
+    "bf-upr",
+    "bo-pdc",
+    "bq-upb",
+    "br-psd",
+    "br-psdb",
+    "bw-bnf",
+    "by-bpf",
+    "cd-mlc",
+    "ch-christian-democratic-people-s-party",
+    "ci-rdr",
+    "ci-rhdp",
+    "cl-dem",
+    "cl-pdc",
+    "cl-rn",
+    "co-cd",
+    "co-cjl",
+    "co-nfd",
+    "co-pcc-con",
+    "cr-pusc",
+    "cu-mcl",
+    "cu-pdc",
+    "cv-mpd",
+    "cw-pnp",
+    "cy-disy",
+    "cz-kdu-csl",
+    "de-cdu",
+    "do-dxc",
+    "do-prsc",
+    "dz-rnd",
+    "ec-creo",
+    "ec-udc",
+    "epm-am-heritage",
+    "epm-am-rpa",
+    "epm-bg-sds",
+    "epm-by-bcd",
+    "epm-dk-kd",
+    "epm-hu-fidesz",
+    "epm-hu-kdnp",
+    "es-pp",
+    "es-udc",
+    "fr-lr",
+    "fr-ump",
+    "ga-pdg",
+    "ge-european-georgia",
+    "gn-pedn",
+    "gp-lr",
+    "gq-ap",
+    "gq-pdge",
+    "gq-up",
+    "gr-nd",
+    "gt-dcg",
+    "gw-prs",
+    "hn-dc",
+    "hn-pnh",
+    "hr-hdz",
+    "hu-mdf",
+    "id-pkb",
+    "ie-fg",
+    "it-ccd",
+    "it-dc",
+    "it-maie",
+    "it-udc",
+    "it-union-of-democrats-for-europe",
+    "ke-wiper",
+    "kh-cpp",
+    "kh-funcinpec",
+    "lb-cdu",
+    "lb-kataeb",
+    "ma-istiqlal",
+    "me-pes",
+    "mg-mmm",
+    "mk-vmro-dpmne",
+    "ml-urd",
+    "mr-udp",
+    "mr-union-for-the-republic",
+    "mt-pn",
+    "mu-pmsd",
+    "mw-mcp",
+    "mx-pan",
+    "mz-mdm",
+    "mz-renamo",
+    "ni-pc",
+    "nl-cda",
+    "pa-panamenista",
+    "pa-pp",
+    "pe-ap",
+    "pe-pdc",
+    "pe-ppc",
+    "ph-lakas",
+    "ph-lakas-cmd",
+    "ph-ldp",
+    "pt-ppd-psd",
+    "py-pdc",
+    "ro-pnl",
+    "ro-rmkdm",
+    "ro-udmr",
+    "rs-christian-democratic-party-of-serbia",
+    "rs-svm",
+    "se-kd",
+    "si-nsi",
+    "si-sds",
+    "sk-kdh",
+    "sk-ma",
+    "sm-pdcs",
+    "sn-bcg",
+    "sn-ucs",
+    "st-adi",
+    "sv-pdc",
+    "td-rndt",
+    "tt-unc",
+    "tw-kmt",
+    "ua-batkivshchyna",
+    "ua-party-of-hungarians-of-ukraine-kmksz",
+    "ug-dp",
+    "uy-pdc",
+    "uy-pn",
+    "ve-conv",
+    "ve-copei",
+    "ve-pj",
+    "wf-lr",
+    "xk-ldk",
+    "yt-lr"
+   ],
+   "unresolved": [
+    {
+     "url": "https://idc-cdi.com/parties/",
+     "reason": "No separate match on the IDC-CDI map. Historical affiliation requires a dated roster.",
+     "parties": [
+      "be-psc",
+      "br-dem",
+      "ch-mitte",
+      "cu-ddc",
+      "cu-pdc-proj",
+      "epm-am-oek",
+      "es-ciu",
+      "es-pancal-urci",
+      "fr-centre-of-social-democrats",
+      "it-ppi",
+      "mr-insaf",
+      "pe-alp",
+      "pt-coalition-psd-cds",
+      "ro-pd-fsn",
+      "ro-pdl"
+     ]
+    },
+    {
+     "url": "https://idc-cdi.com/parties/",
+     "reason": "The map names LKDP, a different organization from Homeland Union.",
+     "parties": [
+      "lt-ts-lkd"
+     ]
+    },
+    {
+     "url": "https://idc-cdi.com/parties/",
+     "reason": "The map names the earlier PRDS. It does not confirm a separate membership under the PRDR name.",
+     "parties": [
+      "mr-prdr"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "epp",
+   "documented": [
+    "be-cdh",
+    "bg-bulgaria-for-citizens-movement",
+    "by-mff",
+    "ch-christian-democratic-people-s-party",
+    "ee-pro-patria-union",
+    "ee-res-publica-party",
+    "epm-am-heritage",
+    "epm-am-rpa",
+    "epm-bg-dsb",
+    "epm-bg-gerb",
+    "epm-bg-sds",
+    "epm-by-bcd",
+    "epm-by-ucp",
+    "epm-dk-kd",
+    "epm-it-patt",
+    "epm-md-pdad",
+    "epm-md-pldm",
+    "epm-ua-samopomich",
+    "es-pdp",
+    "es-udc",
+    "fr-centre-of-social-democrats",
+    "fr-rpr",
+    "fr-udf",
+    "fr-ump",
+    "ge-european-georgia",
+    "ge-unm",
+    "gp-lr",
+    "hr-hds",
+    "hr-hss",
+    "it-ccd",
+    "it-dc",
+    "it-forza-italia",
+    "it-italian-renewal",
+    "it-new-centre-right",
+    "it-popular-alternative",
+    "it-popular-base",
+    "it-populars-for-italy",
+    "it-ppi",
+    "it-svp",
+    "it-the-people-of-freedom",
+    "it-udc",
+    "it-union-of-democrats-for-europe",
+    "it-united-christian-democrats",
+    "lb-kataeb",
+    "lb-lf",
+    "lv-civic-union",
+    "lv-new-era-party",
+    "lv-tp",
+    "lv-unity",
+    "ma-istiqlal",
+    "ma-rni",
+    "mk-vmro-dpmne",
+    "pl-ko",
+    "pl-po",
+    "pl-psl",
+    "ro-conservative-party",
+    "ro-pd-fsn",
+    "ro-pdl",
+    "ro-pmp",
+    "rs-g17-plus",
+    "rs-sns",
+    "si-nsi",
+    "si-sls",
+    "sk-demokrati",
+    "sk-ma",
+    "sk-most-hid-2009",
+    "ua-nuns",
+    "ua-udar",
+    "wf-lr",
+    "yt-lr"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.epp.eu/parties-and-partners",
+     "reason": "No separate direct entry in the EPP directory. Earlier affiliations require dated party-level evidence.",
+     "parties": [
+      "bg-db",
+      "es-ciu",
+      "it-ali",
+      "it-segni-pact",
+      "it-udr",
+      "lv-for-a-good-latvia",
+      "md-acum",
+      "pt-coalition-psd-cds",
+      "ro-adu",
+      "ro-right-romania-alliance",
+      "rs-urs",
+      "ru-democratic-party-of-russia",
+      "sk-mkdm"
+     ]
+    },
+    {
+     "url": "https://www.epp.eu/parties-and-partners",
+     "reason": "GERB and SDS have separate EPP entries. The coalition is not independently listed.",
+     "parties": [
+      "bg-gerb-sds"
+     ]
+    },
+    {
+     "url": "https://www.epp.eu/parties-and-partners",
+     "reason": "The EPP lists CDU and CSU separately. No joint CDU/CSU entry was identified.",
+     "parties": [
+      "de-union"
+     ]
+    },
+    {
+     "url": "https://www.epp.eu/parties-and-partners",
+     "reason": "The EPP directory lists Vienotība rather than the wider Jaunā Vienotība alliance.",
+     "parties": [
+      "lv-jv"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ecr-party",
+   "documented": [
+    "al-pr",
+    "by-bpf",
+    "hr-hks",
+    "hu-mdf",
+    "il-likud",
+    "is-m",
+    "it-di",
+    "lv-for-fatherland-and-freedom-lnnk",
+    "mv-ppm",
+    "pl-poland-comes-first",
+    "ro-new-republic",
+    "sm-dml",
+    "us-gop"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "ecpp",
+   "documented": [
+    "am-cdua",
+    "ch-evp",
+    "de-familie",
+    "epm-cz-sdsn",
+    "epm-de-bc",
+    "epm-fr-via",
+    "epm-ie-hda",
+    "epm-ro-pac",
+    "epm-ro-pncr",
+    "es-contigo",
+    "es-valores",
+    "hu-jobbik",
+    "it-idea",
+    "lt-christian-union",
+    "lt-lithuanian-christian-democracy-party",
+    "lv-awakening",
+    "mt-ab",
+    "nl-cu",
+    "nl-sgp",
+    "pl-pr",
+    "pl-real-politics-union",
+    "pt-ppm",
+    "ro-democratic-union-of-slovaks-and-czechs-of-romani",
+    "se-kvp",
+    "sk-ku"
+   ],
+   "unresolved": [
+    {
+     "url": "https://ecpp.eu/members-and-associates/",
+     "reason": "No match in the current ECPP party list or 2019 ECPM annex.",
+     "parties": [
+      "de-pbc",
+      "de-zentrum",
+      "ee-party-of-estonian-christian-democrats"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "odca",
+   "documented": [
+    "ar-pdc",
+    "aw-avp",
+    "bo-mds",
+    "bo-pdc",
+    "bq-upb",
+    "br-psdb",
+    "cl-pdc",
+    "co-pcc-con",
+    "cr-pusc",
+    "cu-ddc",
+    "cu-mcl",
+    "cu-pdc",
+    "cu-pdc-proj",
+    "cw-pnp",
+    "do-prsc",
+    "ec-udc",
+    "gt-todos",
+    "hn-dc",
+    "ht-rdnp",
+    "mx-pan",
+    "pa-pp",
+    "pe-ppc",
+    "py-ppq",
+    "sv-pdc",
+    "uy-pdc",
+    "uy-pn",
+    "uy-uc",
+    "ve-conv",
+    "ve-copei"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.odca.org.mx/organismos/",
+     "reason": "No verified direct entry in the dated ODCA roster. A newer party-level list is needed.",
+     "parties": [
+      "br-dc",
+      "hn-pnh",
+      "ni-udc",
+      "ni-vhsc",
+      "pa-alianza",
+      "py-pdc"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "upla",
+   "documented": [
+    "ar-pro",
+    "bo-mds",
+    "br-uniao",
+    "cl-rn",
+    "cl-udi",
+    "co-cd",
+    "co-pcc-con",
+    "cr-prsc",
+    "cr-pusc",
+    "cu-arc",
+    "cu-pdc",
+    "de-csu",
+    "do-national-progressive-force",
+    "do-pqdc",
+    "do-prsc",
+    "ec-creo",
+    "ec-psc",
+    "es-pp",
+    "gt-unionista",
+    "hn-pnh",
+    "pa-cd",
+    "pe-fp",
+    "pe-ppc",
+    "py-anr",
+    "sv-arena",
+    "uy-pn",
+    "ve-conv",
+    "ve-ec",
+    "ve-pvzla"
+   ],
+   "unresolved": [
+    {
+     "url": "https://uplalatinoamerica.org/miembros/",
+     "reason": "No separate match among the 29 parties on the UPLA list. Historical membership needs independent evidence.",
+     "parties": [
+      "bo-adn",
+      "bo-ucs",
+      "gt-pan",
+      "ni-pc"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "dua",
+   "documented": [
+    "ao-unita",
+    "ci-pdci",
+    "gh-npp",
+    "gq-ucd",
+    "ke-dp",
+    "ke-kanu",
+    "lr-up",
+    "ma-istiqlal",
+    "mw-mcp",
+    "mz-mdm",
+    "mz-renamo",
+    "na-pdm",
+    "ng-pdp",
+    "sl-ngc",
+    "sl-pmdc",
+    "sl-slpp",
+    "tg-fdr",
+    "tz-chadema",
+    "ug-dp",
+    "ug-fdc",
+    "za-acdp",
+    "za-ifp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://democratunionofafrica.org/member-parties/",
+     "reason": "DUA publishes only part of its roster. Neither the published list nor the 2026 KAS roster confirms this party.",
+     "parties": [
+      "ls-bnp",
+      "mw-pp",
+      "tn-third-rep"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "apdu",
+   "documented": [
+    "au-lp",
+    "bd-bnp",
+    "ca-cpc",
+    "lk-unp",
+    "mn-dp",
+    "np-rpp",
+    "nz-nat"
+   ],
+   "unresolved": [
+    {
+     "url": "https://apdemocracy.com/",
+     "reason": "APDU names individual officers without a complete party directory. A party-level source is needed.",
+     "parties": [
+      "fj-sodelpa",
+      "jp-ldp",
+      "kr-ppp",
+      "mv-mdp",
+      "tw-kmt"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "caribbean-du",
+   "documented": [
+    "bz-udp",
+    "dm-dfp",
+    "gd-nnp",
+    "jm-jlp",
+    "kn-pam",
+    "lc-uwp",
+    "tc-pdm",
+    "vc-ndp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://idu.org/annual-general-meeting-of-the-caribbean-democrat-union-in-rodney-bay-st-lucia/",
+     "reason": "The IDU report on the CDU general meeting does not confirm this Aruba party.",
+     "parties": [
+      "aw-pdr"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "idc-africa",
+   "documented": [
+    "gw-prs",
+    "sn-ucs"
+   ],
+   "unresolved": [
+    {
+     "url": "https://idc-cdi.com/organization/africa/",
+     "reason": "The IDC Africa history does not publish a party roster. Parent CDI affiliation alone cannot establish regional membership.",
+     "parties": [
+      "bf-upr",
+      "bw-bnf",
+      "bw-bpf",
+      "ci-rhdp",
+      "gn-pedn",
+      "gq-pdge",
+      "ke-wiper",
+      "mg-mmm",
+      "ml-urd",
+      "mr-insaf",
+      "mr-prdr",
+      "mr-udp",
+      "mu-pmsd",
+      "mw-mcp",
+      "sn-bcg",
+      "td-rndt"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wlfd",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://en.wikipedia.org/wiki/World_League_for_Freedom_and_Democracy#Membership",
+     "reason": "Available evidence describes chapters, organizations and individual participants. No party-level membership list was established.",
+     "parties": [
+      "ao-unita",
+      "au-alp",
+      "au-lp",
+      "bo-adn",
+      "cr-pln",
+      "de-cdu",
+      "fr-rn",
+      "gb-con",
+      "gb-uup",
+      "gt-national-liberation-movement",
+      "hr-hop",
+      "hu-fkgp",
+      "in-inc",
+      "it-msft",
+      "jp-ldp",
+      "kr-ppp",
+      "lb-kataeb",
+      "mx-pan",
+      "mz-renamo",
+      "ni-plc",
+      "nz-lab",
+      "py-anr",
+      "ru-nts",
+      "sv-arena",
+      "tw-kmt",
+      "ua-kun",
+      "ua-organization-of-ukrainian-nationalists",
+      "us-gop",
+      "vn-viettan"
+     ]
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/World_League_for_Freedom_and_Democracy#Membership",
+     "reason": "A 1988 guest appearance by Pia Kjærsgaard does not establish Danish Progress Party membership.",
+     "parties": [
+      "dk-progress-party"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "gg",
+   "documented": [
+    "al-pgj",
+    "ar-green-party",
+    "at-grune",
+    "au-greens",
+    "bd-bgp",
+    "be-ecolo",
+    "bf-rdeb",
+    "bi-bgm",
+    "bo-pvb",
+    "br-pv",
+    "ca-gpc",
+    "cd-peco",
+    "ch-gps",
+    "ci-rvci",
+    "cl-pev",
+    "co-av",
+    "cy-kosp",
+    "cz-z",
+    "de-grune",
+    "eg-green",
+    "epm-az-ayp",
+    "epm-gb-sgp",
+    "epm-ge-gpg",
+    "epm-gr-oikologoi",
+    "epm-hr-orah",
+    "epm-hu-lmp",
+    "epm-it-ev",
+    "epm-mk-dom",
+    "epm-pl-zieloni",
+    "epm-ua-pz",
+    "es-green-left",
+    "fi-vihr",
+    "fr-le",
+    "ga-pvg",
+    "gb-grn",
+    "gn-peg",
+    "gt-mv",
+    "id-hijau",
+    "id-shi",
+    "ie-gp",
+    "in-igp",
+    "in-upp",
+    "iq-green",
+    "jp-greens",
+    "ke-gck",
+    "ke-mgpk",
+    "kr-gpk",
+    "lb-green",
+    "ma-mgp",
+    "ma-pvd",
+    "mg-green",
+    "ml-ecologist",
+    "mn-mgp",
+    "mt-ad-pd",
+    "mu-verts",
+    "mx-pvem",
+    "ne-rsv-niima",
+    "nl-gl",
+    "nl-the-greens",
+    "no-mdg",
+    "np-ng",
+    "nz-green",
+    "pg-greens",
+    "ph-gpp",
+    "pk-greens",
+    "rw-dgpr",
+    "sb-greens",
+    "se-mp",
+    "si-sms-zeleni",
+    "sn-fedes",
+    "so-sgp",
+    "td-uec",
+    "tg-ate",
+    "tw-gpt",
+    "ug-epu",
+    "us-gpus",
+    "ve-movev",
+    "zm-gpz",
+    "zw-ucd"
+   ],
+   "unresolved": [
+    {
+     "url": "https://globalgreens.org/member-parties/",
+     "reason": "The global directory refers readers to regional federations. The 2021 member profiles do not establish this exact global affiliation.",
+     "parties": [
+      "ad-verds",
+      "bg-green-party",
+      "by-greens",
+      "cd-rec",
+      "cm-pec",
+      "cz-pirati",
+      "epm-rs-zeleni",
+      "gf-verts",
+      "gt-lv",
+      "il-green",
+      "ng-gpn",
+      "ni-pven",
+      "ni-vea",
+      "nl-pro",
+      "np-green",
+      "pe-pvp",
+      "pt-pcp",
+      "tr-dem",
+      "ug-gfu",
+      "za-saga"
+     ]
+    },
+    {
+     "url": "https://globalgreens.org/wp-content/uploads/2021/06/GlobalGreens_Rulebook_210602.pdf",
+     "reason": "The AGF roster supports a regional link only. Global Greens Rulebook §2.3 also requires fee payment for admission.",
+     "parties": [
+      "ao-pnea",
+      "bf-ecologist-party-for-the-development-of-b",
+      "bj-verts",
+      "cd-aeco",
+      "cf-mvc",
+      "cg-mvc",
+      "ci-pei",
+      "dz-pavd",
+      "gh-ggm",
+      "gn-pvg",
+      "ke-afrogreens",
+      "ma-glp",
+      "mz-pec-mt",
+      "ng-ngm",
+      "sl-slgp",
+      "sn-rally-of-the-ecologists-of-senegal",
+      "so-dgps",
+      "tn-green-tn",
+      "tn-pvp",
+      "za-sasga",
+      "zm-nrgp"
+     ]
+    },
+    {
+     "url": "https://globalgreens.org/member-parties/",
+     "reason": "No dated Global Greens profile was identified for this exact historical organization. A related party’s membership cannot be transferred.",
+     "parties": [
+      "ar-green-initiative",
+      "bj-the-greens",
+      "cd-verts",
+      "cr-pve",
+      "fr-europe-ecology",
+      "hu-zb",
+      "hu-zdsz",
+      "ru-za",
+      "sk-green-party",
+      "tr-hdp"
+     ]
+    },
+    {
+     "url": "https://globalgreens.org/wp-content/uploads/2021/06/GlobalGreens_Rulebook_210602.pdf",
+     "reason": "The EGP roster supports a regional link only. Global Greens Rulebook §2.3 also requires fee payment for admission.",
+     "parties": [
+      "ax-hallbart",
+      "be-groen",
+      "dk-f",
+      "ee-eer",
+      "epm-bg-zd",
+      "epm-es-comuns",
+      "epm-es-verdesequo",
+      "epm-hu-parbeszed",
+      "epm-it-greensst",
+      "epm-md-pevm",
+      "epm-ro-pv",
+      "es-idpv",
+      "es-initiative-for-catalonia-greens",
+      "es-mm",
+      "fr-the-greens",
+      "hr-mozemo",
+      "it-federation-of-the-greens",
+      "lt-dsvl",
+      "lu-dg",
+      "lv-pro",
+      "me-ura",
+      "mt-ad",
+      "pt-l",
+      "pt-pan",
+      "pt-pev",
+      "rs-zlf",
+      "ru-civil-united-green-alternative",
+      "ru-green-russia",
+      "si-v",
+      "tr-ysp"
+     ]
+    },
+    {
+     "url": "https://globalgreens.org/member-parties/",
+     "reason": "No separate global listing was found for this regional party. A parent or national party’s affiliation is insufficient.",
+     "parties": [
+      "ca-gpa",
+      "ca-pvq",
+      "epm-gb-gpni",
+      "gp-eelv",
+      "re-eelv"
+     ]
+    },
+    {
+     "url": "https://globalgreens.org/wp-content/uploads/2021/06/GlobalGreens_Rulebook_210602.pdf",
+     "reason": "The FPVA roster supports a regional link only. Global Greens Rulebook §2.3 also requires fee payment for admission.",
+     "parties": [
+      "do-pvd"
+     ]
+    },
+    {
+     "url": "https://globalgreens.org/wp-content/uploads/2021/06/GlobalGreens_Rulebook_210602.pdf",
+     "reason": "APGF membership is not conclusive evidence of global admission under Rulebook §2.3.",
+     "parties": [
+      "id-agp",
+      "jo-jdnp",
+      "ps-pgp",
+      "tw-trees"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "egp",
+   "documented": [
+    "al-pgj",
+    "at-grune",
+    "ax-hallbart",
+    "ba-bih",
+    "be-ecolo",
+    "be-groen",
+    "ch-gps",
+    "cy-kosp",
+    "cz-z",
+    "de-grune",
+    "dk-f",
+    "ee-eer",
+    "epm-az-ayp",
+    "epm-bg-zd",
+    "epm-es-comuns",
+    "epm-es-verdesequo",
+    "epm-gb-gpni",
+    "epm-gb-sgp",
+    "epm-ge-gpg",
+    "epm-hr-orah",
+    "epm-hu-parbeszed",
+    "epm-it-ev",
+    "epm-it-greensst",
+    "epm-md-pevm",
+    "epm-mk-dom",
+    "epm-pl-zieloni",
+    "epm-ro-pv",
+    "epm-ua-pz",
+    "es-green-left",
+    "es-idpv",
+    "es-initiative-for-catalonia-greens",
+    "es-mm",
+    "fi-vihr",
+    "fr-le",
+    "fr-the-greens",
+    "gb-grn",
+    "hr-mozemo",
+    "hu-za",
+    "hu-zb",
+    "hu-zdsz",
+    "ie-gp",
+    "it-federation-of-the-greens",
+    "lt-dsvl",
+    "lu-dg",
+    "lv-pro",
+    "me-ura",
+    "mt-ad",
+    "mt-ad-pd",
+    "nl-gl",
+    "no-mdg",
+    "pt-l",
+    "pt-pan",
+    "pt-pev",
+    "rs-we-must",
+    "rs-zlf",
+    "ru-civil-united-green-alternative",
+    "ru-green-alliance",
+    "ru-green-russia",
+    "se-mp",
+    "si-levica-and-vesna",
+    "si-v",
+    "tr-ysp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://europeangreens.eu/our-member-parties/fr/",
+     "reason": "The directory names Les Écologistes–EELV. This does not confirm a separate predecessor or regional membership.",
+     "parties": [
+      "fr-europe-ecology",
+      "gp-eelv",
+      "re-eelv"
+     ]
+    },
+    {
+     "url": "https://europeangreens.eu/our-member-parties/",
+     "reason": "No exact member on the current EGP country lists. Independent historical evidence for this organization is still required.",
+     "parties": [
+      "it-rainbow-greens"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "agf",
+   "documented": [
+    "ao-pnea",
+    "bf-ecologist-party-for-the-development-of-b",
+    "bf-rdeb",
+    "bi-bgm",
+    "bj-verts",
+    "cd-aeco",
+    "cd-peco",
+    "cf-mvc",
+    "cg-mvc",
+    "ci-pei",
+    "ci-rvci",
+    "dz-pavd",
+    "eg-green",
+    "ga-pvg",
+    "gh-ggm",
+    "gn-pvg",
+    "ke-afrogreens",
+    "ke-gck",
+    "ke-mgpk",
+    "ma-glp",
+    "ma-mgp",
+    "ma-pvd",
+    "mg-green",
+    "ml-ecologist",
+    "mu-verts",
+    "mz-pec-mt",
+    "ne-rsv-niima",
+    "ng-ngm",
+    "rw-dgpr",
+    "sl-slgp",
+    "sn-fedes",
+    "sn-rally-of-the-ecologists-of-senegal",
+    "so-dgps",
+    "td-uec",
+    "tg-ate",
+    "tn-green-tn",
+    "tn-pvp",
+    "ug-epu",
+    "za-sasga",
+    "zm-gpz",
+    "zm-nrgp",
+    "zw-ucd"
+   ],
+   "unresolved": [
+    {
+     "url": "https://africangreens.org/african-greens-federation-members",
+     "reason": "AGF lists the Alliance des Écologistes Congolais. Rassemblement des écologistes congolais is a separate name.",
+     "parties": [
+      "cd-rec"
+     ]
+    },
+    {
+     "url": "https://africangreens.org/african-greens-federation-members",
+     "reason": "The AGF member list and the October 2010 report do not identify this party.",
+     "parties": [
+      "cm-pec"
+     ]
+    },
+    {
+     "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+     "reason": "The October 2010 membership list names Guinea Green Party (PVG). The separate PEG record cannot be substituted.",
+     "parties": [
+      "gn-peg"
+     ]
+    },
+    {
+     "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+     "reason": "The 2010 roster names another domestic organization. No separate current entry in the AGF directory.",
+     "parties": [
+      "so-sgp",
+      "ug-gfu",
+      "za-saga"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "apgf",
+   "documented": [
+    "iq-green",
+    "jo-jdnp",
+    "lb-green",
+    "ps-pgp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://asiapacificgreens.org/who-we-are/our-members/full-members/",
+     "reason": "The federation names Nepali Greens (np-ng), a distinct record from Hariyali Nepal Party.",
+     "parties": [
+      "np-green"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "fpva",
+   "documented": [
+    "bo-pvb",
+    "br-pv",
+    "ca-gpc",
+    "cl-pev",
+    "co-av",
+    "do-pvd",
+    "gt-mv",
+    "mx-pvem",
+    "us-gpus",
+    "ve-movev"
+   ],
+   "unresolved": [
+    {
+     "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+     "reason": "The federation list identifies the national Canadian party. No separate Quebec listing confirmed.",
+     "parties": [
+      "ca-pvq"
+     ]
+    },
+    {
+     "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+     "reason": "No French Guiana party is separately identified on the consulted FPVA roster.",
+     "parties": [
+      "gf-verts"
+     ]
+    },
+    {
+     "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+     "reason": "The federation list names a different organization in this country. Continuity with the listed organization remains unverified.",
+     "parties": [
+      "gt-lv",
+      "ni-vea"
+     ]
+    },
+    {
+     "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+     "reason": "The regional roster names Alternativa Verde for Peru. The Colombian account names Peru without identifying the party.",
+     "parties": [
+      "pe-pvp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wep",
+   "documented": [
+    "au-ndp",
+    "ca-cosmopolitan",
+    "cd-debout",
+    "cd-sauvons",
+    "de-odp",
+    "dk-gronne-demokrater",
+    "epm-fr-mei",
+    "epm-pt-mpt",
+    "gr-ecologists-of-greece",
+    "rs-zelena",
+    "xk-pek"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.w-e-p.org/members/",
+     "reason": "The party is listed as Partia e Blerte Shqiptare. No reliable cross-reference to the Green League record was established.",
+     "parties": [
+      "al-lgj"
+     ]
+    },
+    {
+     "url": "https://www.w-e-p.org/members/",
+     "reason": "The listed Zöld Párt has a different name and site from Magyar Szociális Zöld Párt. Identity unconfirmed.",
+     "parties": [
+      "hu-mszzp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "apeu",
+   "documented": [
+    "cy-apc",
+    "de-tierschutzpartei",
+    "epm-be-dieranimal",
+    "epm-fi-eop",
+    "epm-gb-awp",
+    "es-pacma",
+    "fr-pa",
+    "it-italian-animal-welfare-party",
+    "nl-pvdd",
+    "pt-pan",
+    "se-animals-party"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "ppi",
+   "documented": [
+    "au-pirate",
+    "be-pirate",
+    "br-pirata",
+    "by-pirate",
+    "ch-pirate",
+    "cl-pirata",
+    "cz-pirati",
+    "de-bb-piraten",
+    "de-be-piraten",
+    "de-by-piraten",
+    "de-he-piraten",
+    "de-ni-piraten",
+    "de-nw-piraten",
+    "de-piraten",
+    "de-potsdam-piraten",
+    "dk-piratpartiet",
+    "ee-pirate",
+    "epm-fi-pp",
+    "epm-sk-pirati",
+    "es-partido-pirata",
+    "es-pirates-of-catalonia",
+    "es-ri-piratas",
+    "gb-pirate-party",
+    "hr-pirate-party",
+    "hu-pirate",
+    "il-pirate",
+    "is-best-party",
+    "it-italian-pirate-party",
+    "it-pirati-io",
+    "jp-pirate",
+    "lu-pplu",
+    "lv-pirate",
+    "ma-pirate-party-of-morocco",
+    "nl-pirate-party-of-the-netherlands",
+    "no-pirate-party-of-norway",
+    "nz-internet",
+    "nz-pirate",
+    "pl-pirate-party-of-poland",
+    "pt-pirate",
+    "ro-romanian-pirate-party",
+    "rs-pirate-party-of-serbia",
+    "rs-pokret-napred",
+    "ru-pirate",
+    "si-pir",
+    "tn-pirate",
+    "tr-pirate",
+    "ua-pirate",
+    "us-ny-pirate",
+    "us-pirate",
+    "ve-pirate"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "ppeu",
+   "documented": [
+    "at-mlo",
+    "at-pirate-party-of-austria",
+    "be-pirate",
+    "ch-pirate",
+    "cz-pirati",
+    "de-bb-piraten",
+    "de-by-piraten",
+    "de-piraten",
+    "de-potsdam-piraten",
+    "ee-pirate",
+    "epm-fi-pp",
+    "epm-fr-pirate",
+    "epm-se-pp",
+    "es-pirates-of-catalonia",
+    "hu-mkkp",
+    "is-p",
+    "it-italian-pirate-party",
+    "it-pirati-io",
+    "jp-pirate",
+    "lu-pplu",
+    "nl-pirate-party-of-the-netherlands",
+    "ro-romanian-pirate-party",
+    "rs-pirate-party-of-serbia",
+    "si-pir"
+   ],
+   "unresolved": [
+    {
+     "url": "https://europeanpirates.eu/members/",
+     "reason": "The listed Pirátska strana – Slovensko differs from the defunct Slovenská pirátska strana.",
+     "parties": [
+      "epm-sk-pirati"
+     ]
+    },
+    {
+     "url": "https://wiki.ppeu.net/doku.php?id=ppeu%3Amembers",
+     "reason": "The former Spanish member named in the register was Confederación Pirata, not Partido Pirata.",
+     "parties": [
+      "es-partido-pirata"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ialp",
+   "documented": [
+    "be-plib",
+    "ch-libertarian-party-switzerland",
+    "epm-de-pdv",
+    "epm-fr-plib",
+    "epm-nl-lp",
+    "es-libertarian-party",
+    "gb-libertarian-party",
+    "us-lp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://ialp.net/ialp-members/",
+     "reason": "The IALP party directory does not name this organization. Its reported status needs separate evidence from the alliance or party.",
+     "parties": [
+      "am-dzayn",
+      "ao-pl-ialp",
+      "epm-cz-voluntia",
+      "ge-girchi-mf",
+      "hu-la75",
+      "jm-uic",
+      "ke-nlp-lib",
+      "np-nlp",
+      "sr-da91",
+      "ua-vn"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "efa",
+   "documented": [
+    "al-macedonian-alliance-for-european-integra",
+    "at-unity-list",
+    "be-n-va",
+    "be-sociaal-liberale-partij",
+    "be-volksunie",
+    "bg-omo",
+    "cz-mzh",
+    "de-bp",
+    "de-ssw",
+    "de-the-frisians",
+    "epm-ax-aaf",
+    "epm-az-dpa",
+    "epm-dk-sp",
+    "epm-es-andporsi",
+    "epm-es-nc",
+    "epm-fr-femu",
+    "epm-fr-pnc",
+    "epm-fr-unser",
+    "epm-gb-yorks",
+    "epm-gr-deb",
+    "epm-nl-fnp",
+    "epm-ro-ema",
+    "es-andalusian-party",
+    "es-aralar",
+    "es-bng",
+    "es-cha",
+    "es-ea",
+    "es-ea-aragon",
+    "es-erc",
+    "es-mes",
+    "es-mxme",
+    "es-psm",
+    "fr-poc",
+    "fr-uc",
+    "fr-udb",
+    "gb-mk",
+    "gb-pc",
+    "gb-snp",
+    "hr-lista-za-rijeku-lista-per-fiume",
+    "it-alpe",
+    "it-lvr",
+    "it-oratoscana",
+    "it-ppa",
+    "it-pro-lombardy-independence",
+    "it-rumagna",
+    "it-sl",
+    "it-the-other-south",
+    "it-uv",
+    "it-valdostan-alliance",
+    "ro-ppmt",
+    "rs-league-of-social-democrats-of-vojvodina",
+    "rs-roma-union-of-serbia"
+   ],
+   "unresolved": [
+    {
+     "url": "https://efaparty.eu/who-we-are/members/",
+     "reason": "The roster names ERC as a whole. Separate membership of the French branch is unconfirmed.",
+     "parties": [
+      "fr-erc"
+     ]
+    },
+    {
+     "url": "https://efaparty.eu/who-we-are/members/",
+     "reason": "The current Union Valdôtaine and historical Alliance valdôtaine do not identify Renouveau Valdôtain as a separate affiliate.",
+     "parties": [
+      "it-valdostan-renewal"
+     ]
+    },
+    {
+     "url": "https://efaparty.eu/who-we-are/members/",
+     "reason": "No exact match on the EFA member list. Historical entries for similarly named groups or merging partners are insufficient.",
+     "parties": [
+      "lt-republican-league",
+      "sk-most-hid-2009"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "patriots-eu",
+   "documented": [
+    "at-fpo",
+    "be-vb",
+    "cz-ano",
+    "cz-motoriste",
+    "dk-df",
+    "ee-ekre",
+    "epm-hu-fidesz",
+    "epm-it-legaaa",
+    "epm-pl-rn",
+    "es-vox",
+    "fr-rn",
+    "gf-rn",
+    "gp-rn",
+    "gr-fl",
+    "il-likud",
+    "it-lega",
+    "it-lega-nord",
+    "lv-lpv",
+    "mq-rn",
+    "ncl-national-rally",
+    "nl-pvv",
+    "pt-ch",
+    "re-rn",
+    "yt-rn"
+   ],
+   "unresolved": [
+    {
+     "url": "https://patriots.eu/parties/",
+     "reason": "Fidesz is listed, but the joint Fidesz–KDNP alliance is not identified separately.",
+     "parties": [
+      "hu-fidesz-kdnp"
+     ]
+    },
+    {
+     "url": "https://patriots.eu/parties/",
+     "reason": "No separate entry in the Patriots.eu party directory dated 17 December 2025.",
+     "parties": [
+      "pl-rbc"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "patriots-network",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://patriots.network/map",
+     "reason": "The network explicitly states that inclusion on its map does not establish formal affiliation.",
+     "parties": [
+      "be-vb",
+      "bg-vaz",
+      "co-cd",
+      "de-afd",
+      "do-fp",
+      "do-pqdc",
+      "do-prsc",
+      "epm-ge-ppg",
+      "es-salf",
+      "es-vox",
+      "fr-rn",
+      "hn-pnh",
+      "hr-domino",
+      "in-bjp",
+      "it-lega",
+      "jp-sanseito",
+      "md-ppda",
+      "nl-fvd",
+      "pe-rp",
+      "pl-pis",
+      "pt-ch",
+      "py-anr",
+      "ro-aur",
+      "si-sds",
+      "sk-republika",
+      "sv-ni",
+      "us-gop",
+      "us-rnr"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "esn",
+   "documented": [
+    "bg-vaz",
+    "cz-spd",
+    "de-afd",
+    "epm-pl-nn",
+    "fr-rec",
+    "hu-mh",
+    "it-fn",
+    "lt-tts",
+    "si-res",
+    "sk-republika"
+   ],
+   "unresolved": [
+    {
+     "url": "https://esn-party.eu/who-we-are-2/member-parties/",
+     "reason": "No separate entry on the ESN party list. Parliamentary group activity does not establish party membership.",
+     "parties": [
+      "epm-gr-alpg",
+      "md-revival",
+      "ro-dsf"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "apf",
+   "documented": [
+    "be-nation",
+    "dk-party-of-the-danes",
+    "epm-de-heimat",
+    "es-dn",
+    "es-lf",
+    "gr-national-popular-consciousness",
+    "it-new-force",
+    "ro-pru",
+    "se-svp",
+    "sk-lsns"
+   ],
+   "unresolved": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=oj%3AJOC_2018_193_R_0008#page=11",
+     "reason": "Not in the 2018 EU registration annex. Later membership requires a dated source.",
+     "parties": [
+      "au-afp",
+      "be-vli",
+      "epm-fr-cj",
+      "epm-fr-nat",
+      "gr-lepen",
+      "nl-dutch-people-s-union",
+      "ro-new-right"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wuns",
+   "documented": [
+    "au-nspa",
+    "gb-bm",
+    "gb-nsm",
+    "us-anp",
+    "us-national-socialist-movement",
+    "zw-rwpp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://en.wikipedia.org/wiki/World_Union_of_National_Socialists",
+     "reason": "The historical account does not independently confirm membership for this party.",
+     "parties": [
+      "gb-november-9th-society",
+      "jp-nsjwp",
+      "ru-vopd-rnu"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "nmr",
+   "documented": [
+    "dk-nmr",
+    "fi-nmr",
+    "is-nmr",
+    "no-nmr",
+    "se-nmr"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "iem",
+   "documented": [
+    "ua-bratstvo",
+    "ua-pspu"
+   ],
+   "unresolved": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Eurasia_Movement",
+     "reason": "No party-level roster found for the movement.",
+     "parties": [
+      "epm-tr-vatan"
+     ]
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Eurasia_Movement",
+     "reason": "The party ID represents the international itself. The self-reference does not establish membership.",
+     "parties": [
+      "ru-iem"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ffn",
+   "documented": [
+    "az-yap",
+    "br-pt",
+    "by-br",
+    "cn-ccp",
+    "cu-pcc",
+    "dz-fln",
+    "epm-rs-snp",
+    "id-golkar",
+    "la-lprp",
+    "lb-fpm",
+    "mm-usdp",
+    "mz-frelimo",
+    "ni-fsln",
+    "pk-pmln",
+    "ru-ur",
+    "sy-baath",
+    "tj-pdpt",
+    "ve-psuv",
+    "za-anc",
+    "zw-zanupf"
+   ],
+   "unresolved": [
+    {
+     "url": "https://en.wikipedia.org/wiki/For_the_Freedom_of_Nations%21#Standing_Committee",
+     "reason": "Informal movement. No direct source verified this party’s standing committee role. Participation at a forum does not establish membership.",
+     "parties": [
+      "ba-snsd",
+      "bg-abv",
+      "cf-mcu",
+      "epm-tr-vatan",
+      "er-pfdj",
+      "et-pp",
+      "gh-ndc",
+      "in-bjp",
+      "ir-icp-motalefeh",
+      "kh-cpp",
+      "kp-wpk",
+      "na-swapo",
+      "ng-adp",
+      "np-ncp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "icapp",
+   "documented": [
+    "af-dawah",
+    "af-hig",
+    "af-mellat",
+    "af-nca",
+    "af-nifa",
+    "af-piupa",
+    "am-kp",
+    "au-alp",
+    "au-lp",
+    "az-akp",
+    "az-alp",
+    "az-asdp",
+    "az-bqp",
+    "az-vhp",
+    "az-yap",
+    "bd-al",
+    "bd-bnp",
+    "bd-cpbml-barua",
+    "bd-iab",
+    "bd-jamaat",
+    "bd-jasad",
+    "bd-jpe",
+    "bd-ncp",
+    "bd-wpb",
+    "bh-menber",
+    "bt-btp",
+    "bt-dnt",
+    "bt-dpt",
+    "bt-dtt",
+    "bt-pdp",
+    "cn-ccp",
+    "cy-akel",
+    "cy-disy",
+    "cy-edek",
+    "cy-famagusta",
+    "cy-nc-ubp",
+    "epm-am-heritage",
+    "epm-am-rpa",
+    "epm-az-apfp",
+    "epm-az-drp",
+    "epm-az-edalet",
+    "epm-az-musavat",
+    "epm-az-vatan",
+    "epm-ge-glp",
+    "fj-flp",
+    "fj-wuf",
+    "ge-cdm",
+    "ge-industry-will-save-georgia",
+    "ge-lelo-for-georgia",
+    "ge-nrp",
+    "ge-unm",
+    "id-gerindra",
+    "id-golkar",
+    "id-hanura",
+    "id-nasdem",
+    "id-pan",
+    "id-pbb",
+    "id-pdip",
+    "id-perindo",
+    "id-pkb",
+    "id-pks",
+    "id-ppp",
+    "il-hadash",
+    "il-kadima",
+    "il-likud",
+    "in-aifb",
+    "in-bjp",
+    "in-cpi",
+    "in-inc",
+    "in-jdu",
+    "in-ncp",
+    "in-rjd",
+    "in-sp",
+    "iq-hikma",
+    "iq-itf",
+    "iq-kdp",
+    "iq-kiu",
+    "iq-kjg",
+    "iq-ngm",
+    "iq-puk",
+    "ir-hpi",
+    "ir-icp-motalefeh",
+    "ir-iipf",
+    "ir-ilp",
+    "jo-ncp",
+    "jo-resalah",
+    "jp-cdp",
+    "jp-dp-2016",
+    "jp-dpfp",
+    "jp-dpj",
+    "jp-jcp",
+    "jp-komeito",
+    "jp-ldp",
+    "jp-sdp",
+    "kg-akjol",
+    "kg-cpk",
+    "kg-ishenim",
+    "kg-onuguu",
+    "kg-sdpk",
+    "kh-candlelight",
+    "kh-cpp",
+    "kh-cyp",
+    "kh-funcinpec",
+    "kh-knup",
+    "kh-ldp",
+    "ki-btk",
+    "ki-mtm",
+    "ki-tkp",
+    "kp-wpk",
+    "kr-bareunmirae",
+    "kr-ckp",
+    "kr-dlp-2000",
+    "kr-dpk",
+    "kr-fha",
+    "kr-jp",
+    "kr-lkp",
+    "kr-people-2016",
+    "kr-pfp",
+    "kr-pp",
+    "kr-ppp",
+    "kr-rkp",
+    "kr-rp",
+    "kr-uri",
+    "kz-adilet",
+    "kz-amanat",
+    "kz-auyl-people-s-democratic-patriotic-party",
+    "kz-civic",
+    "kz-jsdp",
+    "kz-qdp",
+    "kz-qhp",
+    "kz-respublica",
+    "la-lprp",
+    "lb-arf",
+    "lb-fm",
+    "lb-fpm",
+    "lb-lcp",
+    "lb-psp",
+    "lb-taqaddom",
+    "lk-democratic-national-alliance",
+    "lk-jvp",
+    "lk-lpsl",
+    "lk-mep",
+    "lk-slfp",
+    "lk-slpp",
+    "lk-unp",
+    "mm-usdp",
+    "mn-dp",
+    "mn-hun",
+    "mn-iznn",
+    "mn-mgp",
+    "mn-mpp",
+    "mn-nc",
+    "mv-adhaalath",
+    "mv-drp",
+    "mv-jp",
+    "mv-mda",
+    "mv-mdp",
+    "mv-pa",
+    "mv-pnc",
+    "mv-ppm",
+    "my-dap",
+    "my-gerakan",
+    "my-ipf",
+    "my-mca",
+    "my-mic",
+    "my-mmsp",
+    "my-muda",
+    "my-myppp",
+    "my-pas",
+    "my-pbb",
+    "my-pdp",
+    "my-pkr",
+    "my-prs",
+    "my-umno",
+    "np-fsfn",
+    "np-janamat",
+    "np-jsp",
+    "np-mjfn",
+    "np-nc",
+    "np-ncd",
+    "np-ncp",
+    "np-nepal-pariwar-dal",
+    "np-rpp",
+    "np-rppd",
+    "np-rppn",
+    "np-rsp",
+    "np-uml",
+    "np-us",
+    "nz-lab",
+    "nz-nat",
+    "pg-country",
+    "pg-nap",
+    "pg-pnc",
+    "pg-pp",
+    "pg-rdp",
+    "ph-bayanmuna",
+    "ph-cdp",
+    "ph-inang-mahal",
+    "ph-lakas",
+    "ph-ldp",
+    "ph-list-abono",
+    "ph-lp",
+    "ph-np",
+    "ph-npc",
+    "ph-nup",
+    "ph-pdp",
+    "ph-pdsp",
+    "ph-pmp",
+    "pk-anp",
+    "pk-ji",
+    "pk-juif",
+    "pk-mqmp",
+    "pk-pmlf",
+    "pk-pmln",
+    "pk-pmlq",
+    "pk-ppp",
+    "pk-pti",
+    "ps-fatah",
+    "ru-cprf",
+    "ru-cr",
+    "ru-ldpr",
+    "ru-sr",
+    "ru-ur",
+    "sb-idp",
+    "sg-nsp",
+    "sg-ppp",
+    "sg-psp",
+    "sg-rdu",
+    "sg-rp",
+    "sg-sda",
+    "sg-singfirst",
+    "sg-spp",
+    "sg-wp",
+    "sy-asu",
+    "sy-baath",
+    "sy-ncp",
+    "sy-scp-bakdash",
+    "th-bjt",
+    "th-ctp",
+    "th-dp",
+    "th-pcc",
+    "th-ptp",
+    "th-trt",
+    "tj-apt",
+    "tj-cpt",
+    "tj-dpt",
+    "tj-irpt",
+    "tj-pdpt",
+    "tj-pert",
+    "tj-spt",
+    "tl-cnrt",
+    "tl-fm",
+    "tl-fretilin",
+    "tl-pd",
+    "tl-pdn",
+    "tl-plp",
+    "tm-dpt",
+    "tr-ak-parti",
+    "tr-chp",
+    "tr-mhp",
+    "tr-sp",
+    "uz-adolat",
+    "uz-epu",
+    "uz-fidokorlar",
+    "uz-milliy",
+    "uz-uzlidep",
+    "uz-xdp",
+    "vn-cpv",
+    "vu-nup",
+    "ws-hrpp",
+    "ws-sdup",
+    "ye-islah",
+    "ye-ysp"
+   ],
+   "unresolved": [
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 1) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "af-jamiat"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 3) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "af-junbish"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 5) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "af-wahdat"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 15) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "am-arf"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/17935906491.pdf",
+     "reason": "No unambiguous delegation match across the 2006–2026 assembly records. Eligibility is not participation.",
+     "parties": [
+      "am-bhk",
+      "au-kap",
+      "au-np",
+      "az-hd",
+      "ge-gd",
+      "il-balad",
+      "il-otzma",
+      "il-raam",
+      "ir-fflil",
+      "ir-paydari",
+      "kg-ar-namys",
+      "kg-ata-zhurt",
+      "kg-butun",
+      "kg-respublika",
+      "kh-cnrp",
+      "lb-amal",
+      "lb-baath",
+      "lb-hezbollah",
+      "lb-hunchak",
+      "lb-ldp",
+      "lb-ssnp",
+      "my-pbs",
+      "my-upko",
+      "np-cpn-ml",
+      "nz-act",
+      "nz-tpm",
+      "ph-buhay",
+      "pk-pkmap",
+      "tl-khunto",
+      "tw-dpp",
+      "tw-kmt",
+      "tw-pfp",
+      "vu-mpp",
+      "vu-rmc"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 22) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "au-greens"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 27) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "bh-asalah"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 30) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "bh-wefaq"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 44) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "cy-diko"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 49) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "cy-elam"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 48) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "cy-kosp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 257) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "epm-ru-yabloko"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 68) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "ge-republican-party-of-georgia"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 90) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "id-demokrat"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 128) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "il-shas"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 130) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "il-utj"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 129) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "il-yb"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 125) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "il-yeshatid"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 71) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-aiadmk"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 72) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-aitc"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 73) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-bjd"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 81) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-bsp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 77) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-cpim"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 84) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-dmk"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 75) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-tdp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 78) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "in-ysrcp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 117) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "iq-gorran"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 111) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "iq-sol"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 139) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "jp-ishin"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 171) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "kg-ata-meken"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 182) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "lb-kataeb"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 179) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "lb-lf"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 183) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "lb-marada"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 205) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "mm-nld"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 221) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "nz-green"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 220) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "nz-nzf"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 237) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "pg-pngp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 238) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "pg-ppp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 239) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "pg-sdp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 236) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "pg-urp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 248) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "ph-una"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 341) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "ps-hamas"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 343) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "ps-pflp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 345) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "ps-pni"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 263) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "sg-pap"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 265) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "sg-sdp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 308) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "tm-pie"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 300) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "to-dpfi"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 315) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "vu-gjp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 320) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "vu-nagriamel"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 325) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "vu-ppp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 317) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "vu-ump"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 316) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "vu-vp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 331) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "vu-vrp"
+     ]
+    },
+    {
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+     "reason": "The 3 August 2018 eligibility list (item 337) confirms eligibility only. No delegation match in the reviewed assembly records.",
+     "parties": [
+      "ye-gpc"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "copppal",
+   "documented": [
+    "ar-fg",
+    "ar-pi",
+    "ar-ps",
+    "aw-mep",
+    "bo-mir-nm",
+    "bo-mnr",
+    "bq-pdb",
+    "br-mdb",
+    "bz-pup",
+    "ca-qc-pq",
+    "cl-pr",
+    "co-pda",
+    "cw-fol",
+    "cw-man",
+    "cw-plkp",
+    "do-bis",
+    "do-js",
+    "do-pal",
+    "do-pp",
+    "ec-avanza",
+    "ec-id",
+    "ec-pse",
+    "gt-cabal",
+    "ht-fusion",
+    "ht-opl",
+    "ma-usfp",
+    "mx-prd",
+    "pe-apra",
+    "pr-pip",
+    "py-pps",
+    "sr-vhp",
+    "sv-fmln",
+    "us-sda",
+    "ve-cambiemos",
+    "ve-mas",
+    "ve-mep",
+    "ve-podemos"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.copppal.org/partidos-miembros/",
+     "reason": "No matching entry in the 72-party directory.",
+     "parties": [
+      "bo-free-bolivia-movement",
+      "ec-pre",
+      "km-orange"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "capp",
+   "documented": [
+    "ao-mpla",
+    "ao-unita",
+    "bf-mpp",
+    "bf-upc",
+    "bj-fcbe",
+    "bw-bdp",
+    "bw-udc",
+    "cd-pprd",
+    "cd-udps",
+    "cg-pct",
+    "ci-pdci",
+    "ci-rdr",
+    "cm-cpdm",
+    "dj-rpp",
+    "dz-fln",
+    "er-pfdj",
+    "ga-pdg",
+    "gh-ndc",
+    "gh-npp",
+    "gm-aprc",
+    "gn-rpg",
+    "gn-ufdg",
+    "gq-pdge",
+    "gw-paigc",
+    "gw-prs",
+    "ke-odm",
+    "ke-tna",
+    "km-juwa",
+    "km-updc",
+    "lr-congress-for-democratic-change",
+    "lr-up",
+    "ly-nfa",
+    "ma-istiqlal",
+    "ma-pjd",
+    "mg-monima",
+    "mg-tim",
+    "ml-rpm",
+    "ml-urd",
+    "mw-dpp",
+    "mw-mcp",
+    "mz-frelimo",
+    "mz-renamo",
+    "na-swapo",
+    "ne-mnsd",
+    "ne-pnds",
+    "ng-apc",
+    "ng-pdp",
+    "rw-psd",
+    "rw-rpf",
+    "sc-us",
+    "sd-dup",
+    "sd-ncp",
+    "sl-apc",
+    "sl-slpp",
+    "sn-afp",
+    "sn-apr",
+    "ss-splm",
+    "ss-splm-dc",
+    "td-mps",
+    "td-rdp",
+    "tg-unir",
+    "tn-ennahda",
+    "tn-nidaa",
+    "tz-ccm",
+    "tz-chadema",
+    "ug-fdc",
+    "ug-nrm",
+    "za-anc",
+    "zm-mmd",
+    "zm-pf",
+    "zw-mdct",
+    "zw-zanupf"
+   ],
+   "unresolved": [
+    {
+     "url": "https://web.archive.org/web/20161224131949/http://africappc.net:80/en/?cat=5",
+     "reason": "No unambiguous match under this identity in the December 2016 roster.",
+     "parties": [
+      "bi-cnddfdd",
+      "eg-wafd",
+      "et-pp",
+      "ly-jcp",
+      "mr-insaf",
+      "mr-tewassoul",
+      "sd-fup"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "appi",
+   "documented": [
+    "cd-udps",
+    "ci-fpi",
+    "cm-sdf",
+    "dz-fln",
+    "et-pp",
+    "gh-ndc",
+    "lr-up",
+    "ls-rfp",
+    "mr-ufp",
+    "na-swapo",
+    "tz-ccm",
+    "ug-nrm"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.africagovernancecentre.org/news/african-political-parties-initiative-announces-inaugural-bureau-leadership",
+     "reason": "Absent from the inaugural bureau list. The bureau is not a full membership roster.",
+     "parties": [
+      "cd-afdc",
+      "dz-elbina",
+      "dz-fm",
+      "dz-msp",
+      "eh-polisario",
+      "ng-apc",
+      "sl-apc",
+      "sl-slpp",
+      "zw-zanupf"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "diem25",
+   "documented": [
+    "candidate-471520f49035a8446b4b3e38",
+    "epm-at-wandel",
+    "epm-de-mera",
+    "fr-g-s",
+    "gr-m25",
+    "it-mera25",
+    "nl-mera25",
+    "se-mera25"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "humanist-international",
+   "documented": [
+    "ar-ph",
+    "be-ph",
+    "bo-ph",
+    "br-ph",
+    "ci-ph",
+    "cl-ph",
+    "cr-ph",
+    "ec-ph",
+    "es-humanist-party",
+    "fr-ph",
+    "in-ph",
+    "is-ph",
+    "it-humanist-party",
+    "mx-ph-ihp",
+    "py-ph",
+    "uy-ph"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.internationalhumanistparty.org/fr/node/7604",
+     "reason": "Neither the federation’s 2022 census nor the Indian party’s international directory identifies this country’s party.",
+     "parties": [
+      "ao-pha",
+      "gr-ph"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "icoa",
+   "documented": [
+    "au-acf",
+    "be-ucl",
+    "br-cab",
+    "ch-midada",
+    "ch-osl",
+    "ch-ucl",
+    "cl-fas",
+    "co-glvl",
+    "de-dieplattform",
+    "es-embat",
+    "fr-ucl",
+    "gb-acg",
+    "kr-ay",
+    "us-brrn",
+    "uy-fau"
+   ],
+   "unresolved": [
+    {
+     "url": "https://theanarchistlibrary.org/library/black-rose-anarchist-federation-the-platform-at-100-voices-of-organized-anarchists-around-the-g",
+     "reason": "No separate listing in the coordination history. Local and umbrella groups cannot be interchanged.",
+     "parties": [
+      "ar-cafa",
+      "es-liza",
+      "gr-ao",
+      "it-al-fdca",
+      "za-zacf"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "iwc",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://coi-iwc.org/",
+     "reason": "A committee of individuals does not establish a party’s membership.",
+     "parties": [
+      "epm-fr-pt"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wapo",
+   "documented": [
+    "bj-pcb",
+    "ci-pcrci",
+    "gh-smg",
+    "gw-paigc"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "pat",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://patsec.org/",
+     "reason": "The secretariat describes its work but does not publish an exhaustive party roll.",
+     "parties": [
+      "ke-cpmk",
+      "sz-pudemo",
+      "us-aaprp",
+      "za-abm",
+      "za-srwp",
+      "zm-sp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "asi",
+   "documented": [
+    "bs-apsp",
+    "gb-apsp",
+    "us-african-people-s-socialist-party",
+    "za-apsp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://en.wikipedia.org/wiki/African_Socialist_International",
+     "reason": "The published examples do not establish this organization as a separate constituent.",
+     "parties": [
+      "na-apsp",
+      "sl-apsp",
+      "us-inpdum"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "axis-of-resistance",
+   "documented": [
+    "iq-badr",
+    "iq-fatah-alliance",
+    "lb-hezbollah",
+    "ps-dflp",
+    "ps-hamas",
+    "ps-pflp",
+    "ps-pflp-gc",
+    "ps-pfm",
+    "ps-pij",
+    "ps-pmm",
+    "sy-baath",
+    "ye-houthis"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.chathamhouse.org/2025/03/shape-shifting-axis-resistance/01-introduction",
+     "reason": "The regional study does not identify this party as an alliance participant.",
+     "parties": [
+      "af-hezbollah",
+      "lb-ssnp"
+     ]
+    },
+    {
+     "url": "https://fronts.co/article/fault-lines-in-iraq-how-baghdads-many-factions-influence-the-war-in-iran/",
+     "reason": "The Iraqi study identifies specific armed factions. It does not establish this political organization’s participation.",
+     "parties": [
+      "iq-isci",
+      "iq-sol"
+     ]
+    },
+    {
+     "url": "https://www.ynetnews.com/article/hkvvexbjt",
+     "reason": "Reporting distinguishes Amal’s local cooperation with Hezbollah from Hezbollah’s own participation in the alliance.",
+     "parties": [
+      "lb-amal"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "hizb-ut-tahrir",
+   "documented": [
+    "af-hut",
+    "au-ht",
+    "bd-hut",
+    "ca-ht",
+    "de-ht",
+    "dk-ht",
+    "dz-ht",
+    "eg-ht",
+    "gb-ht",
+    "id-ht",
+    "iq-ht",
+    "jo-ht",
+    "kg-ht",
+    "kw-ht",
+    "lb-ht",
+    "ma-ht",
+    "my-ht",
+    "nl-ht",
+    "pk-hut",
+    "ps-ht",
+    "ru-ht",
+    "sd-ht",
+    "se-ht",
+    "sy-ht",
+    "tn-ht",
+    "tr-ht",
+    "tz-ht",
+    "ua-ht",
+    "us-ht",
+    "uz-ht",
+    "ye-ht"
+   ],
+   "unresolved": [
+    {
+     "url": "https://hizb-ut-tahrir.info/en/",
+     "reason": "No distinct media office under this territory in the reviewed directory. Activity and branch status require separate evidence.",
+     "parties": [
+      "az-ht",
+      "be-ht",
+      "cn-ht",
+      "fr-ht",
+      "in-ht",
+      "kz-ht",
+      "sa-ht",
+      "tj-ht",
+      "tm-ht",
+      "za-ht"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "muslim-brotherhood",
+   "documented": [
+    "bh-menber",
+    "dz-msp",
+    "eg-fjp",
+    "eg-mb",
+    "eg-mb-change",
+    "eg-mb-istanbul",
+    "eg-mb-london",
+    "iq-iip",
+    "iq-kiu",
+    "jo-iaf",
+    "kw-icm",
+    "lb-ig",
+    "ly-jcp",
+    "mr-tewassoul",
+    "ps-hamas",
+    "sy-mb",
+    "tn-ennahda",
+    "ye-islah"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.inss.org.il/publication/muslim-brotherhood-campaign-egypt/",
+     "reason": "The catalog dates the party to 1924, before the Brotherhood formed. No later institutional tie was verified.",
+     "parties": [
+      "eg-ittihad-party"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "baath",
+   "documented": [
+    "dz-baath",
+    "jo-jasbp",
+    "lb-baath",
+    "ly-baath",
+    "mr-sawab",
+    "ps-alf",
+    "sd-baath-iq",
+    "sd-baath-sy",
+    "sy-baath",
+    "ye-asbp"
+   ],
+   "unresolved": [
+    {
+     "url": "https://tunisnews.net/%D8%A7%D9%84%D8%A3%D8%AD%D8%AF%D8%8C-24-%D8%A3%D8%BA%D8%B3%D8%B7%D8%B3-2008/",
+     "reason": "A Tunisian leader served in the Iraqi Baath command before the catalogued movement was founded. Organizational continuity needs corroboration.",
+     "parties": [
+      "tn-baath"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "volt",
+   "documented": [
+    "al-volt",
+    "at-volt",
+    "ch-volt",
+    "cy-volt",
+    "de-volt",
+    "dk-volt-denmark",
+    "ee-volt",
+    "epm-be-volt",
+    "epm-bg-volt",
+    "epm-cz-volt",
+    "epm-fr-volt",
+    "epm-mt-volt",
+    "es-volt",
+    "fi-volt",
+    "gb-volt-uk",
+    "gr-volt-greece",
+    "hr-volt",
+    "hu-volt",
+    "ie-volt",
+    "it-volt",
+    "lt-volt",
+    "lu-volt",
+    "lv-volt",
+    "nl-volt",
+    "no-volt",
+    "pl-volt-poland",
+    "pt-vp",
+    "ro-volt",
+    "se-volt",
+    "si-volt-slovenia",
+    "sk-volt",
+    "ua-volt-ukraine",
+    "xk-volt"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "paneuropa",
+   "documented": [
+    "ad-peu",
+    "al-peu",
+    "at-peu",
+    "ba-peu",
+    "be-peu",
+    "bg-peu",
+    "ch-peu",
+    "cz-peu",
+    "de-peu",
+    "ee-peu",
+    "es-peu",
+    "fi-peu",
+    "fr-lafederation",
+    "fr-peu",
+    "hr-peu",
+    "hu-peu",
+    "it-peu",
+    "it-peu-st",
+    "lu-peu",
+    "lv-peu",
+    "me-peu",
+    "mk-peu",
+    "pl-peu",
+    "pt-peu",
+    "ro-peu",
+    "rs-peu",
+    "se-peu",
+    "si-peu",
+    "sk-peu",
+    "sm-peu",
+    "ua-peu",
+    "xk-peu"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "ede",
+   "documented": [
+    "de-ede",
+    "fr-ede",
+    "hu-ede"
+   ],
+   "unresolved": [
+    {
+     "url": "https://spis.ngo.pl/275934-polskie-stowarzyszenie-europa-demokracja-esperanto",
+     "reason": "A Polish association is registered. Neither its listing nor the available French movement page establishes formal affiliation.",
+     "parties": [
+      "pl-ede"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "wzo",
+   "documented": [
+    "il-kadima"
+   ],
+   "unresolved": [
+    {
+     "url": "https://encyclopedia.yivo.org/article.aspx/Zionism_and_Zionist_Parties",
+     "reason": "YIVO documents Zionist leadership and political orientation without establishing membership in the World Zionist Organization.",
+     "parties": [
+      "cz-jewish-party"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "sd-group",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://www.socialistsanddemocrats.eu/who-we-are/national-delegations/national-delegation-meps",
+     "reason": "The parliamentary delegation list does not establish independent affiliation for this party.",
+     "parties": [
+      "epm-az-arf",
+      "epm-me-sdp",
+      "epm-rs-sds",
+      "epm-rs-ssp",
+      "md-psde"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "greens-efa",
+   "documented": [
+    "epm-gb-sgp",
+    "epm-md-pevm",
+    "epm-ua-pz",
+    "me-ura",
+    "rs-zlf",
+    "tr-dem"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.greens-efa.eu/en/who-we-are/our-meps",
+     "reason": "The European Parliament group lists elected MEPs. That roster does not verify a separate party affiliation outside the delegation.",
+     "parties": [
+      "epm-ax-aaf",
+      "epm-az-ayp",
+      "epm-az-dpa",
+      "epm-gb-gpni",
+      "epm-gb-wgreen",
+      "epm-gb-yorks",
+      "epm-ge-gpg",
+      "epm-mk-dom",
+      "epm-rs-zeleni",
+      "epm-sm-libera",
+      "gi-reform-party"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "renew",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://www.reneweuropegroup.eu/who-we-are",
+     "reason": "The European Parliament group lists elected MEPs. That roster does not verify a separate party affiliation outside the delegation.",
+     "parties": [
+      "ch-fdp",
+      "dk-fo-sj",
+      "epm-ad-lda",
+      "epm-am-anc",
+      "epm-am-bright",
+      "epm-az-musavat",
+      "epm-gb-nild",
+      "epm-gb-sld",
+      "epm-gb-wld",
+      "epm-md-pl",
+      "epm-me-lp",
+      "epm-mk-ldp",
+      "epm-rs-psg",
+      "ua-sn"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "gue-ngl",
+   "documented": [],
+   "unresolved": [
+    {
+     "url": "https://left.eu/meps/",
+     "reason": "The European Parliament group lists elected MEPs. That roster does not verify a separate party affiliation outside the delegation.",
+     "parties": [
+      "epm-gb-awp",
+      "epm-gb-solidarity",
+      "sm-rete"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "epil",
+   "documented": [
+    "epm-de-pdv",
+    "epm-nl-lp",
+    "es-libertarian-party"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "now-the-people",
+   "documented": [
+    "de-linke",
+    "dk-enhedslisten",
+    "es-podemos",
+    "fi-vas",
+    "fr-lfi",
+    "it-sinistra-italiana",
+    "pt-be",
+    "se-v"
+   ],
+   "unresolved": [
+    {
+     "url": "https://nowthepeople.eu/",
+     "reason": "A parent party or related organization is named. Separate affiliation of this territorial party is not established.",
+     "parties": [
+      "gf-lfi",
+      "gp-lfi",
+      "re-lfi"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "world-agudath-israel",
+   "documented": [
+    "il-agudat"
+   ],
+   "unresolved": [
+    {
+     "url": "https://www.researchgate.net/publication/328583476_The_Campaign_for_the_Nature_of_Jewish_Orthodoxy_Religious_Tolerance_Versus_Uncompromising_Extremism_in_Interwar_Czechoslovakia",
+     "reason": "The historical study describes Orthodox organizing and electoral activity. It does not establish this electoral party as an international branch.",
+     "parties": [
+      "cz-jewish-conservative-party",
+      "cz-jewish-economic-party"
+     ]
+    },
+    {
+     "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/united-torah-judaism/",
+     "reason": "The Israel Democracy Institute identifies a joint list of Agudat Israel and Degel HaTorah. The former’s ties do not automatically extend to the joint list.",
+     "parties": [
+      "il-utj"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "arf",
+   "documented": [
+    "am-arf",
+    "epm-az-arf",
+    "ir-arf",
+    "lb-arf"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "unpo",
+   "documented": [
+    "bd-pcjss",
+    "cn-wuc",
+    "dz-mak",
+    "et-olf",
+    "et-onlf",
+    "ir-bpp",
+    "ir-dspa",
+    "ir-kpik",
+    "ir-pdki",
+    "ir-sadp",
+    "pk-bnpm",
+    "pk-gilgit-baltistan-united-movement",
+    "za-vfplus"
+   ],
+   "unresolved": [
+    {
+     "url": "https://unpo.org/members/",
+     "reason": "The peoples roster does not identify this party as a voting representative. Membership of another Balochistan party cannot be transferred.",
+     "parties": [
+      "pk-pkmap"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ahln",
+   "documented": [
+    "jo-num",
+    "lb-fm",
+    "lb-nb",
+    "ma-mp",
+    "ma-uc",
+    "sy-ahrar-lib",
+    "tn-afek"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "flmsa",
+   "documented": [
+    "ao-mpla",
+    "mz-frelimo",
+    "na-swapo",
+    "tz-ccm",
+    "za-anc",
+    "zw-zanupf"
+   ],
+   "unresolved": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Former_Liberation_Movements_of_Southern_Africa",
+     "reason": "The 2025 six-party summit list does not include Botswana. A separate observer or membership record is needed.",
+     "parties": [
+      "bw-bdp"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "ceegla",
+   "documented": [
+    "epm-cz-budoucnost",
+    "epm-hu-szikra",
+    "epm-lt-kartu",
+    "epm-ro-demos",
+    "pl-razem",
+    "ua-sotsialnyi-rukh"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "libseen",
+   "documented": [
+    "ba-ns",
+    "epm-hr-hsls",
+    "epm-md-pl",
+    "epm-me-lp",
+    "epm-mk-ldp",
+    "hr-hns",
+    "hr-ids",
+    "xk-akr",
+    "xk-pdk"
+   ],
+   "unresolved": [
+    {
+     "url": "https://libseen.tumblr.com/members",
+     "reason": "The older LIBSEEN directory does not establish membership for this organization.",
+     "parties": [
+      "bg-aps",
+      "bg-pp",
+      "epm-rs-psg",
+      "hr-centar",
+      "ro-usr",
+      "rs-gp",
+      "si-gs"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "fpp",
+   "documented": [
+    "epm-be-tfa",
+    "epm-de-big",
+    "epm-es-pa",
+    "epm-fr-udmf",
+    "epm-nl-nida",
+    "epm-se-nyans"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "adafp",
+   "documented": [
+    "cd-ensemble",
+    "cg-car",
+    "cg-mr",
+    "eg-adl",
+    "eg-ghad-thawra",
+    "et-ezema",
+    "gn-fnd",
+    "gn-pjdg",
+    "gn-ufr",
+    "km-anc",
+    "lr-cmc",
+    "ma-mp",
+    "ma-pml",
+    "ma-uc",
+    "mr-tammam",
+    "mz-national-alliance-for-a-free-and-autonom",
+    "na-asoli",
+    "rw-pl",
+    "sd-liberal",
+    "sd-ntp",
+    "sd-sfp",
+    "sn-ldr-yeesal",
+    "sn-nel",
+    "sn-plc",
+    "sn-uprs",
+    "so-cahdi-party",
+    "ss-plp",
+    "ss-udf",
+    "sz-audp",
+    "td-untld",
+    "td-upt",
+    "ug-nup",
+    "za-bosa"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "paladins",
+   "documented": [
+    "be-nation",
+    "epm-fr-nat",
+    "es-dn",
+    "es-fe-jons",
+    "it-new-force"
+   ],
+   "unresolved": []
+  },
+  {
+   "international": "fuen",
+   "documented": [
+    "epm-be-prodg",
+    "epm-fr-unser",
+    "epm-gr-deb",
+    "gr-rainbow",
+    "hr-dzmh",
+    "hu-mnoo",
+    "it-ssk",
+    "it-svp",
+    "ro-democratic-union-of-slovaks-and-czechs-of-romani",
+    "ro-fdgr",
+    "ro-prpe",
+    "ro-udmr",
+    "rs-dshv",
+    "rs-svm",
+    "sk-ma"
+   ],
+   "unresolved": [
+    {
+     "url": "https://fuen.org/en/members/Tatar-Democratic-Union",
+     "reason": "FUEN names Uniunea Democrată Tătară, established in 2007. This is a different organization from UDTTMR.",
+     "parties": [
+      "ro-democratic-union-of-turkic-muslim-tatars"
+     ]
+    }
+   ]
+  },
+  {
+   "international": "kck",
+   "documented": [
+    "ir-pjak",
+    "sy-pyd"
+   ],
+   "unresolved": []
+  }
+ ]
+}

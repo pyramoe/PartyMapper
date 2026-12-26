@@ -1,5 +1,13 @@
 # Party data coverage
 
+## International affiliations, 26 December 2026
+
+The [December review](docs/international-roster-review.json) covers all 3,060 party–international pairs previously supported only by a label. Of these, 580 have current member or section records (570 from directories and 10 from the organizations themselves), 540 have other current roles, 1,071 have historical evidence only and 869 remain unresolved. The other current roles include 50 associates, 59 observers and three suspensions. A shared section or territorial profile does not mean a separate seat.
+
+The 2,191 sourced records include 83 based on secondary Wikipedia lists, all historical. For ICAPP, 273 records cite delegate or speaker lists from assemblies held between 2006 and 2026. A tentative listing does not prove attendance. Among the 88 unresolved ICAPP labels, 54 have explicit item numbers in the [2018 eligibility register](http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf). Eligibility alone does not establish participation. The [Global Greens directory](https://globalgreens.org/member-parties/) refers to regional federations. A regional entry alone leaves global membership open. Missing directory entries also cannot establish resignation or dissolution.
+
+Across 201 registry profiles, 24 founding dates, 40 websites, 62 Wikipedia links and 64 Wikidata IDs remain blank. Some coalitions, historical bodies and recurring meetings may have no independent site or article. Use dated organization records to resolve the outstanding cases and keep the December review as a snapshot.
+
 ## Parliamentary artwork, 26 December 2026
 
 Of 1,883 distinct profiles directly linked to positive seat counts in the chamber file, 1,833 display artwork and 50 show initials. This includes regional chambers, caucuses and alliances. It counts existing borrowed artwork and PPDB images where displayed. It excludes unaffiliated seats and indirect alliance membership. A nonempty logo field can still contain a hidden stand-in.

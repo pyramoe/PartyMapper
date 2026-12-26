@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## International roster review, 26 December 2026
+
+Compared 3,060 previously unsupported labels across 124 internationals with available directories, archived rosters, congress records and party statements. The [review](docs/international-roster-review.json) indexes every pair by stable ID. It links 2,191 documented ties on 1,744 profiles to the dated records in [ideology evidence](data/ideology-evidence.json). The other 869 retain the source checked and the reason a relationship could not be verified. The [interview with the Uruguayan delegation](https://www.carasycaretas.com.uy/internacionales/el-foro-san-pablo-se-reunira-el-martes-y-miercoles-la-sede-del-frente-amplio-n101534/amp) identifies Chile’s Frente Amplio as an invited non-member. Removed that Forum label and kept the invitation on the profile.
+
+Party details show the sourced role and period and flag labels without roster or relationship evidence. A bare catalog label, informal contact or historical listing no longer supplies a current ideology. Explicit local affiliation edits still work. Regression tests check every pair in the review, the non-member correction and the distinction between historical and current doctrine.
+
+Filled 38 fields across 29 organizations, including 13 website links, seven founding dates, ten Wikipedia links and eight Wikidata IDs. The WIN and LIBSEEN links include older material. Candidate sites that failed direct checks were left out of the website fields. Run `node scripts/international-coverage.mjs` for current gaps.
+
 ## Parliamentary logo search, 26 December 2026
 
 Added 15 local files. Fourteen replace initials. Serbia’s BOSS already had PPDB artwork and now uses the [original transparent party emblem](https://www.boss.org.rs/). The index preserves earlier records and gives the source, evidence and reuse status for each new file. The two Papua New Guinea emblems come from a [low-resolution logo sheet](https://devpolicy.org/parliamentary-fragmentation-in-png-202100319-1/). Armenia’s New Era emblem comes from the final page of its [registered charter](https://personal-legal-old.azdarar.am/announcments/org/45/01632621/).

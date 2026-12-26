@@ -43,11 +43,14 @@ export function affiliationKind(role = '', entry) {
 const KIND_ORDER = ['member', 'associate', 'informal', 'uncertain', 'former', 'attendance'];
 
 // The closest tie of a party to each international it is linked with. An affiliation label
-// without a roster row is a listed membership. Removing a label in the editor ends the tie.
+// without a roster or evidence is unverified. Keep explicit editor choices authoritative.
 function affiliations(party, byLabel, edited, ties = []) {
   const labels = [...(party.internationalAffiliations ?? []), ...(party.europeanAffiliations ?? [])];
   const relabelled = edited?.internationalAffiliations || edited?.europeanAffiliations;
   const best = new Map();
+  // An old roster can document a tie without establishing present membership.
+  const kindOf = tie => tie.period === 'historical' && ['member', 'associate'].includes(tie.relationship)
+    ? 'former' : tie.relationship;
   const add = (entry, kind, role) => {
     const known = best.get(entry.id);
     if (!known || KIND_ORDER.indexOf(kind) < KIND_ORDER.indexOf(known.kind)) best.set(entry.id, { entry, kind, role });
@@ -59,13 +62,15 @@ function affiliations(party, byLabel, edited, ties = []) {
   for (const label of labels) {
     const entry = byLabel.get(label);
     if (!entry || best.has(entry.id)) continue;
-    // A directory can qualify a listed affiliation, including observer status.
-    const listing = ties.find(tie => tie.sourceType === 'directory' && tie.period === 'current' && tie.international.id === entry.id);
-    add(entry, listing?.relationship ?? 'member', listing?.role);
+    const records = ties.filter(tie => tie.international.id === entry.id);
+    const listing = records.find(tie => tie.period === 'current') ?? records[0];
+    const explicit = edited?.internationalAffiliations?.includes(label) || edited?.europeanAffiliations?.includes(label);
+    add(entry, listing ? kindOf(listing) : explicit ? 'member' : 'uncertain', listing?.role);
   }
   // Researched ties fill gaps in the rosters. A tie that is not membership keeps its own name.
-  if (!relabelled) for (const { international, relationship, role } of ties) {
-    if (!best.has(international.id)) best.set(international.id, { entry: byLabel.get(international.id), kind: relationship, role: role ?? relationship });
+  if (!relabelled) for (const tie of ties) {
+    const { international, relationship, role } = tie;
+    if (!best.has(international.id)) best.set(international.id, { entry: byLabel.get(international.id), kind: kindOf(tie), role: role ?? relationship });
   }
   return [...best.values()];
 }

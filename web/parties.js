@@ -331,10 +331,13 @@ export function sourceLink(url, label) {
 }
 
 // Affiliation names link to the international's own site, or its article.
-function affiliationLinks(labels) {
+function affiliationLinks(labels, party) {
   return labels.flatMap((label, index) => {
     const entry = internationalForLabel(label);
-    return [index ? "; " : null, sourceLink(entry?.website ?? entry?.wikipedia, label) ?? label];
+    const unverified = entry && !array(party.rosterLinks).some(link => internationalForLabel(link.international) === entry)
+      && !array(party.internationalTies).some(tie => tie.international.id === entry.id);
+    return [index ? "; " : null, sourceLink(entry?.website ?? entry?.wikipedia, label) ?? label,
+      unverified ? " (unverified)" : null];
   });
 }
 
@@ -739,7 +742,11 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const inheritedNote = (from) => from ? " (inherited from " + (from.abbreviation || from.name) + ")" : "";
   add("Position", party.position ? positionLabel(party.position) + inheritedNote(party.positionInheritedFrom) : null);
   addIdeologies(party, add);
-  const ties = array(party.internationalTies).map((tie) => el("span", {}, [tie.international.name, TIES[tie.relationship] ?? tie.relationship, tie.period, tie.note].filter(Boolean).join(" · "), " ", sourceLink(tie.url, "Source")));
+  const ties = array(party.internationalTies).map((tie) => {
+    const role = tie.role || TIES[tie.relationship] || tie.relationship;
+    const details = [tie.international.name, role, tie.period, tie.note !== role && tie.note];
+    return el("span", {}, details.filter(Boolean).join(" · "), " ", sourceLink(tie.url, "Source"));
+  });
   add("Ties to internationals", ties.length ? ties : null);
   add("EP group", epList.length ? epList.join(", ") : null);
   add("Parliamentary role", GOVERNMENT_ROLE_DETAIL[party.governmentRole] ?? null);
@@ -747,8 +754,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     const { area, url, checkedAt } = party.territorialControl;
     add("Territory held", el("span", {}, area + " · " + checkedAt + " ", sourceLink(url, "Source")));
   }
-  add("European", affiliationLinks(euAff));
-  add("International", affiliationLinks(intlAff));
+  add("European", affiliationLinks(euAff, party));
+  add("International", affiliationLinks(intlAff, party));
   const rosters = new Map();
   for (const { international, role } of array(party.rosterLinks)) {
     if (!rosters.has(international)) rosters.set(international, new Set());
