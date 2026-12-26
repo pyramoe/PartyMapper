@@ -99664,17 +99664,58 @@
     "mapLogoBase": "/data/logos/68b9651530b5623f7cecfffda9aab5ed4ef8a4727aaa5595aa4c28f38e5b0058.webp"
   },
   "epm-gb-reclaim": {
-    "logo": "/data/logos/17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d.webp",
-    "sha256": "17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d",
-    "format": "webp",
+    "logo": "/data/logos/b8fa8f482158e3ddce93442c5f64af86fbba18e578de8bc7dbb1c6e369349675.png",
+    "sha256": "b8fa8f482158e3ddce93442c5f64af86fbba18e578de8bc7dbb1c6e369349675",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://europepartymap.app/img/2be585a2e264.webp",
-    "author": null,
-    "license": null,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Reclaim_Party_logo.png",
+    "author": "Reclaim Party",
+    "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "EuropePartyMap published artwork",
-    "acquiredAt": "2026-12-02T12:32:34.691Z",
-    "logoVariants": [],
+    "evidence": "Wikimedia Commons · Reclaim Party logo.png · Public domain · https://reclaimparty.co.uk/",
+    "acquiredAt": "2026-12-26T17:33:59.883Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d.webp",
+        "source": "https://europepartymap.app/img/2be585a2e264.webp",
+        "sha256": "17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d",
+        "license": null,
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d.webp",
+      "sha256": "17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d",
+      "format": "webp",
+      "sanitized": false,
+      "logoSource": "https://europepartymap.app/img/2be585a2e264.webp",
+      "author": null,
+      "license": null,
+      "licenseUrl": null,
+      "evidence": "EuropePartyMap published artwork",
+      "acquiredAt": "2026-12-02T12:32:34.691Z",
+      "logoVariants": [],
+      "europePartyMapLogo": {
+        "key": "gb/reclaim",
+        "side": {
+          "filename": "17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d.webp",
+          "sha256": "17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d",
+          "sourceUrl": "https://europepartymap.app/img/2be585a2e264.webp",
+          "acquiredAt": "2026-12-02T12:32:34.691Z"
+        },
+        "map": {
+          "filename": "a2f01604beaeca45a83f86b03b7f52012b62cc09b3815bd79f720965f5c111b7.webp",
+          "sha256": "a2f01604beaeca45a83f86b03b7f52012b62cc09b3815bd79f720965f5c111b7",
+          "sourceUrl": "https://europepartymap.app/img/d8525f71aae5.webp",
+          "acquiredAt": "2026-12-02T12:32:34.547Z"
+        }
+      },
+      "referenceEpGroup": null,
+      "mapLogo": "/data/logos/a2f01604beaeca45a83f86b03b7f52012b62cc09b3815bd79f720965f5c111b7.webp",
+      "mapLogoSource": "https://europepartymap.app/img/d8525f71aae5.webp",
+      "mapLogoBase": "/data/logos/17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d.webp"
+    },
     "europePartyMapLogo": {
       "key": "gb/reclaim",
       "side": {
@@ -99696,17 +99737,58 @@
     "mapLogoBase": "/data/logos/17237973b20d6fd1f8f6553804bd0ab5c497e1326c86101d30ae5eaf3861ee1d.webp"
   },
   "epm-gb-rejoin": {
-    "logo": "/data/logos/a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8.webp",
-    "sha256": "a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8",
-    "format": "webp",
+    "logo": "/data/logos/58fced85fd4efaa02565d71caad160df93a75705e2b98c536013dd9d1eeb020b.png",
+    "sha256": "58fced85fd4efaa02565d71caad160df93a75705e2b98c536013dd9d1eeb020b",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://europepartymap.app/img/7343962be83b.webp",
-    "author": null,
-    "license": null,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:The_Rejoin_EU_Party.png",
+    "author": "The Rejoin EU Party",
+    "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "EuropePartyMap published artwork",
-    "acquiredAt": "2026-12-02T12:32:34.701Z",
-    "logoVariants": [],
+    "evidence": "Wikimedia Commons · The Rejoin EU Party.png · Public domain · https://www.facebook.com/photo/?fbid=515567987423113&set=a.230992349214013",
+    "acquiredAt": "2026-12-26T17:17:45.431Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8.webp",
+        "source": "https://europepartymap.app/img/7343962be83b.webp",
+        "sha256": "a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8",
+        "license": null,
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8.webp",
+      "sha256": "a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8",
+      "format": "webp",
+      "sanitized": false,
+      "logoSource": "https://europepartymap.app/img/7343962be83b.webp",
+      "author": null,
+      "license": null,
+      "licenseUrl": null,
+      "evidence": "EuropePartyMap published artwork",
+      "acquiredAt": "2026-12-02T12:32:34.701Z",
+      "logoVariants": [],
+      "europePartyMapLogo": {
+        "key": "gb/rejoin",
+        "side": {
+          "filename": "a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8.webp",
+          "sha256": "a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8",
+          "sourceUrl": "https://europepartymap.app/img/7343962be83b.webp",
+          "acquiredAt": "2026-12-02T12:32:34.701Z"
+        },
+        "map": {
+          "filename": "add6f8e5171935b0f8e3a1727f3d6a922381dfc0563259b4a09bbaf204cb14fd.webp",
+          "sha256": "add6f8e5171935b0f8e3a1727f3d6a922381dfc0563259b4a09bbaf204cb14fd",
+          "sourceUrl": "https://europepartymap.app/img/e241aff0ab15.webp",
+          "acquiredAt": "2026-12-02T12:32:34.547Z"
+        }
+      },
+      "referenceEpGroup": null,
+      "mapLogo": "/data/logos/add6f8e5171935b0f8e3a1727f3d6a922381dfc0563259b4a09bbaf204cb14fd.webp",
+      "mapLogoSource": "https://europepartymap.app/img/e241aff0ab15.webp",
+      "mapLogoBase": "/data/logos/a06c3c14c2331624c0a5cd23b8f93ed810c84b5fd8422c787c7efade3bbcc2a8.webp"
+    },
     "europePartyMapLogo": {
       "key": "gb/rejoin",
       "side": {
@@ -126342,18 +126424,40 @@
     "logoVariants": []
   },
   "gb-britannica-party": {
-    "logo": "/data/logos/069dfe30f202c1cbcb1d482f770e458c25360383d74ab9949d77068efa480e85.jpg",
-    "sha256": "069dfe30f202c1cbcb1d482f770e458c25360383d74ab9949d77068efa480e85",
+    "logo": "/data/logos/3d1a76e142bdc76d450afb61832409de0fada509f70cfc7d80ad53456d570995.jpg",
+    "sha256": "3d1a76e142bdc76d450afb61832409de0fada509f70cfc7d80ad53456d570995",
     "format": "jpg",
     "sanitized": false,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Britannica_Party.jpg",
-    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Britannica_Party.jpg/330px-Britannica_Party.jpg",
     "author": "Britannica Party",
     "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T20:23:38.000Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons · Britannica Party.jpg · Public domain · https://www.facebook.com/233835573342514/photos/a.251875791538492/333356090057128/?type=1&theater",
+    "acquiredAt": "2026-12-26T17:17:23.261Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/069dfe30f202c1cbcb1d482f770e458c25360383d74ab9949d77068efa480e85.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Britannica_Party.jpg",
+        "sha256": "069dfe30f202c1cbcb1d482f770e458c25360383d74ab9949d77068efa480e85",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "author": "Britannica Party"
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/069dfe30f202c1cbcb1d482f770e458c25360383d74ab9949d77068efa480e85.jpg",
+      "sha256": "069dfe30f202c1cbcb1d482f770e458c25360383d74ab9949d77068efa480e85",
+      "format": "jpg",
+      "sanitized": false,
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Britannica_Party.jpg",
+      "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Britannica_Party.jpg/330px-Britannica_Party.jpg",
+      "author": "Britannica Party",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "evidence": "Wikipedia or Wikimedia Commons file",
+      "acquiredAt": "2026-12-24T20:23:38.000Z",
+      "logoVariants": []
+    }
   },
   "gb-british-fascists": {
     "logo": "/data/logos/77a63241ac91557c3b8a0d8d85280d349fe211c374dd65c1f67742a2d2629763.png",
@@ -127866,18 +127970,40 @@
     "logoVariants": []
   },
   "gb-liberty-gb": {
-    "logo": "/data/logos/9a9d50ae814c7feae9d2af70bbbffd0ad7130a0b89439240732e3e48317e1bbb.png",
-    "sha256": "9a9d50ae814c7feae9d2af70bbbffd0ad7130a0b89439240732e3e48317e1bbb",
-    "format": "png",
+    "logo": "/data/logos/fdfdd96a5632172c3084dcee20b35c9fdb5754891a3aa2dcb15e1ebea98afe1f.jpg",
+    "sha256": "fdfdd96a5632172c3084dcee20b35c9fdb5754891a3aa2dcb15e1ebea98afe1f",
+    "format": "jpg",
     "sanitized": false,
-    "logoSource": "https://en.wikipedia.org/wiki/File:Liberty_GB.png",
-    "assetUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6b/Liberty_GB.png/330px-Liberty_GB.png",
-    "author": null,
-    "license": "Fair use",
-    "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T20:37:24.000Z",
-    "logoVariants": []
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Libertygb_logo.jpg",
+    "author": "Greenpenwriter",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "evidence": "Wikimedia Commons · Libertygb logo.jpg · CC BY-SA 3.0 · Own work",
+    "acquiredAt": "2026-12-26T17:17:34.198Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/9a9d50ae814c7feae9d2af70bbbffd0ad7130a0b89439240732e3e48317e1bbb.png",
+        "source": "https://en.wikipedia.org/wiki/File:Liberty_GB.png",
+        "sha256": "9a9d50ae814c7feae9d2af70bbbffd0ad7130a0b89439240732e3e48317e1bbb",
+        "license": "Fair use",
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/9a9d50ae814c7feae9d2af70bbbffd0ad7130a0b89439240732e3e48317e1bbb.png",
+      "sha256": "9a9d50ae814c7feae9d2af70bbbffd0ad7130a0b89439240732e3e48317e1bbb",
+      "format": "png",
+      "sanitized": false,
+      "logoSource": "https://en.wikipedia.org/wiki/File:Liberty_GB.png",
+      "assetUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6b/Liberty_GB.png/330px-Liberty_GB.png",
+      "author": null,
+      "license": "Fair use",
+      "licenseUrl": null,
+      "evidence": "Wikipedia or Wikimedia Commons file",
+      "acquiredAt": "2026-12-24T20:37:24.000Z",
+      "logoVariants": []
+    }
   },
   "gb-lincolnshire-independents": {
     "logo": "/data/logos/7463245289acb7a0355d3fa15c988fa3b26c7d890b0d23986ae6c4612e04453c.png",
@@ -128255,17 +128381,39 @@
     "mapLogoBase": "/data/logos/5e01469a6de902cd46f476a51ed0669412790fafe8c9537337d72c860d53fe8f.webp"
   },
   "gb-nir-militant-left": {
-    "logo": "/data/logos/c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114.jpg",
-    "sha256": "c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114",
-    "format": "jpg",
+    "logo": "/data/logos/f9a308cdf128b48dd0e1805ca76d2e3befa265478243e8d5d3cebe8f88e6182b.png",
+    "sha256": "f9a308cdf128b48dd0e1805ca76d2e3befa265478243e8d5d3cebe8f88e6182b",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://militant-left.org/",
-    "author": null,
-    "license": "Official party logo",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Militant_Left_(Ireland)_logo.png",
+    "author": "Militant Left (Ireland)",
+    "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Official website logo (militant-left.org)",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons · Militant Left (Ireland) logo.png · Public domain · Source",
+    "acquiredAt": "2026-12-26T17:21:52.150Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114.jpg",
+        "source": "https://militant-left.org/",
+        "sha256": "c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114",
+        "license": "Official party logo",
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114.jpg",
+      "sha256": "c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114",
+      "format": "jpg",
+      "sanitized": false,
+      "logoSource": "https://militant-left.org/",
+      "author": null,
+      "license": "Official party logo",
+      "licenseUrl": null,
+      "evidence": "Official website logo (militant-left.org)",
+      "acquiredAt": "2026-12-02T18:15:03.337Z",
+      "logoVariants": []
+    }
   },
   "gb-nir-np": {
     "logo": "/data/logos/cf01ce78c3ef947105f0927fd0ef2637e01215455b4ffd1a538b30c191136d32.webp",
@@ -128313,41 +128461,63 @@
     "logoVariants": []
   },
   "gb-nir-red-network-ireland": {
-    "logo": "/data/logos/1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420.webp",
-    "sha256": "1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420",
-    "format": "webp",
+    "logo": "/data/logos/eded058dccfb9ea95918501bc6acb32545aed2f0eacef6ca3b9f52ba998019a3.png",
+    "sha256": "eded058dccfb9ea95918501bc6acb32545aed2f0eacef6ca3b9f52ba998019a3",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://rednetwork.net/",
-    "assetUrl": "https://rednetwork.net/images/Reds-logo.webp",
-    "author": "Red Network Ireland",
-    "license": "Official site artwork · no reuse license stated",
-    "licenseUrl": "https://rednetwork.net/",
-    "evidence": "Organization website · published mark",
-    "acquiredAt": "2026-12-25T01:30:00.000Z",
-    "logoVariants": [],
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Red_Network_Ireland_logo.png",
+    "author": "Red Network",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Red Network Ireland logo.png · Public domain · https://rednetwork.net",
+    "acquiredAt": "2026-12-26T17:21:44.035Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420.webp",
+        "source": "https://rednetwork.net/",
+        "sha256": "1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420",
+        "license": "Official site artwork · no reuse license stated",
+        "licenseUrl": "https://rednetwork.net/",
+        "author": "Red Network Ireland"
+      }
+    ],
     "previousArtwork": {
-      "logo": "/data/logos/30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c.svg",
-      "sha256": "30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c",
-      "format": "svg",
-      "sanitized": true,
-      "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#european-party-artwork",
-      "author": "PartyMapper",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "evidence": "Unofficial wordmark by PartyMapper",
-      "acquiredAt": "2026-12-20T23:22:00.464Z",
+      "logo": "/data/logos/1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420.webp",
+      "sha256": "1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420",
+      "format": "webp",
+      "sanitized": false,
+      "logoSource": "https://rednetwork.net/",
+      "assetUrl": "https://rednetwork.net/images/Reds-logo.webp",
+      "author": "Red Network Ireland",
+      "license": "Official site artwork · no reuse license stated",
+      "licenseUrl": "https://rednetwork.net/",
+      "evidence": "Organization website · published mark",
+      "acquiredAt": "2026-12-25T01:30:00.000Z",
       "logoVariants": [],
       "previousArtwork": {
-        "logo": "/data/logos/0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9.svg",
-        "logoSource": null,
-        "sha256": "0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9",
-        "acquiredAt": "2026-12-02T18:15:03.337Z",
-        "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+        "logo": "/data/logos/30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c.svg",
+        "sha256": "30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c",
         "format": "svg",
-        "license": "CC0-1.0",
+        "sanitized": true,
+        "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#european-party-artwork",
+        "author": "PartyMapper",
+        "license": "CC0 1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "author": "PartyMapper (generated fallback emblem)",
-        "logoVariants": []
+        "evidence": "Unofficial wordmark by PartyMapper",
+        "acquiredAt": "2026-12-20T23:22:00.464Z",
+        "logoVariants": [],
+        "previousArtwork": {
+          "logo": "/data/logos/0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9.svg",
+          "logoSource": null,
+          "sha256": "0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9",
+          "acquiredAt": "2026-12-02T18:15:03.337Z",
+          "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+          "format": "svg",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "PartyMapper (generated fallback emblem)",
+          "logoVariants": []
+        }
       }
     }
   },
@@ -128616,18 +128786,40 @@
     "logoVariants": []
   },
   "gb-omg": {
-    "logo": "/data/logos/feecaaf33ea1974e371830d05c3eb9bbb7a7f5189287104d0d48803cff89d3ab.png",
-    "sha256": "feecaaf33ea1974e371830d05c3eb9bbb7a7f5189287104d0d48803cff89d3ab",
+    "logo": "/data/logos/120d99ac8de1be492c2a8d2c674631bc5b3eb2229633f8ff63eb798098afbabc.png",
+    "sha256": "120d99ac8de1be492c2a8d2c674631bc5b3eb2229633f8ff63eb798098afbabc",
     "format": "png",
     "sanitized": false,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Orkney_Manifesto_Group_logo.png",
-    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Orkney_Manifesto_Group_logo.png/330px-Orkney_Manifesto_Group_logo.png",
     "author": "Orkney Manifesto Group",
     "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T20:23:38.000Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons · Orkney Manifesto Group logo.png · Public domain · https://s3-eu-west-1.amazonaws.com/s3.spanglefish.com/s/34115/documents/2017-manifesto.16mar20173.pdf",
+    "acquiredAt": "2026-12-26T17:17:18.353Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/feecaaf33ea1974e371830d05c3eb9bbb7a7f5189287104d0d48803cff89d3ab.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Orkney_Manifesto_Group_logo.png",
+        "sha256": "feecaaf33ea1974e371830d05c3eb9bbb7a7f5189287104d0d48803cff89d3ab",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "author": "Orkney Manifesto Group"
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/feecaaf33ea1974e371830d05c3eb9bbb7a7f5189287104d0d48803cff89d3ab.png",
+      "sha256": "feecaaf33ea1974e371830d05c3eb9bbb7a7f5189287104d0d48803cff89d3ab",
+      "format": "png",
+      "sanitized": false,
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Orkney_Manifesto_Group_logo.png",
+      "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Orkney_Manifesto_Group_logo.png/330px-Orkney_Manifesto_Group_logo.png",
+      "author": "Orkney Manifesto Group",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "evidence": "Wikipedia or Wikimedia Commons file",
+      "acquiredAt": "2026-12-24T20:23:38.000Z",
+      "logoVariants": []
+    }
   },
   "gb-one-london": {
     "logo": "/data/logos/093bb1423e07d8c2cf972f48e592a9add31d843f54d0d0a211c147ee9284ca09.png",
@@ -128948,29 +129140,51 @@
     }
   },
   "gb-org-916": {
-    "logo": "/data/logos/e3036b16a8c479618325c41771d1ead6826ba8b94dbe2aa35ba9861e88fd61e6.png",
-    "sha256": "e3036b16a8c479618325c41771d1ead6826ba8b94dbe2aa35ba9861e88fd61e6",
+    "logo": "/data/logos/49c467d46118b6fc70e56b41c0079592cd0bc01d4882d8046761582e2749a306.png",
+    "sha256": "49c467d46118b6fc70e56b41c0079592cd0bc01d4882d8046761582e2749a306",
     "format": "png",
     "sanitized": false,
-    "logoSource": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
-    "assetUrl": "https://www.wsws.org/img/sep-logo.png",
-    "author": "Socialist Equality Party",
-    "license": "Official site artwork · no reuse license stated",
-    "licenseUrl": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
-    "evidence": "Organization website · published mark",
-    "acquiredAt": "2026-12-21T20:00:53.286Z",
-    "logoVariants": [],
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Sep_logo.png",
+    "author": "AndreDamon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "evidence": "Wikimedia Commons · Sep logo.png · CC BY-SA 3.0 · This is a variant of the Socialist Equality Party' logo. With authorization from the SEP, I created it and authorize its use on wikipedia.",
+    "acquiredAt": "2026-12-26T17:22:00.052Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/e3036b16a8c479618325c41771d1ead6826ba8b94dbe2aa35ba9861e88fd61e6.png",
+        "source": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
+        "sha256": "e3036b16a8c479618325c41771d1ead6826ba8b94dbe2aa35ba9861e88fd61e6",
+        "license": "Official site artwork · no reuse license stated",
+        "licenseUrl": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
+        "author": "Socialist Equality Party"
+      }
+    ],
     "previousArtwork": {
-      "logo": "/data/logos/9ef53716654ec8a9a70e3f9b85de9d57a94749d67587e135e7bef70a8304e334.svg",
-      "sha256": "9ef53716654ec8a9a70e3f9b85de9d57a94749d67587e135e7bef70a8304e334",
-      "format": "svg",
-      "sanitized": true,
-      "author": "PartyMapper",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#communist-organization-rosters",
-      "evidence": "Unofficial wordmark by PartyMapper",
-      "acquiredAt": "2026-12-21T17:37:42.260Z"
+      "logo": "/data/logos/e3036b16a8c479618325c41771d1ead6826ba8b94dbe2aa35ba9861e88fd61e6.png",
+      "sha256": "e3036b16a8c479618325c41771d1ead6826ba8b94dbe2aa35ba9861e88fd61e6",
+      "format": "png",
+      "sanitized": false,
+      "logoSource": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
+      "assetUrl": "https://www.wsws.org/img/sep-logo.png",
+      "author": "Socialist Equality Party",
+      "license": "Official site artwork · no reuse license stated",
+      "licenseUrl": "https://www.wsws.org/en/special/pages/sep/uk/home.html",
+      "evidence": "Organization website · published mark",
+      "acquiredAt": "2026-12-21T20:00:53.286Z",
+      "logoVariants": [],
+      "previousArtwork": {
+        "logo": "/data/logos/9ef53716654ec8a9a70e3f9b85de9d57a94749d67587e135e7bef70a8304e334.svg",
+        "sha256": "9ef53716654ec8a9a70e3f9b85de9d57a94749d67587e135e7bef70a8304e334",
+        "format": "svg",
+        "sanitized": true,
+        "author": "PartyMapper",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#communist-organization-rosters",
+        "evidence": "Unofficial wordmark by PartyMapper",
+        "acquiredAt": "2026-12-21T17:37:42.260Z"
+      }
     }
   },
   "gb-org-942": {
@@ -129205,17 +129419,58 @@
     "logoVariants": []
   },
   "gb-rb": {
-    "logo": "/data/logos/4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7.webp",
-    "sha256": "4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7",
-    "format": "webp",
+    "logo": "/data/logos/e5050a4707716b1a94b39150244f4d6ec2bcd6fc51853c7c84b676a266144e20.png",
+    "sha256": "e5050a4707716b1a94b39150244f4d6ec2bcd6fc51853c7c84b676a266144e20",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://europepartymap.app/img/33f7cb49416d.webp",
-    "author": null,
-    "license": null,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Restore-Britain-logo.png",
+    "author": "Matthew-Hopkins1981",
+    "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "EuropePartyMap published artwork",
-    "acquiredAt": "2026-12-02T11:47:45.644Z",
-    "logoVariants": [],
+    "evidence": "Wikimedia Commons · Restore-Britain-logo.png · Public domain · Own work",
+    "acquiredAt": "2026-12-26T17:17:52.258Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7.webp",
+        "source": "https://europepartymap.app/img/33f7cb49416d.webp",
+        "sha256": "4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7",
+        "license": null,
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7.webp",
+      "sha256": "4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7",
+      "format": "webp",
+      "sanitized": false,
+      "logoSource": "https://europepartymap.app/img/33f7cb49416d.webp",
+      "author": null,
+      "license": null,
+      "licenseUrl": null,
+      "evidence": "EuropePartyMap published artwork",
+      "acquiredAt": "2026-12-02T11:47:45.644Z",
+      "logoVariants": [],
+      "europePartyMapLogo": {
+        "key": "gb/restore",
+        "side": {
+          "filename": "4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7.webp",
+          "sha256": "4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7",
+          "sourceUrl": "https://europepartymap.app/img/33f7cb49416d.webp",
+          "acquiredAt": "2026-12-02T11:47:45.644Z"
+        },
+        "map": {
+          "filename": "5587f173cdf0fca36abc4bd6562dac7170f2c2b0f8ec5c60e1693ae81d594f49.webp",
+          "sha256": "5587f173cdf0fca36abc4bd6562dac7170f2c2b0f8ec5c60e1693ae81d594f49",
+          "sourceUrl": "https://europepartymap.app/img/1428da82256e.webp",
+          "acquiredAt": "2026-12-02T11:47:45.643Z"
+        }
+      },
+      "referenceEpGroup": null,
+      "mapLogo": "/data/logos/5587f173cdf0fca36abc4bd6562dac7170f2c2b0f8ec5c60e1693ae81d594f49.webp",
+      "mapLogoSource": "https://europepartymap.app/img/1428da82256e.webp",
+      "mapLogoBase": "/data/logos/4e14ec3f293c5355ff7b3a5a7650f8bc388cc43f41bac3a16f8158d454d80ed7.webp"
+    },
     "europePartyMapLogo": {
       "key": "gb/restore",
       "side": {
@@ -129250,17 +129505,40 @@
     "logoVariants": []
   },
   "gb-rcp": {
-    "logo": "/data/logos/5d6db51182ce38e0c47cd1ae58c1653a442c3d996162eaaac34ec7f9ae10902d.png",
-    "sha256": "5d6db51182ce38e0c47cd1ae58c1653a442c3d996162eaaac34ec7f9ae10902d",
-    "format": "png",
-    "sanitized": false,
-    "logoSource": "https://communist.red/",
-    "author": null,
-    "license": "Official party logo",
-    "licenseUrl": null,
-    "evidence": "Official website logo (communist.red)",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "logoVariants": []
+    "logo": "/data/logos/abfb31d7d05d0acbe578f5f49a31f03e4a6c05122400889cfb1ee06241278364.svg",
+    "sha256": "abfb31d7d05d0acbe578f5f49a31f03e4a6c05122400889cfb1ee06241278364",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Revolutionary_Communist_Party_(UK,_2024).svg",
+    "author": "Revolutionary Communist Party",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "evidence": "Wikimedia Commons · Logo of the Revolutionary Communist Party (UK, 2024).svg · CC BY 4.0 · communist.red",
+    "acquiredAt": "2026-12-26T17:21:35.703Z",
+    "originalSha256": "6d28517e43bf35b48409b155be67333eb16adb2bd62b4c67595b84f814322d3c",
+    "logoVariants": [
+      {
+        "src": "/data/logos/5d6db51182ce38e0c47cd1ae58c1653a442c3d996162eaaac34ec7f9ae10902d.png",
+        "source": "https://communist.red/",
+        "sha256": "5d6db51182ce38e0c47cd1ae58c1653a442c3d996162eaaac34ec7f9ae10902d",
+        "license": "Official party logo",
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/5d6db51182ce38e0c47cd1ae58c1653a442c3d996162eaaac34ec7f9ae10902d.png",
+      "sha256": "5d6db51182ce38e0c47cd1ae58c1653a442c3d996162eaaac34ec7f9ae10902d",
+      "format": "png",
+      "sanitized": false,
+      "logoSource": "https://communist.red/",
+      "author": null,
+      "license": "Official party logo",
+      "licenseUrl": null,
+      "evidence": "Official website logo (communist.red)",
+      "acquiredAt": "2026-12-02T18:15:03.337Z",
+      "logoVariants": []
+    }
   },
   "gb-ref": {
     "logo": "/data/logos/e8f84d0a9d52358138a6671fe611facc825eeeec946991072a3144b9d627b12c.svg",
@@ -129350,18 +129628,41 @@
     "logoVariants": []
   },
   "gb-revolutionary-communist-party-of-britain": {
-    "logo": "/data/logos/e21b783fb684cc5fc554c68dbc5b7cc2a66a818926845c6806bed96a103cc942.png",
-    "sha256": "e21b783fb684cc5fc554c68dbc5b7cc2a66a818926845c6806bed96a103cc942",
+    "logo": "/data/logos/ec1e8a9dc39a19d3b48ae59dd7148bbc1b53915b86d1c4924c9c1da6846c1ebc.png",
+    "sha256": "ec1e8a9dc39a19d3b48ae59dd7148bbc1b53915b86d1c4924c9c1da6846c1ebc",
     "format": "png",
     "sanitized": false,
-    "logoSource": "https://en.wikipedia.org/wiki/File:Revolutionary_Communist_Party_of_Britain_(Marxist-Leninist)_logo.gif",
-    "author": null,
-    "license": "Fair use",
-    "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": null,
-    "originalSha256": "f64cccbd329c5e2805e5c31788b15bc4e16efa7314faeba2bcb21820f74d868c",
-    "logoVariants": []
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Election_Symbol_RCPBML.gif",
+    "author": "Revolutionary Communist Party Britain (Marxist-Leninist)",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "evidence": "Wikimedia Commons · Election Symbol RCPBML.gif · CC0 · https://search.electoralcommission.org.uk/English/Registrations/PP89 · first frame converted to PNG",
+    "acquiredAt": "2026-12-26T17:34:11.846Z",
+    "originalSha256": "e4485a5ad054c6e22ac0727e68eedc07758c70dfbd890fabe905466903911ec1",
+    "logoVariants": [
+      {
+        "src": "/data/logos/e21b783fb684cc5fc554c68dbc5b7cc2a66a818926845c6806bed96a103cc942.png",
+        "source": "https://en.wikipedia.org/wiki/File:Revolutionary_Communist_Party_of_Britain_(Marxist-Leninist)_logo.gif",
+        "sha256": "e21b783fb684cc5fc554c68dbc5b7cc2a66a818926845c6806bed96a103cc942",
+        "license": "Fair use",
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/e21b783fb684cc5fc554c68dbc5b7cc2a66a818926845c6806bed96a103cc942.png",
+      "sha256": "e21b783fb684cc5fc554c68dbc5b7cc2a66a818926845c6806bed96a103cc942",
+      "format": "png",
+      "sanitized": false,
+      "logoSource": "https://en.wikipedia.org/wiki/File:Revolutionary_Communist_Party_of_Britain_(Marxist-Leninist)_logo.gif",
+      "author": null,
+      "license": "Fair use",
+      "licenseUrl": null,
+      "evidence": "Wikipedia or Wikimedia Commons file",
+      "acquiredAt": null,
+      "originalSha256": "f64cccbd329c5e2805e5c31788b15bc4e16efa7314faeba2bcb21820f74d868c",
+      "logoVariants": []
+    }
   },
   "gb-rise-scotland-s-left-alliance": {
     "logo": "/data/logos/7aabb0ebf2c43cac96630a8a26a22b9b25240357c5b49fe18f2f9a73ef43f088.png",
@@ -129788,18 +130089,40 @@
     }
   },
   "gb-something-new": {
-    "logo": "/data/logos/95a6f58086be863c04cca7c5208f1a464ce95437a799f8604f1e5b9d8587572d.png",
-    "sha256": "95a6f58086be863c04cca7c5208f1a464ce95437a799f8604f1e5b9d8587572d",
+    "logo": "/data/logos/12ff155aa7d5ad6a37f8f1845ca174ea6240e17636b1e96ab15f8e113db8d957.png",
+    "sha256": "12ff155aa7d5ad6a37f8f1845ca174ea6240e17636b1e96ab15f8e113db8d957",
     "format": "png",
     "sanitized": false,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Something_New_Party_Logo.png",
-    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Something_New_Party_Logo.png/330px-Something_New_Party_Logo.png",
     "author": "James Smith, Something New, www.somethingnew.org.uk",
     "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T20:23:38.000Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons · Something New Party Logo.png · Public domain · https://www.flickr.com/groups/somethingnewuk/",
+    "acquiredAt": "2026-12-26T17:17:02.392Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/95a6f58086be863c04cca7c5208f1a464ce95437a799f8604f1e5b9d8587572d.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Something_New_Party_Logo.png",
+        "sha256": "95a6f58086be863c04cca7c5208f1a464ce95437a799f8604f1e5b9d8587572d",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "author": "James Smith, Something New, www.somethingnew.org.uk"
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/95a6f58086be863c04cca7c5208f1a464ce95437a799f8604f1e5b9d8587572d.png",
+      "sha256": "95a6f58086be863c04cca7c5208f1a464ce95437a799f8604f1e5b9d8587572d",
+      "format": "png",
+      "sanitized": false,
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Something_New_Party_Logo.png",
+      "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Something_New_Party_Logo.png/330px-Something_New_Party_Logo.png",
+      "author": "James Smith, Something New, www.somethingnew.org.uk",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "evidence": "Wikipedia or Wikimedia Commons file",
+      "acquiredAt": "2026-12-24T20:23:38.000Z",
+      "logoVariants": []
+    }
   },
   "gb-spgb": {
     "logo": "/data/logos/ca1cc4e9730f16314e00d123b8166cd107001734290af8e51569eb2d18361d30.png",
@@ -130294,18 +130617,40 @@
     "logoVariants": []
   },
   "gb-veterans-and-people-s-party": {
-    "logo": "/data/logos/1c40382a07340f72e10740c315238e19f499c3313ceb9bb4e41d2a487e7be8e8.jpg",
-    "sha256": "1c40382a07340f72e10740c315238e19f499c3313ceb9bb4e41d2a487e7be8e8",
+    "logo": "/data/logos/30b6dac11cfc144e7853b991fb455640b0274e2fca3768f2ee9e67c95e85fa6b.jpg",
+    "sha256": "30b6dac11cfc144e7853b991fb455640b0274e2fca3768f2ee9e67c95e85fa6b",
     "format": "jpg",
     "sanitized": false,
     "logoSource": "https://commons.wikimedia.org/wiki/File:UKVPP_logo.jpg",
-    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/UKVPP_logo.jpg/330px-UKVPP_logo.jpg",
     "author": "UK Veteran's & People's Party",
     "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T20:23:38.000Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons · UKVPP logo.jpg · Public domain · https://www.facebook.com/UKVandPeoplesParty/",
+    "acquiredAt": "2026-12-26T17:17:07.321Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/1c40382a07340f72e10740c315238e19f499c3313ceb9bb4e41d2a487e7be8e8.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:UKVPP_logo.jpg",
+        "sha256": "1c40382a07340f72e10740c315238e19f499c3313ceb9bb4e41d2a487e7be8e8",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "author": "UK Veteran's & People's Party"
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/1c40382a07340f72e10740c315238e19f499c3313ceb9bb4e41d2a487e7be8e8.jpg",
+      "sha256": "1c40382a07340f72e10740c315238e19f499c3313ceb9bb4e41d2a487e7be8e8",
+      "format": "jpg",
+      "sanitized": false,
+      "logoSource": "https://commons.wikimedia.org/wiki/File:UKVPP_logo.jpg",
+      "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/UKVPP_logo.jpg/330px-UKVPP_logo.jpg",
+      "author": "UK Veteran's & People's Party",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "evidence": "Wikipedia or Wikimedia Commons file",
+      "acquiredAt": "2026-12-24T20:23:38.000Z",
+      "logoVariants": []
+    }
   },
   "gb-volt-uk": {
     "logo": "/data/logos/c8976b21fe4acf40e6d15475d8fa81bac513d75529cb19424aeb58ed5d5e1687.svg",
@@ -144914,17 +145259,39 @@
     "logoVariants": []
   },
   "ie-militant-left": {
-    "logo": "/data/logos/c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114.jpg",
-    "sha256": "c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114",
-    "format": "jpg",
+    "logo": "/data/logos/f9a308cdf128b48dd0e1805ca76d2e3befa265478243e8d5d3cebe8f88e6182b.png",
+    "sha256": "f9a308cdf128b48dd0e1805ca76d2e3befa265478243e8d5d3cebe8f88e6182b",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://militant-left.org/",
-    "author": null,
-    "license": "Official party logo",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Militant_Left_(Ireland)_logo.png",
+    "author": "Militant Left (Ireland)",
+    "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Official website logo (militant-left.org)",
-    "acquiredAt": "2026-12-02T18:15:03.337Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons · Militant Left (Ireland) logo.png · Public domain · Source",
+    "acquiredAt": "2026-12-26T17:21:52.150Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114.jpg",
+        "source": "https://militant-left.org/",
+        "sha256": "c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114",
+        "license": "Official party logo",
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114.jpg",
+      "sha256": "c1c4c01cfcf48023f932cd90875c473e517cea6ff8b94ceee476700f5b54f114",
+      "format": "jpg",
+      "sanitized": false,
+      "logoSource": "https://militant-left.org/",
+      "author": null,
+      "license": "Official party logo",
+      "licenseUrl": null,
+      "evidence": "Official website logo (militant-left.org)",
+      "acquiredAt": "2026-12-02T18:15:03.337Z",
+      "logoVariants": []
+    }
   },
   "ie-org-1956": {
     "logo": "/data/logos/74eda61f71333c0afdebbfad7032038158df2f02e335bd1374473fc092dc4ce6.png",
@@ -145047,41 +145414,63 @@
     "logoVariants": []
   },
   "ie-red-network-ireland": {
-    "logo": "/data/logos/1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420.webp",
-    "sha256": "1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420",
-    "format": "webp",
+    "logo": "/data/logos/eded058dccfb9ea95918501bc6acb32545aed2f0eacef6ca3b9f52ba998019a3.png",
+    "sha256": "eded058dccfb9ea95918501bc6acb32545aed2f0eacef6ca3b9f52ba998019a3",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://rednetwork.net/",
-    "assetUrl": "https://rednetwork.net/images/Reds-logo.webp",
-    "author": "Red Network Ireland",
-    "license": "Official site artwork · no reuse license stated",
-    "licenseUrl": "https://rednetwork.net/",
-    "evidence": "Organization website · published mark",
-    "acquiredAt": "2026-12-22T14:10:14.119Z",
-    "logoVariants": [],
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Red_Network_Ireland_logo.png",
+    "author": "Red Network",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Red Network Ireland logo.png · Public domain · https://rednetwork.net",
+    "acquiredAt": "2026-12-26T17:21:44.035Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420.webp",
+        "source": "https://rednetwork.net/",
+        "sha256": "1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420",
+        "license": "Official site artwork · no reuse license stated",
+        "licenseUrl": "https://rednetwork.net/",
+        "author": "Red Network Ireland"
+      }
+    ],
     "previousArtwork": {
-      "logo": "/data/logos/30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c.svg",
-      "sha256": "30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c",
-      "format": "svg",
-      "sanitized": true,
-      "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#european-party-artwork",
-      "author": "PartyMapper",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "evidence": "Unofficial wordmark by PartyMapper",
-      "acquiredAt": "2026-12-20T23:21:59.766Z",
+      "logo": "/data/logos/1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420.webp",
+      "sha256": "1a7ccb9134f589a0bfc0a1887516bb10bcd99ada28e34141d80c55bad8eba420",
+      "format": "webp",
+      "sanitized": false,
+      "logoSource": "https://rednetwork.net/",
+      "assetUrl": "https://rednetwork.net/images/Reds-logo.webp",
+      "author": "Red Network Ireland",
+      "license": "Official site artwork · no reuse license stated",
+      "licenseUrl": "https://rednetwork.net/",
+      "evidence": "Organization website · published mark",
+      "acquiredAt": "2026-12-22T14:10:14.119Z",
       "logoVariants": [],
       "previousArtwork": {
-        "logo": "/data/logos/0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9.svg",
-        "logoSource": null,
-        "sha256": "0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9",
-        "acquiredAt": "2026-12-02T18:15:03.337Z",
-        "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+        "logo": "/data/logos/30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c.svg",
+        "sha256": "30d3bae3ac381dde2692621715f3af4a54edd95fef87dcf5112741fcd8e5a23c",
         "format": "svg",
-        "license": "CC0-1.0",
+        "sanitized": true,
+        "logoSource": "https://github.com/pyramoe/PartyMapper/blob/main/COVERAGE.md#european-party-artwork",
+        "author": "PartyMapper",
+        "license": "CC0 1.0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "author": "PartyMapper (generated fallback emblem)",
-        "logoVariants": []
+        "evidence": "Unofficial wordmark by PartyMapper",
+        "acquiredAt": "2026-12-20T23:21:59.766Z",
+        "logoVariants": [],
+        "previousArtwork": {
+          "logo": "/data/logos/0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9.svg",
+          "logoSource": null,
+          "sha256": "0c58f18e85b5d82a3344cdb4a22aa31eabac796ecd0b6c6fd801fda1a517b1a9",
+          "acquiredAt": "2026-12-02T18:15:03.337Z",
+          "evidence": "Generated vector monogram emblem (no downloadable official logo available)",
+          "format": "svg",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "author": "PartyMapper (generated fallback emblem)",
+          "logoVariants": []
+        }
       }
     }
   },
@@ -160371,17 +160760,58 @@
     "logoVariants": []
   },
   "je-people-first": {
-    "logo": "/data/logos/7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790.webp",
-    "sha256": "7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790",
-    "format": "webp",
+    "logo": "/data/logos/f853c308f7dbc158522e8602570583fada4b1bd9ea2525b9e7874bf56cb07989.png",
+    "sha256": "f853c308f7dbc158522e8602570583fada4b1bd9ea2525b9e7874bf56cb07989",
+    "format": "png",
     "sanitized": false,
-    "logoSource": "https://europepartymap.app/img/496e18741cc4.webp",
-    "author": null,
-    "license": null,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:People_First_Party_Logo.png",
+    "author": "Unknown author",
+    "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "EuropePartyMap published artwork",
-    "acquiredAt": "2026-12-02T12:32:25.533Z",
-    "logoVariants": [],
+    "evidence": "Wikimedia Commons · People First Party Logo.png · Public domain · https://peoplefirstparty.je/",
+    "acquiredAt": "2026-12-26T17:17:57.257Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790.webp",
+        "source": "https://europepartymap.app/img/496e18741cc4.webp",
+        "sha256": "7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790",
+        "license": null,
+        "licenseUrl": null,
+        "author": null
+      }
+    ],
+    "previousArtwork": {
+      "logo": "/data/logos/7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790.webp",
+      "sha256": "7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790",
+      "format": "webp",
+      "sanitized": false,
+      "logoSource": "https://europepartymap.app/img/496e18741cc4.webp",
+      "author": null,
+      "license": null,
+      "licenseUrl": null,
+      "evidence": "EuropePartyMap published artwork",
+      "acquiredAt": "2026-12-02T12:32:25.533Z",
+      "logoVariants": [],
+      "europePartyMapLogo": {
+        "key": "je/pf",
+        "side": {
+          "filename": "7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790.webp",
+          "sha256": "7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790",
+          "sourceUrl": "https://europepartymap.app/img/496e18741cc4.webp",
+          "acquiredAt": "2026-12-02T12:32:25.533Z"
+        },
+        "map": {
+          "filename": "8f927c7472f946143efbd9fa20f90c9e503e1c8bb97b513dfd369b9857bd91a7.webp",
+          "sha256": "8f927c7472f946143efbd9fa20f90c9e503e1c8bb97b513dfd369b9857bd91a7",
+          "sourceUrl": "https://europepartymap.app/img/d68f13dba65e.webp",
+          "acquiredAt": "2026-12-02T12:32:25.726Z"
+        }
+      },
+      "referenceEpGroup": null,
+      "mapLogo": "/data/logos/8f927c7472f946143efbd9fa20f90c9e503e1c8bb97b513dfd369b9857bd91a7.webp",
+      "mapLogoSource": "https://europepartymap.app/img/d68f13dba65e.webp",
+      "mapLogoBase": "/data/logos/7b910ea884918b5ec9142c7c9d2850479c5ae49238cc7a086c99545522f91790.webp"
+    },
     "europePartyMapLogo": {
       "key": "je/pf",
       "side": {
@@ -247306,6 +247736,257 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "evidence": "Wikimedia Commons · FREPIC-AWAÑAK party flag",
     "acquiredAt": "2026-12-26T17:29:56.386Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp6342": {
+    "logo": "/data/logos/78c6cac76a71de5eeb53eea36ddfb3b1a75426b43dd1dc5c8345b62463fd1b69.png",
+    "sha256": "78c6cac76a71de5eeb53eea36ddfb3b1a75426b43dd1dc5c8345b62463fd1b69",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:A_Blue_Revolution_logo.png",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · A Blue Revolution logo.png · Public domain · https://abluerevolution.org/",
+    "acquiredAt": "2026-12-26T17:16:02.166Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp6713": {
+    "logo": "/data/logos/d5fe00d23be64e9818196ace42464f865a66dd1aaa6483c7692bb63ec6f05afb.png",
+    "sha256": "d5fe00d23be64e9818196ace42464f865a66dd1aaa6483c7692bb63ec6f05afb",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Aspire_Party_logo.png",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Aspire Party logo.png · Public domain · https://aspireparty.uk/",
+    "acquiredAt": "2026-12-26T17:16:03.408Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp12881": {
+    "logo": "/data/logos/06a94ca66e73be49a7f90c8c04b8c5f4d8936c18482b3affa1ef6b2755aafe6d.webp",
+    "sha256": "06a94ca66e73be49a7f90c8c04b8c5f4d8936c18482b3affa1ef6b2755aafe6d",
+    "format": "webp",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:ECP_Logo.webp",
+    "author": "EnglishConstitutionParty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "Wikimedia Commons · ECP Logo.webp · CC BY-SA 4.0 · Own work",
+    "acquiredAt": "2026-12-26T17:16:04.709Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp128": {
+    "logo": "/data/logos/283e72314a2671e195895d30178312f1fa8542d17f62db9baf70aef467f96a19.png",
+    "sha256": "283e72314a2671e195895d30178312f1fa8542d17f62db9baf70aef467f96a19",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Loughton_Residents_Association_logo.png",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Loughton Residents Association logo.png · Public domain · Found on the party's official website",
+    "acquiredAt": "2026-12-26T17:16:32.611Z",
+    "logoVariants": []
+  },
+  "gb-ec-ppm12944": {
+    "logo": "/data/logos/50bd341a40feb04e156a83ac396ca3c83673858c6fce5a8cbec74f2850a4c88e.png",
+    "sha256": "50bd341a40feb04e156a83ac396ca3c83673858c6fce5a8cbec74f2850a4c88e",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_National_Distributist_Party.png",
+    "author": "Pneman1880",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "Wikimedia Commons · Logo of the National Distributist Party.png · CC BY-SA 4.0 · Own work",
+    "acquiredAt": "2026-12-26T17:16:37.577Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp18327": {
+    "logo": "/data/logos/606fef42d0d8cbdc23ec6a55023b819bfab52789e49e9e1c41477a39cb6d3f7f.png",
+    "sha256": "606fef42d0d8cbdc23ec6a55023b819bfab52789e49e9e1c41477a39cb6d3f7f",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Forward_party_logo.png",
+    "author": "Adham Alkhatip",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "evidence": "Wikimedia Commons · Forward party logo.png · CC BY 3.0 · https://search.electoralcommission.org.uk/English/Registrations/PP18327",
+    "acquiredAt": "2026-12-26T17:16:42.583Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp6383": {
+    "logo": "/data/logos/9055f97e186291d3ecbc61addfd4c48f89353aa3e756368c46c299e7f4171d6e.png",
+    "sha256": "9055f97e186291d3ecbc61addfd4c48f89353aa3e756368c46c299e7f4171d6e",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:The_Rubbish_Party_logo.png",
+    "author": "The Rubbish Party",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · The Rubbish Party logo.png · Public domain · https://www.facebook.com/therubbishparty",
+    "acquiredAt": "2026-12-26T17:16:47.643Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp763": {
+    "logo": "/data/logos/d42115c0ff240e00480bc1ecdde20005357f90bdd009f539b6b0203b02c3e920.png",
+    "sha256": "d42115c0ff240e00480bc1ecdde20005357f90bdd009f539b6b0203b02c3e920",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_Newid.png",
+    "author": "SomeDudeWithAUserName",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "evidence": "Wikimedia Commons · Logo of Newid.png · CC0 · Own work",
+    "acquiredAt": "2026-12-26T17:16:52.479Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp2187": {
+    "logo": "/data/logos/940ff0c6fed6b0934225430036cc4532aaff85c868347a05eb8a3f7f20f4d958.jpg",
+    "sha256": "940ff0c6fed6b0934225430036cc4532aaff85c868347a05eb8a3f7f20f4d958",
+    "format": "jpg",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Patriotic_Socialist_Party.jpg",
+    "author": "Andrew Stott",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "Wikimedia Commons · Patriotic Socialist Party.jpg · CC BY-SA 4.0 · www.patriotic-socialist.org.uk",
+    "acquiredAt": "2026-12-26T17:16:57.410Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp2838": {
+    "logo": "/data/logos/2f688919b89bbcfb63a6129c0a19604eb31455f99e7ef3999bd229cfbc64d15f.png",
+    "sha256": "2f688919b89bbcfb63a6129c0a19604eb31455f99e7ef3999bd229cfbc64d15f",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Official_Logo_OneLove.png",
+    "author": "One Love Party",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Official Logo OneLove.png · Public domain · http://www.oneloveparty.eu/",
+    "acquiredAt": "2026-12-26T17:17:13.328Z",
+    "logoVariants": []
+  },
+  "je-jersey-democratic-alliance": {
+    "logo": "/data/logos/ccf57dc3faf731a0312d6941df39690bb9e34fad606cb88a414b4727d117b3aa.png",
+    "sha256": "ccf57dc3faf731a0312d6941df39690bb9e34fad606cb88a414b4727d117b3aa",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_Jersey_Democratic_Alliance.png",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Logo of Jersey Democratic Alliance.png · Public domain · https://web.archive.org/web/20120222134324/http://jdajersey.co.uk/",
+    "acquiredAt": "2026-12-26T17:17:29.230Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp12799": {
+    "logo": "/data/logos/d902d6ce5aaa9ae4b1bcc7931108f636c259bdbc22b45191132be27cd44decde.svg",
+    "sha256": "d902d6ce5aaa9ae4b1bcc7931108f636c259bdbc22b45191132be27cd44decde",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Community_Party_of_West_Dunbartonshire_logo.svg",
+    "author": "West Dunbartonshire Community Party",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Community Party of West Dunbartonshire logo.svg · Public domain · https://www.facebook.com/pg/WDCommunityParty/videos/?ref=page_internal",
+    "acquiredAt": "2026-12-26T17:21:27.648Z",
+    "originalSha256": "c0f837cb87d56abda093dda9651bab657cf68dc0c88576be0ad7820627211d3b",
+    "logoVariants": []
+  },
+  "gb-cobi": {
+    "logo": "/data/logos/dc1f787a0dc1818bb005ac105803f461491b8e8dc29f9103294ff42b0d50d210.svg",
+    "sha256": "dc1f787a0dc1818bb005ac105803f461491b8e8dc29f9103294ff42b0d50d210",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_COBI.svg",
+    "author": "CityBreakingDown",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "Wikimedia Commons · Logo COBI.svg · CC BY-SA 4.0 · Own work[1]",
+    "acquiredAt": "2026-12-26T17:22:08.326Z",
+    "originalSha256": "f3d20728a0c817e0c8ed12c79ebaf772035efb3d1984a147bfab2f1abcbb08e7",
+    "logoVariants": []
+  },
+  "ie-cobi": {
+    "logo": "/data/logos/dc1f787a0dc1818bb005ac105803f461491b8e8dc29f9103294ff42b0d50d210.svg",
+    "sha256": "dc1f787a0dc1818bb005ac105803f461491b8e8dc29f9103294ff42b0d50d210",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_COBI.svg",
+    "author": "CityBreakingDown",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "Wikimedia Commons · Logo COBI.svg · CC BY-SA 4.0 · Own work[1]",
+    "acquiredAt": "2026-12-26T17:22:08.326Z",
+    "originalSha256": "f3d20728a0c817e0c8ed12c79ebaf772035efb3d1984a147bfab2f1abcbb08e7",
+    "logoVariants": []
+  },
+  "gb-commonwealth-land-party": {
+    "logo": "/data/logos/7d848b302a7966da5a71a54959ce29be220ef410260f1fd53a412c5082ce938d.svg",
+    "sha256": "7d848b302a7966da5a71a54959ce29be220ef410260f1fd53a412c5082ce938d",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Commonwealth_Land_Party_of_England_logo.svg",
+    "author": "Dahn",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "evidence": "Wikimedia Commons · Commonwealth Land Party of England logo.svg · CC BY-SA 4.0 · Own work",
+    "acquiredAt": "2026-12-26T17:22:16.212Z",
+    "originalSha256": "51690aad1670b029ad7cca72d5379aba36e261beb2dd82e7356aa8dcdf727dde",
+    "logoVariants": []
+  },
+  "ie-cng": {
+    "logo": "/data/logos/1914c0660c7f8432726c9490a143705c0c0fa42650e294637351f5f1d8de8e85.png",
+    "sha256": "1914c0660c7f8432726c9490a143705c0c0fa42650e294637351f5f1d8de8e85",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Cumann_na_nGaedheal_party_logo.png",
+    "author": "NewCarloso",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Cumann na nGaedheal party logo.png · Public domain · Own work",
+    "acquiredAt": "2026-12-26T17:23:03.796Z",
+    "logoVariants": []
+  },
+  "gb-ec-pp38": {
+    "logo": "/data/logos/15dfd837d460dbab81305cfa942f95edc89b58680d53092cb2340fd57b9b2abd.png",
+    "sha256": "15dfd837d460dbab81305cfa942f95edc89b58680d53092cb2340fd57b9b2abd",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Havering_Residents_Association_logo_2026.png",
+    "author": "Havering Residents Association",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Havering Residents Association logo 2026.png · Public domain · https://static.wixstatic.com/media/60d3ef_11289ca52bc7408bad64605dc824096f~mv2.jpg/v1/fill/w_462,h_436,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Registered%20LOGO.jpg",
+    "acquiredAt": "2026-12-26T17:33:08.214Z",
+    "logoVariants": []
+  },
+  "gb-nir-democratic-left-historical": {
+    "logo": "/data/logos/ff72a0dceee55011e2e4082f36e76bdd9279c56278ac4ca54c3e76c67fb5dcd1.png",
+    "sha256": "ff72a0dceee55011e2e4082f36e76bdd9279c56278ac4ca54c3e76c67fb5dcd1",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Democratic_Left_logo.png",
+    "author": "Democratic Left",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Democratic Left logo.png · Public domain · http://irishelectionliterature.wordpress.com/2012/06/02/from-1992-if-you-think-eamon-gilmore-should-be-re-elected-dont-take-any-chances-give-him-your-no-1-vote/",
+    "acquiredAt": "2026-12-26T17:23:11.690Z",
+    "logoVariants": []
+  },
+  "ie-democratic-left-historical": {
+    "logo": "/data/logos/ff72a0dceee55011e2e4082f36e76bdd9279c56278ac4ca54c3e76c67fb5dcd1.png",
+    "sha256": "ff72a0dceee55011e2e4082f36e76bdd9279c56278ac4ca54c3e76c67fb5dcd1",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Democratic_Left_logo.png",
+    "author": "Democratic Left",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "evidence": "Wikimedia Commons · Democratic Left logo.png · Public domain · http://irishelectionliterature.wordpress.com/2012/06/02/from-1992-if-you-think-eamon-gilmore-should-be-re-elected-dont-take-any-chances-give-him-your-no-1-vote/",
+    "acquiredAt": "2026-12-26T17:23:11.690Z",
     "logoVariants": []
   }
 }

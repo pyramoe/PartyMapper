@@ -7680,7 +7680,11 @@
     "nativeName": "People First",
     "abbreviation": "PF",
     "englishName": "People First Party",
-    "ideologies": [],
+    "ideologies": [
+      "Green politics",
+      "Social justice",
+      "Environmentalism"
+    ],
     "website": "https://peoplefirstparty.je/",
     "status": "active",
     "verifiedAt": "2026-12-02",
@@ -7702,6 +7706,21 @@
         "label": "People First Party (Jersey) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392833585",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors · party history and platform (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/People_First_Party_(Jersey)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · party history and platform (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Political_parties_in_Jersey",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "People First · 2026 programme",
+        "url": "https://peoplefirstparty.je/manifesto",
+        "checkedAt": "2026-12-26"
       }
     ],
     "representation": {
@@ -7726,12 +7745,13 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2026",
+    "founded": "2026-04",
     "leader": "Nick Le Cornu (chairperson)",
     "splitFrom": [
       "Reform Jersey"
     ],
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "position": "left"
   },
   {
     "id": "gg-forward",
@@ -12936,10 +12956,17 @@
         "label": "Isle of Man Government",
         "url": "https://www.gov.im/news/2026/oct/16/council-of-ministers-unveiled",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "Isle of Man · Council of Ministers Act 1990, commencement",
+        "url": "https://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1990/1990-0003/1990-0003.pdf#page=5",
+        "checkedAt": "2026-12-26"
       }
     ],
     "catalogOnly": true,
-    "replacedByParty": "im-labour"
+    "replacedByParty": "im-labour",
+    "notes": "Date the Executive Council became the Council of Ministers.",
+    "founded": "1990-10-01"
   },
   {
     "id": "je-council",
@@ -12956,9 +12983,15 @@
         "label": "Government of Jersey",
         "url": "https://www.gov.je/News/2026/Pages/FirstCouncilMeeting.aspx",
         "checkedAt": "2026-12-17"
+      },
+      {
+        "label": "States Assembly · review of ministerial government",
+        "url": "https://www.statesassembly.je/getmedia/abf18a1a-45c4-44bc-b691-91c879002914/P.98-2020%20Ministerial%20Government%20Review%20%5BDep%20John%20Young%5D.pdf?ext=.pdf#page=6",
+        "checkedAt": "2026-12-26"
       }
     ],
     "catalogOnly": true,
-    "replacedByParty": "je-reform"
+    "replacedByParty": "je-reform",
+    "founded": "2005-12"
   }
 ]

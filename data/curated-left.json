@@ -2759,7 +2759,14 @@
     "id": "gb-left-unity",
     "qid": "Q15715532",
     "country": "GB",
-    "regions": [],
+    "regions": [
+      "GB-ENG",
+      "GB-CON",
+      "GB-NE",
+      "GB-YKS",
+      "GB-SCT",
+      "GB-WLS"
+    ],
     "nativeName": "Left Unity",
     "englishName": "Left Unity",
     "abbreviation": "LU",
@@ -2804,12 +2811,29 @@
         "label": "Left Unity (UK) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391952688",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP2045",
+        "label": "Electoral Commission · PP2045 · Great Britain · registered",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
     "relationships": [],
     "leader": "Felicity Dowling (national secretary)",
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "registrations": [
+      {
+        "id": "PP2045",
+        "approved": "2013-03-26",
+        "register": "Great Britain",
+        "areas": [
+          "England",
+          "Scotland",
+          "Wales"
+        ]
+      }
+    ]
   },
   {
     "id": "md-pcrm",
@@ -55308,6 +55332,11 @@
         "url": "https://leftarchive.ie/organisation/257",
         "label": "Irish Left Archive · founded in 1990",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "The Cedar Lounge Revolution · Dublin Spartacist Group history",
+        "url": "https://cedarlounge.wordpress.com/2025/03/31/irish-left-archive-down-with-racist-anti-traveller-attacks-dublin-spartacist-group-august-1997/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "abbreviation": "SGI",
@@ -55319,7 +55348,11 @@
       "Revolutionary Marxism"
     ],
     "position": "far-left",
-    "notes": "Absent from the current ICL contacts page. The Irish Left Archive gives no end date."
+    "notes": "Absent from the current ICL contacts page. The Irish Left Archive gives no end date.",
+    "aliases": [
+      "Dublin Spartacist Group"
+    ],
+    "founded": "1990"
   },
   {
     "id": "il-org-895",
@@ -61325,9 +61358,21 @@
         "url": "https://lis-isl.org/?p=53362",
         "label": "ISL · ITO congress, 23–25 May 2025",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "ABAA · In Defense of Marxism, bulletin of British Supporters of the ITO",
+        "url": "https://www.abaa.org/book/1344163933",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "notes": "The ITO voted in May 2025 to dissolve into the International Socialist League. The fate of this national group was not reported."
+    "notes": "The ITO voted in May 2025 to dissolve into the International Socialist League. The fate of this national group was not reported.",
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ]
   },
   {
     "id": "gb-org-1123",
@@ -61362,6 +61407,11 @@
         "url": "https://web.archive.org/web/20231208225854/https://www.consistent-democrats.org/",
         "label": "Wayback Machine · indexed capture 2023-12-08 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Consistent Democrats · constitution",
+        "url": "https://www.consistent-democrats.org/constitution/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.consistent-democrats.org/",
@@ -61376,7 +61426,8 @@
     "position": "far-left",
     "internationalAffiliations": [
       "LCFI / Liaison Committee for the Fourth International"
-    ]
+    ],
+    "notes": "As the Trotskyist Faction, the group adopted its constitution in May 2020."
   },
   {
     "id": "gb-org-544",
@@ -61517,6 +61568,16 @@
         "label": "RCIT / Revolutionary Communist International Tendency · roster evidence",
         "url": "https://www.thecommunists.net/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "RCIT · Building the Revolutionary Party in Theory and Practice",
+        "url": "https://www.thecommunists.net/theory/rcit-party-building/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "RCIT · British organisation",
+        "url": "https://www.thecommunists.net/what-we-stand-for/our-sections/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -61524,7 +61585,12 @@
     ],
     "website": "https://rcitbritain.wordpress.com/",
     "notes": "The latest posts read date from July 2017.",
-    "englishName": "Revolutionary Communist International Tendency – Britain"
+    "englishName": "Revolutionary Communist International Tendency – Britain",
+    "ideologies": [
+      "Revolutionary Marxism",
+      "Marxism",
+      "Socialism"
+    ]
   },
   {
     "id": "gb-org-3145",
@@ -61568,6 +61634,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · color",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1361850509",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · party history and platform (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Alliance_(England)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "wikipedia": [
@@ -61578,12 +61649,20 @@
       "Socialism"
     ],
     "color": "#FF0000",
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "position": "left"
   },
   {
     "id": "gb-org-916",
     "country": "GB",
-    "regions": [],
+    "regions": [
+      "GB-ENG",
+      "GB-CON",
+      "GB-NE",
+      "GB-YKS",
+      "GB-SCT",
+      "GB-WLS"
+    ],
     "nativeName": "Socialist Equality Party",
     "abbreviation": "SEP",
     "status": "active",
@@ -61624,6 +61703,11 @@
         "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
         "label": "UK Parliament · 2024 results by party",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP633",
+        "label": "Electoral Commission · PP633 · Great Britain · registered",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -61659,7 +61743,20 @@
         "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
         "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "registrations": [
+      {
+        "id": "PP633",
+        "approved": "2007-02-27",
+        "register": "Great Britain",
+        "areas": [
+          "England",
+          "Scotland",
+          "Wales"
+        ]
+      }
+    ],
+    "aliases": []
   },
   {
     "id": "gb-org-1124",
@@ -61694,6 +61791,11 @@
         "url": "https://web.archive.org/web/20240104105943/https://socialistfight.com/",
         "label": "Wayback Machine · indexed capture 2024-01-04 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Socialist Fight · first issue, winter/spring 2009",
+        "url": "https://socialistfight.com/wp-content/uploads/2013/07/socialist-fight-no-1.pdf#page=2",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -61707,7 +61809,9 @@
     "website": "https://socialistfight.com/",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Its website presents Trotskyist politics under the heading Revolutionary Socialism."
-    ]
+    ],
+    "notes": "The first issue of Socialist Fight announced the launch in winter/spring 2009.",
+    "founded": "2009"
   },
   {
     "id": "gb-org-543",
@@ -61750,6 +61854,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7551747",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia contributors · party history and platform (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Socialist_Resistance",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -61765,7 +61874,8 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Socialist_Resistance",
       "https://es.wikipedia.org/wiki/Resistencia_Socialista"
-    ]
+    ],
+    "position": "far-left"
   },
   {
     "id": "gb-org-942",
@@ -61805,6 +61915,11 @@
         "url": "https://web.archive.org/web/20240313215808/https://iclfi.org/gbr",
         "label": "Wayback Machine · indexed capture 2024-03-13 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Workers Hammer · thirtieth anniversary history",
+        "url": "https://old.iclfi.org/english/wh/203/thirtyyears.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -61819,7 +61934,8 @@
       "Socialism",
       "Revolutionary Marxism"
     ],
-    "position": "far-left"
+    "position": "far-left",
+    "founded": "1978"
   },
   {
     "id": "gb-org-1451",
@@ -62032,10 +62148,19 @@
         "url": "https://web.archive.org/web/20231202081305/https://www.workersinternationalnetwork.net/",
         "label": "Wayback Machine · indexed capture 2023-12-02 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Roger Silverman · What is WIN?",
+        "url": "https://aplutsoc.org/wp-content/uploads/2021/05/what-is-win_rsilverman_may-2021.pdf#page=1",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://workersinternationalnetwork.net/",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "ideologies": [
+      "Socialism",
+      "Internationalism"
+    ]
   },
   {
     "id": "us-org-1051",
@@ -63661,6 +63786,11 @@
         "label": "Wikidata · profile and language links (CC0)",
         "url": "https://www.wikidata.org/wiki/Q8034785",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "English Wikipedia contributors · party history and platform (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Workers_International_to_Rebuild_the_Fourth_International",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://workersinternational.info/",
@@ -63669,6 +63799,13 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Workers_International_to_Rebuild_the_Fourth_International",
       "https://fr.wikipedia.org/wiki/Internationale_ouvri%C3%A8re_pour_la_reconstruction_de_la_Quatri%C3%A8me_Internationale"
+    ],
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism",
+      "Socialism"
     ]
   },
   {

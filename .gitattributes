@@ -1,2 +1,3 @@
 # Content-addressed artwork must retain the bytes recorded in the logo index.
 data/logos/* -text whitespace=cr-at-eol
+data/logo-originals/*.bin binary

@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## UK registers and island party histories, 26 December 2026
+
+Open any United Kingdom party's details and expand **Browse UK party registrations**. Search by Electoral Commission number, registered name, alternative name or ballot description. The 388 current and 1,375 former registrations are available offline. The register keeps separate entries for Northern Ireland, Great Britain and minor parties. Its external links open only on request.
+
+This pass changed 595 source rows, including 345 additions and 317 net new election returns. Democratic Left results retain the two established historical IDs. Registrations for Solidarity in England and Northern Ireland are separate from the former Scottish organization. Registration dates are distinct from founding dates. The browser test checks both registration states and searches for Resume NI. The focused tests also check historical vote totals, references, emblem coverage and regional availability. See COVERAGE.md for sources and remaining gaps.
+
 ## Italian election history and emblems, 26 December 2026
 
 Added an offline regional ballot browser to Italian profiles. Choose a region or autonomous province, then a year, and filter by list name. The 281 tables include unsuccessful tickets alongside seat winners. Separate list votes and regional scope keep presidential votes and council allocations out of national rankings.

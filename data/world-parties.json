@@ -272826,7 +272826,7 @@
     "nativeName": "Democratic Left Scotland",
     "englishName": "Democratic Left Scotland",
     "abbreviation": "DLS",
-    "founded": "1991",
+    "founded": "1998",
     "position": "left",
     "color": "#B91C1C",
     "website": "https://democraticleft.scot/",
@@ -272834,7 +272834,7 @@
       "PEL / Party of the European Left"
     ],
     "status": "unverified",
-    "notes": "Scottish democratic socialist organization; partner/observer of the Party of the European Left (PEL). The December 2026 review found this party in the associated members section of the European Left directory.",
+    "notes": "Scottish democratic socialist organization; partner/observer of the Party of the European Left (PEL). The December 2026 review found this party in the associated members section of the European Left directory. The predecessor Democratic Left was established in 1991. Democratic Left Scotland became a separate unincorporated association in 1998.",
     "sourceNotes": [
       "PEL official directory"
     ],
@@ -272843,9 +272843,23 @@
         "label": "PEL · associated member",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Malcolm Combe · case note on Canning v Glasgow Caledonian University, Scots Law Times 2016",
+        "url": "https://pure.strath.ac.uk/ws/portalfiles/portal/93917810/Combe_SLT2016_Communist_ideas_Scots_property_law_Canning_v_Glasgow_Caledonian_University.pdf#page=1",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Scottish Greens · Democratic Left Scotland and its political aims",
+        "url": "https://greens.scot/blog/david-maclennan-a-cultural-legacy",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "ideologies": [
+      "Progressivism",
+      "Anti-capitalism"
+    ]
   },
   {
     "id": "fr-grs",
@@ -274529,7 +274543,8 @@
     "englishName": "Mebyon Kernow",
     "abbreviation": "MK",
     "aliases": [
-      "MK"
+      "MK",
+      "Mebyon Kernow - The Party for Cornwall"
     ],
     "position": "centre to centre-left",
     "color": "#EAB308",
@@ -274579,6 +274594,11 @@
         "url": "https://mebyonkernow.org/our-team/",
         "label": "Mebyon Kernow · current leadership and elected councillors",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP58",
+        "label": "Electoral Commission · PP58 · Great Britain · registered",
+        "checkedAt": "2026-12-26"
       }
     ],
     "mapSelectable": true,
@@ -274586,7 +274606,17 @@
     "governmentRole": "extraparliamentary",
     "leader": "Dick Cole",
     "leaderAsOf": "2026-12-25",
-    "qid": "Q161957"
+    "qid": "Q161957",
+    "registrations": [
+      {
+        "id": "PP58",
+        "approved": "1999-02-25",
+        "register": "Great Britain",
+        "areas": [
+          "England"
+        ]
+      }
+    ]
   },
   {
     "id": "ar-cafa",
@@ -391082,9 +391112,115 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q985706?oldid=2472480014",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.ark.ac.uk/elections/ff96.htm",
+        "label": "ARK Northern Ireland Elections · 1996 Northern Ireland Forum election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1998_Northern_Ireland_Assembly_election",
+        "label": "Wikipedia contributors (CC BY-SA 4.0) · 1998 Northern Ireland Assembly election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://education.niassembly.gov.uk/sites/default/files/2023-12/The%20Performance%20of%20Parties%20in%20Elections%20Since%201998.pdf",
+        "label": "Northern Ireland Assembly · historic first preference totals, appendix 2",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2003_Northern_Ireland_Assembly_election",
+        "label": "Wikipedia contributors (CC BY-SA 4.0) · 2003 Northern Ireland Assembly election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2007_Northern_Ireland_Assembly_election",
+        "label": "Wikipedia contributors (CC BY-SA 4.0) · 2007 Northern Ireland Assembly election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ark.ac.uk/elections/flg97.htm",
+        "label": "ARK Northern Ireland Elections · 1997 Northern Ireland local elections",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ark.ac.uk/elections/flg01.htm",
+        "label": "ARK Northern Ireland Elections · 2001 Northern Ireland local elections",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ark.ac.uk/elections/flg05.htm",
+        "label": "ARK Northern Ireland Elections · 2005 Northern Ireland local elections",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
+      {
+        "election": "2007 Northern Ireland Assembly election",
+        "date": "2007-03-07",
+        "scope": "regional",
+        "votes": 10452,
+        "voteShare": 1.51,
+        "seats": 0,
+        "totalSeats": 108,
+        "source": "https://en.wikipedia.org/wiki/2007_Northern_Ireland_Assembly_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2005 Northern Ireland local elections",
+        "date": "2005-05-05",
+        "scope": "regional",
+        "votes": 734,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 582,
+        "source": "https://www.ark.ac.uk/elections/flg05.htm",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2003 Northern Ireland Assembly election",
+        "date": "2003-11-26",
+        "scope": "regional",
+        "votes": 5700,
+        "voteShare": 0.82,
+        "seats": 1,
+        "totalSeats": 108,
+        "source": "https://en.wikipedia.org/wiki/2003_Northern_Ireland_Assembly_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2001 Northern Ireland local elections",
+        "date": "2001-06-07",
+        "scope": "regional",
+        "votes": 4763,
+        "voteShare": 0.6,
+        "seats": 2,
+        "totalSeats": 582,
+        "source": "https://www.ark.ac.uk/elections/flg01.htm",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1998 Northern Ireland Assembly election",
+        "date": "1998-06-25",
+        "scope": "regional",
+        "votes": 36541,
+        "voteShare": 4.51,
+        "seats": 5,
+        "totalSeats": 108,
+        "source": "https://en.wikipedia.org/wiki/1998_Northern_Ireland_Assembly_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1997 Northern Ireland local elections",
+        "date": "1997-05-21",
+        "scope": "regional",
+        "votes": 2945,
+        "voteShare": 0.47,
+        "seats": 4,
+        "totalSeats": 582,
+        "source": "https://www.ark.ac.uk/elections/flg97.htm",
+        "checkedAt": "2026-12-26"
+      },
       {
         "election": "1997 United Kingdom general election",
         "date": "1997-05-01",
@@ -391093,6 +391229,17 @@
         "totalSeats": 659,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390143798",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1996 Northern Ireland Forum election",
+        "date": "1996-05-30",
+        "scope": "regional",
+        "votes": 27774,
+        "voteShare": 3.69,
+        "seats": 3,
+        "totalSeats": 110,
+        "source": "https://www.ark.ac.uk/elections/ff96.htm",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -391431,6 +391578,17 @@
     ],
     "results": [
       {
+        "election": "1993 Northern Ireland local elections",
+        "date": "1993-05-19",
+        "scope": "regional",
+        "votes": 1730,
+        "voteShare": 0.27,
+        "seats": 3,
+        "totalSeats": 582,
+        "source": "https://www.ark.ac.uk/elections/flg93.htm",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1992 United Kingdom general election",
         "date": "1992-04-09",
         "voteShare": 2.5,
@@ -391459,6 +391617,17 @@
         "totalSeats": 17,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388972342",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1982 Northern Ireland Assembly election",
+        "date": "1982-10-20",
+        "scope": "regional",
+        "votes": 14916,
+        "voteShare": 2.36,
+        "seats": 1,
+        "totalSeats": 78,
+        "source": "https://www.ark.ac.uk/elections/fa82.htm",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -391476,6 +391645,21 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q7879995",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.ark.ac.uk/elections/fa82.htm",
+        "label": "ARK Northern Ireland Elections · 1982 Northern Ireland Assembly election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://education.niassembly.gov.uk/sites/default/files/2023-12/The%20Performance%20of%20Parties%20in%20Elections%20Since%201998.pdf",
+        "label": "Northern Ireland Assembly · historic first preference totals, appendix 2",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ark.ac.uk/elections/flg93.htm",
+        "label": "ARK Northern Ireland Elections · 1993 Northern Ireland local elections",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founders": [

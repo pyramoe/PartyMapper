@@ -20,6 +20,22 @@ await withPage(async ({ call, run, query, click, change, errors }) => {
   const layer = '#map-canvas [data-geometry-id="SE-SAMI"]';
 
   await click('[data-region-choice="europe"]');
+  await click('[data-territory="GB"]');
+  await click('[data-party-detail="gb-lab"]');
+  await click('.pm-uk-register summary');
+  await eventually(() => query('.pm-uk-register tbody tr'), 'offline UK register');
+  const registrationRows = () => run(() => document.querySelectorAll('.pm-uk-register tbody tr').length);
+  assert.equal(await registrationRows(), 388);
+  await change('.pm-uk-register select[aria-label="Registration status"]', 'Deregistered');
+  assert.equal(await registrationRows(), 1375);
+  await run(() => {
+    const search = document.querySelector('.pm-uk-register input');
+    search.value = 'PP14009';
+    search.dispatchEvent(new Event('input'));
+  });
+  assert.equal(await registrationRows(), 1);
+  assert.match(await run(() => document.querySelector('.pm-uk-register tbody').textContent), /Resume Party.*2026-11-04/);
+  await click('[data-party-detail="gb-lab"]');
   await click('[data-territory="IT"]');
   await click('[data-party-detail="it-pd"]');
   await click('.pm-italy-history summary');

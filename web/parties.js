@@ -1,4 +1,5 @@
 import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
+import { registrationView } from './uk-registration-view.js';
 import { coalitionLabel } from './coalitions.js';
 import { regionalFocus } from './regional.js';
 import { sanitizeLogoSVG } from './svg-sanitize.js';
@@ -758,6 +759,11 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   add("Map coverage", party.transnationalScope);
   add("Coverage evidence", party.coverageNote);
   add("Founded", party.founded);
+  if (party.registrations?.length) {
+    add("Electoral Commission", party.registrations.map(r => el("div", {},
+      sourceLink("https://search.electoralcommission.org.uk/api/pdf/Registrations/" + r.id, r.id),
+      " · " + r.register + " · Registered " + r.approved + (r.ended ? " · Deregistered " + r.ended : ""))));
+  }
   add("Catalog category", party.organizationType);
   if (party.relatedTerritories?.length) {
     const names = new Intl.DisplayNames(["en"], { type: "region" });
@@ -862,6 +868,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   }
   add("Local results", array(party.localResults).map(localElectionDetails));
   if (ballotCountries[party.country]) add(ballotCountries[party.country], ballotResults(party.country));
+  if (party.country === "GB") add("Party register", registrationView(el, sourceLink));
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
   add("Wikipedia roster", currentRoster(party).join(" • "));
