@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Parliamentary profile gaps, 26 December 2026
+
+Reviewed parliamentary records first, then extended coverage to smaller parties listed in the same sources. Election registers in Sri Lanka, Pakistan, India and the Dominican Republic provide office locations. Philippine campaign links come from the 2025 COMELEC register. The Canadian Senate debate of 27 November 2024 identifies all eleven original members of the Canadian Senators Group. Parliamentary group founders refer to the formation of that group. Earlier organizations and later registrations can have different dates.
+
+Added leaders, issue priorities, ballot aliases, links and formation details. Excluded sites now hosting unrelated material and disputed dates. Kept the Crossbench Office location without assigning the Crossbenchers a founding year or ideology. The Armenian New Era Party formed in September 2024 and registered in 2025. All 195 IDs resolved in the editor catalog.
+
 ## Parliamentary profiles and Nordic Council groups, 26 December 2026
 
 Matched 48 Philippine party-list organizations to the COMELEC ballot. Added results for 35 lists in 2022 and 20 in 2019, retaining subsequent results. Checked percentages against 36,416,604 and 27,884,790 valid party-list votes respectively. Added votes to existing results for 12 Senegalese and ten Liberian lists without changing seats. The Guatemalan register supplies party offices and secretaries-general. The Dominican PSC retains both earlier names. Conflicting foundation dates for the Dominican APD and Malawi Freedom Party remain unresolved.

@@ -374,6 +374,9 @@ export function coalitionCatalog(imported, curated) {
   for (const [id, language, revision, title, fields] of allianceDetails) {
     patch(id, fields, `https://${language}.wikipedia.org/w/index.php?oldid=${revision}`, title + ' · Wikipedia infobox');
   }
+  patch('lk-tamil-progressive-alliance', { headquarters: ['Kohuwala'] },
+    'https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=4',
+    'Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 36');
   // Roles of alliances and small members that no other record holds, as in the seat charts.
   patch('in-kdp', {}, 'https://en.wikipedia.org/wiki/Kerala_Democratic_Party', 'Kerala Democratic Party · Wikipedia (CC BY-SA 4.0)');
   const role = (ids, governmentRole, url) => { for (const id of ids.split(' ')) patch(id, { governmentRole }, url, 'Role in parliament'); };
@@ -382,6 +385,12 @@ export function coalitionCatalog(imported, curated) {
   role('br-fe', 'government', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Brazil)');
   role('br-psdb-cid', 'opposition', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_(Brazil)');
   role('my-grs', 'government', 'https://en.wikipedia.org/wiki/Dewan_Rakyat');
+  patch('am-araj', { founded: '2024', leader: 'Sevak Khachatryan', leaderAsOf: '2026-05-22', position: 'centre-right' },
+    'https://evnreport.com/elections/election-primer-whos-who/', 'EVN Report · formation, leadership and position');
+  patch('am-araj', { website: 'https://arajpoliticalparty.com/', headquarters: ['Yerevan'] },
+    'https://arajpoliticalparty.com/', 'Forward Party · contact location');
+  patch('am-araj', { aliases: ['ԱՌԱՋ', 'Araj'] },
+    'https://www.arfd.am/new/news/86442/', 'Armenian Revolutionary Federation · alliance partner and executive committee chair');
   role('am-araj', 'opposition', 'https://en.wikipedia.org/wiki/National_Assembly_(Armenia)');
   role('bg-sdp bg-dnn', 'government', 'https://www.cik.bg/bg/decisions/4528/2026-03-03');
   // One alliance can be read from several pages: the first row gives the year and

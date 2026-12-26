@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary profile gaps, 26 December 2026
+
+Compared eight basic fields on active profiles linked to national chambers. The 195 profiles updated in this pass span 64 countries and territories. Of these, 142 have national seats and 154 have positive representation at some level in the editor. Added 95 founder lists, 59 office locations, 13 founding dates and 30 web links, including 25 Facebook campaign pages identified by the Philippine Commission on Elections. Founder lists can be partial. Registered offices and contact locations are distinguished in the sources.
+
+The base catalog still lacks 1,257 founding dates, 3,688 websites, 1,587 ideology lists and 1,444 positions among active profiles. Coalition and roster records can supply additional fields. A campaign page is evidence of a registered link for that election. It need not remain the party’s current homepage.
+
 ## Parliamentary profiles and Nordic Council groups, 26 December 2026
 
 Updated 186 more profiles in this pass, including 159 with a positive seat count after the editor applies chamber records. Of these 186, 25 were also in the preceding Wikidata pass. The two passes cover 3,285 distinct IDs across 201 country and territory codes. Of these, 1,574 are active and 449 have a positive seat count in the editor. The second pass added 55 Philippine party-list election results, filled 22 vote totals and 21 vote shares in Senegal and Liberia, and linked 48 parties to four Nordic Council groups. A roster entry describes an affiliation and does not assign a seat or transmit ideology.
