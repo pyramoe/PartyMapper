@@ -1,5 +1,21 @@
 # PartyMapper work log
 
+## Party lists, organizations and membership, 26 December 2026
+
+Matched 113 election totals to 103 profiles. The 2022 and 2026 Danish elections overlap. Poland uses electoral lists, including United Right under pl-pis, without attributing the total to constituent parties. Used official New Zealand party votes where seats and shares matched. National's 48 election seats differ from the 49 in the catalog. Left its result and the two small parties with differently rounded percentages for review.
+
+An independent check against Taiwan’s Central Election Commission found six discrepancies in a secondary table. Used official totals for 13 lists and corrected the shares for tw-obasan, tw-gpt, tw-tsp and tw-pfp. The three largest parties retain combined seats. Suriname’s 14 lists reconciled to 273,444 votes and 51 seats.
+
+VPDP’s 2011 founding year comes from a secondary source. IPU confirms a seat by 2012, ruling out 2016. Replaced the LPGMA domain showing gambling content with the campaign page listed by COMELEC. Kept the archived People’s Reform Party page as evidence. NRPUP decentralization and anti-corruption tags describe policy research themes.
+
+Next checks include current Jalisco status and scope for mx-futuro and mx-hagamos before using the 2023 IEPC rolls, and independent verification of the bw-bcp count. Excluded the contested ug-upc estimate, a 2020 ls-dc office caption and the FPJ foundation chair as evidence of party leadership. Liberia’s MOVEE has conflicting office and leadership reports.
+
+Follow-up sources for the next pass
+
+- Check the [Port Waikato by-election](https://elections.nz/media-and-news/2023/port-waikato) and [October results](https://electionresults.govt.nz/electionresults_2023/) when separating National’s 48 general election seats from its later 49. Check historical membership for [au-greens](https://greens.org.au/sites/default/files/2020-04/2020Leadership-Plebiscite-Questions-and-Arguments.pdf#page=1) and [nz-top](https://thespinoff.co.nz/politics/12-08-2019/top-powers-up-on-an-oily-rag-after-the-post-gareth-civil-war).
+- Review the [Botswana Gazette report](https://www.thegazette.news/wp-content/uploads/2023/07/20-JUL-23.pdf#page=9) as a dated lower bound for bw-bcp and confirm bw-ap headquarters against the [party constitution](https://www.ap.org.bw/wp-content/uploads/2024/11/ALLIANCE-FOR-PROGRESSIVES-CONSTITUTION-27.10.2017.pdf#page=9).
+- Check [Jalisco registration loss](https://www2.iepcjalisco.org.mx/proceso-electoral-2024/2024/11/27/aprueba-iepc-jalisco-perdida-de-registro-de-los-partidos-politicos-hagamos-y-futuro/) separately from liquidation or dissolution. Compare the [local Humanista registration](https://www.iepcjalisco.org.mx/sites/default/files/sesiones-de-consejo/consejo%20general/2026-10-30/10iepc-acg-064-2026.pdf#page=9) with federal records before adding an organization.
+
 ## Parliamentary vote totals and party registers, 26 December 2026
 
 Matched totals to election and chamber, using German second votes, Lithuanian party lists, Malta first preferences and Romania's Chamber of Deputies. Restored all eight totals identified in the preceding batch in the curated records the editor reads. Checked the loaded catalog against the source rows and compared all 18,784 result observations for changes to seats and vote shares.

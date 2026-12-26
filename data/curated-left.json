@@ -1619,7 +1619,8 @@
         "election": "2022 Slovenian parliamentary election",
         "voteShare": 4.46,
         "seats": 5,
-        "source": "https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election",
+        "votes": 53234
       },
       {
         "date": "2024-06-09",
@@ -1648,6 +1649,10 @@
       {
         "url": "https://www.levica.si/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 parliamentary votes"
       }
     ],
     "quality": "verified",
@@ -2825,7 +2830,8 @@
         "election": "2022 Danish general election",
         "voteShare": 5.13,
         "seats": 9,
-        "source": "https://en.wikipedia.org/wiki/2022_Danish_general_election"
+        "source": "https://en.wikipedia.org/wiki/2022_Danish_general_election",
+        "votes": 181452
       },
       {
         "date": "2024-06-09",
@@ -2839,7 +2845,8 @@
         "election": "Parliamentary election",
         "voteShare": 6.34,
         "seats": 11,
-        "source": "https://www.atlaselections.com/explore/countries/denmark/elections"
+        "source": "https://www.atlaselections.com/explore/countries/denmark/elections",
+        "votes": 226037
       },
       {
         "election": "2015 Danish general election",
@@ -2939,6 +2946,14 @@
         "label": "Folketing · government role",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391317002",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Danish_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 parliamentary votes"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2026 parliamentary votes"
       }
     ],
     "quality": "verified",
@@ -85972,6 +85987,10 @@
         "label": "Congress for Democratic Change · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388984362",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.necliberia.org/others.php?e49c7921cb156014099756961908d03f94e3584c=MTk2NQ%3D%3D",
+        "label": "National Elections Commission of Liberia — headquarters inspections in Monrovia, 27 August 2026"
       }
     ],
     "verifiedAt": "2026-12-22",
@@ -85980,7 +85999,10 @@
       "George Weah"
     ],
     "position": "big tent",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Monrovia"
+    ]
   },
   {
     "id": "affiliation-add-adafp-sz-audp",
@@ -86665,9 +86687,32 @@
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Musa_Bility",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "url": "https://www.necliberia.org/others.php?e49c7921cb156014099756961908d03f94e3584c=MTk2NQ%3D%3D",
+        "label": "National Elections Commission of Liberia — headquarters inspections in Monrovia, 27 August 2026"
+      },
+      {
+        "url": "https://cmclib.com/news-and-event/event-details/12",
+        "label": "Citizens Movement for Change — political leader and Monrovia headquarters"
+      },
+      {
+        "url": "https://www.cmclib.com/about/who-we-are",
+        "label": "Citizens Movement for Change — values and mission"
       }
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "headquarters": [
+      "Monrovia"
+    ],
+    "leader": "Musa Hassan Bility",
+    "leaderAsOf": "2025-07-24",
+    "ideologies": [
+      "Social justice",
+      "Anti-corruption",
+      "Patriotism",
+      "Good governance"
+    ]
   },
   {
     "id": "cg-car",

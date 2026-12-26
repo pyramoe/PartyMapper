@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Party lists, organizations and membership, 26 December 2026
+
+Updated 153 profiles across 29 countries, including 88 directly tied to national seats and 103 with seats at any level. Added 113 parliamentary vote totals across nine countries and corrected four Taiwanese vote shares. One result appears in two underlying records. Seat counts and territorial restrictions are unchanged.
+
+Added 20 founder lists, four Brazilian predecessor lists, 13 office locations, six leaders, nine sets of issue or ideology tags and one alias. Founder lists can be partial. Updated three website fields and corrected one founding year. Added five dated membership figures for gy-pncr, sr-vhp, ke-jubilee, mw-utm and ma-rni. These are reported counts or lower bounds. UTM includes minors. The active base catalog still has 3,662 missing websites and 1,574 missing ideology lists.
+
 ## Parliamentary vote totals and party registers, 26 December 2026
 
 Updated 225 profiles across 34 countries and territories, including 75 linked directly to national seats and 122 with seats at any level. Added 142 new vote totals and made eight existing totals visible in the editor. German CSU, Greens, AfD and SPD observations still need list and total seats reconciled. Luxembourg needs separate treatment for its voting system.
