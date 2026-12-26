@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Optional organization hierarchy, 26 December 2026
+
+Added **Show hierarchy** to the picker’s **Sort & filter** controls in **Election result** order and to **Parliament → Organizations**. The shared checkbox starts on. The browser remembers the setting separately from maps. If browser storage is unavailable, the choice lasts for the session. Flat mode ranks individual picker rows, limits searches to matches and lists each linked organization once in Parliament. Switching back restores collapsed groups.
+
 ## Egypt, 26 December 2026
 
 Added 32 organizations across the two domestic catalogs. Retained the curated 1921 Egyptian Communist Party as the single record for that organization. Updated 116 existing records and added 83 net election results. Corrected duplicate 2011–12 entries, preserved historical identities and linked dated rosters to their parties. The 2015 For the Love of Egypt list and the subsequent Support Egypt parliamentary bloc have separate IDs. Kept existing IDs and moved the misplaced Reform and Renaissance name and leadership source to the separate party. The Egyptians Party retains its former names. Reviewed the Nubian Nile registration attempt and kept the nationwide map scope. [Coverage notes](COVERAGE.md#egypt-26-december-2026) describe the remaining identification, status, date, vote and artwork gaps.

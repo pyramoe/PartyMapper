@@ -73,9 +73,9 @@ For ideology, compare **Ideologies** with **Ideologies (stored)** and inspect **
 
 The party picker and database table have separate ordering controls. In the picker, status and profile information affect the initial ranking. A record with no usable website, Wikipedia link or logo and just one or two distinct ideologies ranks near the end, ahead of empty profiles. Ranking ties can use reported membership, then profile completeness and name.
 
-In **Election result** order, the picker places groups under the closest visible host in the same status tier, even when the host has a more complete profile. For example, in Sudan, `sd-gslf` appears under `sd-srf`, which appears under `sd-tasis`. Filtering out a parent can move its children under a visible ancestor. An independent ally can stand separately. A defunct group stays apart from an active parent, and a group holding territory can nest only under another group holding territory.
+In **Election result** order with **Show hierarchy** enabled (the default), the picker places groups under the closest visible host in the same status tier, even when the host has a more complete profile. For example, in Sudan, `sd-gslf` appears under `sd-srf`, which appears under `sd-tasis`. Filtering out a parent can move its children under a visible ancestor. An independent ally can stand separately. A defunct group stays apart from an active parent, and a group holding territory can nest only under another group holding territory.
 
-A family takes the position of its highest-ranked member. An exact search can promote a matching family. Other sort modes show individual rows and return only matches when searching. **Name** orders records alphabetically within their ranking groups. **Membership** compares organizations across all groups, largest reported count first, with missing counts last.
+A family takes the position of its highest-ranked member. An exact search can promote a matching family. Uncheck **Show hierarchy** in **Sort & filter** to rank each organization separately and return only matches when searching. Other sort modes always show individual rows. **Name** orders records alphabetically within their ranking groups. **Membership** compares organizations across all groups, largest reported count first, with missing counts last.
 
 The picker's **Election result** order can use recorded seat counts to place a party whose vote share is missing. That estimate affects ordering only. Check **Vote %** and the dated result in the database before quoting a percentage.
 
@@ -85,7 +85,7 @@ Select a territory and open **Parliament**. Check the selected chamber and its s
 
 - **Seats** shows the chamber breakdown. Select groups to add their seats and compare the total with the majority threshold. This arithmetic does not establish a political agreement.
 - **Members** links people to party, parliamentary group and caucus records where member lists exist. Member coverage varies by chamber. An absent person or group can reflect an incomplete list.
-- **Organizations** shows parliamentary groups, caucuses, factions and related organizations. Inspect the links to the host parties. A group can work in more than one party or alongside one.
+- **Organizations** shows parliamentary groups, caucuses, factions and related organizations. A group can work in more than one party or alongside one. Uncheck **Show hierarchy** to list each organization once. Open its profile to inspect all its links. This checkbox also updates the party picker.
 
 For an electoral alliance, compare the [coalition membership notes](coalitions.md) and [joint-list evidence](joint-lists.md). Avoid adding a list's result to the same seats already attributed to its members.
 

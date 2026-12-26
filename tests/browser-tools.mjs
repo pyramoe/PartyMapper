@@ -82,8 +82,27 @@ await withPage(async ({ call, run, query, text, click, errors }) => {
   await run(() => document.querySelector('[data-party-choice="us-dsa-springs"]').focus());
   await key('ArrowLeft');
   assert.equal(await run(() => document.activeElement.dataset.partyChoice), 'us-dsa');
+  const hierarchy = '.pm-party-panel [name=showHierarchy]';
+  await run(() => window.drawWholeList());
+  const grouped = await listed();
   await click('.pm-fold-all');
   assert.ok(!await query('.pm-party-results .is-part'), 'every family is closed');
+  // Flat mode restores even collapsed members, each at its own election rank.
+  await click('.pm-filter-toggle');
+  assert.ok(await run(selector => document.querySelector(selector).checkVisibility() && document.querySelector(selector).checked, hierarchy));
+  await click(hierarchy);
+  await run(() => window.drawWholeList());
+  const flat = await listed();
+  assert.deepEqual(flat.toSorted(), grouped.toSorted());
+  assert.notDeepEqual(flat, grouped);
+  assert.ok(!await query('.pm-party-results [data-depth], [data-family], .pm-fold-all:not([hidden])'));
+  await find('Democratic Socialists of America');
+  assert.ok(await choice('us-dsa') && !await choice('us-dsa-springs'), 'flat search returns only matches');
+  await click('.pm-clear-filters');
+  assert.ok(await query(hierarchy + ':not(:checked)'));
+  await click(hierarchy);
+  await click('.pm-filter-toggle');
+  assert.ok(await query('.pm-fold-all[data-fold=open]:not([hidden])'), 'restored the collapsed tree');
   await click('.pm-fold-all');
   await run(() => window.drawWholeList());
   assert.ok(await choice('us-dsa-springs') && await choice('us-nd-demnpl'), 'every family is open');

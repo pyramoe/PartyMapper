@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ call, run, query, text, click, change, errors }) => {
+await withPage(async ({ call, run, query, text, click, change, reload, errors }) => {
   const count = selector => run(selector => document.querySelectorAll(selector).length, selector);
   const clickText = (selector, words) => run((selector, words) => [...document.querySelectorAll(selector)].find(item => item.textContent.includes(words)).click(), selector, words);
 
@@ -55,6 +55,20 @@ await withPage(async ({ call, run, query, text, click, change, errors }) => {
   assert.match(await text('.parliament-body'), /takes office 2027-01-03/);
   await click('.organization-back');
   assert.ok(await count('.organization-tree ul ul .organization-card') > 5);
+  const hierarchy = '#parliament-view [name=showHierarchy]';
+  assert.ok(await query(hierarchy + ':checked'));
+  const organizations = () => run(() => [...document.querySelectorAll('.organization-card strong')].map(node => node.textContent).sort());
+  const names = await organizations();
+  await click(hierarchy);
+  assert.equal(await count('.organization-tree ul'), 0);
+  assert.deepEqual(await organizations(), [...new Set(names)]);
+  assert.ok(await query('.pm-party-panel [name=showHierarchy]:not(:checked)'));
+  assert.ok(!await query('.pm-party-results [data-family]'));
+  await clickText('.organization-card', 'Democratic Socialists of America');
+  assert.match(await text('.organization-facts'), /Works alongside.*Includes/);
+  await click('.organization-back');
+  await click(hierarchy);
+  assert.ok(await query('.pm-party-panel [name=showHierarchy]:checked'));
 
   // A tree starts at the topmost alliance, and a profile names every level above.
   await change('#parliament-country', 'IL');
@@ -105,6 +119,12 @@ await withPage(async ({ call, run, query, text, click, change, errors }) => {
     await click('#parliament-tab-' + tab);
     assert.ok(await run(() => { const body = document.querySelector('.parliament-body'); return body.scrollWidth <= body.clientWidth && body.getBoundingClientRect().right <= innerWidth; }), tab + ' fits');
   }
+  await click(hierarchy);
+  await reload('flat organization preference after reload');
+  await click('#open-parliament');
+  await click('#parliament-tab-organizations');
+  assert.ok(await query(hierarchy + ':not(:checked)'));
+  assert.equal(await count('.organization-tree ul'), 0);
   assert.deepEqual(errors, []);
   console.log('Parliament seats, members and organizations passed.');
 });

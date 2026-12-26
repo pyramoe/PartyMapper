@@ -1209,6 +1209,10 @@ const ROWS_AT_ONCE = 20, DRAW_AHEAD = 1200, USUAL_HEIGHT = 88;
 
 /** Attach the selector and database editor to one persistent DOM mount point. */
 export function createPartyPanel(root, actions) {
+  const { hierarchy } = actions;
+  const hierarchyInput = el("input", { type: "checkbox", name: "showHierarchy", checked: hierarchy.enabled });
+  hierarchyInput.addEventListener("change", () => hierarchy.set(hierarchyInput.checked));
+  const hierarchyLabel = el("label", { className: "check compact", title: "Group member parties under alliances and caucuses under parties" }, hierarchyInput, "Show hierarchy");
   let state = null;
   let databaseOpen = false;
   let editor = null;
@@ -1319,7 +1323,16 @@ export function createPartyPanel(root, actions) {
         make("ideology", "Filter by ideology", [["", "Any ideology"], ...options(ideologiesOf)]),
         make("affiliation", "Filter by affiliation", [["", "Any affiliation"], ...options(formatAffiliation)]),
       ),
+      hierarchyLabel,
     );
+  }
+
+  function refreshHierarchy() {
+    hierarchyInput.checked = hierarchy.enabled;
+    if (list?.isConnected && filters.sort === "strength") {
+      list.scrollTop = 0;
+      refreshList();
+    }
   }
 
   // Says at a glance what kind of organization this is and which party it sits in.
@@ -1334,13 +1347,15 @@ export function createPartyPanel(root, actions) {
 
   function refreshList() {
     const byElection = filters.sort === "strength";
+    hierarchyLabel.hidden = !byElection;
+    const grouped = byElection && hierarchy.enabled;
     const byMembership = filters.sort === "membership";
     const eligible = allEligible();
     const everyone = new Map(state.parties.map((party) => [party.id, party]));
     const ranked = eligible.filter(searchMatches);
     const matches = new Set(ranked);
-    if (filters.query && byElection) {
-      // Finding a party also offers its parts, folded unless they match themselves.
+    if (filters.query && grouped) {
+      // Only a tree search offers parts that do not match the query themselves.
       const found = new Set(ranked.map((party) => party.id));
       const insideFound = (party, seen = new Set()) => hostsOf(party).some((id) => {
         if (seen.has(id)) return false;
@@ -1436,7 +1451,7 @@ export function createPartyPanel(root, actions) {
       if (contacts) return contacts.get(b.id).localeCompare(contacts.get(a.id)) || fallback(a, b);
       return partyOrder(a, b);
     };
-    if (!byElection) {
+    if (!grouped) {
       ranked.sort(byMembership ? fallback : compare);
     } else {
       // Keep each party's election position even when its host is filtered out.
@@ -1462,7 +1477,7 @@ export function createPartyPanel(root, actions) {
       return;
     }
     const selected = !databaseOpen && (state.selectedId || state.inheritedId);
-    let nested = !byElection ? ranked.map(party => ({ party, depth: 0 }))
+    let nested = !grouped ? ranked.map(party => ({ party, depth: 0 }))
       : nestParties(ranked, (id) => everyone.get(id), false);
     if (filters.query && byElection) {
       // The party that was typed in full comes first, not below long families that also match.
@@ -1932,7 +1947,7 @@ export function createPartyPanel(root, actions) {
     row?.scrollIntoView({ block: "nearest" });
   }
 
-  return { render, reveal };
+  return { render, reveal, refreshHierarchy };
 }
 
 

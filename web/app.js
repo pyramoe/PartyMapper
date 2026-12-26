@@ -86,6 +86,18 @@ let mapsToCompare = null;
 let games = null, mapGame = null;
 let timeline = null; // { first, last, year, timer }: replays the map by founding year, as a spotlight
 let affiliations = null, parliament = null, seatData = null;
+// This display preference belongs to the browser, independently of saved maps.
+const hierarchyKey = 'partymapper.showHierarchy';
+const hierarchy = {
+  enabled: true,
+  set(enabled) {
+    this.enabled = enabled;
+    try { localStorage.setItem(hierarchyKey, String(enabled)); } catch { /* Keep the choice for this session. */ }
+    partyPanel.refreshHierarchy();
+  },
+};
+try { hierarchy.enabled = localStorage.getItem(hierarchyKey) !== 'false'; } catch { /* Use the default. */ }
+
 const config = () => state.maps.find(item => item.id === state.activeId);
 const countryFor = item => territories.get(item.country);
 const activeParty = id => catalog.lookup(id);
@@ -146,7 +158,7 @@ async function localData(path, fallback) {
 function buildAffiliations() {
   affiliations = createAffiliations({ ...seatData, parties: catalog.parties.values(), lookup: id => activeParty(id) });
   parliament = createParliament($('parliament-dialog'), {
-    data: affiliations, showParty,
+    data: affiliations, showParty, hierarchy,
     countryName: id => id === 'EU' ? 'European Union' : territories.get(id)?.name,
     download(content, filename, type) {
       const link = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([content], { type })), download: filename });
@@ -2424,6 +2436,7 @@ async function start() {
     persist();
   } });
   partyPanel = createPartyPanel($('party-panel'), {
+    hierarchy,
     select(id) {
       const territory = territories.get(activeTerritory);
       const party = activeParty(id);

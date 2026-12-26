@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Optional organization hierarchy, 26 December 2026
+
+The [party picker](docs/editor.md#choose-a-party) and [Parliament](docs/party-database.md#explore-a-parliament) now offer a flat list alongside the default hierarchy. Checked that the unique organization IDs in each country’s Parliament tree match its flat list in the bundled catalog. A single row can still have multiple affiliations. Profiles retain those links, and the change leaves eligibility, historical status and gaps in membership evidence unchanged.
+
 ## Egypt, 26 December 2026
 
 The [world catalog](data/world-parties.json), [country lists](data/listed-parties.json) and [curated left](data/curated-left.json) now cover 209 domestic organizations, separate from the transnational Ba’ath branch. All have Arabic names, transliterations, histories and evidence links. The 32 additions include distinct generations of the Egyptian Communist Party, the original Young Egypt movement, Kefaya, Tamarod, two youth coalitions, the Support Egypt parliamentary bloc and [Kayan Masr](https://www.almasryalyoum.com/news/details/4150747). The [Young Egypt flag](https://commons.wikimedia.org/wiki/File:Flag_of_the_Young_Egypt_Party.svg) and [alternate emblem](https://commons.wikimedia.org/wiki/File:Logo_del_partido_joven_egipto.png) have separate credits in the logo index. Artwork remains incomplete.

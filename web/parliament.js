@@ -54,7 +54,7 @@ function litSeats(data, chamber, id) {
   return { counts, unplaced };
 }
 
-export function createParliament(dialog, { data, countryName, showParty, download }) {
+export function createParliament(dialog, { data, countryName, showParty, download, hierarchy }) {
   const body = dialog.querySelector('.parliament-body'), title = dialog.querySelector('h2');
   const view = { country: null, chamber: null, tab: 'seats', arrange: 'position', chosen: new Set(), lens: '', organization: null, query: '', only: '', shown: 60 };
   const name = id => { const row = data.describe(id); return row?.abbreviation || row?.nativeName || id; };
@@ -223,7 +223,7 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
   // first time, so one party's tree is not repeated down the page.
   function organizationCard(id, depth, seen, host, opened) {
     const row = data.describe(id), link = data.organization(id), seats = data.seatsIn(id);
-    const own = seen.has(id) || depth > 6 ? [] : data.parts(id).filter(part => data.describe(part) && data.hosts(part).includes(data.describe(id).id ?? id));
+    const own = !hierarchy.enabled || seen.has(id) || depth > 6 ? [] : data.parts(id).filter(part => data.describe(part) && data.hosts(part).includes(data.describe(id).id ?? id));
     const repeated = own.length > 0 && opened.has(id), nested = repeated ? [] : own;
     opened.add(id);
     const detail = [typeOf(id), host && data.isAlly(id, host) && 'independent ally', seats.length && seats.map(entry => plural(entry.seats, 'seat')).join(' + '), link?.status === 'inactive' && 'inactive', repeated && 'parts listed above'].filter(Boolean).join(' · ');
@@ -246,10 +246,18 @@ export function createParliament(dialog, { data, countryName, showParty, downloa
 
   function organizationsTab() {
     if (view.organization) return organizationProfile(view.organization);
-    const roots = data.roots(view.country), opened = new Set();
-    if (!roots.length) return [el('p', { className: 'empty-note' }, 'No alliances, caucuses, factions or member organizations are recorded for this country yet.')];
-    return [el('p', { className: 'parliament-note' }, 'Alliances with their member parties, and parties with their caucuses, factions, wings and allied organizations. A party in several alliances appears under each, with its own parts listed the first time. “Independent ally” marks groups that are separate from the party.'),
-      el('ul', { className: 'organization-tree' }, sortBySeats(roots).map(id => organizationCard(id, 0, new Set(), null, opened)))];
+    const ids = hierarchy.enabled ? data.roots(view.country) : data.linked(view.country), opened = new Set();
+    if (!ids.length) return [el('p', { className: 'empty-note' }, 'No alliances, caucuses, factions or member organizations are recorded for this country yet.')];
+    const toggle = el('input', { type: 'checkbox', name: 'showHierarchy', checked: hierarchy.enabled });
+    toggle.onchange = () => {
+      hierarchy.set(toggle.checked);
+      go({}, '[name=showHierarchy]');
+    };
+    return [el('label', { className: 'check' }, toggle, 'Show hierarchy'),
+      el('p', { className: 'parliament-note' }, hierarchy.enabled
+        ? 'Alliances with their member parties, and parties with their caucuses, factions, wings and allied organizations. A party in several alliances appears under each, with its own parts listed the first time. “Independent ally” marks groups that are separate from the party.'
+        : 'Each organization appears once. Open a profile to see its alliances, members and independent allies.'),
+      el('ul', { className: 'organization-tree' }, sortBySeats(ids).map(id => organizationCard(id, 0, new Set(), null, opened)))];
   }
 
   function organizationProfile(id) {

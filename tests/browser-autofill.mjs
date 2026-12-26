@@ -191,6 +191,7 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
       return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
     });
     assert.deepEqual(await hasHierarchy(), { nested: sort === 'strength', foldable: sort === 'strength' }, sort);
+    assert.equal(await query('.pm-party-panel label:not([hidden]) > [name=showHierarchy]:checked'), sort === 'strength', sort);
     const tiers = ids.map(id => profileRank(lookup(id)).tier);
     assert.deepEqual([...new Set(tiers.filter(tier => tier < 4))], [0, 1, 2, 3], sort);
     assert.deepEqual(tiers, [...tiers].sort((a, b) => a - b), sort);
