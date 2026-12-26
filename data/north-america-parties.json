@@ -16426,9 +16426,17 @@
       {
         "label": "Jalisco electoral institute · recognition of state executive officers",
         "url": "https://www.iepcjalisco.org.mx/sites/default/files/sesiones-de-consejo/consejo%20general/2024-03-14/5acuerdoiepc-acg-037-2024.pdf#page=2"
+      },
+      {
+        "url": "https://www2.iepcjalisco.org.mx/proceso-electoral-2024/2024/11/27/aprueba-iepc-jalisco-perdida-de-registro-de-los-partidos-politicos-hagamos-y-futuro/",
+        "label": "IEPC Jalisco · loss of registration of local parties Hagamos and Futuro"
+      },
+      {
+        "url": "https://www.iepcjalisco.org.mx/sites/default/files/sesiones-de-consejo/consejo%20general/2023-09-18/3actadesesion31-agosto-2023decimaprimeraextraordinaria.pdf#page=78",
+        "label": "Jalisco IEPC — verified Hagamos membership roll, 31 August 2023"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "headquarters": [
@@ -16436,12 +16444,21 @@
     ],
     "leader": "Ernesto Rafael Gutiérrez Guízar (state president)",
     "leaderAsOf": "2023-07-26",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "sourceNotes": [
+      "Jalisco state party. The electoral institute approved loss of registration on 27 November 2024. Liquidation is a separate process."
+    ],
+    "membership": {
+      "count": 22039,
+      "date": "2023-08-31"
+    }
   },
   {
     "id": "mx-futuro",
     "country": "MX",
-    "regions": [],
+    "regions": [
+      "MX-JAL"
+    ],
     "nativeName": "Futuro",
     "englishName": "Futuro",
     "abbreviation": "FUT",
@@ -16454,11 +16471,26 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Futuro_(political_party)"
+      },
+      {
+        "url": "https://www2.iepcjalisco.org.mx/proceso-electoral-2024/2024/11/27/aprueba-iepc-jalisco-perdida-de-registro-de-los-partidos-politicos-hagamos-y-futuro/",
+        "label": "IEPC Jalisco · loss of registration of local parties Hagamos and Futuro"
+      },
+      {
+        "url": "https://www.iepcjalisco.org.mx/sites/default/files/sesiones-de-consejo/consejo%20general/2023-08-31/9resolucionverificaciondeafiliadosfuturo.pdf#page=20",
+        "label": "Jalisco IEPC — verified Futuro membership roll, 31 August 2023"
       }
     ],
-    "status": "active",
+    "status": "inactive",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "sourceNotes": [
+      "Jalisco state party. The electoral institute approved loss of registration on 27 November 2024. Liquidation is a separate process."
+    ],
+    "membership": {
+      "count": 17015,
+      "date": "2023-08-31"
+    }
   },
   {
     "id": "mx-pas",
@@ -22080,7 +22112,8 @@
         "date": "2024-05-19",
         "voteShare": 48.39,
         "seats": 134,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 2065198
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22114,6 +22147,10 @@
         "label": "Modern Revolutionary Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391483274",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22173,7 +22210,8 @@
         "date": "2024-05-19",
         "voteShare": 17.13,
         "seats": 27,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 731232
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22202,6 +22240,10 @@
         "label": "People's Force · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392425125",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22260,8 +22302,9 @@
         "election": "2024 Dominican Republic general election",
         "date": "2024-05-19",
         "voteShare": 15.03,
-        "seats": 12,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "seats": 13,
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 641585
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22290,6 +22333,18 @@
         "label": "Dominican Liberation Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391483652",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://visorpdf.tse.do/file-upload/1727983259.pdf#page=74",
+        "label": "Tribunal Superior Electoral · PLD votes, decision TSE/0370/2024"
+      },
+      {
+        "url": "https://www.diariolibre.com/politica/congreso-nacional/2024/06/20/oposicion-en-el-congreso-bajara-a-un-19/2760104",
+        "label": "Diario Libre · Chamber composition after proclamation"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22355,7 +22410,8 @@
         "date": "2024-05-19",
         "voteShare": 1.86,
         "seats": 4,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 79337
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22393,6 +22449,10 @@
       {
         "url": "https://pronosticamedia.com/los-partidos-minoritarios-registraron-en-la-jce-750-mil-miembros-y-sobrepasan-el-padron-de-electores/",
         "label": "Pronosticamedia · membership rolls submitted to the JCE, party claims subject to disputed and overlapping registrations"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22444,7 +22504,8 @@
         "date": "2024-05-19",
         "voteShare": 0.82,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 35117
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22484,6 +22545,10 @@
         "label": "Revolutionary Social Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391484743",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22531,7 +22596,8 @@
         "date": "2024-05-19",
         "voteShare": 1.29,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 55093
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22582,6 +22648,10 @@
       {
         "url": "https://pronosticamedia.com/los-partidos-minoritarios-registraron-en-la-jce-750-mil-miembros-y-sobrepasan-el-padron-de-electores/",
         "label": "Pronosticamedia · membership rolls submitted to the JCE, party claims subject to disputed and overlapping registrations"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22640,9 +22710,10 @@
       {
         "election": "2024 Dominican Republic general election",
         "date": "2024-05-19",
-        "voteShare": 2.12,
+        "voteShare": 2.17,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://visorpdf.tse.do/file-upload/1723647033.pdf#page=37",
+        "votes": 92441
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22674,6 +22745,14 @@
         "label": "Dominican Revolutionary Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392850396",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://visorpdf.tse.do/file-upload/1723647033.pdf#page=37",
+        "label": "Tribunal Superior Electoral · Chamber of Deputies votes including overseas constituencies"
       }
     ],
     "status": "active",
@@ -22724,7 +22803,8 @@
         "date": "2024-05-19",
         "voteShare": 0.69,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 29608
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22755,6 +22835,10 @@
       {
         "url": "https://pronosticamedia.com/los-partidos-minoritarios-registraron-en-la-jce-750-mil-miembros-y-sobrepasan-el-padron-de-electores/",
         "label": "Pronosticamedia · membership rolls submitted to the JCE, party claims subject to disputed and overlapping registrations"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22807,7 +22891,8 @@
         "date": "2024-05-19",
         "voteShare": 0.79,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 33774
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22843,6 +22928,10 @@
       {
         "url": "https://pronosticamedia.com/los-partidos-minoritarios-registraron-en-la-jce-750-mil-miembros-y-sobrepasan-el-padron-de-electores/",
         "label": "Pronosticamedia · membership rolls submitted to the JCE, party claims subject to disputed and overlapping registrations"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -22895,7 +22984,8 @@
         "date": "2024-05-19",
         "voteShare": 0.54,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 23113
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -22986,7 +23076,8 @@
         "date": "2024-05-19",
         "voteShare": 0.39,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 16533
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -23041,6 +23132,10 @@
       {
         "url": "https://www.diariolibre.com/politica/partidos/2025/10/04/el-transito-de-los-exmilitares-a-la-politica-dominicana/3267019",
         "label": "Diario Libre · founder of the original PQD"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -23102,7 +23197,8 @@
         "date": "2024-05-19",
         "voteShare": 0.24,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 10041
       }
     ],
     "regions": [],
@@ -23172,7 +23268,8 @@
         "date": "2024-05-19",
         "voteShare": 0.11,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 4722
       },
       {
         "election": "2020 Dominican Republic general election",
@@ -23213,6 +23310,10 @@
       {
         "url": "https://jce.gob.do/portaltransparencia/DesktopModules/Bring2mind/DMX/API/Entries/Download?PortalId=1&TabId=190&command=core_download&entryid=31650#page=13",
         "label": "Junta Central Electoral · recognized political organizations, registered headquarters, p. 13"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -23631,7 +23732,8 @@
         "date": "2024-05-19",
         "voteShare": 0.74,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "votes": 31445
       }
     ],
     "website": "https://opciondemocratica.com.do/",
@@ -23662,6 +23764,10 @@
       {
         "url": "https://pronosticamedia.com/los-partidos-minoritarios-registraron-en-la-jce-750-mil-miembros-y-sobrepasan-el-padron-de-electores/",
         "label": "Pronosticamedia · membership rolls submitted to the JCE, party claims subject to disputed and overlapping registrations"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 Chamber of Deputies votes"
       }
     ],
     "status": "active",
@@ -25514,7 +25620,8 @@
         "date": "2026-02-01",
         "voteShare": 45.2,
         "seats": 31,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "votes": 1150147
       }
     ],
     "wikipedia": [
@@ -25539,6 +25646,10 @@
       {
         "label": "Semanario Universidad · founding officers and founding meeting in Escazú",
         "url": "https://semanariouniversidad.com/pais/seguidores-de-rodrigo-chaves-fundan-un-nuevo-partido/"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2026 Legislative Assembly votes"
       }
     ],
     "status": "active",
@@ -25600,7 +25711,8 @@
         "date": "2026-02-01",
         "voteShare": 23.25,
         "seats": 17,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "votes": 591604
       },
       {
         "election": "2022 Costa Rican general election",
@@ -25808,6 +25920,10 @@
         "label": "Партия национального освобождения (Коста-Рика) · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=156305920",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2026 Legislative Assembly votes"
       }
     ],
     "status": "active",
@@ -25860,7 +25976,8 @@
         "date": "2026-02-01",
         "voteShare": 12.33,
         "seats": 7,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "votes": 313868
       },
       {
         "election": "2022 Costa Rican general election",
@@ -25928,6 +26045,10 @@
         "label": "Broad Front (Costa Rica) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989170",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2026 Legislative Assembly votes"
       }
     ],
     "status": "active",
@@ -25982,7 +26103,8 @@
         "date": "2026-02-01",
         "voteShare": 4.52,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "votes": 115135
       },
       {
         "election": "2022 Costa Rican general election",
@@ -26106,6 +26228,10 @@
         "label": "Social Christian Unity Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388983598",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2026 Legislative Assembly votes"
       }
     ],
     "status": "active",
@@ -26151,9 +26277,10 @@
       {
         "election": "2026 Costa Rican general election",
         "date": "2026-02-01",
-        "voteShare": 4.85,
+        "voteShare": 4.07,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "votes": 103560
       }
     ],
     "wikipedia": [
@@ -26185,6 +26312,14 @@
       {
         "url": "https://www.tse.go.cr/pdf/normativa/estatutos/coaliciones/DGRE-0150-DRPP-2025-Coalici%C3%B3n-AGENDA-CIUDADANA.pdf#page=16",
         "label": "Costa Rican Supreme Electoral Tribunal — coalition registration, p. 16"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "label": "TSE · 2026 Assembly results, ruling 2363-E11-2026, section I, shares of valid votes"
       }
     ],
     "status": "active",
@@ -26201,6 +26336,9 @@
     "founders": [
       "Partido Acción Ciudadana",
       "Partido Agenda Democrática Nacional"
+    ],
+    "sourceNotes": [
+      "The 2026 result of 103,560 votes and one seat belongs to Coalición Agenda Ciudadana. The observation under Acción Ciudadana refers to the same coalition result."
     ]
   },
   {
@@ -26221,9 +26359,10 @@
       {
         "election": "2026 Costa Rican general election",
         "date": "2026-02-01",
-        "voteShare": 0.35,
+        "voteShare": 0.58,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "votes": 14832
       },
       {
         "election": "2022 Costa Rican general election",
@@ -26256,6 +26395,14 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · headquarters",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241288995",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "label": "TSE · 2026 Assembly results, ruling 2363-E11-2026, section I, shares of valid votes"
       }
     ],
     "status": "active",
@@ -26297,7 +26444,9 @@
         "election": "2026 Costa Rican general election",
         "date": "2026-02-01",
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "votes": 62703,
+        "voteShare": 2.46
       },
       {
         "election": "2022 Costa Rican general election",
@@ -26335,6 +26484,14 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q61862296",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "label": "TSE · 2026 Assembly results, ruling 2363-E11-2026, section I, shares of valid votes"
       }
     ],
     "status": "active",
@@ -26377,7 +26534,9 @@
         "election": "2026 Costa Rican general election",
         "date": "2026-02-01",
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "votes": 17526,
+        "voteShare": 0.69
       },
       {
         "election": "2022 Costa Rican general election",
@@ -26421,6 +26580,14 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=174059411",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "label": "TSE · 2026 Assembly results, ruling 2363-E11-2026, section I, shares of valid votes"
       }
     ],
     "status": "active",
@@ -26492,6 +26659,10 @@
         "label": "Legislative Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388745124",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "label": "TSE · 2026 Assembly ruling, Agenda Ciudadana list"
       }
     ],
     "status": "active",
@@ -26589,7 +26760,10 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388745124"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "sourceNotes": [
+      "The 2026 result of 103,560 votes and one seat belongs to Coalición Agenda Ciudadana. The observation under Acción Ciudadana refers to the same coalition result."
+    ]
   },
   {
     "id": "cr-avanza",
@@ -26607,9 +26781,10 @@
       {
         "election": "2026 Costa Rican general election",
         "date": "2026-02-01",
-        "voteShare": 1.78,
+        "voteShare": 1.72,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "votes": 43886
       }
     ],
     "regions": [],
@@ -26617,6 +26792,10 @@
       {
         "label": "2026 Costa Rican general election · election reference",
         "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+      },
+      {
+        "url": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "label": "TSE · 2026 Assembly results, ruling 2363-E11-2026, section I, shares of valid votes"
       }
     ],
     "status": "active",
@@ -26669,9 +26848,10 @@
       {
         "election": "2026 Costa Rican general election",
         "date": "2026-02-01",
-        "voteShare": 0.24,
+        "voteShare": 0.7,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"
+        "source": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "votes": 17758
       },
       {
         "election": "2022 Costa Rican general election",
@@ -26735,6 +26915,14 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q15984897",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://www.tse.go.cr/juris/electorales/2363-E11-2026.html",
+        "label": "TSE · 2026 Assembly results, ruling 2363-E11-2026, section I, shares of valid votes"
       }
     ],
     "status": "active",
@@ -27704,7 +27892,8 @@
         "date": "2024-05-05",
         "voteShare": 17.17,
         "seats": 14,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 367378
       }
     ],
     "wikipedia": [
@@ -27740,6 +27929,10 @@
         "label": "Membership · Realizando Metas · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=170845400",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
       }
     ],
     "status": "active",
@@ -27873,7 +28066,8 @@
         "date": "2024-05-05",
         "voteShare": 16.25,
         "seats": 13,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 347692
       },
       {
         "election": "2019 Panamanian general election",
@@ -27915,6 +28109,10 @@
         "label": "Membership · Partido Revolucionario Democrático · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176840082",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
       }
     ],
     "status": "active",
@@ -27971,7 +28169,8 @@
         "date": "2024-05-05",
         "voteShare": 11.19,
         "seats": 8,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 239529
       },
       {
         "election": "2019 Panamanian general election",
@@ -28008,6 +28207,10 @@
         "label": "Membership · Cambio Democrático (Panamá) · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176862605",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
       }
     ],
     "status": "active",
@@ -28058,7 +28261,8 @@
         "date": "2024-05-05",
         "voteShare": 10.64,
         "seats": 8,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 227692
       },
       {
         "election": "2019 Panamanian general election",
@@ -28090,6 +28294,10 @@
         "label": "Membership · Partido Panameñista · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=173931576",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
       }
     ],
     "status": "active",
@@ -28152,7 +28360,8 @@
         "date": "2024-05-05",
         "voteShare": 6.99,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 149462
       }
     ],
     "wikipedia": [
@@ -28188,6 +28397,10 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Ricardo Lombana · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1379467456",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
       }
     ],
     "status": "active",
@@ -28242,7 +28455,8 @@
         "date": "2024-05-05",
         "voteShare": 6.01,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 128504
       }
     ],
     "wikipedia": [
@@ -28274,6 +28488,14 @@
         "label": "Membership · Partido Popular (Panamá) · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176882313",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
+      },
+      {
+        "url": "https://www.panamaamerica.com.pa/nacion/partido-popular-lamenta-muerte-del-ingeniero-orillac-602335",
+        "label": "Panamá América — founding member René Orillac"
       }
     ],
     "status": "active",
@@ -28297,7 +28519,10 @@
       "count": 21328,
       "date": "2025-11"
     },
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "René Orillac"
+    ]
   },
   {
     "id": "pa-alianza",
@@ -28327,7 +28552,8 @@
         "date": "2024-05-05",
         "voteShare": 2.91,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 62313
       }
     ],
     "wikipedia": [
@@ -28358,6 +28584,10 @@
         "label": "Membership · Partido Alianza · Wikipedia (CC BY-SA)",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176853147",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
       }
     ],
     "status": "active",
@@ -28417,7 +28647,8 @@
         "date": "2024-05-05",
         "voteShare": 3.17,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "votes": 67908
       },
       {
         "election": "2019 Panamanian general election",
@@ -28464,6 +28695,10 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Guillermo Ford · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1372723090",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Panamanian_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 National Assembly votes"
       }
     ],
     "status": "active",
@@ -31888,6 +32123,10 @@
         "label": "Innovation and Unity Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388983738",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://cne.hn/documentos/partidos_politicos/pinu/PINU%20ESTATUTOS.pdf#page=9",
+        "label": "Honduran National Electoral Council — PINU statutes"
       }
     ],
     "status": "active",
@@ -31901,7 +32140,10 @@
       "Comayagüela"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Miguel Andonie Fernández"
+    ]
   },
   {
     "id": "hn-dc",
@@ -31969,6 +32211,14 @@
         "label": "Christian Democratic Party of Honduras · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388983731",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://elmundo.hn/fallece-ramon-velazquez-nazar-exdiputado-y-fundador-del-partido-democrata-cristiano-de-honduras/",
+        "label": "El Mundo Honduras — Ramón Velásquez Názar"
+      },
+      {
+        "url": "https://www.laprensa.hn/honduras/muere-el-hondureno-fernando-montes-expresidente-de-la-oic-FDLP334414",
+        "label": "La Prensa Honduras — Fernando Montes"
       }
     ],
     "status": "active",
@@ -31982,7 +32232,11 @@
       "Tegucigalpa"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Ramón Velásquez Názar",
+      "Fernando Montes"
+    ]
   },
   {
     "id": "hn-psh",
@@ -33399,6 +33653,10 @@
       {
         "label": "Tribunal Supremo Electoral de Guatemala · national secretaries-general and headquarters, 14 December 2026, p. 5",
         "url": "https://www.tse.org.gt/images/descargas/LPP14122026.pdf#page=5"
+      },
+      {
+        "url": "https://www.prensalibre.com/guatemala/politica/estos-son-los-origenes-que-comparten-los-partidos-politicos-que-competiran-en-el-2023/",
+        "label": "Prensa Libre — origins of Guatemalan parties"
       }
     ],
     "status": "active",
@@ -33415,6 +33673,9 @@
     },
     "headquarters": [
       "Guatemala City"
+    ],
+    "founders": [
+      "Mario Taracena"
     ]
   },
   {
@@ -33487,6 +33748,10 @@
       {
         "label": "Tribunal Supremo Electoral de Guatemala · national secretaries-general and headquarters, 14 December 2026, p. 3",
         "url": "https://www.tse.org.gt/images/descargas/LPP14122026.pdf#page=3"
+      },
+      {
+        "url": "https://www.movimientoprojusticia.org.gt/images/Archivos%202022/Comisi%C3%B3n%20de%20postulaci%C3%B3n%20enero%202022.pdf#page=12",
+        "label": "Movimiento ProJusticia — profile of BIEN founder Fidel Reyes Lee"
       }
     ],
     "status": "active",
@@ -33507,6 +33772,9 @@
     },
     "headquarters": [
       "Guatemala City"
+    ],
+    "founders": [
+      "Fidel Reyes Lee"
     ]
   },
   {
@@ -33953,6 +34221,10 @@
       {
         "label": "Tribunal Supremo Electoral de Guatemala · national secretaries-general and headquarters, 14 December 2026, p. 5",
         "url": "https://www.tse.org.gt/images/descargas/LPP14122026.pdf#page=5"
+      },
+      {
+        "url": "https://www.gazeta.gt/95577/",
+        "label": "Gazeta — profile of the founding leader of Comunidad Elefante"
       }
     ],
     "status": "active",
@@ -33972,6 +34244,9 @@
     },
     "headquarters": [
       "Guatemala City"
+    ],
+    "founders": [
+      "Hugo Peña Medina"
     ]
   },
   {
@@ -35562,6 +35837,14 @@
       {
         "label": "Instituto Nacional Electoral · registered address for electoral correspondence, p. 36",
         "url": "https://repositoriodocumental.ine.mx/xmlui/bitstream/handle/123456789/188919/CG2ex202606-25-rp-1-1-Gaceta.pdf#page=36"
+      },
+      {
+        "url": "https://centralelectoral.ine.mx/2026/06/25/version-estenografica-de-la-segunda-sesion-extraordinaria-del-consejo-general-del-ine-25-de-junio-de-2026/",
+        "label": "Mexican National Electoral Institute — national party affiliation totals, 25 June 2026"
+      },
+      {
+        "url": "https://repositoriodocumental.ine.mx/xmlui/bitstream/handle/123456789/191028/CGex202611-19-ap-3-Gaceta.pdf#page=13",
+        "label": "Mexican National Electoral Institute — registrations of PAZ and Somos México"
       }
     ],
     "status": "active",
@@ -35579,7 +35862,11 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Mexico City"
-    ]
+    ],
+    "membership": {
+      "count": 335400,
+      "date": "2026-06-25"
+    }
   },
   {
     "id": "mx-somos-2",
@@ -35617,6 +35904,14 @@
         "label": "We Are (Mexico) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041308",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://centralelectoral.ine.mx/2026/06/25/version-estenografica-de-la-segunda-sesion-extraordinaria-del-consejo-general-del-ine-25-de-junio-de-2026/",
+        "label": "Mexican National Electoral Institute — national party affiliation totals, 25 June 2026"
+      },
+      {
+        "url": "https://repositoriodocumental.ine.mx/xmlui/bitstream/handle/123456789/191028/CGex202611-19-ap-3-Gaceta.pdf#page=13",
+        "label": "Mexican National Electoral Institute — registrations of PAZ and Somos México"
       }
     ],
     "status": "active",
@@ -35637,7 +35932,11 @@
     "splitFrom": [
       "Party of the Democratic Revolution"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 294327,
+      "date": "2026-06-25"
+    }
   },
   {
     "id": "mx-national-will-organization",

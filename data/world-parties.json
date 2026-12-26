@@ -695,6 +695,10 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded",
         "url": "https://de.wikipedia.org/w/index.php?oldid=261528149",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers/earle-page/elections",
+        "label": "National Archives of Australia · Earle Page as a founder of the Country Party in 1920"
       }
     ],
     "status": "active",
@@ -962,7 +966,10 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Earle Page"
+    ]
   },
   {
     "id": "au-lnp",
@@ -1337,6 +1344,14 @@
       {
         "url": "https://theconversation.com/the-greens-expulsion-of-a-co-founder-is-unlikely-to-jeopardise-the-partys-future-261768",
         "label": "The Conversation · co-founders of the Australian Greens"
+      },
+      {
+        "url": "https://greens.org.au/sites/default/files/2020-04/2020Leadership-Plebiscite-Questions-and-Arguments.pdf#page=1",
+        "label": "Australian Greens · 2020 leadership plebiscite, national membership"
+      },
+      {
+        "url": "https://researchsystem.canberra.edu.au/ws/portalfiles/portal/104406524/australias-evolving-democracy.pdf#page=132",
+        "label": "Australia’s Evolving Democracy · approximate party membership in 2020"
       }
     ],
     "status": "active",
@@ -1356,6 +1371,9 @@
     "founders": [
       "Drew Hutton",
       "Bob Brown"
+    ],
+    "sourceNotes": [
+      "Historical membership estimate of about 15,000 in 2020."
     ]
   },
   {
@@ -3991,8 +4009,9 @@
         "election": "2023 New Zealand general election",
         "date": "2023-10-14",
         "voteShare": 38.08,
-        "seats": 49,
-        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+        "seats": 48,
+        "source": "https://electionresults.govt.nz/electionresults_2023/",
+        "votes": 1085851
       },
       {
         "election": "2020 New Zealand general election",
@@ -4278,6 +4297,18 @@
         "label": "Wikipedia (sr, CC BY-SA 4.0) · founders",
         "url": "https://sr.wikipedia.org/w/index.php?oldid=31473744",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 election"
+      },
+      {
+        "url": "https://electionresults.govt.nz/electionresults_2023/",
+        "label": "Electoral Commission · final party votes and seats at the 2023 general election"
+      },
+      {
+        "url": "https://elections.nz/media-and-news/2023/port-waikato",
+        "label": "Electoral Commission · Port Waikato by-election and replacement list seat"
       }
     ],
     "status": "active",
@@ -4303,6 +4334,9 @@
     "leaderAsOf": "2026-12-22",
     "founders": [
       "Džordž Vilson"
+    ],
+    "sourceNotes": [
+      "National won 48 seats at the October 2023 general election. The subsequent Port Waikato by-election increased its total to 49."
     ]
   },
   {
@@ -5437,6 +5471,10 @@
       {
         "url": "https://electionresults.govt.nz/electionresults_2023/",
         "label": "Electoral Commission · 2023 party votes"
+      },
+      {
+        "url": "https://thespinoff.co.nz/politics/12-08-2019/top-powers-up-on-an-oily-rag-after-the-post-gareth-civil-war",
+        "label": "The Spinoff · TOP reported just over 2,000 financial members willing to undergo verification, 12 August 2019"
       }
     ],
     "status": "active",
@@ -5463,7 +5501,10 @@
     "founders": [
       "Gareth Morgan"
     ],
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "sourceNotes": [
+      "In August 2019, just over 2,000 paid members were willing to undergo electoral commission verification."
+    ]
   },
   {
     "id": "nz-loyal",
@@ -5616,9 +5657,10 @@
       {
         "election": "2023 New Zealand general election",
         "date": "2023-10-14",
-        "voteShare": 0.46,
+        "voteShare": 0.45,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+        "source": "https://electionresults.govt.nz/electionresults_2023/",
+        "votes": 13025
       },
       {
         "election": "2026 New Zealand general election",
@@ -5732,6 +5774,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q4778800?oldid=2506307591",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 election"
+      },
+      {
+        "url": "https://electionresults.govt.nz/electionresults_2023/",
+        "label": "Electoral Commission · final party votes and seats at the 2023 general election"
       }
     ],
     "status": "active",
@@ -5955,9 +6005,10 @@
       {
         "election": "2023 New Zealand general election",
         "date": "2023-10-14",
-        "voteShare": 0.16,
+        "voteShare": 0.15,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election"
+        "source": "https://electionresults.govt.nz/electionresults_2023/",
+        "votes": 4532
       },
       {
         "election": "2020 New Zealand general election",
@@ -6021,6 +6072,14 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded, headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272590772",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_New_Zealand_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 election"
+      },
+      {
+        "url": "https://electionresults.govt.nz/electionresults_2023/",
+        "label": "Electoral Commission · final party votes and seats at the 2023 general election"
       }
     ],
     "status": "active",
@@ -7868,6 +7927,14 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+      },
+      {
+        "url": "https://www.straitstimes.com/asia/east-asia/who-could-replace-ishiba-as-japans-prime-minister",
+        "label": "The Straits Times · Yuichiro Tamaki as co-founder of the Democratic Party for the People in 2018"
+      },
+      {
+        "url": "https://election2024.new-kokumin.jp/candidate/tamaki-yuichiro/",
+        "label": "Democratic Party for the People · Tamaki’s role in the September 2020 reorganization"
       }
     ],
     "status": "active",
@@ -7888,7 +7955,10 @@
       "date": "2026-07-31",
       "qualifier": "minimum"
     },
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Yuichiro Tamaki"
+    ]
   },
   {
     "id": "jp-komeito",
@@ -8279,6 +8349,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sen_Katayama",
+        "label": "English Wikipedia (CC BY-SA 4.0) · Sen Katayama as co-founder of the Japanese Communist Party in 1922"
       }
     ],
     "status": "active",
@@ -8311,7 +8385,10 @@
       "count": 250000,
       "date": "2024"
     },
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Sen Katayama"
+    ]
   },
   {
     "id": "jp-sanseito",
@@ -10628,6 +10705,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q126318506?oldid=2422418536",
         "label": "Wikidata (CC0) · organizationType, wikipedia"
+      },
+      {
+        "url": "https://www.samindang.kr/news/briefing/566",
+        "label": "Social Democratic Party · founding press conference and inaugural co-leaders, February 2024"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20231130067600001",
+        "label": "Yonhap · Jeong Ho-jin and Han Chang-min as joint chairs of the party founding committee, 30 November 2023"
       }
     ],
     "status": "active",
@@ -10646,7 +10731,11 @@
       "count": 5206,
       "date": "2024"
     },
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Jeong Ho-jin",
+      "Han Chang-min"
+    ]
   },
   {
     "id": "kr-nfdp",
@@ -24825,6 +24914,10 @@
         "label": "Cabildo Abierto · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028284",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.copppal.org/wp-content/uploads/2024/10/Informe-Pre-electoral-Uruguay.pdf#page=15",
+        "label": "COPPPAL — Uruguay pre-election report, 2024"
       }
     ],
     "status": "active",
@@ -24836,7 +24929,10 @@
     "headquarters": [
       "Montevideo"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Guido Manini Ríos"
+    ]
   },
   {
     "id": "uy-pi",
@@ -26586,6 +26682,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q3181274?oldid=2585147303",
         "label": "Wikidata (CC0) · founded, wikipedia"
+      },
+      {
+        "url": "https://podemos.org.br/historia",
+        "label": "Podemos — reconstitution of PTN in 1995"
       }
     ],
     "status": "active",
@@ -26608,7 +26708,10 @@
     "membership": {
       "count": 794208,
       "date": "2026-10"
-    }
+    },
+    "founders": [
+      "Dorival de Abreu"
+    ]
   },
   {
     "id": "br-psol",
@@ -27510,6 +27613,10 @@
         "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
         "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://pcdob.org.br/documentos/comissao-politica-emite-nota-sobre-o-18-de-fevereiro-de-1962/",
+        "label": "PCdoB — organizers of the 1962 reconstitution"
       }
     ],
     "status": "active",
@@ -27539,7 +27646,14 @@
     "membership": {
       "count": 383237,
       "date": "2026-10"
-    }
+    },
+    "founders": [
+      "João Amazonas",
+      "Maurício Grabois",
+      "Pedro Pomar",
+      "Carlos Danielli",
+      "Elza Monnerat"
+    ]
   },
   {
     "id": "br-pv",
@@ -30182,7 +30296,8 @@
         "date": "2023-04-30",
         "voteShare": 45.73,
         "seats": 23,
-        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "votes": 1319617
       }
     ],
     "website": "https://www.anr.org.py/",
@@ -30209,6 +30324,10 @@
         "label": "Colorado Party (Paraguay) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388972235",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 Senate votes"
       }
     ],
     "status": "active",
@@ -30352,7 +30471,8 @@
         "date": "2023-04-30",
         "voteShare": 11.5,
         "seats": 5,
-        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "votes": 331945
       }
     ],
     "country": "PY",
@@ -30390,6 +30510,10 @@
         "label": "ABC Color · 2026 party rolls count affiliated members, before voting",
         "url": "https://www.abc.com.py/politica/2026/06/01/internas-padron-queda-en-4661047-electores-y-mas-partidos-suben-en-afiliados/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 Senate votes"
       }
     ],
     "status": "active",
@@ -30451,7 +30575,8 @@
         "date": "2023-04-30",
         "voteShare": 5.15,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "votes": 148505
       }
     ],
     "country": "PY",
@@ -30484,6 +30609,10 @@
         "label": "ABC Color · 2026 party rolls count affiliated members, before voting",
         "url": "https://www.abc.com.py/politica/2026/06/01/internas-padron-queda-en-4661047-electores-y-mas-partidos-suben-en-afiliados/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 Senate votes"
       }
     ],
     "status": "active",
@@ -30541,7 +30670,8 @@
         "date": "2023-04-30",
         "voteShare": 2.51,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "votes": 72357
       }
     ],
     "website": "https://patriaquerida.org/",
@@ -30573,6 +30703,10 @@
       {
         "label": "El Nacional · founder of Patria Querida",
         "url": "https://elnacional.com.py/politica/pedro-fadul-dice-oposicion-debe-construir-una-propuesta-emocione-n112997"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 Senate votes"
       }
     ],
     "status": "active",
@@ -30634,7 +30768,8 @@
         "date": "2023-04-30",
         "voteShare": 2.11,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "votes": 60774
       }
     ],
     "country": "PY",
@@ -30655,6 +30790,10 @@
         "label": "Guasú Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015763",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 Senate votes"
       }
     ],
     "status": "active",
@@ -30702,7 +30841,8 @@
         "date": "2023-04-30",
         "voteShare": 1.95,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "votes": 56386
       }
     ],
     "country": "PY",
@@ -30739,6 +30879,10 @@
         "label": "ABC Color · 2026 party rolls count affiliated members, before voting",
         "url": "https://www.abc.com.py/politica/2026/06/01/internas-padron-queda-en-4661047-electores-y-mas-partidos-suben-en-afiliados/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 Senate votes"
       }
     ],
     "status": "active",
@@ -33423,13 +33567,23 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · A Partnership for National Unity · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389015687",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.stabroeknews.com/2012/04/26/guyana-review/villains-victims-and-partnership-politics/",
+        "label": "Stabroek News — original APNU signatories"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "leaderAsOf": "2026-12-25",
-    "leader": "Aubrey Norton"
+    "leader": "Aubrey Norton",
+    "founders": [
+      "Guyana Action Party",
+      "National Front Alliance",
+      "People’s National Congress Reform",
+      "Working People’s Alliance"
+    ]
   },
   {
     "id": "gy-pncr",
@@ -33569,6 +33723,10 @@
       {
         "url": "https://newsroom.gy/2025/09/25/fallout-emerges-among-fgm-coalition-partners/",
         "label": "News Room Guyana · coalition of Forward Guyana, V-PAC and the People’s Movement"
+      },
+      {
+        "url": "https://newssourcegy.com/news/forward-guyana-the-peoples-movement-and-v-pac-join-forces-in-for-upcoming-elections/",
+        "label": "News Source Guyana — signatories of the Forward Guyana alliance"
       }
     ],
     "status": "active",
@@ -33576,7 +33734,12 @@
     "quality": "curated",
     "leader": "Amanza Walton-Desir",
     "leaderAsOf": "2026-12-24",
-    "organizationType": "electoral alliance"
+    "organizationType": "electoral alliance",
+    "founders": [
+      "Amanza Walton-Desir",
+      "Nigel London",
+      "Derwain Bess"
+    ]
   },
   {
     "id": "gy-afc",
@@ -46137,6 +46300,14 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+      },
+      {
+        "url": "https://golkarriau.com/web/site/hasta-karya/soksi.html",
+        "label": "Golkar Riau · history of SOKSI and the seven founding organizations of Golkar"
+      },
+      {
+        "url": "https://www.kpu.go.id/dmdocuments/angka_1_14.pdf#page=9",
+        "label": "Indonesian General Elections Commission · Golkar formed by a merger of seven groups"
       }
     ],
     "status": "active",
@@ -46156,7 +46327,16 @@
       "count": 832842,
       "date": "2024"
     },
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "SOKSI",
+      "KOSGORO",
+      "MKGR",
+      "Organisasi Profesi",
+      "Ormas Pertahanan Keamanan (HANKAM)",
+      "Gerakan Karya Rakyat Indonesia (GAKARI)",
+      "Gerakan Pembangunan"
+    ]
   },
   {
     "id": "id-gerindra",
@@ -56439,6 +56619,10 @@
         "label": "Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390918894",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 parliamentary votes"
       }
     ],
     "governmentRole": "main-government",
@@ -56448,7 +56632,8 @@
         "date": "2025-05-03",
         "voteShare": 65.57,
         "seats": 87,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 1570803
       }
     ],
     "colorSource": "Wikipedia · People's Action Party",
@@ -56531,6 +56716,10 @@
         "label": "Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390918894",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 parliamentary votes"
       }
     ],
     "governmentRole": "main-opposition",
@@ -56540,7 +56729,8 @@
         "date": "2025-05-03",
         "voteShare": 14.99,
         "seats": 12,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 359161
       }
     ],
     "leader": "Sylvia Lim (chairperson)",
@@ -56620,7 +56810,8 @@
         "date": "2025-05-03",
         "voteShare": 4.88,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 117005
       }
     ],
     "colorSource": "Wikipedia · Progress Singapore Party",
@@ -56694,7 +56885,8 @@
         "date": "2025-05-03",
         "voteShare": 3.96,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 94955
       }
     ],
     "colorSource": "Wikipedia · Red Dot United",
@@ -56794,7 +56986,8 @@
         "date": "2025-05-03",
         "voteShare": 3.72,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 89053
       }
     ],
     "colorSource": "Wikipedia · Singapore Democratic Party",
@@ -56865,7 +57058,8 @@
         "date": "2025-05-03",
         "voteShare": 2.51,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 60207
       }
     ],
     "colorSource": "Wikipedia · People's Alliance for Reform",
@@ -56926,7 +57120,8 @@
         "date": "2025-05-03",
         "voteShare": 1.22,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 29213
       }
     ],
     "leader": "Desmond Lim (chairperson)",
@@ -56993,7 +57188,8 @@
         "date": "2025-05-03",
         "voteShare": 1.18,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 28205
       }
     ],
     "colorSource": "Wikipedia · Singapore People's Party",
@@ -57065,7 +57261,8 @@
         "date": "2025-05-03",
         "voteShare": 0.66,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 15874
       }
     ],
     "leader": "Vincent Ng Kian Guan (chairman)",
@@ -57138,7 +57335,8 @@
         "date": "2025-05-03",
         "voteShare": 0.65,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 15525
       }
     ],
     "colorSource": "Wikipedia · People's Power Party (Singapore)",
@@ -57212,7 +57410,8 @@
         "date": "2025-05-03",
         "voteShare": 0.13,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Singaporean_general_election",
+        "votes": 3127
       }
     ],
     "colorSource": "Wikipedia · National Solidarity Party (Singapore)",
@@ -63528,7 +63727,8 @@
         "date": "2026-05-17",
         "voteShare": 48.04,
         "seats": 37,
-        "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+        "source": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "votes": 90660
       },
       {
         "election": "2021 Cape Verdean parliamentary election",
@@ -63562,6 +63762,14 @@
         "label": "National Assembly · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746433",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "label": "CNE Cabo Verde · definitive National Assembly results, May 2026"
       }
     ],
     "leader": "Francisco Carvalho",
@@ -63624,7 +63832,8 @@
         "date": "2026-05-17",
         "voteShare": 44.75,
         "seats": 33,
-        "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+        "source": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "votes": 84458
       },
       {
         "election": "2021 Cape Verdean parliamentary election",
@@ -63663,6 +63872,14 @@
         "label": "MpD political declaration, 14 March 1990 · founders",
         "url": "http://movimentoparaademocracia.blogspot.com/p/declaracao-politica-do-mpd-de-14-de.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "label": "CNE Cabo Verde · definitive National Assembly results, May 2026"
       }
     ],
     "colorSource": "Wikipedia · Movement for Democracy (Cape Verde)",
@@ -63739,7 +63956,8 @@
         "date": "2026-05-17",
         "voteShare": 5.2,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+        "source": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "votes": 9812
       },
       {
         "election": "2021 Cape Verdean parliamentary election",
@@ -63781,6 +63999,14 @@
         "label": "Mindel Insite, 8 August 2023 · founders",
         "url": "https://mindelinsite.com/opiniao/lembrando-a-historia-da-ucid/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "label": "CNE Cabo Verde · definitive National Assembly results, May 2026"
       }
     ],
     "colorSource": "Wikipedia · Democratic and Independent Cape Verdean Union",
@@ -63837,7 +64063,8 @@
         "date": "2026-05-17",
         "voteShare": 1.73,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+        "source": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "votes": 3268
       },
       {
         "election": "2021 Cape Verdean parliamentary election",
@@ -63870,6 +64097,10 @@
         "label": "2026 Cape Verdean parliamentary election · participation (Wikipedia)",
         "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "label": "CNE Cabo Verde · definitive National Assembly results, May 2026"
       }
     ],
     "leader": "Jónica Brito Tavares (president)",
@@ -63905,7 +64136,8 @@
         "date": "2026-05-17",
         "voteShare": 0.28,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+        "source": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "votes": 529
       },
       {
         "election": "2021 Cape Verdean parliamentary election",
@@ -63923,6 +64155,10 @@
       {
         "url": "https://inforpress.cv/pt/presidente-do-partido-popular-classifica-desempenho-de-jose-maria-neves-abaixo-das-expectativas",
         "label": "Inforpress — interview with the president of Partido Popular"
+      },
+      {
+        "url": "https://cne.cv/sala_de_imprensa_/cne-declara-paicv-vencedor-das-legislativas-de-2026-com-eleicao-de-37-dos-72-deputados/",
+        "label": "CNE Cabo Verde · definitive National Assembly results, May 2026"
       }
     ],
     "verifiedAt": "2026-05-17",
@@ -64801,7 +65037,8 @@
         "date": "2025-09-25",
         "voteShare": 49.14,
         "seats": 19,
-        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "votes": 30880
       }
     ],
     "sources": [
@@ -64832,6 +65069,10 @@
         "label": "National Assembly · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746559",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 National Assembly votes"
       }
     ],
     "colorSource": "Wikipedia · United Seychelles",
@@ -64889,7 +65130,8 @@
         "date": "2025-09-25",
         "voteShare": 44.81,
         "seats": 15,
-        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "votes": 28159
       }
     ],
     "sources": [
@@ -64915,6 +65157,10 @@
         "label": "National Assembly · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746559",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 National Assembly votes"
       }
     ],
     "leader": "Wavel Ramkalawan",
@@ -64954,7 +65200,8 @@
         "date": "2025-09-25",
         "voteShare": 2.09,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "votes": 1316
       }
     ],
     "sources": [
@@ -64994,7 +65241,8 @@
         "date": "2025-09-25",
         "voteShare": 1.36,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "votes": 852
       }
     ],
     "sources": [
@@ -65038,7 +65286,8 @@
         "date": "2025-09-25",
         "voteShare": 1.11,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "votes": 700
       }
     ],
     "sources": [
@@ -65081,7 +65330,8 @@
         "date": "2025-09-25",
         "voteShare": 0.52,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "votes": 326
       }
     ],
     "sources": [
@@ -65124,7 +65374,8 @@
         "date": "2025-09-25",
         "voteShare": 0.3,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election",
+        "votes": 190
       }
     ],
     "sources": [
@@ -71649,9 +71900,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 17.85,
+        "voteShare": 18.46,
         "seats": 192,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 6468073
       }
     ],
     "sources": [
@@ -71686,6 +71938,10 @@
         "label": "Membership · Wikidata P2124 (CC0)",
         "url": "https://www.wikidata.org/wiki/Q855111?oldid=2580026150",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Anutin Charnvirakul",
@@ -71750,9 +72006,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 15.39,
+        "voteShare": 15.92,
         "seats": 74,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 5575456
       }
     ],
     "sources": [
@@ -71782,6 +72039,10 @@
         "label": "House of Representatives · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Julapun Amornvivat",
@@ -71835,9 +72096,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 1.79,
-        "seats": 57,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "voteShare": 1.85,
+        "seats": 58,
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 648662
       }
     ],
     "sources": [
@@ -71876,6 +72138,10 @@
       {
         "url": "https://www.bangkokbiznews.com/politics/983823",
         "label": "Bangkok Biz News · founding committee of the Thai Economic Party"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "qid": "Q131747756",
@@ -71944,9 +72210,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.39,
+        "voteShare": 0.4,
         "seats": 5,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 141082
       }
     ],
     "sources": [
@@ -71977,6 +72244,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · พลังประชารัฐ",
         "url": "https://party.ect.go.th/party-info/81",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Trinuch Thienthong",
@@ -72038,9 +72309,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 1.18,
+        "voteShare": 1.22,
         "seats": 5,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 428848
       }
     ],
     "sources": [
@@ -72071,6 +72343,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · ประชาชาติ",
         "url": "https://party.ect.go.th/party-info/76",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Tawee Sodsong",
@@ -72131,9 +72407,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 3.13,
+        "voteShare": 3.23,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 1133055
       }
     ],
     "sources": [
@@ -72167,6 +72444,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · เศรษฐกิจ",
         "url": "https://party.ect.go.th/party-info/62",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "colorSource": "Wikipedia · Economic Party (Thailand)",
@@ -72214,9 +72495,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 1.88,
+        "voteShare": 1.94,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 680256
       }
     ],
     "sources": [
@@ -72248,6 +72530,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · เพื่อชาติไทย",
         "url": "https://party.ect.go.th/party-info/74",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "qid": "Q97228662",
@@ -72306,9 +72592,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.56,
+        "voteShare": 0.58,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 202626
       }
     ],
     "sources": [
@@ -72337,6 +72624,10 @@
         "label": "House of Representatives · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Udomdej Rattanasathien",
@@ -72397,9 +72688,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 2.11,
+        "voteShare": 2.19,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 766078
       }
     ],
     "sources": [
@@ -72425,6 +72717,10 @@
         "label": "House of Representatives · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Pirapan Salirathavibhaga",
@@ -72482,9 +72778,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.87,
+        "voteShare": 0.9,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 314430
       }
     ],
     "sources": [
@@ -72514,6 +72811,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · ใหม่",
         "url": "https://party.ect.go.th/party-info/146",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Kriditaj Sangthanyothin",
@@ -72562,9 +72863,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.47,
+        "voteShare": 0.49,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 171061
       }
     ],
     "sources": [
@@ -72594,6 +72896,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q137939368?oldid=2502285631",
         "label": "Wikidata (CC0) · organizationType, wikipedia"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "colorSource": "Wikipedia · New Alternative Party (Thailand)",
@@ -72651,9 +72957,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.71,
+        "voteShare": 0.73,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 256221
       }
     ],
     "sources": [
@@ -72684,6 +72991,10 @@
         "label": "House of Representatives · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "website": "https://newdemocratic.org/",
@@ -72730,9 +73041,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.68,
+        "voteShare": 0.71,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 247365
       }
     ],
     "sources": [
@@ -72758,6 +73070,10 @@
       {
         "url": "https://www.poliple.com/politician/preecha-kaikaew",
         "label": "Poliple · alternate romanization"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Preecha Khaikaew",
@@ -72814,7 +73130,9 @@
         "seats": 1,
         "totalSeats": 500,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391216855",
-        "checkedAt": "2026-12-23"
+        "checkedAt": "2026-12-23",
+        "votes": 80103,
+        "voteShare": 0.23
       },
       {
         "election": "2026 Thai general election",
@@ -72823,7 +73141,9 @@
         "seats": 1,
         "totalSeats": 500,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391216855",
-        "checkedAt": "2026-12-23"
+        "checkedAt": "2026-12-23",
+        "votes": 80103,
+        "voteShare": 0.23
       }
     ],
     "sources": [
@@ -72862,6 +73182,14 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · โอกาสใหม่",
         "url": "https://party.ect.go.th/party-info/143",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391216855",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Jatuporn Buruspat",
@@ -72905,9 +73233,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 1.2,
+        "voteShare": 1.24,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 435225
       }
     ],
     "sources": [
@@ -72939,6 +73268,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · รวมใจไทย",
         "url": "https://party.ect.go.th/party-info/152",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "qid": "Q140067891",
@@ -72986,9 +73319,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.84,
+        "voteShare": 0.87,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 305565
       }
     ],
     "sources": [
@@ -73010,6 +73344,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · ไทยทรัพย์ทวี",
         "url": "https://party.ect.go.th/party-info/156",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Thawisap Tatsamai",
@@ -73055,9 +73393,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.55,
+        "voteShare": 0.56,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 197510
       }
     ],
     "sources": [
@@ -73088,6 +73427,10 @@
       {
         "url": "https://www.thaipbsworld.com/election-2026/ten-one-seat-parties-eye-outsized-roles-in-thailand%E2%80%99s-new-coalition",
         "label": "Thai PBS World · 2026 election and party profiles"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Aphiwit Thipparat",
@@ -73152,9 +73495,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 30.47,
+        "voteShare": 31.52,
         "seats": 120,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 11043309
       }
     ],
     "sources": [
@@ -73183,6 +73527,10 @@
         "label": "People's Party (Thailand) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038121",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Natthaphong Ruengpanyawut",
@@ -73248,9 +73596,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 10.88,
+        "voteShare": 11.25,
         "seats": 21,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 3941928
       }
     ],
     "sources": [
@@ -73285,6 +73634,10 @@
         "label": "House of Representatives · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Abhisit Vejjajiva",
@@ -73339,9 +73692,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.46,
+        "voteShare": 0.48,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 166723
       }
     ],
     "sources": [
@@ -73361,6 +73715,10 @@
         "label": "Thai Ruam Palang Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035945",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Chitrawan Wangsuphakijkosol",
@@ -73412,9 +73770,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.51,
+        "voteShare": 0.53,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 185705
       }
     ],
     "sources": [
@@ -73445,6 +73804,10 @@
         "label": "Membership · สำนักงานคณะกรรมการการเลือกตั้ง (ECT) · เสรีรวมไทย",
         "url": "https://party.ect.go.th/party-info/38",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "leader": "Sereepisuth Temeeyaves",
@@ -73504,9 +73867,10 @@
       {
         "election": "2026 Thai general election",
         "date": "2026-02-08",
-        "voteShare": 0.68,
+        "voteShare": 0.7,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+        "source": "https://ectreport69.ect.go.th/overview",
+        "votes": 246823
       }
     ],
     "sources": [
@@ -73541,6 +73905,10 @@
       {
         "url": "https://www.thaipbsworld.com/election-2026/ten-one-seat-parties-eye-outsized-roles-in-thailand%E2%80%99s-new-coalition",
         "label": "Thai PBS World · 2026 election and party profiles"
+      },
+      {
+        "url": "https://ectreport69.ect.go.th/overview",
+        "label": "Election Commission of Thailand · votes out of 35,030,579 valid party-list ballots and combined seat totals"
       }
     ],
     "colorSource": "Wikipedia · Thai Pakdee Party",
@@ -74353,6 +74721,10 @@
         "label": "National Assembly · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://newsday.co.za/south-africa/28858/the-man-who-created-the-da-and-took-the-party-from-338000-to-2-9-million-votes/",
+        "label": "Newsday — three parties forming the Democratic Alliance in June 2000"
       }
     ],
     "leader": "Geordin Hill-Lewis",
@@ -74365,7 +74737,12 @@
     "headquarters": [
       "Cape Town"
     ],
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-23",
+    "founders": [
+      "Democratic Party",
+      "New National Party",
+      "Federal Alliance"
+    ]
   },
   {
     "id": "za-ifp",
@@ -75666,6 +76043,10 @@
         "label": "National Assembly · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://sahistory.org.za/article/south-african-general-elections-2019-list-political-parties",
+        "label": "South African History Online — establishment of the African Transformation Movement"
       }
     ],
     "leader": "Caesar Nongqunga",
@@ -75673,7 +76054,10 @@
       "Kwa-Zulu Natal"
     ],
     "leaderAsOf": "2026-12-10",
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-23",
+    "founders": [
+      "South African Council of Messianic Churches in Christ"
+    ]
   },
   {
     "id": "za-ncc",
@@ -126167,6 +126551,10 @@
         "label": "Equity Party (Morocco) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389000866",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://old.tafra.ma/pe2/",
+        "label": "Tafra political party encyclopedia — origins of the Equity Party"
       }
     ],
     "status": "active",
@@ -126178,7 +126566,10 @@
       "Rabat"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Chaker Achahbar"
+    ]
   },
   {
     "id": "ma-pnd-new",
@@ -126233,6 +126624,10 @@
         "label": "Parti des Néo-Démocrates · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242051202",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://old.tafra.ma/neo/",
+        "label": "Tafra political party encyclopedia — founder of the New Democrats"
       }
     ],
     "status": "active",
@@ -126244,6 +126639,9 @@
     "leaderAsOf": "2026-12-07",
     "headquarters": [
       "Casablanca"
+    ],
+    "founders": [
+      "Mohamed Darif"
     ]
   },
   {
@@ -126288,12 +126686,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Morocco",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://old.tafra.ma/pud/",
+        "label": "Tafra political party encyclopedia — PUD foundation"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "website": "https://pud.ma/"
+    "website": "https://pud.ma/",
+    "founders": [
+      "Ahmed Fitri"
+    ]
   },
   {
     "id": "ma-annahj",
@@ -140720,7 +141125,8 @@
         "seats": 68,
         "totalSeats": 126,
         "voteShare": 35.01,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 509482
       },
       {
         "election": "2020 Mongolian legislative election",
@@ -140763,6 +141169,10 @@
         "label": "Mongolian People's Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392434489",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -140826,7 +141236,8 @@
         "seats": 42,
         "totalSeats": 126,
         "voteShare": 30.13,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 438506
       },
       {
         "election": "2020 Mongolian legislative election",
@@ -140868,6 +141279,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1186234?oldid=2574832035",
         "label": "Wikidata (CC0) · organizationType, founded"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -140918,7 +141333,8 @@
         "seats": 8,
         "totalSeats": 126,
         "voteShare": 10.38,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 151111
       },
       {
         "election": "2020 Mongolian legislative election",
@@ -140956,6 +141372,10 @@
       {
         "url": "https://journal.num.edu.mn/soc/article/download/9907/8632#page=1",
         "label": "Membership · National University of Mongolia · self-reported party count in Supreme Court records, 2021"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141012,7 +141432,8 @@
         "seats": 4,
         "totalSeats": 126,
         "voteShare": 5.17,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 75196
       }
     ],
     "country": "MN",
@@ -141035,6 +141456,10 @@
         "label": "National Coalition (Mongolia) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037741",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141087,7 +141512,8 @@
         "seats": 4,
         "totalSeats": 126,
         "voteShare": 5.02,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 73006
       }
     ],
     "website": "https://iznn.mn/",
@@ -141111,6 +141537,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141248,7 +141678,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 2.8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 40783
       }
     ],
     "country": "MN",
@@ -141266,6 +141697,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141300,7 +141735,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 1.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 20443
       }
     ],
     "country": "MN",
@@ -141313,6 +141749,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mongolia",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141342,7 +141782,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 1.35,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 19635
       }
     ],
     "country": "MN",
@@ -141365,6 +141806,10 @@
         "url": "https://www.wikidata.org/wiki/Q3366697?oldid=2419144026",
         "label": "Wikidata (CC0) · P159 · organizationType, founded",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141406,7 +141851,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.94,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 13733
       }
     ],
     "country": "MN",
@@ -141424,6 +141870,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141454,7 +141904,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.73,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 10614
       }
     ],
     "country": "MN",
@@ -141472,6 +141923,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141501,7 +141956,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.42,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 6104
       }
     ],
     "country": "MN",
@@ -141519,6 +141975,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141553,7 +142013,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.39,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 5621
       }
     ],
     "country": "MN",
@@ -141575,6 +142036,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q6917539?oldid=2554471779",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141608,7 +142073,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.33,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 4738
       }
     ],
     "country": "MN",
@@ -141621,6 +142087,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mongolia",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141646,7 +142116,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.25,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 3619
       }
     ],
     "country": "MN",
@@ -141664,6 +142135,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141693,7 +142168,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.24,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 3461
       }
     ],
     "country": "MN",
@@ -141706,6 +142182,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mongolia",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141734,7 +142214,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.19,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 2820
       }
     ],
     "country": "MN",
@@ -141752,6 +142233,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141781,7 +142266,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.15,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 2168
       }
     ],
     "country": "MN",
@@ -141794,6 +142280,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mongolia",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141823,7 +142313,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.11,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 1531
       }
     ],
     "country": "MN",
@@ -141846,6 +142337,10 @@
         "label": "Mongolian Social Democratic Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982062",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141890,7 +142385,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 1485
       }
     ],
     "country": "MN",
@@ -141903,6 +142399,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Mongolia",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -141928,7 +142428,8 @@
         "seats": 0,
         "totalSeats": 126,
         "voteShare": 0.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377809436",
+        "votes": 1450
       }
     ],
     "country": "MN",
@@ -141946,6 +142447,10 @@
         "label": "Membership · Mongolian General Election Commission, 2024 party activity reports, table 2",
         "url": "https://e-election.mn/storage/uploads/process/306389cf-cef6-46f0-ae1f-bd7bb3967212.pdf#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 party-list votes"
       }
     ],
     "status": "active",
@@ -154039,6 +154544,10 @@
         "label": "People's Democratic Party (Bhutan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001114",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://thebhutanese.bt/party-presidents-explain-why-their-parties-will-make-it-to-the-final-round/",
+        "label": "The Bhutanese · party president Tshering Tobgay on PDP membership, 11 November 2023"
       }
     ],
     "status": "active",
@@ -154054,7 +154563,12 @@
       "Sangay Ngedup",
       "Tshering Tobgay"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 6000,
+      "date": "2023-11-11",
+      "qualifier": "approximate"
+    }
   },
   {
     "id": "bt-btp",
@@ -155470,6 +155984,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
+      },
+      {
+        "url": "https://elections.gov.lk/web/wp-content/uploads/2026/02/25_22_Democratic_Tamil_National_Alliance_T.pdf#page=5",
+        "label": "Election Commission of Sri Lanka · Democratic Tamil National Alliance constitution, article 3.2, founding members"
       }
     ],
     "status": "active",
@@ -155483,7 +156001,14 @@
     "splitFrom": [
       "Tamil National Alliance"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Tamil Eelam Liberation Organization",
+      "Democratic People's Liberation Front",
+      "Eelam People's Revolutionary Liberation Front",
+      "Tamil National Party",
+      "Crusaders for Democracy"
+    ]
   },
   {
     "id": "lk-actc",
@@ -156888,6 +157413,10 @@
         "label": "Communist Party of Nepal (Maoist Centre) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392575887",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://kathmandupost.com/politics/2025/11/05/several-communist-parties-announce-unification-under-dahal-s-leadership",
+        "label": "The Kathmandu Post · two of the ten constituent parties in the 5 November 2025 unification"
       }
     ],
     "status": "active",
@@ -156908,6 +157437,10 @@
     "leaderAsOf": "2025-11",
     "headquarters": [
       "Kathmandu"
+    ],
+    "founders": [
+      "Communist Party of Nepal (Maoist Centre)",
+      "Communist Party of Nepal (Unified Socialist)"
     ]
   },
   {
@@ -182178,6 +182711,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
+      },
+      {
+        "url": "https://indianexpress.com/article/cities/chandigarh/master-tara-singh-for-whom-the-sad-sought-bharat-ratna-9159469/",
+        "label": "The Indian Express · Master Tara Singh as a founding member of the Shiromani Akali Dal"
       }
     ],
     "status": "active",
@@ -182197,7 +182734,10 @@
       "count": 3300000,
       "date": "2025-02",
       "qualifier": "party claim"
-    }
+    },
+    "founders": [
+      "Master Tara Singh"
+    ]
   },
   {
     "id": "in-sada",
@@ -183625,6 +184165,14 @@
         "label": "2025 Bodoland Territorial Council election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Bodoland_Territorial_Council_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.bodopedia.com/famous-people/hagrama-mohilary-biography/",
+        "label": "Bodopedia · Hagrama Mohilary and formation of the Bodoland People’s Front in 2005"
+      },
+      {
+        "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bpf-founding-member-biswajit-daimary-general-secretary-emmanuel-mosahary-join-bjp/articleshow/79353386.cms",
+        "label": "The Economic Times · founding member Biswajit Daimary and name of general secretary Emmanuel Mosahary"
       }
     ],
     "status": "active",
@@ -183639,7 +184187,12 @@
     "headquarters": [
       "Kokrajhar, Assam"
     ],
-    "website": "https://bpfassam.in/"
+    "website": "https://bpfassam.in/",
+    "founders": [
+      "Hagrama Mohilary",
+      "Emmanuel Mosahary",
+      "Biswajit Daimary"
+    ]
   },
   {
     "id": "in-rd",
@@ -183979,6 +184532,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
+      },
+      {
+        "url": "https://ddnews.gov.in/en/zpm-founder-lalduhoma-sworn-in-as-chief-minister-of-mizoram/",
+        "label": "DD News · Zoram People’s Movement founder Lalduhoma"
       }
     ],
     "status": "active",
@@ -183992,6 +184549,9 @@
     "leader": "Lalliansawta",
     "headquarters": [
       "Aizawl, Mizoram"
+    ],
+    "founders": [
+      "Lalduhoma"
     ]
   },
   {
@@ -184308,6 +184868,10 @@
         "label": "2025 Jaintia Hills Autonomous District Council election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Jaintia_Hills_Autonomous_District_Council_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/E._K._Mawlong",
+        "label": "English Wikipedia (CC BY-SA 4.0) · E. K. Mawlong and the United Democratic Party’s foundation in Meghalaya"
       }
     ],
     "status": "active",
@@ -184323,7 +184887,10 @@
     "headquarters": [
       "Mawlai Nonglum, Shillong"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "E. K. Mawlong"
+    ]
   },
   {
     "id": "in-hspdp",
@@ -187665,7 +188232,8 @@
         "seats": 4,
         "totalSeats": 53,
         "voteShare": 2.87,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 14153
       }
     ],
     "country": "GM",
@@ -187692,6 +188260,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1786600?oldid=2539503373",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -187738,7 +188314,8 @@
         "seats": 18,
         "totalSeats": 53,
         "voteShare": 29.19,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 143826
       }
     ],
     "website": "https://npp.gm/",
@@ -187762,6 +188339,14 @@
         "label": "National People’s Party (Gambia) · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=269341901",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -187811,7 +188396,8 @@
         "seats": 2,
         "totalSeats": 53,
         "voteShare": 3.19,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 15710
       }
     ],
     "country": "GM",
@@ -187829,6 +188415,14 @@
         "label": "Alliance for Patriotic Reorientation and Construction · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979147",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -187878,7 +188472,8 @@
         "seats": 15,
         "totalSeats": 53,
         "voteShare": 28.04,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 138176
       }
     ],
     "website": "http://www.udpgambia.com/",
@@ -187916,6 +188511,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q2495179?oldid=2549844829",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -187961,7 +188564,8 @@
         "seats": 2,
         "totalSeats": 53,
         "voteShare": 5.01,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 24683
       }
     ],
     "website": "https://www.pdois.org/",
@@ -187990,6 +188594,14 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746182",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -188039,7 +188651,8 @@
         "seats": 0,
         "totalSeats": 53,
         "voteShare": 1.76,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 8682
       }
     ],
     "country": "GM",
@@ -188057,6 +188670,14 @@
       {
         "url": "https://www.citizensalliance.gm/contact",
         "label": "Citizens’ Alliance — official contact office in Brikama"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -188181,7 +188802,8 @@
         "seats": 0,
         "totalSeats": 53,
         "voteShare": 6.88,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 33882
       }
     ],
     "country": "GM",
@@ -188203,6 +188825,14 @@
         "label": "Gambia Democratic Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389025360",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -188244,7 +188874,8 @@
         "seats": 0,
         "totalSeats": 53,
         "voteShare": 0.24,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 1168
       }
     ],
     "country": "GM",
@@ -188270,6 +188901,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1752906?oldid=2582376597",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -188393,7 +189032,8 @@
         "seats": 0,
         "totalSeats": 53,
         "voteShare": 0.23,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391298127"
+        "source": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "votes": 1151
       }
     ],
     "country": "GM",
@@ -188407,6 +189047,14 @@
       {
         "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
         "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+        "label": "Wikipedia (CC BY-SA 4.0) · election background"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2025/07/RESULTS-OF-NATIONAL-ASSEMBLY-ELECTIONS-9th.-APRIL-2022.pdf",
+        "label": "IEC Gambia · 2022 National Assembly votes summed across constituencies"
       }
     ],
     "status": "active",
@@ -199769,6 +200417,14 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
+      },
+      {
+        "url": "https://www.thegazette.news/wp-content/uploads/2023/07/20-JUL-23.pdf#page=9",
+        "label": "The Botswana Gazette — BCP nationwide card-carrying membership, 20 July 2023, p. 9"
+      },
+      {
+        "url": "https://www.thegazette.news/wp-content/uploads/2022/08/17-Aug-22.pdf#page=3",
+        "label": "The Botswana Gazette — BCP membership and fundraising, 17 August 2022, p. 3"
       }
     ],
     "status": "active",
@@ -199786,7 +200442,12 @@
     "founders": [
       "Michael Dingake"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 200000,
+      "date": "2023-07-20",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "bw-bdp",
@@ -200407,6 +201068,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q56295032?oldid=2424880576",
         "label": "Wikidata (CC0) · founded"
+      },
+      {
+        "url": "https://www.ap.org.bw/wp-content/uploads/2024/11/ALLIANCE-FOR-PROGRESSIVES-CONSTITUTION-27.10.2017.pdf#page=9",
+        "label": "Alliance for Progressives constitution — registered head office"
       }
     ],
     "status": "active",
@@ -200441,6 +201106,9 @@
     "leaderAsOf": "2026-12-04",
     "founders": [
       "Ndaba Gaolathe"
+    ],
+    "headquarters": [
+      "Gaborone"
     ]
   },
   {
@@ -201223,6 +201891,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
+      },
+      {
+        "url": "https://lestimes.com/?p=23357",
+        "label": "Lesotho Times — Mahao as a founding member of the Popular Front for Democracy"
       }
     ],
     "status": "active",
@@ -201238,7 +201910,10 @@
     "headquarters": [
       "Maseru"
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "founders": [
+      "Maaparankoe Mahao"
+    ]
   },
   {
     "id": "ls-mfp",
@@ -208966,6 +209641,10 @@
       {
         "url": "https://www.cnda.fr/content/download/222222/file/Rapport%20de%20mission%20en%20R%C3%A9publique%20de%20Madagascar.pdf#page=20",
         "label": "OFPRA and CNDA · Madagascar mission, section 1.2.2, headquarters of MMM"
+      },
+      {
+        "url": "https://tanikomadagascar.com/2023/01/02/hajo-andrianainarivelo-donner-sa-place-au-soatoavina-malagasy/",
+        "label": "Taniko Madagascar — founder of Malagasy Miara-Miainga"
       }
     ],
     "status": "active",
@@ -208981,7 +209660,10 @@
     ],
     "leader": "Hajo Andrianainarivelo",
     "leaderAsOf": "2026-12-26",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Hajo Andrianainarivelo"
+    ]
   },
   {
     "id": "mg-tgv",
@@ -209577,6 +210259,10 @@
         "label": "Madagascar Green Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021073",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://midi-madagasikara.mg/alexandre-georget-environnementaliste-avant-detre-politicien/",
+        "label": "Midi Madagasikara — interview with the founding president of the Malagasy Greens"
       }
     ],
     "status": "active",
@@ -209610,7 +210296,10 @@
       "Antananarivo"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Alexandre Georget"
+    ]
   },
   {
     "id": "mg-gjmp",
@@ -215294,6 +215983,10 @@
         "label": "All Progressives Grand Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979856",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://punchng.com/jumping-from-one-party-to-another-will-diminish-obis-gains-apga-pioneer-chair/",
+        "label": "Punch — interview with APGA founder and first chairman"
       }
     ],
     "status": "active",
@@ -215303,7 +215996,10 @@
     "headquarters": [
       "FCT Abuja."
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Chekwas Okorie"
+    ]
   },
   {
     "id": "ng-sdp",
@@ -215497,6 +216193,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q63434802?oldid=2382378711",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://ypp.ng/about-us/the-founding-fathers/",
+        "label": "Young Progressives Party — founding members and party history"
       }
     ],
     "status": "active",
@@ -215508,7 +216208,21 @@
       "Abuja"
     ],
     "leaderAsOf": "2026-12-04",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Bishop E. Amakiri",
+      "Vidiyeno H. Bamaiyi",
+      "Uchenna Okorie",
+      "Haruna Usman",
+      "Egbeola O. Martins",
+      "Tosan H. Blessing",
+      "Charles O. Afolayan",
+      "Rafat Mohammed",
+      "Ahmed Adewale Azeez",
+      "Plangnan Dashen Samuel",
+      "Pamela Ozomma Ojiugo",
+      "Abbas Muslim Haroon"
+    ]
   },
   {
     "id": "ng-prp",
@@ -216488,6 +217202,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1148441?oldid=2377009685",
         "label": "Wikidata (CC0) · organizationType, founded"
+      },
+      {
+        "url": "https://www.myjoyonline.com/da-rocha-passes-on/",
+        "label": "Joy Online — NPP founding member and first national chairman Da Rocha"
+      },
+      {
+        "url": "https://staticcourses.america.gov/uploads/sites/2/2017/04/From-Authoritarian-Rule-to-Democratic-Governance-Learning-from-Political-Leaders.pdf#page=60",
+        "label": "From Authoritarian Rule toward Democratic Governance — NPP founding member John Agyekum Kufuor, p. 60"
       }
     ],
     "status": "active",
@@ -216498,7 +217220,11 @@
       "Accra"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "B. J. Da Rocha",
+      "John Agyekum Kufuor"
+    ]
   },
   {
     "id": "gh-cpp",
@@ -233475,6 +234201,14 @@
       {
         "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
         "label": "Wikipedia · 2023 House of Representatives votes and percentages"
+      },
+      {
+        "url": "https://frontpageafricaonline.com/liberia-ambitious-political-game-plan-people-unification-party-weighing-2024-presidency-with-nuquay/",
+        "label": "FrontPage Africa — lawmakers among the founding members of the PUP"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/People%27s_Unification_Party",
+        "label": "People’s Unification Party — founders Nuquay and Yallah"
       }
     ],
     "status": "active",
@@ -233486,7 +234220,11 @@
     "headquarters": [
       "Monrovia"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "James Emmanuel Nuquay",
+      "Henry Yallah"
+    ]
   },
   {
     "id": "lr-alp",
@@ -293375,6 +294113,10 @@
       {
         "label": "Defendamos Córdoba · alliance filing and procedural address in Córdoba",
         "url": "https://juntadefendamoscordoba.com/wp-content/uploads/2025/08/ACTA-CONSTITUVA-ALIANZA-DEFENDAMOS-CORDOBA.pdf#page=1"
+      },
+      {
+        "url": "https://elobjetivo.com.ar/contenido/89396/natalia-de-la-sota-inscribio-su-alianza-defendamos-cordoba-para-ser-candidata-a-",
+        "label": "El Objetivo — launch and registration of Defendamos Córdoba"
       }
     ],
     "qid": "Q138354775",
@@ -293387,7 +294129,10 @@
     "headquarters": [
       "Córdoba"
     ],
-    "organizationType": "Electoral coalition"
+    "organizationType": "Electoral coalition",
+    "founders": [
+      "Natalia de la Sota"
+    ]
   },
   {
     "id": "ar-por-san-juan",
@@ -293513,6 +294258,10 @@
       {
         "label": "LM Neuquén · election board address during the 2025 election, notice in case 6569/2025, p. 26",
         "url": "https://media.lmneuquen.com/adjuntos/195/documentos/007/948/0007948165.pdf#page=26"
+      },
+      {
+        "url": "https://www.letrap.com.ar/politica/neuquen-el-mpn-busca-esquivar-la-interna-partidaria-aportar-la-reeleccion-figueroa-n5424130",
+        "label": "Letra P — formation of La Neuquinidad"
       }
     ],
     "website": "https://laneuquinidad.com.ar/juntaelectoral/",
@@ -293522,6 +294271,9 @@
     "organizationType": "Electoral coalition",
     "headquarters": [
       "Neuquén"
+    ],
+    "founders": [
+      "Rolando Figueroa"
     ]
   },
   {
@@ -293588,13 +294340,20 @@
         "label": "Civic Front for Santiago · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989380",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/diario/elpais/1-240887-2014-03-01.html",
+        "label": "Página/12 — profile of Gerardo Zamora"
       }
     ],
     "leader": "Gerardo Zamora (president)",
     "headquarters": [
       "Santiago del Estero"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Gerardo Zamora"
+    ]
   },
   {
     "id": "cg-udlc",
@@ -294525,6 +295284,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q4262048?oldid=2290055445",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.kpu.go.id/dmdocuments/angka_1_14.pdf#page=13",
+        "label": "Indonesian General Elections Commission · Partai Aceh founding figures"
+      },
+      {
+        "url": "https://news.detik.com/parpol/d-1059309/partai-aceh-39",
+        "label": "detikNews · Partai Aceh profile and founders"
       }
     ],
     "leader": "Muzakir Manaf (chairperson)",
@@ -294532,7 +295299,11 @@
       "Banda Aceh"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Malik Mahmud",
+      "Muzakir Manaf"
+    ]
   },
   {
     "id": "id-pasa",
@@ -294803,6 +295574,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q4920529?oldid=2290055879",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.acehtrend.com/news/ketua-dewan-pakar-dpp-pda-mundur-dari-parlok-tersebut/index.html",
+        "label": "AcehTrend · Teungku Razuan’s role in founding Partai Daulat Aceh, now Partai Darul Aceh"
       }
     ],
     "website": "http://dpw-pda.blogspot.co.id",
@@ -294811,7 +295586,10 @@
     ],
     "leader": "Abuya Habibie Waly",
     "leaderAsOf": "2026-12-07",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Teungku Razuan"
+    ]
   },
   {
     "id": "iq-uitf",
@@ -306229,9 +307007,16 @@
       {
         "url": "https://www.wikidata.org/wiki/Q137570940?oldid=2501790497",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.partido-democratacolombiano.com/el-partido/historia",
+        "label": "Partido Demócrata Colombiano — party history"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Pedro Adán Torres Pérez"
+    ]
   },
   {
     "id": "bo-bia-yuqui",

@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary ballots and party origins, 26 December 2026
+
+Updated 223 profiles across 40 countries and territories. Of these, 146 are directly linked to national seats and 171 have seats at some level. Added 171 parliamentary vote totals across 16 countries and territories. Multiple source observations can describe a single ballot. Corrections cover election seat counts in Spain, New Zealand, Thailand and the Dominican Republic.
+
+Added 43 founder lists, six recent membership figures and the Botswana Alliance for Progressives head office. Some founder lists are partial or identify founding organizations. Two earlier membership figures are retained as historical notes. The decline in missing websites and ideology lists reflects the reclassification of two Jalisco parties. Among 8,472 active base profiles, 3,661 lack a website and 1,572 lack ideology tags.
+
 ## Party lists, organizations and membership, 26 December 2026
 
 Updated 153 profiles across 29 countries, including 88 directly tied to national seats and 103 with seats at any level. Added 113 parliamentary vote totals across nine countries and corrected four Taiwanese vote shares. One result appears in two underlying records. Seat counts and territorial restrictions are unchanged.

@@ -1,5 +1,19 @@
 # PartyMapper work log
 
+## Parliamentary ballots and party origins, 26 December 2026
+
+Checked the loaded profiles and matched all 171 vote totals to election dates, percentages and seats. Used party-list ballots in Mongolia and Thailand and national lists in Andorra. Thai shares use 35,030,579 valid list votes. The 22 represented parties account for 500 seats at the election, including 58 for Kla Tham. The later parliamentary snapshot remains separate. Two identical th-nop observations carry the same result.
+
+Reconciled the final A Coruña seat between PSOE and BNG and the Dominican PLD’s 13 deputies with the chamber records. Preserved New Zealand National’s October 2023 election result separately from the later Port Waikato by-election. Retained existing coalition identities, including the shared Costa Rican Agenda Ciudadana observation under Acción Ciudadana. Do not add these together.
+
+Hagamos and Futuro lost registration as Jalisco parties in November 2024. Both are inactive and restricted to MX-JAL. No dissolution date was inferred. The membership check rejected pre-2021 data, so older Australian Greens and Opportunities Party figures remain in dated source notes.
+
+Next checks
+
+- Reconcile [Latvia’s official percentages](https://cvk.lv/saeima-2026-rezultati) with the different denominator for valid party votes. Review Dominican PPG and PRI Senate seats separately from the Chamber. Check duplicate Costa Rican Unidos Podemos records before adding votes.
+- Check [Bhutan](https://www.bbs.bt/197486/), [Maldives](https://electionindex.org/election/maldives-legislative-2024/majlis) and [Nepal](https://generalelection.ekantipur.com/samanupatik?lng=nep) totals. Verify the seven zero-seat Thai lists against the election commission.
+- Check [2021 Cabo Verde](https://expressodasilhas.cv/politica/2021/04/30/cne-confirma-maioria-absoluta-do-mpd/74556) and [Rodrigues island lists](https://electoral.govmu.org/oec/?page_id=1646). São Tomé and Príncipe’s 2026 MCIPS total differs by two votes across transcriptions. Gambia’s GANU entry needs independent evidence.
+
 ## Party lists, organizations and membership, 26 December 2026
 
 Matched 113 election totals to 103 profiles. The 2022 and 2026 Danish elections overlap. Poland uses electoral lists, including United Right under pl-pis, without attributing the total to constituent parties. Used official New Zealand party votes where seats and shares matched. National's 48 election seats differ from the 49 in the catalog. Left its result and the two small parties with differently rounded percentages for review.
