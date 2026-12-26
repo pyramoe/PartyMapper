@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ call, run, query, text, click, errors }) => {
+await withPage(async ({ call, run, query, text, click, change, errors }) => {
   const key = (key, modifiers = {}) => run((key, modifiers) =>
     (document.activeElement ?? document.body).dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true, ...modifiers })), key, modifiers);
   const type = value => run(value => {
@@ -55,6 +55,19 @@ await withPage(async ({ call, run, query, text, click, errors }) => {
   assert.ok(await run(() => document.activeElement === [...document.querySelectorAll('.pm-party-choice')].at(-1) && !document.querySelector('.pm-party-results').lastElementChild.matches('.is-waiting')), 'End goes to the last party');
   await run(() => window.drawWholeList());
   assert.equal(Number((await text('.pm-party-count')).match(/[\d,]+/)[0].replace(',', '')), (await listed()).length);
+  await click('[data-party-detail="us-gop"]');
+  await click('.pm-us-results:has([aria-label="Party election history"]) summary');
+  await change('[aria-label="Party election history"]', 'U.S. Senate');
+  assert.match(await text('.pm-us-results .pm-result-list'), /2024 United States Senate elections/);
+  await click('.pm-us-results:not(:has([aria-label="Party election history"])) summary');
+  await eventually(() => query('.pm-us-results tbody tr'), 'offline US statewide returns');
+  await change('select[aria-label="United States election"]', 'U.S. Senate 2024');
+  await change('select[aria-label="State and round"]', 'Texas');
+  await change('.pm-us-results input', 'ted brown', 'input');
+  assert.deepEqual(await run(() => [...document.querySelector('.pm-us-results tbody tr').cells]
+    .map(cell => cell.textContent)), ['Ted Brown · LIB', '267,039', '2.36%']);
+  await click('[data-party-detail="us-gop"]');
+  await run(() => window.drawWholeList());
   assert.match(await text('[data-party-choice="us-dsa"]'), /Movement allied with DEM/);
   assert.ok(await choice('us-dsa-bread-and-roses') && await choice('us-dsa-springs'), 'a long family is shown in full');
   assert.ok(!await run(() => [...document.querySelectorAll('.pm-party-panel button')].some(item => /^Show .*more/.test(item.textContent))));

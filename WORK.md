@@ -4251,3 +4251,11 @@ The index preserves replaced artwork, records the source and reuse evidence for 
 Added 11 organizations, including five state parties, and 275 election results. Distinguished the surviving Michigan Natural Law Party from its dissolved national organization. Preserved the Covenant Party and PRTP IDs under MP and PR. Reviewed activity, affiliations, party names and leadership, including the US Pirate Party's withdrawal from Pirate Parties International. Workers Action remains uncertain after a review of the historical roster.
 
 The US regression tests cover regional codes, territory assignments, presidential vote totals, House seats and election dates. The North American rebuild must preserve the reviewed snapshot. Remaining gaps include municipal lists, older minor-party tickets and organizations without recent evidence.
+
+## United States returns and organization review, 26 December 2026
+
+The catalog now includes 114 major-party US Senate results and 1,105 state legislative and DC Council results. There are 1,218 net additional party results after updating existing entries and adding the Veterans Party presidential ticket. Party details retain recent national returns and expose the longer series by office or state. The offline statewide ballot viewer loads on demand. Search by candidate or ballot label, switch cycles and compare fusion lines, special elections and separate rounds without importing state votes into national rankings.
+
+Added 18 organizations and reviewed 28 earlier profiles, including two formerly unverified organizations. Republicans for National Renewal issued a dated Senate endorsement. The New Afrikan Black Panther Party merged into the Revolutionary Intercommunal Black Panther Party. Distinguished Alaska’s Veterans Party from the later national organization. Recorded 10 additional local images with source, creator and license metadata.
+
+Tests exercise Senate seat definitions, regional scope, statewide search, fusion ballots, separate rounds, missing counts, the national House ranking and historical identities. See COVERAGE.md for outstanding activity, vote and artwork gaps.

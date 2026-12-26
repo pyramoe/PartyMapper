@@ -60370,6 +60370,11 @@
         "url": "https://web.archive.org/web/20231031161604/https://www.cwgusa.org/",
         "label": "Wayback Machine · indexed capture 2023-10-31 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Communist Workers Group USA · summer 2012 founding",
+        "url": "https://www.cwgusa.org/?page_id=988",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -60379,7 +60384,9 @@
     "verifiedAt": "2026-12-21",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Constituent group of the International Leninist Trotskyist Tendency."
-    ]
+    ],
+    "founded": "2012",
+    "englishName": "Communist Workers Group (USA)"
   },
   {
     "id": "us-org-1027",
@@ -60477,6 +60484,11 @@
         "url": "https://humboldtanarchist.wordpress.com/",
         "label": "Organization blog",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Indybay · ninth Humboldt Anarchist Bookfair, 2017",
+        "url": "https://www.indybay.org/newsitems/2017/04/19/18798585.php",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -60486,7 +60498,8 @@
       "Anarchism"
     ],
     "position": "far-left",
-    "notes": "The website has one post from 2019 and the rest from 2009."
+    "notes": "The website has one post from 2019 and the rest from 2009.",
+    "website": "https://humboldtanarchist.wordpress.com/"
   },
   {
     "id": "us-org-1229",
@@ -60517,6 +60530,11 @@
         "label": "Organization website or section page · Activity · IMHO Journal · 18 December 2026",
         "url": "https://imhojournal.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "International Marxist-Humanist Organization · self-description",
+        "url": "https://imhojournal.org/about/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://imhojournal.org/",
@@ -60525,7 +60543,8 @@
       "Marxism",
       "Socialism"
     ],
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "abbreviation": "IMHO"
   },
   {
     "id": "us-org-1010",
@@ -60562,6 +60581,11 @@
         "url": "https://web.archive.org/web/20240105102326/https://www.internationalist.org/",
         "label": "Wayback Machine · indexed capture 2024-01-05 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "The Internationalist · November 1996 founding statement",
+        "url": "https://www.internationalist.org/Internationalist01web.pdf#page=23",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -60576,7 +60600,12 @@
       "Revolutionary Marxism"
     ],
     "position": "far-left",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "founded": "1996",
+    "splitFrom": [
+      "Spartacist League/U.S.",
+      "Grupo Espartaquista de México"
+    ]
   },
   {
     "id": "us-org-1134",
@@ -60875,14 +60904,23 @@
         "url": "https://speakoutsocialists.org/",
         "label": "Organization website · Activity · Speak Out Socialists · 14 December 2026",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Speak Out Socialists · name and political orientation",
+        "url": "https://speakoutsocialists.transistor.fm/about",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://speakoutsocialists.org/",
     "aliases": [
-      "Speak Out Now!"
+      "Speak Out Now"
     ],
     "position": "far-left",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "ideologies": [
+      "Revolutionary socialism",
+      "Socialism"
+    ]
   },
   {
     "id": "us-org-2865",
@@ -60955,7 +60993,16 @@
         "url": "https://en.wikipedia.org/wiki/League_for_the_Fifth_International",
         "label": "Wikipedia · former sections",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Historical L5I directory · Workers Power (USA)",
+        "url": "https://www.arbeitermacht.de/l5i.htm",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "englishName": "Workers Power USA",
+    "aliases": [
+      "Workers Power (USA)"
     ]
   },
   {
@@ -61948,13 +61995,20 @@
         "label": "Organization website or section page · Activity · Red Flag · vol. 17, issue 17, December 2026",
         "url": "https://icwpredflag.org/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Red Flag · ICWP founding announcement, February 2010",
+        "url": "https://icwpredflag.org/RF2-24-10.pdf#page=2",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
       "ICWP / International Communist Workers Party"
     ],
     "website": "https://icwpredflag.org/",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "founded": "2010",
+    "abbreviation": "ICWP"
   },
   {
     "id": "ar-org-1069",
@@ -92002,12 +92056,18 @@
         "label": "Organization website",
         "url": "https://maoistcommunistunion.com/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Maoist Communist Union · founding statement, November 2020",
+        "url": "https://maoistcommunistunion.com/red-pages/issue-1/founding-statement-of-the-mcu/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceNotes": [
       "Pre-party organization. The founding date is not confirmed. No Wikipedia article or Wikidata item was found."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "founded": "2020"
   },
   {
     "id": "us-nabpp",
@@ -92036,10 +92096,10 @@
       "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4%ED%9D%91%ED%91%9C%EB%8B%B9",
       "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9D%9E%E6%B4%B2%E9%BB%91%E8%B1%B9%E5%85%9A"
     ],
-    "status": "unverified",
+    "status": "merged",
     "mapSelectable": true,
     "distinctOrganization": true,
-    "quality": "needs-review",
+    "quality": "source-checked",
     "organizationType": "political party",
     "sources": [
       {
@@ -92061,16 +92121,32 @@
         "label": "New Afrikan Black Panther Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390237623",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Kevin Rashid Johnson · September 2026 reunification agreement",
+        "url": "https://rashidmod.com/?p=4111",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "RIBPP · account of the September 2026 change",
+        "url": "https://www.ribpp.com/about-us",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceNotes": [
-      "Its co-founder Kevin Rashid Johnson and others left in December 2020. No statement by the party from 2025 or 2026 was found."
+      "Its co-founder Kevin Rashid Johnson and others left in December 2020."
     ],
     "founders": [
       "Kevin Rashid Johnson",
       "Shaka Zulu"
     ],
-    "leader": "Shaka Zulu"
+    "leader": "Shaka Zulu",
+    "dissolved": "2026-09-06",
+    "verifiedAt": "2026-12-26",
+    "successors": [
+      "Revolutionary Intercommunal Black Panther Party"
+    ],
+    "notes": "The two organizations separated in December 2020 and reunited under the RIBPP name in September 2026."
   },
   {
     "id": "it-rete-dei-comunisti",

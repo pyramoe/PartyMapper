@@ -383998,6 +383998,11 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q141539075?oldid=2549741781",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Alaska Division of Elections · voter registration by political group, 3 December 2026",
+        "url": "https://www.elections.alaska.gov/statistics/2026/DEC/VOTERS%20BY%20PARTY%20AND%20PRECINCT.htm",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -384293,10 +384298,16 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · position, color",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176005521",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Black Riders Liberation Party · history",
+        "url": "https://2servethapeople.wixsite.com/brlp",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "far-left",
-    "color": "#FA8072"
+    "color": "#FA8072",
+    "website": "https://2servethapeople.wixsite.com/brlp"
   },
   {
     "id": "us-btp",
@@ -384670,6 +384681,16 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q5109849?oldid=2508648775",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Christian Liberty Party · principles and voter clubs",
+        "url": "https://christianlibertyparty.org/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Christian Liberty Party · bylaws",
+        "url": "https://sites.google.com/site/christianlibertyparty/bylaws",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://christianlibertyparty.org/",
@@ -385925,6 +385946,11 @@
         "url": "https://alaska-greens.org/",
         "label": "Organization website",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Alaska Division of Elections · voter registration by political group, 3 December 2026",
+        "url": "https://www.elections.alaska.gov/statistics/2026/DEC/VOTERS%20BY%20PARTY%20AND%20PRECINCT.htm",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -385979,6 +386005,21 @@
     ],
     "historicalEvents": [
       "National affiliation: Independent-Green Party US (2020–present), Green Party (2001–2020)."
+    ],
+    "results": [
+      {
+        "election": "2020 Rhode Island Senate election",
+        "date": "2020-11-03",
+        "region": "US-RI",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1382619333",
+        "votes": 781,
+        "voteShare": 0.17,
+        "seats": 0,
+        "totalSeats": 38,
+        "scope": "regional",
+        "checkedAt": "2026-12-26",
+        "sourceName": "English Wikipedia contributors · state and district election returns (CC BY-SA 4.0)"
+      }
     ]
   },
   {
@@ -387063,7 +387104,10 @@
     "founded": "1976",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Libertarianism",
+      "Anti-abortion"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q6541448",
@@ -387080,7 +387124,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6541448?oldid=2549079542",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Libertarians for Life · founding and principles",
+        "url": "https://libertariansforlife.com/about-libertarians-for-life/",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "website": "https://libertariansforlife.com/",
+    "founders": [
+      "Doris Gordon"
     ]
   },
   {
@@ -387228,7 +387281,22 @@
       }
     ],
     "website": "https://www.liberalparty.org/",
-    "position": "centre-left"
+    "position": "centre-left",
+    "results": [
+      {
+        "election": "2020 New York State Assembly election",
+        "date": "2020-11-03",
+        "region": "US-NY",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387374626",
+        "votes": 5941,
+        "voteShare": 0.08,
+        "seats": 0,
+        "totalSeats": 150,
+        "scope": "regional",
+        "checkedAt": "2026-12-26",
+        "sourceName": "English Wikipedia contributors · state and district election returns (CC BY-SA 4.0)"
+      }
+    ]
   },
   {
     "id": "us-liberal-party-usa",
@@ -387418,7 +387486,9 @@
     ],
     "nativeName": "Lincoln Party",
     "englishName": "Lincoln Party",
-    "aliases": [],
+    "aliases": [
+      "The Lincoln Party"
+    ],
     "formerNames": [],
     "color": "#0A3161",
     "status": "active",
@@ -387448,9 +387518,15 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q142392859?oldid=2578456478",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Indiana Election Division · state party resources",
+        "url": "https://www.in.gov/sos/elections/files/2027%20Candidate%20Guide.FINAL.pdf#page=8",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://thelincolnparty.org/"
   },
   {
     "id": "us-loyalist",
@@ -388728,6 +388804,32 @@
       }
     ],
     "results": [
+      {
+        "election": "2026 Arizona House of Representatives election",
+        "date": "2026-11-03",
+        "region": "US-AZ",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393072299",
+        "votes": 4705,
+        "voteShare": 0.12,
+        "seats": 0,
+        "totalSeats": 60,
+        "scope": "regional",
+        "checkedAt": "2026-12-26",
+        "sourceName": "English Wikipedia contributors · state and district election returns (CC BY-SA 4.0)"
+      },
+      {
+        "election": "2026 Arizona Senate election",
+        "date": "2026-11-03",
+        "region": "US-AZ",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392874100",
+        "votes": 36338,
+        "voteShare": 1.46,
+        "seats": 0,
+        "totalSeats": 30,
+        "scope": "regional",
+        "checkedAt": "2026-12-26",
+        "sourceName": "English Wikipedia contributors · state and district election returns (CC BY-SA 4.0)"
+      },
       {
         "election": "2026 United States House of Representatives elections in Arizona",
         "date": "2026",
@@ -390381,6 +390483,34 @@
     ],
     "historicalEvents": [
       "Merged into Forward Party in 2022."
+    ],
+    "results": [
+      {
+        "election": "2020 New York State Senate election",
+        "date": "2020-11-03",
+        "region": "US-NY",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1382585021",
+        "votes": 4650,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 63,
+        "scope": "regional",
+        "checkedAt": "2026-12-26",
+        "sourceName": "English Wikipedia contributors · state and district election returns (CC BY-SA 4.0)"
+      },
+      {
+        "election": "2020 New York State Assembly election",
+        "date": "2020-11-03",
+        "region": "US-NY",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387374626",
+        "votes": 4689,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 150,
+        "scope": "regional",
+        "checkedAt": "2026-12-26",
+        "sourceName": "English Wikipedia contributors · state and district election returns (CC BY-SA 4.0)"
+      }
     ]
   },
   {

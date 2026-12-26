@@ -22,6 +22,8 @@ Want to try the same map without entering the picks? Copy the [sample map JSON](
 
 For Sweden, open any Swedish party’s details and expand **Browse all Swedish ballots**. Choose a national election or a council, then search by the Swedish ballot name. The results are available offline, including lists without a map profile.
 
+For the United States, open a party’s details and expand **Browse Senate, governor and presidential ballots by state**. Choose an election and a state, then search by candidate or ballot label. For example, choose **U.S. Senate 2024** and **Texas**, then search for `Ted Brown`. The table keeps each party line separate and calculates shares using the whole ballot even while you search. For longer party histories, expand **Party results by office or state** to see national returns and state legislative results.
+
 ### Start with a rule instead
 
 On a blank map, **Who governs**, **Largest parties**, **Main opposition** and **Oldest parties** fill unpicked territories in the current view. For a look at the proposed choices first, choose **Preview auto-fill**. Review the list and choose **Apply changes** or **Back**. A bulk fill takes one **Undo**.

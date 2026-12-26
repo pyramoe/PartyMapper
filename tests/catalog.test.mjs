@@ -198,7 +198,9 @@ test('supplements preserve scope, verification and distinct local identities', (
   // km-cnpac is on the owner's list, but no independent source for it was found.
   assert.ok(manual.includes('km-cnpac'));
   assert.equal(party('gb-mk').status, 'active');
-  assert.equal(manual.filter(id => party(id).country !== 'EG').length, 44);
+  assert.equal(party('us-nabpp').status, 'merged');
+  assert.equal(party('us-rnr').status, 'active');
+  assert.equal(manual.filter(id => party(id).country !== 'EG').length, 43);
 });
 
 test('Zug uses a separate ballot and inherits old regional picks only once', () => {

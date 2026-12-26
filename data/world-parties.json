@@ -258774,7 +258774,7 @@
     "abbreviation": "RNR",
     "founded": "2019",
     "color": "#1B2A4A",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "PN / Patriots Network"
@@ -258786,11 +258786,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Republicans_for_National_Renewal"
+      },
+      {
+        "label": "Republicans for National Renewal · Senate endorsement, 25 August 2026",
+        "url": "https://rnrenewal.org/statements/republicans-for-national-renewal-endorses-ralph-norman-for-u-s-senate/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Republicans for National Renewal · founding members and executive director",
+        "url": "https://rnrenewal.org/about-us/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "nativeName": "Republicans for National Renewal",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "National populism",
       "Right-wing populism",
@@ -258810,7 +258820,14 @@
       "Patriots Network",
       "Wikipedia"
     ],
-    "qid": "Q111947549"
+    "qid": "Q111947549",
+    "verifiedAt": "2026-12-26",
+    "regions": [],
+    "leader": "Mark Ivanyo (executive director)",
+    "leaderAsOf": "2026-12-26",
+    "founders": [
+      "Mark Ivanyo"
+    ]
   },
   {
     "id": "cl-ukamau",
@@ -286587,12 +286604,18 @@
         "url": "https://pp-international.net/pirate-parties/",
         "label": "PPI · observer member",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "US Pirate Party · New York directory entry, undated",
+        "url": "https://uspirates.org/states/new-york/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "notes": "PPI · observer member. Current activity unverified.",
     "ideologies": [
       "Pirate politics"
-    ]
+    ],
+    "website": "https://nypirates.org/"
   },
   {
     "id": "zw-mdc-alliance",
