@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## European profile and artwork review, 27 December 2026
+
+Checked the assembled catalog against the Europe picker scope. Added 18 founding dates from revisioned articles, refined five dates and added language links, organizational history and website references using pinned Wikidata items. Kept 15 older membership figures in historical notes so they cannot affect recent membership rankings. Added context for four records previously lacking links, including the unresolved Azerbaijani submission.
+
+Added 16 local marks and four shared organization marks. Linked registered ballot emblems and restricted artwork from the affected profiles. Extended the European test to check source links after enrichment and the files actually selected for display. See [coverage](COVERAGE.md#european-profiles-and-artwork-27-december-2026) for the remaining gaps, sources and counting method.
+
 ## ICAPP and Global Greens archive review, 26 December 2026
 
 Added 91 observations across nine networks. Linked ICAPP records to the relevant pages of the 2018 Moscow volume and added second sources for nine eligibility records. The profile now links supplementary sources. Revised two European Green Party role labels and qualified 31 earlier ideology notes that attributed global membership to a directory. Preserved the original sources and all superseded observations.

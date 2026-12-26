@@ -1,5 +1,18 @@
 # Party data coverage
 
+## European profiles and artwork, 27 December 2026
+
+The assembled editor catalog contains 7,790 European records, including historical organizations, coalition additions, Åland, the Faroe Islands and Transnistria. This count uses each canonical ID once. It supersedes the December 21 artwork count, which predated the expanded lists and included unofficial wordmarks.
+
+| Scope | Records | Local artwork displayed | Initials |
+| --- | ---: | ---: | ---: |
+| Active | 3,408 | 2,665 | 743 |
+| All statuses | 7,790 | 4,919 | 2,871 |
+
+The artwork count uses the editor's preferred logo and includes shared marks, historic emblems and organizational icons. It does not certify current official branding. The [index](data/logo-index.json) preserves sources, credit, rights notes and earlier artwork. The British Anti-Imperialist Front site icon and shared organization marks have no explicit reuse license. For 244 records still showing initials, profile sources link to 318 UK Electoral Commission ballot emblems and 43 non-free Wikipedia file pages. Some profiles have both kinds of links. Viewing them requires a connection. Generic flags, unrelated symbols and mismatched periods were excluded.
+
+Every profile now has a source or provenance link. HAQİQAT has only its original catalog submission and lacks independent corroboration. The 1999 Greek reference concerns representation at a meeting. It cannot confirm present activity. Of the 7,790 records, 1,210 lack founding dates, 4,774 lack websites, 1,672 lack Wikipedia links, 1,018 lack ideology labels and 2,497 lack political positions. The 11 new archived site links come from Wikidata and their availability could not be verified due to rate limiting.
+
 ## ICAPP and Global Greens archive review, 26 December 2026
 
 All 374 ICAPP pairs and all 173 Global Greens pairs now have a citation or roster entry. Of these, 70 ICAPP and six Global Greens records remain inconclusive. Sources include negative findings, regional rosters and personal contacts. They do not all establish party membership.
