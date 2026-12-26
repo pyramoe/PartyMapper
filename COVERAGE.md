@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Swedish Socialist Party hammer, 26 December 2026
+
+Socialistiska partiet (se-socialist-party) uses the white hammer from the existing PPDB flag on its party red. Artwork attribution and party coverage are unchanged.
+
 ## Swedish map artwork, 26 December 2026
 
 Nationaldemokraterna (`se-nd`) uses the existing PPDB flower. The contrast fix changes map presentation only. Artwork sources and coverage counts are unchanged. Very small accents below the 3% threshold can still be recolored in automatic mode.

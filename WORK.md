@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Swedish Socialist Party hammer, 26 December 2026
+
+Set white logo contrast for Sweden’s Socialistiska partiet (1929–1948). Browser pixel checks confirmed that the hammer stays white after the red flag field is removed.
+
 ## Map logo contrast, 26 December 2026
 
 The map turned Nationaldemokraterna’s white petals, gray shading and orange center black on orange land. Automatic raster contrast now preserves substantial white and colored areas together after background removal. The rendering suite checks the bundled PPDB flower on Sweden.
