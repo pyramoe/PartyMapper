@@ -23,6 +23,16 @@ await withPage(async ({ call, run, query, click, change, errors }) => {
   await click('[data-territory="SE"]');
   assert.ok(await query('[data-party-choice="se-s"]'));
   assert.ok(!await query('[data-party-choice="se-samelandspartiet"]'), 'Sámi parties are not national Swedish parties.');
+  await click('[data-party-detail="se-s"]');
+  await click('.pm-sweden-results summary');
+  await eventually(() => query('.pm-sweden-results tbody tr'), 'offline Swedish election results');
+  await change('.pm-sweden-results select', 'Municipal councils 2026');
+  await change('.pm-sweden-results select[aria-label="Council"]', 'Malmö');
+  await change('.pm-sweden-results input', 'malmolistan', 'input');
+  assert.deepEqual(await run(() => [...document.querySelectorAll('.pm-sweden-results tbody tr')]
+    .map(row => [row.cells[0].textContent, row.cells[1].textContent, row.cells[3].textContent])),
+    [['Malmölistan', '8,617', '2']]);
+  await click('[data-party-detail="se-s"]');
   await click('[data-party-choice="se-s"]');
   await saved(map => map.selections.SE === 'se-s', 'national pick');
   assert.ok(!await query(layer), 'The layer is off by default.');

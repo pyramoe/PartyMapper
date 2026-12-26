@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Sweden, 26 December 2026
+
+The [offline ballot tables](web/sweden-results.js) contain the 2022 and 2026 Riksdag elections, the 2024 European Parliament election and all 2026 regional and municipal councils. Each table links to Valmyndigheten’s vote and seat workbooks. Use the [corrected 2026 municipal workbook](https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-val-2026.html). Sum district vote counts by ballot name for the nationwide elections, excluding invalid votes, electorate and turnout. The 2022 residual category contains 26 valid votes. For councils, use the regional and municipal count sheets and match mandates by area code and case-insensitive ballot name. Only positive vote counts appear. The data preserves ballot names even where no party profile exists.
+
+All 1,720 regional seats have matching party profiles. All 12,536 municipal seats appear in the results browser. Municipal-only lists do not all have map profiles. Skåne approximates Malmölistan’s scope. The Arbetarpartiet profile includes Västerbotten and Uppsala where it received votes. Liberalt Initiativ’s Uppsala list stays separate from similarly named local initiatives.
+
+The [Sámi election archive](https://sametinget.se/2628) and [October 2025 rerun](https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf#page=7) support the series. All nine elections since 1993 reconcile to 31 seats each. Historical electoral lists marked inactive may have continuing associations. The 52-vote Sameland List mentioned below was Norwegian.
+
+Active Swedish profiles now have founding information, websites, source links and ideology labels. The coverage report still flags 16 missing position labels, 37 missing artwork entries across statuses, and two outstanding activity checks (Solidaritet and Hizb ut-Tahrir Skandinavien). A party name alone was insufficient to assign an ideology to Marxisterna. Some historical leadership, dates, organizational continuity and older returns remain unresolved. Regional map colors may be editorial. Election results do not establish current membership or continued activity.
+
 ## Parliamentary vote totals and profile evidence, 26 December 2026
 
 Updated 728 catalog records in 109 countries and territories. Added 721 vote totals to existing results, including 684 that record elected seats. These represent 686 distinct combinations of canonical party, election date and vote count. Multiple catalog sources can describe the same ballot. Filled 663 missing shares and revised 112. Added six August 2026 Zambian National Assembly results and the New Zealand Women's Rights Party's 2026 result. The changes also cover 15 founding dates, 15 leaders, one founder and Wikipedia links on 11 profiles.

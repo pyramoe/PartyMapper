@@ -267828,13 +267828,20 @@
         "label": "International Paneuropean Union · member organizations",
         "url": "https://www.international-paneuropean-union.eu/index.php/en/member-organisations",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.paneuropa.se/p/styrelse.html",
+        "label": "Svenska Paneuropaföreningen · 2026–27 board",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "1992",
     "governmentRole": "extraparliamentary",
     "headquarters": [
       "Stockholm"
-    ]
+    ],
+    "leader": "Gunnar Hökmark (chair)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "ch-peu",
@@ -303236,7 +303243,8 @@
       "Sámi interests",
       "Land rights",
       "Hunting and fishing rights",
-      "Indigenous rights"
+      "Indigenous rights",
+      "Language rights"
     ],
     "website": "https://www.jaktochfiskesamerna.se/",
     "wikipedia": [
@@ -303249,8 +303257,8 @@
         "seats": 12,
         "totalSeats": 31,
         "year": 2025,
-        "checkedAt": "2026-12-23",
-        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+        "checkedAt": "2026-12-26",
+        "url": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf"
       }
     ],
     "results": [
@@ -303261,9 +303269,10 @@
         "voteShare": 38.52,
         "seats": 12,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "source": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf",
         "assembly": "SE-SAMI",
-        "votes": 2219
+        "votes": 2219,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Swedish Sámi Parliament election",
@@ -303273,8 +303282,9 @@
         "voteShare": 37.54,
         "seats": 12,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Swedish Sámi Parliament election",
@@ -303284,8 +303294,9 @@
         "voteShare": 29.16,
         "seats": 9,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Swedish Sámi Parliament election",
@@ -303295,8 +303306,9 @@
         "voteShare": 26.75,
         "seats": 9,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Swedish Sámi Parliament election",
@@ -303306,8 +303318,9 @@
         "voteShare": 23.15,
         "seats": 7,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Swedish Sámi Parliament election",
@@ -303355,7 +303368,7 @@
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "regions": [
       "SE-SAMI"
@@ -303390,6 +303403,46 @@
         "label": "Valmyndigheten · Swedish Sámi Parliament results, 2005–2021",
         "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · 2025 party leaders and campaign priorities",
+        "url": "https://www.svt.se/special/partierna-i-sametingsvalet-2025/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · five-party majority in the Sámi Parliament",
+        "url": "https://www.sverigesradio.se/artikel/efter-utestangningen-samerna-tar-ordforandeplats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · Håkan Jonsson, opposition leader, 2 December 2026",
+        "url": "https://www.svt.se/nyheter/sapmi/hakan-jonsson-tror-pa-samarbete-med-nya-regeringen",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "main-opposition",
@@ -303400,7 +303453,13 @@
     "leader": "Håkan Jonsson",
     "headquarters": [
       "Sorsele"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-26",
+    "aliases": [
+      "JoF"
+    ],
+    "notes": "In 2025 the party advocated wider access to the electoral roll, Sámi language learning and the use of ancestral land by all Sámi.",
+    "leaderAsOf": "2026-12-02"
   },
   {
     "id": "se-samelandspartiet",
@@ -303409,14 +303468,19 @@
     "englishName": "Sámiland Party",
     "aliases": [
       "Samelandspartiet",
-      "Sámiid Riikkabellodat"
+      "Sámiid Riikkabellodat",
+      "Sámiid Riikkabellodat Samelandspartiet",
+      "Sámiid Riikkasearvi",
+      "SP"
     ],
     "color": "#C62828",
     "founded": "1993",
     "ideologies": [
       "Sámi interests",
       "Reindeer herding interests",
-      "Indigenous rights"
+      "Indigenous rights",
+      "Land rights",
+      "Language rights"
     ],
     "website": "https://www.samelandspartiet.se/",
     "wikipedia": [
@@ -303429,8 +303493,8 @@
         "seats": 7,
         "totalSeats": 31,
         "year": 2025,
-        "checkedAt": "2026-12-23",
-        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+        "checkedAt": "2026-12-26",
+        "url": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf"
       }
     ],
     "results": [
@@ -303441,9 +303505,10 @@
         "voteShare": 24.29,
         "seats": 7,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "source": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf",
         "assembly": "SE-SAMI",
-        "votes": 1399
+        "votes": 1399,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Swedish Sámi Parliament election",
@@ -303453,8 +303518,9 @@
         "voteShare": 19.44,
         "seats": 6,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Swedish Sámi Parliament election",
@@ -303464,8 +303530,9 @@
         "voteShare": 23.78,
         "seats": 7,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Swedish Sámi Parliament election",
@@ -303475,8 +303542,9 @@
         "voteShare": 20,
         "seats": 6,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Swedish Sámi Parliament election",
@@ -303486,8 +303554,9 @@
         "voteShare": 19.67,
         "seats": 6,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Swedish Sámi Parliament election",
@@ -303535,7 +303604,7 @@
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "regions": [
       "SE-SAMI"
@@ -303570,6 +303639,41 @@
         "label": "Valmyndigheten · Swedish Sámi Parliament results, 2005–2021",
         "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · 2025 party leaders and campaign priorities",
+        "url": "https://www.svt.se/special/partierna-i-sametingsvalet-2025/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · five-party majority in the Sámi Parliament",
+        "url": "https://www.sverigesradio.se/artikel/efter-utestangningen-samerna-tar-ordforandeplats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "main-government",
@@ -303578,9 +303682,10 @@
       "Leadership listed in the 2025 election article: Marianne Gråik. The annulled May 2025 ballot is not listed as a result.",
       "Member of the five-party majority formed in the Swedish Sámi Parliament in November 2025."
     ],
-    "notes": "Founded as the political branch of the national association of Swedish Sámi (Svenska Samernas Riksförbund) and later separated from it.",
+    "notes": "Founded as the political branch of the national association of Swedish Sámi (Svenska Samernas Riksförbund) and later separated from it. Its 2025 priorities included grazing rights, land and water rights, language provision and Sámi health.",
     "leader": "Marianne Gråik",
-    "leaderAsOf": "2025-07"
+    "leaderAsOf": "2025-07",
+    "registrationCheckedAt": "2026-12-26"
   },
   {
     "id": "se-guovssonasti",
@@ -303591,7 +303696,11 @@
     "founded": "2005-02-09",
     "ideologies": [
       "Sámi interests",
-      "Reindeer herding interests"
+      "Reindeer herding interests",
+      "Self-determination",
+      "Indigenous rights",
+      "Language rights",
+      "Sámi culture"
     ],
     "website": "https://guovssonasti.se/",
     "wikipedia": [
@@ -303604,8 +303713,8 @@
         "seats": 6,
         "totalSeats": 31,
         "year": 2025,
-        "checkedAt": "2026-12-23",
-        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+        "checkedAt": "2026-12-26",
+        "url": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf"
       }
     ],
     "results": [
@@ -303616,9 +303725,10 @@
         "voteShare": 18.11,
         "seats": 6,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "source": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf",
         "assembly": "SE-SAMI",
-        "votes": 1043
+        "votes": 1043,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Swedish Sámi Parliament election",
@@ -303628,8 +303738,9 @@
         "voteShare": 16.34,
         "seats": 5,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Swedish Sámi Parliament election",
@@ -303639,8 +303750,9 @@
         "voteShare": 15.6,
         "seats": 5,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Swedish Sámi Parliament election",
@@ -303650,8 +303762,9 @@
         "voteShare": 9.96,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Swedish Sámi Parliament election",
@@ -303661,23 +303774,25 @@
         "voteShare": 13.54,
         "seats": 4,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Swedish Sámi Parliament election",
         "date": "2005-05-15",
         "scope": "regional",
         "votes": 411,
-        "voteShare": 9.12,
+        "voteShare": 9.11,
         "seats": 3,
         "totalSeats": 31,
         "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2005",
-        "assembly": "SE-SAMI"
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "regions": [
       "SE-SAMI"
@@ -303707,6 +303822,41 @@
         "label": "Valmyndigheten · Swedish Sámi Parliament results, 2005–2021",
         "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · 2025 party leaders and campaign priorities",
+        "url": "https://www.svt.se/special/partierna-i-sametingsvalet-2025/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · five-party majority in the Sámi Parliament",
+        "url": "https://www.sverigesradio.se/artikel/efter-utestangningen-samerna-tar-ordforandeplats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "government",
@@ -303715,11 +303865,16 @@
       "Leadership listed in the 2025 election article: Lars Miguel Utsi and Marita Stinnerbom. The annulled May 2025 ballot is not listed as a result.",
       "Member of the five-party majority formed in the Swedish Sámi Parliament in November 2025."
     ],
-    "notes": "Formed in 2005 from the reindeer owners’ federation (Renägarförbundet).",
+    "notes": "Formed in 2005 from the reindeer owners’ federation (Renägarförbundet). The party calls for Sámi control over reindeer husbandry and stronger support for Sámi languages and culture.",
     "leader": "Lars Miguel Utsi, Marita Stinnerbom",
     "headquarters": [
       "Kiruna"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-26",
+    "aliases": [
+      "Guovssonasti"
+    ],
+    "leaderAsOf": "2025-10-05"
   },
   {
     "id": "se-vuovdega",
@@ -303728,14 +303883,19 @@
     "englishName": "Forest Sámi",
     "aliases": [
       "Skogssamerna",
-      "Sametingspartiet Skogssamerna"
+      "Sametingspartiet Skogssamerna",
+      "Vuovdega-Skogssamerna",
+      "Vuovdega"
     ],
     "color": "#558B2F",
     "founded": "1993-03-19",
     "ideologies": [
       "Sámi interests",
       "Forest Sámi interests",
-      "Egalitarianism"
+      "Egalitarianism",
+      "Environmentalism",
+      "Reindeer herding interests",
+      "Language rights"
     ],
     "website": "https://vuovdega.se/",
     "wikipedia": [
@@ -303748,8 +303908,8 @@
         "seats": 2,
         "totalSeats": 31,
         "year": 2025,
-        "checkedAt": "2026-12-23",
-        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+        "checkedAt": "2026-12-26",
+        "url": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf"
       }
     ],
     "results": [
@@ -303760,9 +303920,10 @@
         "voteShare": 6.49,
         "seats": 2,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "source": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf",
         "assembly": "SE-SAMI",
-        "votes": 374
+        "votes": 374,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Swedish Sámi Parliament election",
@@ -303772,8 +303933,9 @@
         "voteShare": 8.66,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Swedish Sámi Parliament election",
@@ -303783,8 +303945,9 @@
         "voteShare": 9.47,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Swedish Sámi Parliament election",
@@ -303794,8 +303957,9 @@
         "voteShare": 8.39,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Swedish Sámi Parliament election",
@@ -303805,8 +303969,9 @@
         "voteShare": 9.75,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Swedish Sámi Parliament election",
@@ -303854,7 +304019,7 @@
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "regions": [
       "SE-SAMI"
@@ -303899,6 +304064,41 @@
         "label": "Valmyndigheten · Swedish Sámi Parliament results, 2005–2021",
         "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · 2025 party leaders and campaign priorities",
+        "url": "https://www.svt.se/special/partierna-i-sametingsvalet-2025/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · five-party majority in the Sámi Parliament",
+        "url": "https://www.sverigesradio.se/artikel/efter-utestangningen-samerna-tar-ordforandeplats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "government",
@@ -303912,7 +304112,9 @@
     "leaderAsOf": "2026-12-25",
     "headquarters": [
       "Umeå"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-26",
+    "notes": "The party’s 2025 platform linked biodiversity and climate protection with gender equality, reindeer husbandry and Sámi languages."
   },
   {
     "id": "se-landspartiet-svenska-samer",
@@ -303929,9 +304131,12 @@
       "Sámi interests",
       "Indigenous rights",
       "Egalitarianism",
-      "Self-determination"
+      "Self-determination",
+      "Land rights",
+      "Language rights",
+      "Anti-racism"
     ],
-    "website": "http://landspartietsvenskasamer.com/wp/",
+    "website": "https://landspartietsvenskasamer.com/wp/",
     "wikipedia": [
       "https://sv.wikipedia.org/wiki/Landspartiet_Svenska_Samer"
     ],
@@ -303942,8 +304147,8 @@
         "seats": 2,
         "totalSeats": 31,
         "year": 2025,
-        "checkedAt": "2026-12-23",
-        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+        "checkedAt": "2026-12-26",
+        "url": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf"
       }
     ],
     "results": [
@@ -303954,9 +304159,10 @@
         "voteShare": 5.78,
         "seats": 2,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "source": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf",
         "assembly": "SE-SAMI",
-        "votes": 333
+        "votes": 333,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Swedish Sámi Parliament election",
@@ -303966,8 +304172,9 @@
         "voteShare": 7.47,
         "seats": 2,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Swedish Sámi Parliament election",
@@ -303977,8 +304184,9 @@
         "voteShare": 8.38,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Swedish Sámi Parliament election",
@@ -303988,8 +304196,9 @@
         "voteShare": 9.74,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Swedish Sámi Parliament election",
@@ -303999,8 +304208,9 @@
         "voteShare": 5.28,
         "seats": 2,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2001 Swedish Sámi Parliament election (re-run)",
@@ -304015,7 +304225,7 @@
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "regions": [
       "SE-SAMI"
@@ -304050,6 +304260,46 @@
         "label": "Valmyndigheten · Swedish Sámi Parliament results, 2005–2021",
         "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · 2025 party leaders and campaign priorities",
+        "url": "https://www.svt.se/special/partierna-i-sametingsvalet-2025/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · five-party majority in the Sámi Parliament",
+        "url": "https://www.sverigesradio.se/artikel/efter-utestangningen-samerna-tar-ordforandeplats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Landspartiet Svenska Samer · contact and organization",
+        "url": "https://landspartietsvenskasamer.com/wp/kontakt/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "opposition",
@@ -304057,11 +304307,12 @@
       "Leadership listed in the 2025 election article: Marie Persson Njajta and Naadja Edlund Östergren. The annulled May 2025 ballot is not listed as a result.",
       "Outside the five-party majority formed in the Swedish Sámi Parliament in November 2025."
     ],
-    "notes": "Formed before the 2001 election from Landsförbundet Svenska Samer. In 2005 it cooperated with Jakt- och Fiskesamerna instead of running its own list.",
+    "notes": "Formed before the 2001 election from Landsförbundet Svenska Samer. In 2005 it cooperated with Jakt- och Fiskesamerna instead of running its own list. In 2025 it campaigned for land and water rights and protection from violence against Sámi women and LGBTQI Sámi.",
     "leader": "Marie Persson Njajta, Naadja Edlund Östergren",
     "headquarters": [
       "Tärnaby"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-26"
   },
   {
     "id": "se-samerna",
@@ -304075,7 +304326,10 @@
     "color": "#EF6C00",
     "ideologies": [
       "Sámi interests",
-      "Sámi culture"
+      "Sámi culture",
+      "Indigenous rights",
+      "Language rights",
+      "Reindeer herding interests"
     ],
     "website": "http://samerna.se/",
     "wikipedia": [
@@ -304088,8 +304342,8 @@
         "seats": 1,
         "totalSeats": 31,
         "year": 2025,
-        "checkedAt": "2026-12-23",
-        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+        "checkedAt": "2026-12-26",
+        "url": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf"
       }
     ],
     "results": [
@@ -304100,9 +304354,10 @@
         "voteShare": 3.66,
         "seats": 1,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "source": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf",
         "assembly": "SE-SAMI",
-        "votes": 211
+        "votes": 211,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Swedish Sámi Parliament election",
@@ -304112,8 +304367,9 @@
         "voteShare": 5.74,
         "seats": 2,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Swedish Sámi Parliament election",
@@ -304123,8 +304379,9 @@
         "voteShare": 4.62,
         "seats": 1,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Swedish Sámi Parliament election",
@@ -304134,8 +304391,9 @@
         "voteShare": 7.39,
         "seats": 2,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Swedish Sámi Parliament election",
@@ -304145,8 +304403,9 @@
         "voteShare": 13.99,
         "seats": 5,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Swedish Sámi Parliament election",
@@ -304194,7 +304453,7 @@
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "regions": [
       "SE-SAMI"
@@ -304229,6 +304488,46 @@
         "label": "Valmyndigheten · Swedish Sámi Parliament results, 2005–2021",
         "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · 2025 party leaders and campaign priorities",
+        "url": "https://www.svt.se/special/partierna-i-sametingsvalet-2025/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · five-party majority in the Sámi Parliament",
+        "url": "https://www.sverigesradio.se/artikel/efter-utestangningen-samerna-tar-ordforandeplats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · Anders Kråik, 18 February 2026",
+        "url": "https://www.svt.se/nyheter/sapmi/kraik-i-sin-sjatte-mandatperiod-utvecklingen-gar-framat",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "government",
@@ -304240,7 +304539,9 @@
     ],
     "founded": "1993",
     "leader": "Anders Kråik",
-    "leaderAsOf": "2025-07"
+    "leaderAsOf": "2026-02-18",
+    "registrationCheckedAt": "2026-12-26",
+    "notes": "In 2025 it advocated ratification of ILO Convention 169 and stronger legal protection for Sámi languages and grazing land."
   },
   {
     "id": "se-min-geaidnu",
@@ -304249,14 +304550,18 @@
     "englishName": "Our Way",
     "aliases": [
       "Mijá Gäjnno",
-      "Mijjen Geajnoe"
+      "Mijjen Geajnoe",
+      "Mijjan Geäjdnuo",
+      "Mijjen Geajnoe, Mijjan Geäjdnuo, Mijá Gäjnno, Min Geaidnu"
     ],
     "color": "#6A1B9A",
     "founded": "1993",
     "ideologies": [
       "Sámi interests",
       "Progressivism",
-      "Self-determination"
+      "Self-determination",
+      "Environmentalism",
+      "Language rights"
     ],
     "website": "https://www.mingeaid.nu/",
     "wikipedia": [
@@ -304269,8 +304574,8 @@
         "seats": 1,
         "totalSeats": 31,
         "year": 2025,
-        "checkedAt": "2026-12-23",
-        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025"
+        "checkedAt": "2026-12-26",
+        "url": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf"
       }
     ],
     "results": [
@@ -304281,9 +304586,10 @@
         "voteShare": 3.14,
         "seats": 1,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2025",
+        "source": "https://resultat.val.se/protokoll/protokoll_Omval_Sameting_2025_00_S.pdf",
         "assembly": "SE-SAMI",
-        "votes": 181
+        "votes": 181,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Swedish Sámi Parliament election",
@@ -304293,8 +304599,9 @@
         "voteShare": 3.85,
         "seats": 1,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Swedish Sámi Parliament election",
@@ -304304,8 +304611,9 @@
         "voteShare": 3.95,
         "seats": 1,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Swedish Sámi Parliament election",
@@ -304315,8 +304623,9 @@
         "voteShare": 13.72,
         "seats": 4,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Swedish Sámi Parliament election",
@@ -304326,8 +304635,9 @@
         "voteShare": 10.74,
         "seats": 3,
         "totalSeats": 31,
-        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
-        "assembly": "SE-SAMI"
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "assembly": "SE-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Swedish Sámi Parliament election",
@@ -304375,7 +304685,7 @@
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "regions": [
       "SE-SAMI"
@@ -304405,6 +304715,41 @@
         "label": "Valmyndigheten · Swedish Sámi Parliament results, 2005–2021",
         "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT Sápmi · 2025 party leaders and campaign priorities",
+        "url": "https://www.svt.se/special/partierna-i-sametingsvalet-2025/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · five-party majority in the Sámi Parliament",
+        "url": "https://www.sverigesradio.se/artikel/efter-utestangningen-samerna-tar-ordforandeplats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "government",
@@ -304413,11 +304758,13 @@
       "Leadership listed in the 2025 election article: Christina Åhrén. The annulled May 2025 ballot is not listed as a result.",
       "Member of the five-party majority formed in the Swedish Sámi Parliament in November 2025."
     ],
-    "notes": "Founded in 1993 by people from the youth organization Sáminuorra.",
+    "notes": "Founded in 1993 by people from the youth organization Sáminuorra. The party highlighted environmental protection, language teaching and mental health in its 2025 campaign.",
     "leader": "Christina Åhrén",
     "headquarters": [
       "Umeå"
-    ]
+    ],
+    "registrationCheckedAt": "2026-12-26",
+    "leaderAsOf": "2025-10-05"
   },
   {
     "id": "st-umpp",
@@ -371733,12 +372080,18 @@
         "label": "Wikipedia (nl, CC BY-SA 4.0) · dissolved",
         "url": "https://nl.wikipedia.org/w/index.php?oldid=71930450",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Red-Greens_(Sweden)",
+        "label": "English Wikipedia contributors · Red-Greens (Sweden) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "leader": "Stefan Löfven",
+    "leader": "Mona Sahlin, Lars Ohly, Maria Wetterstrand, Peter Eriksson (2010)",
     "headquarters": [
       "Stockholm"
-    ]
+    ],
+    "notes": "The three parties stood separately in 2010. The figure is the combined result of the Social Democrats, Left Party and Greens."
   },
   {
     "id": "fi-reform-group",
@@ -395052,6 +395405,1048 @@
         "url": "https://www.almamlakatv.com/news/206226-",
         "checkedAt": "2026-12-25"
       }
+    ]
+  },
+  {
+    "id": "se-sami-renagarforbundet",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Renägarförbundet",
+    "englishName": "Reindeer Owners’ Federation",
+    "abbreviation": "RF",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests",
+      "Reindeer herding interests"
+    ],
+    "aliases": [
+      "Boazoeaiggádit oktavuohta"
+    ],
+    "results": [
+      {
+        "election": "2001 Swedish Sámi Parliament election (re-run)",
+        "date": "2001-11-04",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 250,
+        "voteShare": 6.03,
+        "seats": 2,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1997 Swedish Sámi Parliament election",
+        "date": "1997-05-18",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 515,
+        "voteShare": 14.07,
+        "seats": 4,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 429,
+        "voteShare": 11.3,
+        "seats": 4,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2001 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1997 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "leader": "Per Mikael Utsi (2001)"
+  },
+  {
+    "id": "se-sami-landsforbundet",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Landsförbundet Svenska Samer",
+    "englishName": "National Association of Swedish Sámi",
+    "abbreviation": "LSS",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "1997 Swedish Sámi Parliament election",
+        "date": "1997-05-18",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 391,
+        "voteShare": 10.69,
+        "seats": 3,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 382,
+        "voteShare": 10.06,
+        "seats": 3,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1997 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2001 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "leader": "Sigrid Stångberg (1997)",
+    "notes": "This association ran its own lists in 1993 and 1997. Landspartiet Svenska Samer contested the 2001 rerun."
+  },
+  {
+    "id": "se-sami-same-atnam",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Same Ätnam",
+    "englishName": "Sámi Land",
+    "abbreviation": "SÄ",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [
+      "Saemien Eatname",
+      "Saemien Eatneme"
+    ],
+    "results": [
+      {
+        "election": "2001 Swedish Sámi Parliament election (re-run)",
+        "date": "2001-11-04",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 40,
+        "voteShare": 0.96,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1997 Swedish Sámi Parliament election",
+        "date": "1997-05-18",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 127,
+        "voteShare": 3.47,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 263,
+        "voteShare": 6.92,
+        "seats": 2,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2001 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1997 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "leader": "Lars-Nila Lasko (2001)"
+  },
+  {
+    "id": "se-sami-samerna-for-framtiden",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Samerna för framtiden",
+    "englishName": "Sámi for the Future",
+    "abbreviation": "SFF",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "1997 Swedish Sámi Parliament election",
+        "date": "1997-05-18",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 41,
+        "voteShare": 1.12,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 111,
+        "voteShare": 2.92,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1997 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "listLeader": "Jan-Olov Winka (1993)"
+  },
+  {
+    "id": "se-sami-samernas-val",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Samernas Väl",
+    "englishName": "Sámi Welfare",
+    "abbreviation": "SV",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 101,
+        "voteShare": 2.66,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "listLeader": "Bertil Kielatis (1993)"
+  },
+  {
+    "id": "se-sami-samisk-solidaritet",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Samisk Solidaritet",
+    "englishName": "Sámi Solidarity",
+    "abbreviation": "SS",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "1997 Swedish Sámi Parliament election",
+        "date": "1997-05-18",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 67,
+        "voteShare": 1.83,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 86,
+        "voteShare": 2.26,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1997 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "listLeader": "Börje Allas (1993)"
+  },
+  {
+    "id": "se-sami-vasterbottens-samer",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Västerbottens samer",
+    "englishName": "Sámi of Västerbotten",
+    "abbreviation": "VBS",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 55,
+        "voteShare": 1.45,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ]
+  },
+  {
+    "id": "se-sami-fred-frid",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Fred, Frid och urminnes hävd",
+    "englishName": "Peace, Tranquillity and Rights by Immemorial Use",
+    "abbreviation": "FFUH",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [
+      "Fred och Frid - Urminnes hävd"
+    ],
+    "results": [
+      {
+        "election": "1993 Swedish Sámi Parliament election",
+        "date": "1993-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 22,
+        "voteShare": 0.58,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1993 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1993",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ]
+  },
+  {
+    "id": "se-sami-mii-samit",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Mii Sámit, Vi Samer",
+    "englishName": "We Sámi",
+    "abbreviation": "ViS",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests",
+      "Reindeer herding interests"
+    ],
+    "aliases": [
+      "Mii Sámit",
+      "Vi Samer",
+      "MS"
+    ],
+    "results": [
+      {
+        "election": "2013 Swedish Sámi Parliament election",
+        "date": "2013-05-19",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 76,
+        "voteShare": 1.68,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2001 Swedish Sámi Parliament election (re-run)",
+        "date": "2001-11-04",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 67,
+        "voteShare": 1.62,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1997 Swedish Sámi Parliament election",
+        "date": "1997-05-18",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 90,
+        "voteShare": 2.46,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2013 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2001 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 1997 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_1997",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · Mii Sámit returns to the ballot",
+        "url": "https://www.sverigesradio.se/artikel/5479212",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi elections 2005–2021",
+        "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "leader": "Per Labba (2001)",
+    "notes": "The list returned in 2013 after two terms outside the chamber. Its priorities included the impact of predators on reindeer herding."
+  },
+  {
+    "id": "se-sami-laahkoeh",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Laahkoeh",
+    "englishName": "Laahkoeh",
+    "abbreviation": "LAAH",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "2001 Swedish Sámi Parliament election (re-run)",
+        "date": "2001-11-04",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 107,
+        "voteShare": 2.58,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2001 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Omvalet_till_Sametinget_i_Sverige_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "leader": "Sigrid Stångberg (2001)"
+  },
+  {
+    "id": "se-sami-albmut",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Albmut - Almetjh - Almasj - Folket",
+    "englishName": "The People",
+    "abbreviation": "AAAF",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests",
+      "Land rights",
+      "Egalitarianism"
+    ],
+    "aliases": [
+      "Álbmut",
+      "Albmut",
+      "Folket"
+    ],
+    "results": [
+      {
+        "election": "2017 Swedish Sámi Parliament election",
+        "date": "2017-05-21",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 122,
+        "voteShare": 2.42,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2013 Swedish Sámi Parliament election",
+        "date": "2013-05-19",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 107,
+        "voteShare": 2.37,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 Swedish Sámi Parliament election",
+        "date": "2009-05-17",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 117,
+        "voteShare": 2.53,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2017 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2013 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2009 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT · Álbmut campaign priorities, 2017",
+        "url": "https://pejl.svt.se/sametingsvalet2017/sami-albmut-samiska-folket/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi elections 2005–2021",
+        "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "leader": "Lars-Paul Kroik (2017)",
+    "founded": "2009",
+    "notes": "The party sought equal access to land and water for Sámi people regardless of membership in a reindeer herding community."
+  },
+  {
+    "id": "se-sami-solidaritet",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Solidaritet",
+    "englishName": "Solidarity",
+    "abbreviation": "SOL",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "2009 Swedish Sámi Parliament election",
+        "date": "2009-05-17",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 62,
+        "voteShare": 1.34,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2009 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2009",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi elections 2005–2021",
+        "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2013",
+        "url": "https://historik.val.se/val/same2013/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "distinctOrganization": true,
+    "notes": "A 2009 Sámi Parliament list. Its organizational relationship to the Samisk Solidaritet lists of the 1990s is unconfirmed."
+  },
+  {
+    "id": "se-sami-folkomrostningspartiet",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Samiska Folkomröstningspartiet",
+    "englishName": "Sámi Referendum Party",
+    "abbreviation": "SF",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests",
+      "Hunting and fishing rights",
+      "Direct democracy"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "2017 Swedish Sámi Parliament election",
+        "date": "2017-05-21",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 132,
+        "voteShare": 2.62,
+        "seats": 1,
+        "totalSeats": 31,
+        "source": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2017 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "SVT · Samiska Folkomröstningspartiet campaign",
+        "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/nytt-parti-med-jakt-och-fiske-i-fokus",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi elections 2005–2021",
+        "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2017",
+        "url": "https://historik.val.se/val/same2017/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "leader": "Lars Wilhelm Svonni (2017)",
+    "founders": [
+      "Lars Wilhelm Svonni"
+    ],
+    "notes": "The party sought a referendum on the rights of Sámi people to hunt and fish in their ancestral areas."
+  },
+  {
+    "id": "se-sami-nya-reformpartiet",
+    "country": "SE",
+    "regions": [
+      "SE-SAMI"
+    ],
+    "nativeName": "Nya Samiska Reformpartiet",
+    "englishName": "New Sámi Reform Party",
+    "abbreviation": "NSR",
+    "status": "inactive",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Sámi interests",
+      "Egalitarianism",
+      "Ruralism"
+    ],
+    "aliases": [],
+    "results": [
+      {
+        "election": "2021 Swedish Sámi Parliament election",
+        "date": "2021-05-16",
+        "scope": "regional",
+        "assembly": "SE-SAMI",
+        "votes": 58,
+        "voteShare": 0.97,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · election results, 1993–2021",
+        "url": "https://sametinget.se/2628",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · registered names and symbols for Sámi Parliament elections",
+        "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier/registrerade-beteckningar-for-sametingsval",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Swedish Wikipedia contributors · 2021 Sámi Parliament election (CC BY-SA 4.0)",
+        "url": "https://sv.wikipedia.org/wiki/Sametingsvalet_i_Sverige_2021",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sveriges Radio · Ronny Svarto forms Nya Samiska Reformpartiet",
+        "url": "https://www.sverigesradio.se/artikel/svarto-bildar-nytt-sametingsparti",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi elections 2005–2021",
+        "url": "https://www.val.se/valresultat-och-statistik/sametingsval/tidigare-valresultat",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · Sámi parliamentary vote totals, 2021",
+        "url": "https://historik.val.se/val/same2021/roster.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Inactive refers to the historical Sámi Parliament list. It did not contest the October 2025 rerun and is absent from the published register of Sámi electoral names. No dissolution of a sponsoring association is implied."
+    ],
+    "founded": "2021",
+    "founders": [
+      "Ronny Svarto"
     ]
   }
 ]

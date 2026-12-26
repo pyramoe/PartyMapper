@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Sweden, 26 December 2026
+
+Updated 68 existing records and added eight parties elected to regional councils and 14 historical Sámi lists. Sweden now has 11 individual county choices plus one group for the other counties. The Sámi Parliament remains a separate layer. Rebuild Sweden with the pinned Eurostat NUTS 3 file as described in docs/geography.md.
+
+Open any Swedish party’s details to browse 5,830 published result rows across three nationwide ballots, 20 regional councils and 290 municipal councils. The data loads locally on demand. The browser test checks Malmölistan using an unaccented search. The catalog tests check seat and vote totals, including nine Sámi elections. See COVERAGE.md for outstanding gaps.
+
 ## Parliamentary vote totals and profile evidence, 26 December 2026
 
 Verified 1,276 changed election rows in the loaded catalog. All 294 unit tests and all nine offline browser suites passed. The Pages build included 19 data files and 16,177 referenced logos.

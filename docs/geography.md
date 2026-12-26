@@ -10,14 +10,16 @@ MENA covers the Arab world including Comoros, the Horn of Africa (Djibouti, Erit
 
 ## Current inventory
 
-As of **24 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **361 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
+As of **26 December 2026**, the bundled geography snapshot ([`data/geography.json`](../data/geography.json)) contains **238 country-level entries** and **373 nested region shapes**, including sovereign states, microstates, dependencies, autonomous territories, separate-ballot jurisdictions, and mainland carrier shapes used to connect regional rendering with national selections.
 
 Subdivided countries include:
-- **Europe**: Austria, Belgium, Bosnia and Herzegovina, Croatia, Cyprus, Czechia, Denmark, Finland, France, Georgia, Germany, Italy, Latvia, Malta, Moldova, Netherlands, Norway, Poland, Portugal, Romania, Serbia, Spain, Switzerland, and the United Kingdom. Zug (CH-ZG) is separate for the cantonal Alternative – die Grünen ballot. Existing maps inherit their prior CH-0 pick and style once.
+- **Europe**: Austria, Belgium, Bosnia and Herzegovina, Croatia, Cyprus, Czechia, Denmark, Finland, France, Georgia, Germany, Italy, Latvia, Malta, Moldova, Netherlands, Norway, Poland, Portugal, Romania, Serbia, Spain, Sweden, Switzerland, and the United Kingdom. Zug (CH-ZG) is separate for the cantonal Alternative – die Grünen ballot. Existing maps inherit their prior CH-0 pick and style once.
 - **Americas**: Antigua and Barbuda, Argentina (including Córdoba and Santiago del Estero), Bolivia, Canada (13 provinces and territories), Caribbean Netherlands (`BQ-BO`, `BQ-SE`, `BQ-SA`), Mexico, Nicaragua, Saint Kitts and Nevis, Trinidad and Tobago, and the United States (50 states + Washington, DC).
 - **Asia**: Bangladesh, China, India (36 states and union territories), Indonesia (`ID-AC` Aceh, where local parties contest elections, and `ID-0` for the rest), Iran, Iraq (`IQ-KR` Kurdistan Region), Japan, Malaysia, Pakistan, Palestine, the Philippines, Syria, Tajikistan, and Yemen.
 - **Africa**: Algeria, Ethiopia, Mauritius, São Tomé and Príncipe (`ST-P` Príncipe, which elects its own regional assembly, and `ST-0` São Tomé), Somalia, South Africa, and Sudan.
 - **Oceania**: Australia (six states and two mainland territories) and Papua New Guinea (`PG-NSB` Bougainville).
+
+Sweden uses eleven county boundaries and one group for the remaining counties. Run `node scripts/build-geography.mjs --swedish-counties <nuts3.json>` with the pinned Eurostat NUTS 3 input. Regional choices follow documented party coverage. Skåne is an approximation for Malmölistan, which contests Malmö municipality. Uppsala includes the Liberalt Initiativ list in that county. Separate initiatives in Habo and Ulricehamn are visible in the election results. The Sámi Parliament remains independent of county selections.
 
 Prioritize distinct national legislative candidacies, self-government or independence movements and separate ballots. Merge adjacent units with the same choices. Municipal lists alone do not justify adding boundaries.
 

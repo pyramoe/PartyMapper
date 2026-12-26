@@ -61,6 +61,11 @@ test('the layer is off by default and keeps its pick apart from the national one
   map.settings.assemblies = true;
   assert.deepEqual(ids(), [['SE', 'se-s'], ['SE-SAMI', 'se-samelandspartiet']]);
   map.mode = 'regional';
+  assert.deepEqual(ids(), [
+    ...country('SE').regions.map(region => [region.id, 'se-s']),
+    ['SE-SAMI', 'se-samelandspartiet'],
+  ]);
+  map.settings.consolidate = true;
   assert.deepEqual(ids(), [['SE', 'se-s'], ['SE-SAMI', 'se-samelandspartiet']]);
   delete map.selections['SE-SAMI'];
   assert.equal(effectiveParty(map, 'SE-SAMI', 'SE'), undefined);

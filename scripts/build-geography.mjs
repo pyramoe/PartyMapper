@@ -137,6 +137,12 @@ const regions = {
   MT: {
     MT001:'0|Malta', MT002:'GOZ|Gozo',
   },
+  SE: {
+    'SE110,SE123,SE124,SE125,SE213,SE214,SE221,SE231,SE232,SE322':'0|Rest of Sweden',
+    SE121:'C|Uppsala', SE122:'D|Södermanland', SE211:'F|Jönköping', SE212:'G|Kronoberg',
+    SE224:'M|Skåne', SE311:'S|Värmland', SE312:'W|Dalarna', SE313:'X|Gävleborg',
+    SE321:'Y|Västernorrland', SE331:'AC|Västerbotten', SE332:'BD|Norrbotten',
+  },
   NO: {
     'NO020,NO060,NO071,NO072,NO081,NO083,NO084,NO085,NO092,NO093,NO094,NO0A1,NO0A2,NO0A3,NO0B2':'0|Rest of Norway',
     NO073:'56|Finnmark',
@@ -771,7 +777,7 @@ function buildGeography(raw) {
     BE:nuts3Reader, DE:nuts1Reader, ES:nuts2Reader, FR:nuts3Reader, IT:nuts2Reader,
     AT:nuts2Reader, BA:nuts2Reader, NL:nuts3Reader, PL:nuts2Reader, PT:nuts2Reader,
     RO:nuts2Reader, RS:nuts2Reader, CH:nuts3Reader, CZ:nuts3Reader, HR:nuts3Reader,
-    LV:nuts3Reader, MT:nuts3Reader, NO:nuts3Reader,
+    LV:nuts3Reader, MT:nuts3Reader, NO:nuts3Reader, SE:nuts3Reader,
   };
   const nutsCountryOnly = new Set(['LU']);
   const admin1Features = raw.admin1.features;
@@ -2294,6 +2300,18 @@ if (process.argv[2] === '--complete-regions') {
     if (country.id === 'US') country.regions = usStates(admin1);
     if (country.id === 'AU') country.regions = australianRegions(admin1);
   }
+  await writeFile(file,JSON.stringify(geography)+'\n');
+  process.exit(0);
+}
+
+// Use the same Eurostat coastline for Sweden and its county groups.
+if (process.argv[2] === '--swedish-counties') {
+  const file = new URL('../data/geography.json',import.meta.url);
+  const geography = JSON.parse(await readFile(file,'utf8'));
+  const country = geography.countries.find(c => c.id === 'SE');
+  const reader = topologyReader(JSON.parse(await readFile(process.argv[3],'utf8')));
+  country.paths = packRings(reader(['SE']),mainlandWindow,0);
+  country.regions = nutsRegions('SE',reader);
   await writeFile(file,JSON.stringify(geography)+'\n');
   process.exit(0);
 }

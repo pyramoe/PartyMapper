@@ -5967,7 +5967,7 @@
     ],
     "color": "#D91A12",
     "secondaryColors": [],
-    "founded": "1970",
+    "founded": "1970-10",
     "status": "active",
     "verifiedAt": "2026-12-20",
     "ideologies": [
@@ -6035,6 +6035,11 @@
         "label": "Communist Party (Sweden) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388975299",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.kommunisterna.org/politik/texter/arbetarrorelsens-historia/intervju-med-frank-baude",
+        "label": "Kommunistiska Partiet · interview with Frank Baude on KFML split",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -6328,7 +6333,7 @@
         "url": "https://www.val.se/download/18.7faaad3f1a0b0c300e41900/1791381756787/mandatfordelning-jamforelser-mellan-2022-och-2026.xlsx"
       }
     ],
-    "notes": "Formerly KPML(r), the party publishes Proletären. It won a municipal seat in Lysekil in 2026 and appeared on the national ballot separately from SKP. The seminar roster refers to Kommunistiska Partiet, which uses the abbreviation K.",
+    "notes": "Formerly KPML(r), the party publishes Proletären. It won a municipal seat in Lysekil in 2026 and appeared on the national ballot separately from SKP. The seminar roster refers to Kommunistiska Partiet, which uses the abbreviation K. The founding meeting of KFML(r) took place in Gothenburg on 24–25 October 1970.",
     "localResults": [
       {
         "date": "2026-09-13",
@@ -7109,7 +7114,13 @@
       "International Communist Seminar (ICS) · participant"
     ],
     "leader": "Povel Johansson (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "formationPlaces": [
+      "Gothenburg"
+    ],
+    "splitFrom": [
+      "Kommunistiska Förbundet Marxist-Leninisterna (KFML)"
+    ]
   },
   {
     "id": "se-framtidens-vanster",
@@ -10480,9 +10491,19 @@
         "label": "Official website",
         "url": "https://solidariteten.se/",
         "retrievedAt": "2026-12-02T19:58:03.649Z"
+      },
+      {
+        "url": "https://solidariteten.se/2024/10/25/ett-40-tal-socialister-pa-plats-nar-solidaritet-lanserades/",
+        "label": "Solidaritet · October 2024 launch and platform",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "notes": "Solidaritet worked with Feministiskt initiativ on the Enad Röst list for the 2026 Riksdag election. The joint vote appears under Enad Röst."
+    "notes": "Solidaritet worked with Feministiskt initiativ on the Enad Röst list for the 2026 Riksdag election. The joint vote appears under Enad Röst. Its launch platform called for shifting military spending to welfare and climate measures.",
+    "leader": "Björn Alling (spokesperson)",
+    "leaderAsOf": "2026-12-26",
+    "historicalEvents": [
+      "Jeannette Escanilla and Björn Alling presented the party at its October 2024 launch in Stockholm."
+    ]
   },
   {
     "id": "se-allt-at-alla",
@@ -10533,12 +10554,23 @@
         "label": "Background · alltatalla.se",
         "url": "https://alltatalla.se/ditt-sociala-fack/",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://alltatalla.se/forbundet/",
+        "label": "Allt åt alla · history and campaigns",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://alltatalla.se/att-motas-pa-natet/",
+        "label": "Allt åt alla · September 2026 publication",
+        "checkedAt": "2026-12-26"
       }
     ],
     "wikipedia": [
       "https://sv.wikipedia.org/wiki/F%C3%B6rbundet_allt_%C3%A5t_alla"
     ],
-    "notes": "A federation of local groups that organizes around housing and collective control of resources. Its 2021 congress adopted a shared strategy of social unionism."
+    "notes": "A federation of local groups that organizes around housing and collective control of resources. Its 2021 congress adopted a shared strategy of social unionism. Members support tenants, strikes and collective action over the cost of living. The federation traces its roots to the autonomous movement.",
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "se-kaf",
@@ -10575,9 +10607,23 @@
         "label": "Background · arbetarforeningen.se",
         "url": "https://arbetarforeningen.se/om-oss/",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://arbetarforeningen.se/rapport-om-kafs-utveckling-2022-2026/",
+        "label": "KAF · organizational history, 2022–26",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://arbetarforeningen.se/arsmote-2026/",
+        "label": "Kommunistiska Arbetarföreningen · 2026 annual meeting",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "notes": "The association seeks to unite communists across Sweden to form a revolutionary party. It runs its own political education and organizing activities."
+    "notes": "The association seeks to unite communists across Sweden to form a revolutionary party. It runs its own political education and organizing activities. Its founders left Kommunistiska Föreningen in 2022 after a dispute over the interpretation of Maoism.",
+    "splitFrom": [
+      "Kommunistiska Föreningen"
+    ],
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "se-arbetarbildning",
@@ -10588,7 +10634,7 @@
       "Radio Arbetarbildning"
     ],
     "formerNames": [],
-    "founded": "2016",
+    "founded": "2011",
     "status": "active",
     "position": "far-left",
     "ideologies": [
@@ -10606,15 +10652,22 @@
       {
         "label": "Official website",
         "url": "https://arbetarbildning.se/",
-        "retrievedAt": "2026-12-02T19:58:03.649Z"
+        "retrievedAt": "2026-12-02T19:58:03.649Z",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "Background · arbetarbildning.se",
         "url": "https://arbetarbildning.se/omarbetarbildning/",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://arbetarbildning.se/klargorande-fran-arbetarbildning-angaende-spekulationer-och-ryktesspridning-pa-internet/",
+        "label": "Arbetarbildning · statement on origins and activity",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "notes": "Arbetarbildning organizes Marxist study circles and public events. It describes political education as its central activity."
+    "notes": "Arbetarbildning organizes Marxist study circles and public events. It describes political education as its central activity. In a 2013 statement it dated its formation to the summer of 2011 and described southern Stockholm as its main area of activity.",
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "se-kompassgruppen",
@@ -10661,11 +10714,17 @@
         "label": "Background · www.leftcom.org",
         "url": "https://www.leftcom.org/sv/articles/2025-02-11/ny-grupp-sympatis%C3%B6rer-i-sverige",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.leftcom.org/sv/articles/2026-05-13/kompass-2026-05-13",
+        "label": "Kompass · Swedish publication, 13 May 2026",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
     "affiliationStatus": "Sympathizing organization",
-    "notes": "The group takes its name from the bulletin Kompass. Its February 2025 announcement describes it as a group of sympathizers of the Internationalist Communist Tendency."
+    "notes": "The group takes its name from the bulletin Kompass. Its February 2025 announcement describes it as a group of sympathizers of the Internationalist Communist Tendency.",
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "se-direktdemokraterna",
@@ -10727,6 +10786,11 @@
       {
         "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://direktdemokraterna.se/om-oss/",
+        "label": "Direktdemokraterna · board, spokespeople and member decisions",
         "checkedAt": "2026-12-26"
       }
     ],
@@ -10790,7 +10854,7 @@
       }
     ],
     "verifiedAt": "2026-12-25",
-    "notes": "The party promotes digital direct democracy. Its model allows participants to vote on individual questions or delegate decisions to someone they trust.",
+    "notes": "The party promotes digital direct democracy. Its model allows participants to vote on individual questions or delegate decisions to someone they trust. Its board handles administration and its spokespeople represent the party publicly. Members decide policy.",
     "localResults": [
       {
         "date": "2026-09-13",
@@ -11728,7 +11792,9 @@
           }
         ]
       }
-    ]
+    ],
+    "leader": "Thomas Larsson, Nimi Malje, Christian Ander, Hani Halilovic (national spokespeople)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "se-enad-rost",
@@ -11773,6 +11839,11 @@
         "label": "Background · solidariteten.se",
         "url": "https://solidariteten.se/",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://enadrost.se/vad-vill-vi/",
+        "label": "Enad Röst · political programme",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -11786,7 +11857,7 @@
       }
     ],
     "verifiedAt": "2026-12-20",
-    "notes": "A joint national list for the 2026 election bringing together feminist and socialist groups including Feministiskt initiativ and Solidaritet. The published vote total covers the entire list.",
+    "notes": "A joint national list for the 2026 election bringing together feminist and socialist groups including Feministiskt initiativ and Solidaritet. The published vote total covers the entire list. The joint platform calls for withdrawal from NATO, cancellation of the defence agreement with the United States and a shift in military spending to schools and care services.",
     "localResults": [
       {
         "date": "2026-09-13",
@@ -12145,6 +12216,16 @@
         "label": "Unity Party (Sweden) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389221524",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.svt.se/nyheter/lokalt/skane/tidigare-s-profilen-jamal-el-haj-vill-starta-parti",
+        "label": "SVT Nyheter Skåne · co-founders",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvartal.se/nyheter/artiklar/enighetspartiet-avstar-valet-2026/cG9zdDo2NDUxOQ",
+        "label": "Kvartal · Enighetspartiet board decision to sit out the 2026 elections",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q141255827",
@@ -12153,7 +12234,12 @@
     ],
     "notes": "The party was founded in 2025 by Jamal El-Haj and Ana Sarmiento Sánchez. It emphasizes equal rights and opposition to racism. Enhet and Enad Röst are separate organizations.",
     "leader": "Jamal El-Haj (president)",
-    "leaderAsOf": "2026-12-02"
+    "leaderAsOf": "2026-12-02",
+    "founders": [
+      "Jamal El-Haj",
+      "Ana Sarmiento Sánchez"
+    ],
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "se-klp",
@@ -12417,6 +12503,11 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · leader",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=58195001",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://knapptryckarna.se/wp-content/uploads/Arsredovisning-2022.pdf#page=3",
+        "label": "Knapptryckarna · 2022 accounts, paying members",
+        "checkedAt": "2026-12-26"
       }
     ],
     "wikipedia": [
@@ -12909,7 +13000,12 @@
       }
     ],
     "leader": "Ulf Bejerstrand",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "membership": {
+      "count": 1990,
+      "date": "2022-12-31",
+      "qualifier": "dues-paid"
+    }
   },
   {
     "id": "se-partiet-vandpunkt",
@@ -12967,6 +13063,11 @@
       {
         "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://partietvandpunkt.se/uncategorized/partiet-vandpunkts-historia/",
+        "label": "Partiet Vändpunkt · founding and launch",
         "checkedAt": "2026-12-26"
       }
     ],
@@ -13026,7 +13127,13 @@
       }
     ],
     "leader": "Ellie Cijvat",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "founders": [
+      "Carl Schlyter"
+    ],
+    "historicalEvents": [
+      "The founding group launched its European election campaign on 14 February 2019."
+    ]
   },
   {
     "id": "se-volt",
@@ -16236,7 +16343,9 @@
       "https://sv.wikipedia.org/wiki/Malm%C3%B6listan"
     ],
     "color": "#1E3A8A",
-    "regions": [],
+    "regions": [
+      "SE-M"
+    ],
     "parliamentaryRepresentation": [
       {
         "chamber": "Municipal councils",
@@ -16248,7 +16357,7 @@
     "results": [],
     "verifiedAt": "2026-12-25",
     "quality": "curated",
-    "notes": "Nils Littorin founded the Malmö list in 2019 after leaving Kommunistiska Partiet. Its municipal programme prioritizes public safety, schools and green space. It won two Malmö council seats in 2026.",
+    "notes": "Nils Littorin founded the Malmö list in 2019 after leaving Kommunistiska Partiet. Its municipal programme prioritizes public safety, schools and green space. It won two Malmö council seats in 2026. Its election programme limits its candidacy to Malmö municipality.",
     "sources": [
       {
         "label": "Official website",
@@ -56317,6 +56426,11 @@
         "label": "Socialistiska Nätverket · strategy document, 2019",
         "url": "https://socialistiskanatverket.wordpress.com/2019/05/10/for-en-rorelse-med-sjalvfortroende-och-styrka-strategidokument-for-socialistiska-natverket/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "url": "https://socialistiskanatverket.wordpress.com/2014/04/28/socialistiska-natverket-nytt-namn-nya-ideer/",
+        "label": "Socialistiska Nätverket · name and local groups, 28 April 2014",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -56330,7 +56444,11 @@
     "position": "far-left",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. The network was formed by the majority of the former Swedish section of the International Marxist Tendency, a Trotskyist communist international, and joined Towards a New International Tendency in 2010. Its 2019 strategy document bases its politics on a Marxist analysis. Communism and Trotskyism record this lineage; its own statements say socialism and Marxism."
-    ]
+    ],
+    "formerNames": [
+      "Föreningen Socialisten"
+    ],
+    "notes": "The association adopted the name Socialistiska Nätverket on 12 April 2014. It published Socialisten and reported groups in Stockholm, Dalarna and Gävle."
   },
   {
     "id": "ch-org-3137",

@@ -559,3 +559,7 @@
 }
 
 .pm-party-mark.is-transparent { background: transparent; }
+
+.pm-sweden-results > div { display: grid; gap: .45rem; grid-template-columns: minmax(0, 1fr); }
+.pm-sweden-results :is(select, input) { width: 100%; min-width: 0; }
+.pm-sweden-results th[scope="row"] { white-space: normal; overflow-wrap: anywhere; }

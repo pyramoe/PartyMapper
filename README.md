@@ -20,6 +20,8 @@ On a phone, use **Map**, **Territories**, and **Parties** to switch panels. **Fi
 
 Want to try the same map without entering the picks? Copy the [sample map JSON](docs/exports-and-backups.md#file-format-examples) into a file named `germany.json` and choose **Export map → Import JSON**. Importing a single map adds a copy to **Saved maps**.
 
+For Sweden, open any Swedish party’s details and expand **Browse all Swedish ballots**. Choose a national election or a council, then search by the Swedish ballot name. The results are available offline, including lists without a map profile.
+
 ### Start with a rule instead
 
 On a blank map, **Who governs**, **Largest parties**, **Main opposition** and **Oldest parties** fill unpicked territories in the current view. For a look at the proposed choices first, choose **Preview auto-fill**. Review the list and choose **Apply changes** or **Back**. A bulk fill takes one **Undo**.
@@ -43,7 +45,7 @@ For a comparison, duplicate the map, open **Auto-fill** and turn off **Only fill
 
 ## What the map covers
 
-The bundled [geography](data/geography.json) has **238 country-level entries**, **361 nested region shapes** and **57 optional parliamentary layers**. The editor combines **over 18,000 parties and organizations**, with local artwork for **over 10,000**. Initials can stand in for missing artwork. Historical parties, joint lists, international organizations and groups inside other parties all contribute to the total.
+The bundled [geography](data/geography.json) has **238 country-level entries**, **373 nested region shapes** and **57 optional parliamentary layers**. The editor combines **over 18,000 parties and organizations**, with local artwork for **over 10,000**. Initials can stand in for missing artwork. Historical parties, joint lists, international organizations and groups inside other parties all contribute to the total.
 
 | Map region | What to expect |
 | --- | --- |
