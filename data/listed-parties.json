@@ -382643,7 +382643,9 @@
   {
     "id": "us-american-party-1914",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-NY"
+    ],
     "nativeName": "American Party",
     "englishName": "American Party",
     "aliases": [],
@@ -382672,7 +382674,10 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "founders": [
+      "William Sulzer"
+    ]
   },
   {
     "id": "us-american-party-1924",
@@ -383027,7 +383032,17 @@
       "National affiliation: National Republican Party (1828)."
     ],
     "leader": "William Wirt, Thaddeus Stevens",
-    "position": "right"
+    "position": "right",
+    "results": [
+      {
+        "election": "1832 United States presidential election",
+        "date": "1832",
+        "votes": 100715,
+        "voteShare": 7.8,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1832",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-anti-monopoly-party",
@@ -383513,7 +383528,17 @@
       "Portland"
     ],
     "color": "#0047AB",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "2008 United States presidential election",
+        "date": "2008-11-04",
+        "votes": 2422,
+        "voteShare": 0.00184,
+        "source": "https://www.fec.gov/resources/cms-content/documents/tables2008.pdf#page=1",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-bull-moose-party",
@@ -383597,6 +383622,14 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "election": "1912 United States presidential election",
+        "date": "1912-11-05",
+        "votes": 4120207,
+        "voteShare": 27.4,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1912",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "United States House of Representatives elections, 1912",
         "date": "1912",
         "seats": 9,
@@ -383662,10 +383695,14 @@
   {
     "id": "us-chesapeake-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-MD"
+    ],
     "nativeName": "Chesapeake party",
     "englishName": "Chesapeake party",
-    "aliases": [],
+    "aliases": [
+      "Chesapeake Ticket"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -383684,6 +383721,11 @@
         "label": "English Wikipedia contributors · List of defunct political parties in the United States (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390320983",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1790%E2%80%9391_United_States_House_of_Representatives_elections#Maryland",
+        "label": "English Wikipedia contributors · Maryland congressional election, 1790 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -383742,7 +383784,9 @@
   {
     "id": "us-clark-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-GA"
+    ],
     "nativeName": "Clark party",
     "englishName": "Clark party",
     "aliases": [],
@@ -383868,7 +383912,7 @@
   },
   {
     "id": "us-cnmi",
-    "country": "US",
+    "country": "MP",
     "regions": [],
     "nativeName": "Covenant Party",
     "englishName": "Covenant Party",
@@ -384278,12 +384322,24 @@
       "Merged into Union Party in 1861."
     ],
     "position": "right",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1860 United States presidential election",
+        "date": "1860-11-06",
+        "votes": 591658,
+        "voteShare": 12.6,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1860",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-constitutionalist-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-PA"
+    ],
     "nativeName": "Constitutionalist party",
     "englishName": "Constitutionalist party",
     "aliases": [],
@@ -384637,6 +384693,16 @@
     ],
     "historicalEvents": [
       "Merged into Democratic Party in 1948."
+    ],
+    "results": [
+      {
+        "election": "1948 United States presidential election",
+        "date": "1948-11-02",
+        "votes": 1169114,
+        "voteShare": 2.4,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1948",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -384874,7 +384940,25 @@
     ],
     "leader": "Martin Van Buren",
     "position": "centre",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1852 United States presidential election",
+        "date": "1852-11-02",
+        "votes": 155210,
+        "voteShare": 4.9,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1852",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1848 United States presidential election",
+        "date": "1848-11-07",
+        "votes": 291501,
+        "voteShare": 10.1,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1848",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-freedom-party-of-new-york",
@@ -385034,7 +385118,9 @@
   {
     "id": "us-gpri",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-RI"
+    ],
     "nativeName": "Green Party of Rhode Island",
     "englishName": "Green Party of Rhode Island",
     "abbreviation": "GPRI",
@@ -385182,7 +385268,11 @@
   {
     "id": "us-grp",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-MN",
+      "US-IA",
+      "US-VT"
+    ],
     "nativeName": "Grassroots Party",
     "englishName": "Grassroots Party",
     "abbreviation": "GRP",
@@ -385485,7 +385575,9 @@
   {
     "id": "us-independent-anti-mormon-party-of-oneida",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-ID"
+    ],
     "nativeName": "Independent Anti-Mormon Party of Oneida County",
     "englishName": "Independent Anti-Mormon Party of Oneida County",
     "aliases": [],
@@ -385783,6 +385875,14 @@
     ],
     "results": [
       {
+        "election": "2012 United States presidential election",
+        "date": "2012-11-06",
+        "votes": 43018,
+        "voteShare": 0.03333,
+        "source": "https://www.fec.gov/resources/cms-content/documents/tables2012.pdf#page=6",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2012 United States Senate election in Utah",
         "date": "2012",
         "votes": 7444,
@@ -385914,6 +386014,14 @@
         "seats": 6,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392779065",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1856 United States presidential election",
+        "date": "1856-11-04",
+        "votes": 873053,
+        "voteShare": 21.6,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1856",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1856–57 United States House of Representatives elections",
@@ -386311,13 +386419,17 @@
     "regions": [],
     "nativeName": "Liberal Party USA",
     "englishName": "Liberal Party USA",
-    "aliases": [],
-    "formerNames": [],
+    "aliases": [
+      "ALSP"
+    ],
+    "formerNames": [
+      "Association of Liberty State Parties"
+    ],
     "color": "#0B106B",
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Trisha Butler",
     "leaderAsOf": "2026-12-20",
     "ideologies": [
@@ -386356,11 +386468,19 @@
         "url": "https://www.liberalpartyusa.org/",
         "label": "Organization website",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · organizational history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_Party_USA",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "founded": "1998",
+    "founded": "2022-12-03",
     "website": "https://www.liberalpartyusa.org/",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "historicalEvents": [
+      "The Association of Liberty State Parties adopted the Liberal Party USA name on February 12, 2024."
+    ]
   },
   {
     "id": "us-liberal-republican-party",
@@ -386718,10 +386838,14 @@
   {
     "id": "us-mercantile-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-RI"
+    ],
     "nativeName": "Mercantile party",
     "englishName": "Mercantile party",
-    "aliases": [],
+    "aliases": [
+      "Mercantile Interest"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -386729,7 +386853,9 @@
     "dissolved": "1810",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Mercantilism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "historicalEvents": [
@@ -386961,7 +387087,9 @@
   {
     "id": "us-mrp",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-NY"
+    ],
     "nativeName": "Marijuana Reform Party",
     "englishName": "Marijuana Reform Party",
     "abbreviation": "MRP",
@@ -386975,7 +387103,8 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "ideologies": [
-      "Cannabis legalization"
+      "Cannabis legalization",
+      "Progressivism"
     ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -387337,7 +387466,25 @@
       "National affiliation: Democratic-Republican Party (1824)."
     ],
     "leader": "John Quincy Adams, Henry Clay",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1832 United States presidential election",
+        "date": "1832",
+        "votes": 484205,
+        "voteShare": 37.4,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1832",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1828 United States presidential election",
+        "date": "1828",
+        "votes": 500897,
+        "voteShare": 43.6,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1828",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-national-states-rights-party",
@@ -387433,7 +387580,9 @@
   {
     "id": "us-new-jersey-conservative-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-NJ"
+    ],
     "nativeName": "New Jersey Conservative Party",
     "englishName": "New Jersey Conservative Party",
     "aliases": [],
@@ -387616,9 +387765,7 @@
   {
     "id": "us-nlp",
     "country": "US",
-    "regions": [
-      "US-MI"
-    ],
+    "regions": [],
     "nativeName": "Natural Law Party",
     "englishName": "Natural Law Party",
     "abbreviation": "NLP",
@@ -387630,10 +387777,6 @@
     "dissolved": "2004-04-30",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "leader": "Doug Dern",
-    "headquarters": [
-      "Hartland"
-    ],
     "ideologies": [
       "Civil libertarianism",
       "Environmentalism",
@@ -387661,15 +387804,70 @@
         "label": "Wikidata (CC0) · website",
         "url": "https://www.wikidata.org/wiki/Q6517143",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://ballotpedia.org/Natural_Law_Party_of_Michigan",
+        "label": "Ballotpedia · Michigan organization, platform and leadership",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.natural-law.org/",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "notes": "National organization dissolved in 2004. The Michigan party is listed separately.",
+    "results": [
+      {
+        "election": "2000 United States House of Representatives elections",
+        "date": "2000-11-07",
+        "votes": 443896,
+        "voteShare": 0.4,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2000_United_States_House_of_Representatives_elections",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1998 United States House of Representatives elections",
+        "date": "1998-11-03",
+        "votes": 195015,
+        "voteShare": 0.3,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/1998_United_States_House_of_Representatives_elections",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1996 United States House of Representatives elections",
+        "date": "1996-11-05",
+        "votes": 518413,
+        "voteShare": 0.6,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/1996_United_States_House_of_Representatives_elections",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1994 United States House of Representatives elections",
+        "date": "1994-11-08",
+        "votes": 62556,
+        "voteShare": 0.1,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/1994_United_States_House_of_Representatives_elections",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1992 United States House of Representatives elections",
+        "date": "1992-11-03",
+        "votes": 100782,
+        "voteShare": 0.1,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/1992_United_States_House_of_Representatives_elections",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-no-labels-party-of-arizona",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-AZ"
+    ],
     "nativeName": "No Labels Party of Arizona",
     "englishName": "No Labels Party of Arizona",
     "aliases": [
@@ -387700,6 +387898,16 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q137638476?oldid=2559748640",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://azsos.gov/sites/default/files/docs/2026-Signature-Requirements--2026-0213.pdf",
+        "label": "Arizona Secretary of State · party name change in December 2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.kjzz.org/elections/2026-03-25/fontes-didnt-have-the-authority-to-allow-arizona-independent-party-name-change-judge-rules",
+        "label": "KJZZ · March 2026 court ruling on the party name",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -387713,7 +387921,8 @@
       }
     ],
     "website": "https://www.arizonaindependentparty.com/",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "notes": "The state approved the Arizona Independent Party name in December 2025. A court voided the change in March 2026."
   },
   {
     "id": "us-nonpartisan-league",
@@ -388258,7 +388467,9 @@
   {
     "id": "us-party-party-of-rhode-island",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-RI"
+    ],
     "nativeName": "Party Party of Rhode Island",
     "englishName": "Party Party of Rhode Island",
     "aliases": [],
@@ -388384,7 +388595,9 @@
   {
     "id": "us-pcp",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-UT"
+    ],
     "nativeName": "Personal Choice Party",
     "englishName": "Personal Choice Party",
     "abbreviation": "PCP",
@@ -388423,7 +388636,10 @@
       }
     ],
     "dissolved": "2006",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Ken Larsen"
+    ]
   },
   {
     "id": "us-people-s-party",
@@ -388529,14 +388745,18 @@
     "regions": [],
     "nativeName": "People's Party",
     "englishName": "People's Party",
-    "aliases": [],
-    "formerNames": [],
+    "aliases": [
+      "MPP"
+    ],
+    "formerNames": [
+      "Movement for a People's Party"
+    ],
     "color": "#008000",
     "status": "active",
     "manualSelectable": true,
     "founded": "2017-11-09",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "headquarters": [
       "McLean"
     ],
@@ -388568,6 +388788,11 @@
         "label": "Wikipedia (pt, CC BY-SA 4.0) · founders",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=72906150",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · organizational history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/People's_Party_(United_States,_2017)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -388694,15 +388919,29 @@
       "Merged into Democratic Party in 1909."
     ],
     "leader": "James B. Weaver, Thomas E. Watson",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1892 United States presidential election",
+        "date": "1892-11-08",
+        "votes": 1029357,
+        "voteShare": 8.5,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1892",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-potomac-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-MD"
+    ],
     "nativeName": "Potomac party",
     "englishName": "Potomac party",
-    "aliases": [],
+    "aliases": [
+      "Potomac Ticket"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -388723,6 +388962,11 @@
         "label": "English Wikipedia contributors · List of defunct political parties in the United States (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390320983",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1790%E2%80%9391_United_States_House_of_Representatives_elections#Maryland",
+        "label": "English Wikipedia contributors · Maryland congressional election, 1790 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -388871,7 +389115,9 @@
   {
     "id": "us-progressive-democratic-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-SC"
+    ],
     "nativeName": "Progressive Democratic Party",
     "englishName": "Progressive Democratic Party",
     "aliases": [],
@@ -388965,18 +389211,30 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1924 United States presidential election",
+        "date": "1924-11-04",
+        "votes": 4827184,
+        "voteShare": 16.6,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1924",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-prtp",
-    "country": "US",
+    "country": "PR",
     "regions": [],
-    "nativeName": "Puerto Rican Workers' Revolutionary Party",
+    "nativeName": "Partido Revolucionario de los Trabajadores Puertorriqueños",
     "englishName": "Puerto Rican Workers' Revolutionary Party",
     "abbreviation": "PRTP",
-    "aliases": [],
+    "aliases": [
+      "PRTP-Macheteros"
+    ],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "manualSelectable": true,
     "founded": "1976",
     "quality": "source-checked",
@@ -389000,7 +389258,9 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "position": "far-left",
+    "notes": "Documented in Puerto Rico. Recent organizational activity has not been confirmed."
   },
   {
     "id": "us-radical-democratic-party",
@@ -389838,6 +390098,14 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "election": "1912 United States presidential election",
+        "date": "1912-11-05",
+        "votes": 900370,
+        "voteShare": 6,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1912",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1912–13 United States Senate elections",
         "date": "1912",
         "votes": 80303,
@@ -390197,14 +390465,17 @@
     "regions": [],
     "nativeName": "Transhumanist Party",
     "englishName": "Transhumanist Party",
-    "aliases": [],
+    "aliases": [
+      "U.S. Transhumanist Party",
+      "United States Transhumanist Party"
+    ],
     "formerNames": [],
     "color": "#FE7E27",
     "status": "active",
     "manualSelectable": true,
     "founded": "2014-10-07",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Gennady Stolyarov II",
     "leaderAsOf": "2026-12-01",
     "founders": [
@@ -390232,13 +390503,19 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q84500852?oldid=2584674438",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "U.S. Transhumanist Party · official name and founding date",
+        "url": "https://transhumanist-party.org/",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "website": "http://transhumanist-party.org/",
+    "website": "https://transhumanist-party.org/",
     "historicalEvents": [
       "National affiliation: All Hands for a Free Future."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "abbreviation": "USTP"
   },
   {
     "id": "us-troup-party",
@@ -390908,12 +391185,56 @@
       }
     ],
     "position": "right",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1852 United States presidential election",
+        "date": "1852-11-02",
+        "votes": 1386942,
+        "voteShare": 43.9,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1852",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1848 United States presidential election",
+        "date": "1848-11-07",
+        "votes": 1361393,
+        "voteShare": 47.3,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1848",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1844 United States presidential election",
+        "date": "1844",
+        "votes": 1300004,
+        "voteShare": 48.1,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1844",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1840 United States presidential election",
+        "date": "1840",
+        "votes": 1275390,
+        "voteShare": 52.9,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1840",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1836 United States presidential election",
+        "date": "1836",
+        "votes": 550816,
+        "voteShare": 36.6,
+        "source": "https://www.presidency.ucsb.edu/statistics/elections/1836",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "us-wisconsin-progressive-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-WI"
+    ],
     "nativeName": "Wisconsin Progressive Party",
     "englishName": "Wisconsin Progressive Party",
     "aliases": [],
@@ -391017,7 +391338,9 @@
   {
     "id": "us-women-s-equality-party",
     "country": "US",
-    "regions": [],
+    "regions": [
+      "US-NY"
+    ],
     "nativeName": "Women's Equality Party",
     "englishName": "Women's Equality Party",
     "aliases": [

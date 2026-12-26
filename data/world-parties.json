@@ -260028,7 +260028,7 @@
     "abbreviation": "A-APRP",
     "founded": "1968",
     "color": "#C8102E",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "A-APRP / All-African People's Revolutionary Party",
@@ -260042,12 +260042,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/All-African_People%27s_Revolutionary_Party"
+      },
+      {
+        "label": "Black Alliance for Peace · Baltimore event with A-APRP, October 2026",
+        "url": "https://blackallianceforpeace.com/events/2026/10/17/people-programs-and-praxis-townhall-series",
+        "checkedAt": "2026-12-26"
       }
     ],
     "notes": "United States chapter and historical organizing hub of the All-African People's Revolutionary Party (A-APRP), founded by Kwame Nkrumah (1968) and organized in the US by Kwame Ture; distinct from A-APRP (GC) / PRPAG.",
     "nativeName": "All-African People's Revolutionary Party",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "Pan-Africanism",
       "African socialism",
@@ -260064,7 +260069,9 @@
     "sourceNotes": [
       "International Peoples' Assembly",
       "Wikipedia"
-    ]
+    ],
+    "verifiedAt": "2026-12-26",
+    "regions": []
   },
   {
     "id": "us-mxgm",
@@ -260075,23 +260082,39 @@
     "abbreviation": "MXGM",
     "founded": "1990",
     "color": "#C8102E",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "IPA / International Peoples' Assembly"
     ],
-    "website": "https://mxgm.org/",
+    "website": "https://freethelandmxgm.org/",
     "logoUrl": "/data/logos/7dea5470bd13bd6f32d3ea815f51deffa727ed4a595f52aac1a8515030fc76ba.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Malcolm X Grassroots Movement · principles of unity",
+        "url": "https://freethelandmxgm.org/about/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Malcolm X Festival · Atlanta chapter co-sponsor, May 2026",
+        "url": "https://malcolmxfestival.com/about_us",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "nativeName": "Malcolm X Grassroots Movement",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "position": "far-left",
     "secondaryColors": [
       "#FFFFFF"
     ],
     "sourceNotes": [
       "International Peoples' Assembly"
+    ],
+    "verifiedAt": "2026-12-26",
+    "regions": [],
+    "ideologies": [
+      "Self-determination"
     ]
   },
   {
@@ -260889,17 +260912,28 @@
     "abbreviation": "LR",
     "founded": "1985",
     "color": "#B71C1C",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "ILPS / International League of Peoples' Struggle"
     ],
-    "website": "https://liberationroad.org/",
+    "website": "https://roadtoliberation.org/",
     "logoUrl": "/data/logos/7337d580df09e017346712af6179bbc6d4af6ebfd813a3ab8ddc95c23c97463e.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Liberation Road · October 2026 electoral strategy",
+        "url": "https://www.newliberator.com/p/an-opening-against-autocracy",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Liberation Road · history and objectives",
+        "url": "https://roadtoliberation.org/about-us/who-we-are/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "nativeName": "Liberation Road",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "Marxism",
       "Socialism",
@@ -260911,6 +260945,12 @@
     ],
     "sourceNotes": [
       "International League of Peoples' Struggle"
+    ],
+    "verifiedAt": "2026-12-26",
+    "regions": [],
+    "aliases": [
+      "The Road",
+      "El Camino"
     ]
   },
   {
@@ -261564,7 +261604,7 @@
     "abbreviation": "CPI",
     "founded": "2020",
     "color": "#C8102E",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "WAP / World Anti-Imperialist Platform"
@@ -261575,11 +261615,16 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q125505050",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "CPI · December 2026 event in New York",
+        "url": "https://www.cpiusa.org/news/join-us-dec-20th-what-is-tricontinentalism-nyc-book-event",
+        "checkedAt": "2026-12-26"
       }
     ],
     "nativeName": "Center for Political Innovation",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "Anti-imperialism",
       "Patriotic socialism",
@@ -261595,7 +261640,10 @@
     "founders": [
       "Caleb Maupin"
     ],
-    "qid": "Q125505050"
+    "qid": "Q125505050",
+    "verifiedAt": "2026-12-26",
+    "regions": [],
+    "website": "https://www.cpiusa.org/"
   },
   {
     "id": "ve-uc",
@@ -262314,16 +262362,27 @@
     "fullName": "Revolutionary Front",
     "abbreviation": "RF",
     "color": "#B71C1C",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "AIL / International Anti-Imperialist League"
     ],
     "logoUrl": "/data/logos/14d45744628bc762f3d1dab4a79b04e0babed6169b982f3876e4130f33869519.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "The Partisan · greetings to the New Labor Organizing Committee convention, November 2026",
+        "url": "https://the-partisan.org/2026/11/29/new-labor-organizing-committee-celebrates-first-national-convention/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "The Masses · joint statement signatories, October 2026",
+        "url": "https://the-masses.org/2026/10/07/statement-on-the-third-anniversary-of-operation-al-aqsa-flood/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "nativeName": "Revolutionary Front",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "Revolutionary socialism",
       "Socialism"
@@ -262334,7 +262393,14 @@
     ],
     "sourceNotes": [
       "International Anti-Imperialist League"
-    ]
+    ],
+    "verifiedAt": "2026-12-26",
+    "regions": [],
+    "aliases": [
+      "Frente Revolucionario",
+      "RF-FR"
+    ],
+    "organizationType": "coalition"
   },
   {
     "id": "us-cpdg",
@@ -262344,16 +262410,27 @@
     "fullName": "Corriente Popular Damián García",
     "abbreviation": "CPDG",
     "color": "#B71C1C",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "AIL / International Anti-Imperialist League"
     ],
     "logoUrl": "/data/logos/e92c1f32988d1928f60d46f33f4563169fd5b838cc22fa3dd8d6b604e0cf10ed.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "The Partisan · greetings to the New Labor Organizing Committee convention, November 2026",
+        "url": "https://the-partisan.org/2026/11/29/new-labor-organizing-committee-celebrates-first-national-convention/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "The Masses · joint statement signatories, October 2026",
+        "url": "https://the-masses.org/2026/10/07/statement-on-the-third-anniversary-of-operation-al-aqsa-flood/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "nativeName": "Corriente Popular Damián García",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "Revolutionary socialism",
       "Socialism"
@@ -262364,7 +262441,9 @@
     ],
     "sourceNotes": [
       "International Anti-Imperialist League"
-    ]
+    ],
+    "verifiedAt": "2026-12-26",
+    "regions": []
   },
   {
     "id": "bs-apsp",
@@ -262620,17 +262699,28 @@
     "abbreviation": "InPDUM",
     "founded": "1991",
     "color": "#111111",
-    "status": "unverified",
+    "status": "active",
     "governmentRole": "extraparliamentary",
     "internationalAffiliations": [
       "ASI / African Socialist International"
     ],
     "website": "https://inpdum.org/",
     "logoUrl": "/data/logos/93dc111bbce73cb4d0cef4da802289627eaefb56aad6509fd9bcf4558ef628e4.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "InPDUM · April 2026 APSP plenary in St. Louis",
+        "url": "https://inpdum.org/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "InPDUM · history and objectives",
+        "url": "https://inpdum.org/about-inpdum/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "nativeName": "International People's Democratic Uhuru Movement",
     "reportedStatus": "active",
-    "quality": "needs-review",
+    "quality": "source-checked",
     "ideologies": [
       "African Internationalism",
       "Pan-Africanism",
@@ -262643,7 +262733,9 @@
     ],
     "sourceNotes": [
       "African Socialist International"
-    ]
+    ],
+    "verifiedAt": "2026-12-26",
+    "regions": []
   },
   {
     "id": "at-pda",
@@ -266498,6 +266590,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · headquarters",
         "url": "https://it.wikipedia.org/w/index.php?oldid=150908221",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Hizb ut Tahrir America · 2026 conference announcement",
+        "url": "https://www.hizb-uttahrir.info/en/index.php/press-releases/america/28979.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Ata Abu Rashta",
@@ -266507,7 +266604,8 @@
     ],
     "headquarters": [
       "Beirut"
-    ]
+    ],
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "it-idv",
