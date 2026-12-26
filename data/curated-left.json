@@ -17166,8 +17166,14 @@
         "label": "Official website",
         "url": "https://www.prospettivamarxista.org/",
         "retrievedAt": "2026-12-16T01:30:00.000Z"
+      },
+      {
+        "label": "Il Torinese · Prospettiva Marxista origins",
+        "url": "https://iltorinese.it/2021/11/15/prospettive-marxiste/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2005-01"
   },
   {
     "id": "it-coalizione-operaia",
@@ -17205,8 +17211,14 @@
         "label": "Official website",
         "url": "https://coalizioneoperaia.com/",
         "retrievedAt": "2026-12-16T01:30:00.000Z"
+      },
+      {
+        "label": "Coalizione Operaia · founding in Rome",
+        "url": "https://coalizioneoperaia.com/informazioni/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2020-11"
   },
   {
     "id": "es-barbaria",
@@ -52998,7 +53010,7 @@
     "nativeName": "Controcorrente",
     "status": "active",
     "mapSelectable": true,
-    "quality": "needs-review",
+    "quality": "source-checked",
     "distinctOrganization": true,
     "rosterLinks": [
       {
@@ -53031,9 +53043,30 @@
         "url": "https://bresciaanticapitalista.com/2026/05/19/conferenza-internazionalista-di-parigi-si-poteva-osare-di-piu/",
         "label": "Brescia Anticapitalista · participant list, 19 May 2026",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · Countercurrent (Italy, 2006) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Countercurrent_(Italy,_2006)",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "englishName": "Countercurrent",
+    "founded": "2006",
+    "headquarters": [
+      "Genoa"
+    ],
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Socialism",
+      "Revolutionary Marxism",
+      "Communism"
+    ],
+    "position": "far-left",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Countercurrent_(Italy,_2006)"
+    ]
   },
   {
     "id": "it-org-818",
@@ -53091,7 +53124,8 @@
     ],
     "verifiedAt": "2026-12-21",
     "qid": "Q133295379",
-    "founded": "2017"
+    "founded": "2017",
+    "englishName": "Internationalist Revolutionary Fraction"
   },
   {
     "id": "it-org-956",
@@ -53140,7 +53174,8 @@
       "Socialism",
       "Revolutionary Marxism"
     ],
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "englishName": "The International"
   },
   {
     "id": "it-org-938",
@@ -53214,7 +53249,8 @@
       "ICL-FI / International Communist League (Fourth Internationalist)"
     ],
     "verifiedAt": "2026-12-21",
-    "notes": "Reported publication: Spartaco"
+    "notes": "Reported publication: Spartaco",
+    "englishName": "Trotskyist League of Italy"
   },
   {
     "id": "it-org-1267",
@@ -53271,10 +53307,10 @@
     "id": "it-org-844",
     "country": "IT",
     "regions": [],
-    "nativeName": "New Hegemony",
+    "nativeName": "Nuova Egemonia",
     "status": "active",
     "mapSelectable": true,
-    "quality": "needs-review",
+    "quality": "source-checked",
     "distinctOrganization": true,
     "rosterLinks": [
       {
@@ -53300,9 +53336,28 @@
         "url": "https://redherald.org/2026/05/09/italy-may-1-2026-the-crisis-of-imperialism-and-the-development-of-the-struggle-against-reformism/",
         "label": "Nuova Egemonia statement, 2 May 2026",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Nuova Egemonia · self-description, p. 4",
+        "url": "https://nuovaegemonia.com/wp-content/uploads/2022/11/presentazione-riferimenti-e-proposta-di-convergenza.pdf#page=4",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "aliases": [
+      "New Hegemony"
+    ],
+    "englishName": "New Hegemony",
+    "website": "https://nuovaegemonia.com/",
+    "ideologies": [
+      "Marxism–Leninism–Maoism",
+      "Maoism",
+      "Marxism–Leninism",
+      "Marxism",
+      "Communism",
+      "Socialism"
+    ],
+    "position": "far-left"
   },
   {
     "id": "it-org-1008",
@@ -53337,6 +53392,11 @@
         "url": "https://internationalist.org/",
         "label": "LFI · national contact and publication directory",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "The Internationalist · formation of the Italian section, summer 2016, p. 3",
+        "url": "https://www.internationalist.org/Internationalist44web.pdf#page=3",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -53351,7 +53411,9 @@
       "Revolutionary Marxism"
     ],
     "position": "far-left",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "englishName": "Internationalist Nucleus of Italy",
+    "founded": "2016"
   },
   {
     "id": "it-org-94",
@@ -53479,6 +53541,17 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 2.42,
+        "votes": 787613,
+        "seats": 2,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2001 Italian general election",
         "date": "2001-05-13",
         "voteShare": 1.7,
@@ -53487,6 +53560,17 @@
         "totalSeats": 630,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389080581",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 2,
+        "votes": 622261,
+        "seats": 2,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -53587,9 +53671,19 @@
         "url": "https://en.wikipedia.org/wiki/Countercurrent_(Italy,_2006)",
         "label": "Wikipedia · founding in 2017",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · Countercurrent (Italy, 2006) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Countercurrent_(Italy,_2006)",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "notes": "Wikipedia says it was formed in August 2017 by members of Controcorrente who stayed in the CWI. No later activity was found."
+    "notes": "Wikipedia says it was formed in August 2017 by members of Controcorrente who stayed in the CWI. No later activity was found.",
+    "englishName": "International Resistances",
+    "founded": "2017-08",
+    "splitFrom": [
+      "Controcorrente"
+    ]
   },
   {
     "id": "jm-org-2766",
@@ -60558,6 +60652,11 @@
         "url": "https://www.amrcontrovento.it/dal-pcl-a-controvento/",
         "label": "Controvento · departure from PCL in February 2022",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "ControVento · founding recollections, November 2023",
+        "url": "https://www.amrcontrovento.it/2023/11/16/contro-il-vento-stringere-una-prassi-collettiva/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliases": [
@@ -60576,7 +60675,9 @@
     "verifiedAt": "2026-12-21",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Its founding charter calls it a revolutionary Marxist association and takes Trotskyism and the Fourth International as general references."
-    ]
+    ],
+    "founded": "2022-02",
+    "englishName": "Against the Wind Association"
   },
   {
     "id": "gr-org-1308",

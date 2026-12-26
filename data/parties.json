@@ -82169,6 +82169,11 @@
         "label": "Party website · address",
         "url": "https://www.autonomistidicentro.it/dichiarazione-sulla-privacy-ue/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "ANSA Valle d’Aosta · group chair",
+        "url": "https://www.ansa.it/valledaosta/notizie/consiglio/2026/11/05/carrel-adc-cambio-della-presidenza-non-chiude-la-crisi_968a1552-6d1c-4956-bc1e-eeac2511bc1d.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -82204,7 +82209,9 @@
     ],
     "headquarters": [
       "Châtillon"
-    ]
+    ],
+    "leader": "Marco Carrel (council group chair)",
+    "leaderAsOf": "2026-11-05"
   },
   {
     "id": "epm-it-alternativa",
@@ -82507,14 +82514,16 @@
     "regions": [
       "IT-BZ"
     ],
-    "nativeName": "The Civic List",
+    "nativeName": "La Civica",
     "englishName": "The Civic List",
     "abbreviation": "Civica",
-    "aliases": [],
+    "aliases": [
+      "The Civic List"
+    ],
     "color": "#0173BA",
     "ideologies": [
       "Regionalism",
-      "Christian democracy"
+      "Liberalism"
     ],
     "europeanAffiliations": [],
     "status": "active",
@@ -82530,9 +82539,19 @@
         "label": "Wikipedia reference linked by EuropePartyMap"
       },
       {
-        "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, position, ideologies, predecessors, identity, article",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033554",
-        "checkedAt": "2026-12-24"
+        "label": "Südtiroler Landtag · Fraktionen",
+        "url": "https://www.landtag-bz.org/de/fraktionen",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "The Civic List (South Tyrol) · Wikipedia infobox",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036647",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Südtiroler Landtag · group chairs",
+        "url": "https://www.landtag-bz.org/de/kollegium-der-fraktionsvorsitzenden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -82543,19 +82562,15 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "founded": "2019",
-    "leader": "Mattia Gottardi",
-    "headquarters": [
-      "Tione di Trento"
-    ],
+    "founded": "2023",
+    "leader": "Angelo Gennaccaro (group chair)",
     "position": "centre",
-    "predecessors": [
-      "Trentino Civic List"
-    ],
-    "qid": "Q111936367",
+    "qid": "Q124391491",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/The_Civic_List_(Trentino)"
-    ]
+      "https://en.wikipedia.org/wiki/The_Civic_List_(South_Tyrol)"
+    ],
+    "distinctOrganization": true,
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-it-civicatn",
@@ -82566,13 +82581,13 @@
     "nativeName": "La Civica",
     "englishName": "The Civic List",
     "abbreviation": "La Civica",
-    "qid": "Q124391491",
+    "qid": "Q111936367",
     "aliases": [],
-    "founded": "2023",
+    "founded": "2019",
     "color": "#A11542",
     "ideologies": [
       "Regionalism",
-      "Liberalism"
+      "Christian democracy"
     ],
     "europeanAffiliations": [],
     "status": "active",
@@ -82588,18 +82603,14 @@
         "label": "Wikipedia reference linked by EuropePartyMap"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/The_Civic_List_(South_Tyrol)",
-        "label": "Wikipedia"
-      },
-      {
         "label": "2023 Trentino-Alto Adige/Südtirol provincial elections · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections",
         "checkedAt": "2026-12-23"
       },
       {
-        "label": "The Civic List (South Tyrol) · Wikipedia infobox",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1389036647",
-        "checkedAt": "2026-12-23"
+        "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, position, ideologies, predecessors, identity, article",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389033554",
+        "checkedAt": "2026-12-24"
       }
     ],
     "sourceRecords": [
@@ -82610,7 +82621,7 @@
     ],
     "position": "centre",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/The_Civic_List_(South_Tyrol)"
+      "https://en.wikipedia.org/wiki/The_Civic_List_(Trentino)"
     ],
     "internationalAffiliations": [],
     "formerNames": [],
@@ -82632,8 +82643,15 @@
         "source": "https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections"
       }
     ],
-    "leader": "Angelo Gennaccaro",
-    "leaderAsOf": "2026-12-01"
+    "leader": "Mattia Gottardi",
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Tione di Trento"
+    ],
+    "predecessors": [
+      "Trentino Civic List"
+    ],
+    "distinctOrganization": true
   },
   {
     "id": "epm-it-dsp",
@@ -82703,6 +82721,18 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Rome"
+    ],
+    "results": [
+      {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 0.15,
+        "seats": 0,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -82801,6 +82831,16 @@
         "seats": 4,
         "totalSeats": 76,
         "source": "https://en.wikipedia.org/wiki/Green_Europe"
+      },
+      {
+        "election": "2019 European Parliament election in Italy",
+        "date": "2019-05-26",
+        "scope": "national",
+        "voteShare": 2.32,
+        "seats": 0,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Angelo Bonelli, Fiorella Zabatta (spokespersons)",
@@ -82897,20 +82937,37 @@
     "regions": [
       "IT-BZ"
     ],
-    "nativeName": "Free Group",
+    "nativeName": "Freie Fraktion",
     "englishName": "Free Group",
     "abbreviation": "FF",
-    "aliases": [],
+    "aliases": [
+      "Free Group"
+    ],
     "color": "#0B6E82",
     "ideologies": [],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Südtiroler Landtag · Fraktionen",
+        "url": "https://www.landtag-bz.org/de/fraktionen",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Südtiroler Landtag · group chairs",
+        "url": "https://www.landtag-bz.org/de/kollegium-der-fraktionsvorsitzenden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Südtiroler Landtag · creation of the parliamentary group",
+        "url": "https://www.landtag-bz.org/de/biografien/leiter",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -82920,7 +82977,11 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "leader": "Andreas Leiter Reber (group chair)",
+    "leaderAsOf": "2026-12-26",
+    "founded": "2024-03-01",
+    "organizationType": "Parliamentary group"
   },
   {
     "id": "epm-it-freiheitl",
@@ -83264,7 +83325,7 @@
     "id": "epm-it-ora",
     "country": "IT",
     "regions": [],
-    "nativeName": "Drin Drin",
+    "nativeName": "ORA!",
     "englishName": "Ora!",
     "abbreviation": "Ora!",
     "qid": "Q134700794",
@@ -83273,7 +83334,8 @@
       "Drin Drin Movement",
       "Movimento Drin Drin",
       "Movimento del Drin Drin",
-      "Ring Ring"
+      "Ring Ring",
+      "Drin Drin"
     ],
     "founded": "2024-09-06",
     "color": "#FFDA58",
@@ -83284,10 +83346,10 @@
       "Centrism"
     ],
     "europeanAffiliations": [],
-    "website": "https://movimentodrindrin.it",
+    "website": "https://ora-italia.it/",
     "status": "active",
     "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -83310,6 +83372,11 @@
         "label": "Ora! · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389039476",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "ORA! · founding congress and association name",
+        "url": "https://ora-italia.it/da-drin-drin-a-ora-l11-e-12-ottobre-il-congresso-nazionale-dellassociazione-politica-drin-drin-fondera-il-partito-ora-per-ringiovanire-litalia/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -83323,7 +83390,9 @@
       "https://en.wikipedia.org/wiki/Ora!"
     ],
     "internationalAffiliations": [],
-    "formerNames": [],
+    "formerNames": [
+      "Drin Drin"
+    ],
     "leader": "Alberto Forchielli (president)",
     "membership": {
       "count": 15000,
@@ -83335,12 +83404,13 @@
     "id": "epm-it-pap",
     "country": "IT",
     "regions": [],
-    "nativeName": "Power to the People",
+    "nativeName": "Potere al Popolo!",
     "englishName": "Power to the People!",
     "abbreviation": "PaP",
     "qid": "Q46217506",
     "aliases": [
-      "Potere al Popolo"
+      "Potere al Popolo",
+      "Power to the People"
     ],
     "founded": "2017-12-17",
     "color": "#A0142E",
@@ -83383,6 +83453,11 @@
         "label": "Membership · Potere al Popolo! · Wikipedia (CC BY-SA)",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153942889",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Party website · Italian name",
+        "url": "https://poterealpopolo.org",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -83656,7 +83731,19 @@
     "historicalEvents": [
       "The article describes the alliance as defunct after 2025."
     ],
-    "leader": "Michele Santoro"
+    "leader": "Michele Santoro",
+    "results": [
+      {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 2.21,
+        "seats": 0,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "epm-it-retecivica",
@@ -84536,20 +84623,37 @@
     "regions": [
       "IT-BZ"
     ],
-    "nativeName": "Us Citizens",
+    "nativeName": "Wir Bürger - Noi Cittadini - Nëus Zitadins",
     "englishName": "Us Citizens",
     "abbreviation": "WB-NC",
-    "aliases": [],
+    "aliases": [
+      "Us Citizens"
+    ],
     "color": "#B4422A",
     "ideologies": [],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Südtiroler Landtag · Fraktionen",
+        "url": "https://www.landtag-bz.org/de/fraktionen",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Südtiroler Landtag · group chairs",
+        "url": "https://www.landtag-bz.org/de/kollegium-der-fraktionsvorsitzenden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Südtiroler Landtag · creation of the parliamentary group",
+        "url": "https://www.landtag-bz.org/de/biografien/colli",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -84559,7 +84663,11 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "leader": "Andreas Colli (group chair)",
+    "leaderAsOf": "2026-12-26",
+    "founded": "2024-11-01",
+    "organizationType": "Parliamentary group"
   },
   {
     "id": "epm-je-aj",
@@ -157236,6 +157344,11 @@
         "label": "Membership · Wikidata P2124 (CC0)",
         "url": "https://www.wikidata.org/wiki/Q63926676?oldid=2558499838",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Azione · secretary interview, 8 December 2026",
+        "url": "https://www.azione.it/intervista-a-carlo-calenda-su-destre-sovraniste-in-europa/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -157311,8 +157424,8 @@
     ],
     "epGroup": "Renew",
     "governmentRole": "opposition",
-    "leader": "Elena Bonetti (president)",
-    "leaderAsOf": "2026-12-13",
+    "leader": "Carlo Calenda (secretary)",
+    "leaderAsOf": "2026-12-26",
     "membership": {
       "count": 26000,
       "date": "2023-12",
@@ -157382,6 +157495,16 @@
     "founded": "2022",
     "status": "active",
     "results": [
+      {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 6.79,
+        "seats": 6,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      },
       {
         "date": "2022-09-25",
         "election": "Parliamentary election",
@@ -157731,6 +157854,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Fourth International · Italian organizations",
+        "url": "https://fourth.international/ar/organisations",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -157747,7 +157875,9 @@
     "color": "#33691E",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "http://www.communianet.org",
+    "englishName": "Communia Network"
   },
   {
     "id": "it-communist-struggle",
@@ -158031,12 +158161,32 @@
     "status": "active",
     "results": [
       {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 28.75,
+        "seats": 24,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "date": "2022-09-25",
         "election": "Parliamentary election",
         "voteShare": 26.17,
         "seats": 119,
         "source": "https://votantonio.eu/en/elections/politiche-2022-camera",
         "votes": 7098555
+      },
+      {
+        "election": "2019 European Parliament election in Italy",
+        "date": "2019-05-26",
+        "scope": "national",
+        "voteShare": 6.44,
+        "seats": 5,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2018 Italian general election",
@@ -158183,7 +158333,7 @@
     "nativeName": "Forza Italia",
     "englishName": "Forza Italia",
     "abbreviation": "FI",
-    "founded": "1994-01-18",
+    "founded": "2013-11-16",
     "status": "active",
     "results": [
       {
@@ -158195,11 +158345,31 @@
         "votes": 2218466
       },
       {
+        "election": "2019 European Parliament election in Italy",
+        "date": "2019-05-26",
+        "scope": "national",
+        "voteShare": 8.78,
+        "seats": 6,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2018 Italian general election",
         "date": "2018-03-04",
         "votes": 4596956,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390510474",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2014 European Parliament election in Italy",
+        "date": "2014-05-25",
+        "scope": "national",
+        "voteShare": 16.81,
+        "seats": 13,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2014-2019/constitutive-session/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "representation": {
@@ -158254,6 +158424,11 @@
         "label": "Membership · Forza Italia (2013) · Wikipedia (CC BY-SA)",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153796449",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · Forza Italia (2013) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Forza_Italia_(2013)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -158335,7 +158510,8 @@
     "membership": {
       "count": 250000,
       "date": "2025"
-    }
+    },
+    "distinctOrganization": true
   },
   {
     "id": "it-fn",
@@ -158436,6 +158612,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Fourth International · Italian organizations",
+        "url": "https://fourth.international/ar/organisations",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -158452,7 +158633,8 @@
     "color": "#1B5E20",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.centrostudiautogestione.it"
   },
   {
     "id": "it-iac",
@@ -158892,9 +159074,19 @@
     "nativeName": "Lega",
     "englishName": "League",
     "abbreviation": "Lega",
-    "founded": "1991",
+    "founded": "2017-12-14",
     "status": "active",
     "results": [
+      {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 8.97,
+        "seats": 8,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      },
       {
         "date": "2022-09-25",
         "election": "Parliamentary election",
@@ -158902,6 +159094,16 @@
         "seats": 66,
         "source": "https://votantonio.eu/en/elections/politiche-2022-camera",
         "votes": 2392976
+      },
+      {
+        "election": "2019 European Parliament election in Italy",
+        "date": "2019-05-26",
+        "scope": "national",
+        "voteShare": 34.26,
+        "seats": 28,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2018 Italian general election",
@@ -158956,6 +159158,11 @@
         "label": "Membership · Lega per Salvini Premier · Wikipedia (CC BY-SA)",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153967989",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · Lega (political party) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Lega_(political_party)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -158979,7 +159186,7 @@
       "it-lega-per-salvini-premier"
     ],
     "epGroup": "PfE",
-    "position": "centre-right",
+    "position": "right to far-right",
     "website": "https://legaonline.it",
     "qid": "Q85776185",
     "ideologies": [
@@ -159062,6 +159269,16 @@
     "status": "active",
     "results": [
       {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 9.98,
+        "seats": 8,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "date": "2022-09-25",
         "election": "Parliamentary election",
         "voteShare": 15.41,
@@ -159070,11 +159287,31 @@
         "votes": 4178360
       },
       {
+        "election": "2019 European Parliament election in Italy",
+        "date": "2019-05-26",
+        "scope": "national",
+        "voteShare": 17.06,
+        "seats": 14,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2018 Italian general election",
         "date": "2018-03-04",
         "votes": 10732066,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390510474",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2014 European Parliament election in Italy",
+        "date": "2014-05-25",
+        "scope": "national",
+        "voteShare": 21.15,
+        "seats": 17,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2014-2019/constitutive-session/",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Italian general election",
@@ -159425,7 +159662,42 @@
     "founders": [
       "Pino Rauti"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "results": [
+      {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 0.8,
+        "votes": 246403,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 0.73,
+        "votes": 237058,
+        "seats": 1,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 1.6,
+        "votes": 496030,
+        "seats": 1,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-nm",
@@ -159564,6 +159836,11 @@
         "label": "Organization website",
         "url": "https://piattaformacomunista.com/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Piattaforma Comunista · founding declaration",
+        "url": "https://piattaformacomunista.com/DECLARATION_OF_PRINCIPLE.htm",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -159584,7 +159861,8 @@
       "Organizzazione per il partito comunista del proletariato"
     ],
     "formerNames": [],
-    "website": "https://piattaformacomunista.com/"
+    "website": "https://piattaformacomunista.com/",
+    "founded": "2008-02"
   },
   {
     "id": "it-pcl",
@@ -159636,7 +159914,20 @@
     "splitFrom": [
       "Communist Refoundation Party"
     ],
-    "leaderAsOf": "2026-12-10"
+    "leaderAsOf": "2026-12-10",
+    "results": [
+      {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 0.54,
+        "votes": 166531,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pcr",
@@ -159769,6 +160060,16 @@
     "status": "active",
     "results": [
       {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 24.11,
+        "seats": 21,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "date": "2022-09-25",
         "election": "Parliamentary election",
         "voteShare": 18.91,
@@ -159777,11 +160078,31 @@
         "votes": 5128861
       },
       {
+        "election": "2019 European Parliament election in Italy",
+        "date": "2019-05-26",
+        "scope": "national",
+        "voteShare": 22.74,
+        "seats": 19,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2018 Italian general election",
         "date": "2018-03-04",
         "votes": 6161896,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390510474",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2014 European Parliament election in Italy",
+        "date": "2014-05-25",
+        "scope": "national",
+        "voteShare": 40.81,
+        "seats": 31,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2014-2019/constitutive-session/",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Italian general election",
@@ -159792,6 +160113,17 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388576082",
         "checkedAt": "2026-12-25",
         "voteShare": 25.43
+      },
+      {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 26.12,
+        "votes": 7999476,
+        "seats": 21,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2008 Italian general election",
@@ -159847,6 +160179,11 @@
         "label": "Membership · Partito Democratico (Italia) · Wikipedia (CC BY-SA)",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153934438",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Partito Democratico · national secretary",
+        "url": "https://partitodemocratico.it/autonomi-si-soli-no-la-segretaria-elly-schlein-al-60-congresso-di-confprofessioni/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -159914,8 +160251,8 @@
       }
     ],
     "governmentRole": "main-opposition",
-    "leader": "Stefano Bonaccini (president)",
-    "leaderAsOf": "2026-12-09",
+    "leader": "Elly Schlein (secretary)",
+    "leaderAsOf": "2026-12-26",
     "membership": {
       "count": 320000,
       "date": "2021"
@@ -160405,7 +160742,41 @@
     "membership": {
       "count": 9360,
       "date": "2023"
-    }
+    },
+    "results": [
+      {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 6.06,
+        "votes": 1969776,
+        "seats": 5,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 4.27,
+        "seats": 4,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1994 European Parliament election in Italy",
+        "date": "1994-06-12",
+        "scope": "national",
+        "voteShare": 6.08,
+        "votes": 2004716,
+        "seats": 5,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pri",
@@ -160472,6 +160843,17 @@
     "leaderAsOf": "2026-12-16",
     "results": [
       {
+        "election": "1994 European Parliament election in Italy",
+        "date": "1994-06-12",
+        "scope": "national",
+        "voteShare": 0.74,
+        "votes": 242786,
+        "seats": 1,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1992 Italian general election",
         "date": "1992-04-05",
         "votes": 1723756,
@@ -160500,6 +160882,17 @@
         "totalSeats": 630,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1979 European Parliament election in Italy",
+        "date": "1979-06-10",
+        "scope": "national",
+        "voteShare": 2.56,
+        "votes": 896139,
+        "seats": 2,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1979_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1979 Italian general election",
@@ -160843,9 +161236,9 @@
     "country": "IT",
     "regions": [],
     "nativeName": "Partito Radicale",
-    "abbreviation": "Radicals",
+    "abbreviation": "PR",
     "founded": "1955-12-11",
-    "status": "active",
+    "status": "defunct",
     "sources": [
       {
         "url": "https://www.atlaselections.com/explore/countries/italy/parties",
@@ -160874,9 +161267,14 @@
       {
         "url": "https://www.wikidata.org/wiki/Q2704736?oldid=2551276088",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "label": "English Wikipedia contributors · Radical Party (Italy) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Radical_Party_(Italy)",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "color": "#4A148C",
     "ideologies": [
@@ -160887,7 +161285,9 @@
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "Radicals"
+    ],
     "formerNames": [],
     "leader": "Marco Pannella",
     "headquarters": [
@@ -160919,6 +161319,17 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1984 European Parliament election in Italy",
+        "date": "1984-06-17",
+        "scope": "national",
+        "voteShare": 3.41,
+        "votes": 1199876,
+        "seats": 3,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1984_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1983 Italian general election",
         "date": "1983-06-26",
         "votes": 809810,
@@ -160927,6 +161338,17 @@
         "totalSeats": 630,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1979 European Parliament election in Italy",
+        "date": "1979-06-10",
+        "scope": "national",
+        "voteShare": 3.67,
+        "votes": 1285065,
+        "seats": 3,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1979_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1979 Italian general election",
@@ -160958,7 +161380,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1378507797",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "manualSelectable": true,
+    "dissolved": "1989-01-01"
   },
   {
     "id": "it-risorgere",
@@ -161251,11 +161675,41 @@
     "status": "active",
     "results": [
       {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 0.52,
+        "seats": 1,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "date": "2022-09-25",
         "election": "Parliamentary election",
         "voteShare": 0.39,
         "seats": 3,
         "source": "https://www.atlaselections.com/explore/countries/italy/elections"
+      },
+      {
+        "election": "2019 European Parliament election in Italy",
+        "date": "2019-05-26",
+        "scope": "national",
+        "voteShare": 0.53,
+        "seats": 1,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2014 European Parliament election in Italy",
+        "date": "2014-05-25",
+        "scope": "national",
+        "voteShare": 0.5,
+        "seats": 1,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2014-2019/constitutive-session/",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Italian general election",
@@ -161266,6 +161720,17 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388576082",
         "checkedAt": "2026-12-25",
         "voteShare": 0.43
+      },
+      {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 0.47,
+        "votes": 143509,
+        "seats": 1,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2008 Italian general election",
@@ -161288,6 +161753,17 @@
         "voteShare": 0.48
       },
       {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 0.45,
+        "votes": 146357,
+        "seats": 1,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2001 Italian general election",
         "date": "2001-05-13",
         "votes": 200059,
@@ -161295,11 +161771,33 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 0.5,
+        "votes": 156005,
+        "seats": 1,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1996 Italian general election",
         "date": "1996-04-21",
         "votes": 156708,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1379033941",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1994 European Parliament election in Italy",
+        "date": "1994-06-12",
+        "scope": "national",
+        "voteShare": 0.62,
+        "votes": 202668,
+        "seats": 1,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1994 Italian general election",
@@ -161319,6 +161817,17 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1989 European Parliament election in Italy",
+        "date": "1989-06-18",
+        "scope": "national",
+        "voteShare": 0.5,
+        "votes": 172383,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1987 Italian general election",
         "date": "1987-06-14",
         "votes": 202022,
@@ -161329,6 +161838,17 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1984 European Parliament election in Italy",
+        "date": "1984-06-17",
+        "scope": "national",
+        "voteShare": 0.56,
+        "votes": 198220,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1984_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1983 Italian general election",
         "date": "1983-06-26",
         "votes": 184940,
@@ -161337,6 +161857,17 @@
         "totalSeats": 630,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385893856",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1979 European Parliament election in Italy",
+        "date": "1979-06-10",
+        "scope": "national",
+        "voteShare": 0.56,
+        "votes": 196373,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1979_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1979 Italian general election",
@@ -161615,6 +162146,17 @@
         "source": "https://www.atlaselections.com/explore/countries/italy/elections"
       },
       {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 6.51,
+        "votes": 1995021,
+        "seats": 5,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2008 Italian general election",
         "date": "2008-04-13",
         "votes": 2050229,
@@ -161633,6 +162175,17 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1385519309",
         "checkedAt": "2026-12-25",
         "voteShare": 6.76
+      },
+      {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 5.89,
+        "votes": 1914726,
+        "seats": 5,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       }
     ],
     "representation": {
@@ -161800,7 +162353,7 @@
     "regions": [
       "IT-23"
     ],
-    "nativeName": "Union Valdôtaine and Aosta Valley lists",
+    "nativeName": "Union Valdôtaine",
     "englishName": "Valdostan Union",
     "abbreviation": "UV",
     "founded": "1945",
@@ -161891,7 +162444,7 @@
     "quality": "source-checked",
     "color": "#5EABD1",
     "aliases": [
-      "Union Valdôtaine"
+      "Union Valdôtaine and Aosta Valley lists"
     ],
     "aliasIds": [
       "epm-it-uv"
@@ -251195,6 +251748,16 @@
     "leaderAsOf": "2026-12-11",
     "results": [
       {
+        "election": "2014 European Parliament election in Italy",
+        "date": "2014-05-25",
+        "scope": "national",
+        "voteShare": 6.15,
+        "seats": 5,
+        "totalSeats": 73,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2014-2019/constitutive-session/",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2013 Italian general election",
         "date": "2013-02-24",
         "votes": 1390534,
@@ -251203,6 +251766,16 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388576082",
         "checkedAt": "2026-12-25",
         "voteShare": 4.09
+      },
+      {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 10.21,
+        "seats": 9,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2008 Italian general election",
@@ -251215,6 +251788,17 @@
         "voteShare": 8.3
       },
       {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 4.96,
+        "votes": 1613506,
+        "seats": 4,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2001 Italian general election",
         "date": "2001-05-13",
         "votes": 1464301,
@@ -251222,11 +251806,33 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 4.48,
+        "votes": 1395547,
+        "seats": 4,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1996 Italian general election",
         "date": "1996-04-21",
         "votes": 3776354,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1379033941",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1994 European Parliament election in Italy",
+        "date": "1994-06-12",
+        "scope": "national",
+        "voteShare": 6.56,
+        "votes": 2162586,
+        "seats": 6,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1994 Italian general election",
@@ -251308,7 +251914,7 @@
   {
     "id": "it-popular-construction",
     "country": "IT",
-    "nativeName": "Popular Construction",
+    "nativeName": "Cantiere Popolare",
     "englishName": "Popular Construction",
     "color": "#64748B",
     "founded": "2012-01-04",
@@ -251356,6 +251962,9 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Rome"
+    ],
+    "aliases": [
+      "Popular Construction"
     ]
   },
   {
@@ -251406,7 +252015,7 @@
   {
     "id": "it-toward-europe",
     "country": "IT",
-    "nativeName": "Toward Europe",
+    "nativeName": "Forza Europa",
     "englishName": "Toward Europe",
     "abbreviation": "FE",
     "color": "#D97706",
@@ -251440,6 +252049,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · headquarters",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=225332521",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · Italian name (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Forza_Europa_(2017)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -251447,7 +252061,8 @@
     "quality": "curated",
     "qid": "Q30607763",
     "aliases": [
-      "Forza Europa"
+      "Forza Europa",
+      "Toward Europe"
     ],
     "leader": "Benedetto Della Vedova (president)",
     "leaderAsOf": "2026-12-01",
@@ -251470,7 +252085,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Progressive_Party_(Sardinia)"
     ],
-    "regions": [],
+    "regions": [
+      "IT-88"
+    ],
     "sources": [
       {
         "label": "Wikipedia",
@@ -251954,6 +252571,17 @@
     "leaderAsOf": "2026-12-01",
     "results": [
       {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 0.05,
+        "votes": 16168,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1987 Italian general election",
         "date": "1987-06-14",
         "votes": 5585,
@@ -252053,7 +252681,7 @@
   {
     "id": "it-italy-is-there",
     "country": "IT",
-    "nativeName": "Italy is There",
+    "nativeName": "L’Italia c’è",
     "englishName": "Italy is There",
     "color": "#64748B",
     "founded": "2022",
@@ -252083,6 +252711,11 @@
         "label": "L'Italia c'è · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034098",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors · Italian name (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/L'Italia_c'%C3%A8",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -252095,7 +252728,10 @@
     "splitFrom": [
       "More Europe"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "aliases": [
+      "Italy is There"
+    ]
   },
   {
     "id": "it-liberal-democrats",
@@ -252260,6 +252896,19 @@
     "founders": [
       "Roberto Fiore",
       "Massimo Morsello"
+    ],
+    "results": [
+      {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 0.48,
+        "votes": 147343,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -252351,7 +253000,20 @@
     "headquarters": [
       "Turin"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "results": [
+      {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 0.22,
+        "votes": 70220,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-pensioners-party",
@@ -252405,6 +253067,28 @@
     "abbreviation": "PP",
     "results": [
       {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 1.15,
+        "votes": 374343,
+        "seats": 1,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 0.75,
+        "votes": 233874,
+        "seats": 1,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1992 Italian general election",
         "date": "1992-04-05",
         "votes": 220509,
@@ -252413,6 +253097,17 @@
         "totalSeats": 630,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391003509",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1989 European Parliament election in Italy",
+        "date": "1989-06-18",
+        "scope": "national",
+        "voteShare": 0.47,
+        "votes": 162293,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -252659,7 +253354,7 @@
   {
     "id": "it-social-idea-movement",
     "country": "IT",
-    "nativeName": "Movimento idea Sociale",
+    "nativeName": "Movimento Idea Sociale",
     "englishName": "Social Idea Movement",
     "color": "#64748B",
     "founded": "2004-05-07",
@@ -252692,6 +253387,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded",
         "url": "https://de.wikipedia.org/w/index.php?oldid=252609559",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · Italian name (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Social_Idea_Movement",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -252703,7 +253403,24 @@
     "splitFrom": [
       "Tricolour Flame"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "aliases": [
+      "Movimento idea Sociale"
+    ],
+    "abbreviation": "MIS",
+    "results": [
+      {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 0.15,
+        "votes": 47171,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-the-people-of-family",
@@ -271432,7 +272149,10 @@
     "nativeName": "Uniti per Todde",
     "englishName": "United for Todde",
     "abbreviation": "UpT",
-    "aliases": [],
+    "aliases": [
+      "Uniti per Alessandra Todde",
+      "Uniti per Todde – Cantiere Riformista"
+    ],
     "formerNames": [],
     "color": "#277D9B",
     "founded": "2024",
@@ -271477,8 +272197,15 @@
         "label": "Italian Wikipedia · 2024 regional election",
         "url": "https://it.wikipedia.org/wiki/Elezioni_regionali_in_Sardegna_del_2024",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Consiglio regionale della Sardegna · group chair and names",
+        "url": "https://www.consregsardegna.it/xvii-legislatura/consiglieri/gruppi-consiliari/gruppo-uniti-per-alessandra-todde/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "leader": "Valdo Di Nolfo (council group chair)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "fr-un-altra-strada",

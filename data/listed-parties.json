@@ -219594,7 +219594,9 @@
   {
     "id": "it-aac",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-BZ"
+    ],
     "nativeName": "L'Alto Adige nel Cuore",
     "englishName": "Alto Adige in the Heart",
     "abbreviation": "AAC",
@@ -219635,6 +219637,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q16208199?oldid=1744669893",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Alto_Adige_in_the_Heart",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -220012,7 +220019,9 @@
   {
     "id": "it-adp",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Autonomisti Democratici Progressisti",
     "englishName": "Progressive Democratic Autonomists",
     "abbreviation": "ADP",
@@ -220055,6 +220064,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · position",
         "url": "https://it.wikipedia.org/w/index.php?oldid=139595572",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Democratic_Autonomists",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre-left"
@@ -220197,7 +220211,9 @@
   {
     "id": "it-ai",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Autonomisti Indipendenti",
     "englishName": "Independent Autonomists",
     "abbreviation": "AI",
@@ -220233,6 +220249,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2872704?oldid=1384974275",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Independent_Autonomists",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -220554,14 +220575,17 @@
   {
     "id": "it-alpe",
     "country": "IT",
-    "regions": [],
-    "nativeName": "Autonomie, Liberté",
+    "regions": [
+      "IT-23"
+    ],
+    "nativeName": "Autonomie, Liberté, Participation, Écologie",
     "englishName": "Autonomy Liberty Participation Ecology",
     "abbreviation": "ALPE",
     "aliases": [
       "Autonomy Liberty",
       "Participation Ecology",
-      "Participation, Écologie"
+      "Participation, Écologie",
+      "Autonomie, Liberté"
     ],
     "formerNames": [],
     "color": "#FFBF00",
@@ -220613,6 +220637,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · founded, dissolved",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=234398486",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Autonomy_Liberty_Participation_Ecology",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -220622,7 +220651,9 @@
   {
     "id": "it-alternative-greens",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Verdi alternativi",
     "englishName": "Alternative Greens",
     "aliases": [],
@@ -220631,7 +220662,10 @@
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Green politics",
+      "Environmentalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q24283702",
@@ -220648,6 +220682,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q24283702?oldid=2478786554",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Alternative_Greens",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -220773,7 +220812,9 @@
   {
     "id": "it-apa",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Alleanza Popolare Autonomista",
     "englishName": "Autonomist People's Alliance",
     "abbreviation": "APA",
@@ -220810,6 +220851,11 @@
         "label": "Wikidata (CC0) · position",
         "url": "https://www.wikidata.org/wiki/Q2838217",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Autonomist_People's_Alliance",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre-left"
@@ -220963,7 +221009,9 @@
   {
     "id": "it-autonomist-democrats",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-82"
+    ],
     "nativeName": "Democratici Autonomisti",
     "englishName": "Autonomist Democrats",
     "aliases": [],
@@ -220994,13 +221042,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1771225?oldid=1549451467",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Autonomist_Democrats",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
   {
     "id": "it-autonomists",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Autonomisti",
     "englishName": "Autonomists",
     "aliases": [],
@@ -221011,7 +221066,9 @@
     "dissolved": "2001",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Christian democracy"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q2872701",
@@ -221028,13 +221085,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2872701?oldid=2501943678",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Autonomists",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
   {
     "id": "it-av",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Alé Vallée",
     "englishName": "Alé Vallée",
     "abbreviation": "AV",
@@ -221078,6 +221142,11 @@
         "label": "Wikidata (CC0) · position",
         "url": "https://www.wikidata.org/wiki/Q2840719",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Al%C3%A9_Vall%C3%A9e",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Enrico Bich",
@@ -221086,7 +221155,9 @@
   {
     "id": "it-avda",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Arcobaleno Valle d'Aosta",
     "englishName": "Rainbow Aosta Valley",
     "abbreviation": "AVdA",
@@ -221114,6 +221185,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2860641?oldid=1617169639",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Rainbow_Aosta_Valley",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -221181,7 +221257,9 @@
   {
     "id": "it-bergamasque-autonomist-movement",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-25"
+    ],
     "nativeName": "Bergamasque Autonomist Movement",
     "englishName": "Bergamasque Autonomist Movement",
     "aliases": [
@@ -221219,6 +221297,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q93628336?oldid=1952650627",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Bergamasque_Autonomist_Movement",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -221266,6 +221349,30 @@
         "url": "https://www.wikidata.org/wiki/Q3242650?oldid=2328090956",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "election": "2004 European Parliament election in Italy",
+        "date": "2004-06-13",
+        "scope": "national",
+        "voteShare": 2.25,
+        "votes": 731536,
+        "seats": 2,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in Italy",
+        "date": "1999-06-13",
+        "scope": "national",
+        "voteShare": 8.45,
+        "votes": 2625881,
+        "seats": 7,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -221311,12 +221418,27 @@
         "url": "https://www.wikidata.org/wiki/Q7131394?oldid=2288513291",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "election": "2009 European Parliament election in Italy",
+        "date": "2009-06-07",
+        "scope": "national",
+        "voteShare": 2.43,
+        "votes": 743284,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
     "id": "it-bufs",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-BZ"
+    ],
     "nativeName": "BürgerUnion für Südtirol",
     "englishName": "Citizens' Union for South Tyrol",
     "abbreviation": "BUfS",
@@ -221366,6 +221488,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1021009?oldid=2501001555",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Citizens'_Union_for_South_Tyrol",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -221889,7 +222016,9 @@
   {
     "id": "it-citizens",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-36"
+    ],
     "nativeName": "Cittadini",
     "englishName": "Citizens",
     "aliases": [
@@ -221931,6 +222060,11 @@
         "label": "Wikidata (CC0) · position",
         "url": "https://www.wikidata.org/wiki/Q3678393",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Citizens_(Friuli-Venezia_Giulia_political_party)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre-left"
@@ -221938,7 +222072,9 @@
   {
     "id": "it-civic-commitment",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Impegno Civico",
     "englishName": "Civic Commitment",
     "abbreviation": "IC",
@@ -221980,6 +222116,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q85752631?oldid=2171625705",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Civic_Commitment_(Aosta_Valley)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true
@@ -221987,7 +222128,9 @@
   {
     "id": "it-civic-sardinia",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-88"
+    ],
     "nativeName": "Sardegna Civica",
     "englishName": "Civic Sardinia",
     "abbreviation": "SC",
@@ -222024,6 +222167,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q113395989?oldid=2171627126",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Civic_Sardinia",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -222692,7 +222840,9 @@
   {
     "id": "it-democratic-area-autonomist-left",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Area Democratica – Gauche Autonomiste",
     "englishName": "Democratic Area – Autonomist Left",
     "aliases": [
@@ -222728,6 +222878,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q125912848?oldid=2578081389",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Area_%E2%80%93_Autonomist_Left",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -222962,7 +223117,9 @@
   {
     "id": "it-democratic-union-of-alto-adige",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-BZ"
+    ],
     "nativeName": "Unione Democratica dell'Alto Adige",
     "englishName": "Democratic Union of Alto Adige",
     "aliases": [],
@@ -222997,6 +223154,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
         "url": "https://es.wikipedia.org/w/index.php?oldid=166259918",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Union_of_Alto_Adige",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Luigi Cigolla"
@@ -223005,11 +223167,13 @@
     "id": "it-deutscher-verband",
     "country": "IT",
     "regions": [
-      "IT-TN"
+      "IT-BZ"
     ],
-    "nativeName": "German Association",
+    "nativeName": "Deutscher Verband",
     "englishName": "Deutscher Verband",
-    "aliases": [],
+    "aliases": [
+      "German Association"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -223053,6 +223217,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · headquarters",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153823290",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Deutscher_Verband",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -223202,7 +223371,9 @@
   {
     "id": "it-diventera-bellissima",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-82"
+    ],
     "nativeName": "Diventerà Bellissima",
     "englishName": "Diventerà Bellissima",
     "aliases": [
@@ -223251,6 +223422,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q46221776?oldid=2476803470",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Diventer%C3%A0_Bellissima",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -223481,6 +223657,17 @@
     ],
     "results": [
       {
+        "election": "1979 European Parliament election in Italy",
+        "date": "1979-06-10",
+        "scope": "national",
+        "voteShare": 0.41,
+        "votes": 142537,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1979_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1979 Italian general election",
         "date": "1979",
         "votes": 229205,
@@ -223639,7 +223826,9 @@
   {
     "id": "it-epav",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Edelweiss Popolare Autonomista Valdostano",
     "englishName": "Valdostan Autonomist Popular Edelweiss",
     "abbreviation": "EPAV",
@@ -223672,6 +223861,11 @@
         "label": "Wikidata (CC0) · position",
         "url": "https://www.wikidata.org/wiki/Q30593801",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Valdostan_Autonomist_Popular_Edelweiss",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre"
@@ -224150,6 +224344,19 @@
     ],
     "historicalEvents": [
       "National affiliation: Liberal Democratic Union (1995), The Olive Tree (1995–1996), Italian Republican Party (1999), Democracy is Freedom – The Daisy (2001–2004), The Union (2004–2006), European Choice (2014)."
+    ],
+    "results": [
+      {
+        "election": "1994 European Parliament election in Italy",
+        "date": "1994-06-12",
+        "scope": "national",
+        "voteShare": 0.16,
+        "votes": 53983,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -224767,7 +224974,7 @@
     "id": "it-fps",
     "country": "IT",
     "regions": [
-      "IT-TN"
+      "IT-BZ"
     ],
     "nativeName": "Freiheitliche Partei Südtirols",
     "englishName": "Freedom Party of South Tyrol",
@@ -224812,6 +225019,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4890455?oldid=2461306794",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Freedom_Party_of_South_Tyrol",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -225119,14 +225331,16 @@
     "id": "it-go-tax-evaders",
     "country": "IT",
     "regions": [],
-    "nativeName": "Go Tax Evaders!",
+    "nativeName": "Forza Evasori!",
     "englishName": "Go Tax Evaders!",
-    "aliases": [],
+    "aliases": [
+      "Go Tax Evaders!"
+    ],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Anarcho-capitalism",
       "Right-libertarianism",
@@ -225139,8 +225353,14 @@
         "label": "English Wikipedia contributors · List of libertarian political parties (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390317049",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Movimento Libertario · Leonardo Facco interview, March 2013",
+        "url": "https://www.movimentolibertario.com/2013/03/intraprendente-leonardo-facco/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "notes": "Leonardo Facco described this as an electoral initiative of Movimento Libertario. Independent current activity is unconfirmed."
   },
   {
     "id": "it-greens-greens",
@@ -226517,7 +226737,9 @@
   {
     "id": "it-irc",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-78"
+    ],
     "nativeName": "Io Resto in Calabria",
     "englishName": "Io Resto in Calabria",
     "abbreviation": "IRC",
@@ -226552,6 +226774,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q108899072?oldid=2171626637",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Io_Resto_in_Calabria",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -227061,7 +227288,9 @@
   {
     "id": "it-kpsto",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-36"
+    ],
     "nativeName": "Komunistična partija Svobodnega tržaškega ozemlja",
     "englishName": "Communist Party of the Free Territory of Trieste",
     "abbreviation": "KPSTO",
@@ -227115,6 +227344,11 @@
         "label": "Partito Comunista del Territorio Libero di Trieste · Wikipedia infobox",
         "url": "https://it.wikipedia.org/w/index.php?oldid=150496997",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Free_Territory_of_Trieste",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -227126,7 +227360,7 @@
     "id": "it-ladins-dolomites",
     "country": "IT",
     "regions": [
-      "IT-TN"
+      "IT-BZ"
     ],
     "nativeName": "Ladins",
     "englishName": "Ladins Dolomites",
@@ -227167,6 +227401,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader, dissolved",
         "url": "https://it.wikipedia.org/w/index.php?oldid=145206863",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Ladins_Dolomites",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Carlo Willeit",
@@ -227810,7 +228049,9 @@
   {
     "id": "it-list-for-trieste",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-36"
+    ],
     "nativeName": "Lista per Trieste",
     "englishName": "List for Trieste",
     "abbreviation": "LpT",
@@ -227859,6 +228100,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader",
         "url": "https://it.wikipedia.org/w/index.php?oldid=153407850",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/List_for_Trieste",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -228051,6 +228297,17 @@
         "voteShare": 1.88,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388997047",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1994 European Parliament election in Italy",
+        "date": "1994-06-12",
+        "scope": "national",
+        "voteShare": 2.13,
+        "votes": 702717,
+        "seats": 2,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1994 Italian general election",
@@ -228325,7 +228582,9 @@
   {
     "id": "it-mar",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-45"
+    ],
     "nativeName": "Movimento per l'Autonomia della Romagna",
     "englishName": "Movement for the Autonomy of Romagna",
     "abbreviation": "MAR",
@@ -228368,6 +228627,11 @@
         "label": "Wikidata (CC0) · website",
         "url": "https://www.wikidata.org/wiki/Q6926707",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Movement_for_the_Autonomy_of_Romagna",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.regioneromagna.org/"
@@ -228470,7 +228734,9 @@
   {
     "id": "it-mat",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-52"
+    ],
     "nativeName": "Movimento Autonomista Toscano",
     "englishName": "Tuscan Autonomist Movement",
     "abbreviation": "MAT",
@@ -228509,6 +228775,11 @@
         "label": "Party website · address",
         "url": "https://www.mat-toscanalibera.org/index.php",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Tuscan_Autonomist_Movement",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.mat-toscanalibera.org/index.php",
@@ -229120,7 +229391,9 @@
   {
     "id": "it-mouv",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Mouv'",
     "englishName": "Mouv'",
     "abbreviation": "UVP",
@@ -229174,6 +229447,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · position",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=238383112",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Mouv'_(political_party)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -229184,7 +229462,9 @@
   {
     "id": "it-movement-for-the-independence-of-the-free",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-36"
+    ],
     "nativeName": "Movimento per l'Indipendenza del Territorio Libero di Trieste",
     "englishName": "Movement for the Independence of the Free Territory of Trieste",
     "aliases": [],
@@ -229219,6 +229499,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q123474402?oldid=2523368074",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Movement_for_the_Independence_of_the_Free_Territory_of_Trieste",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -230098,7 +230383,10 @@
   {
     "id": "it-nl-ns",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-BZ",
+      "IT-TN"
+    ],
     "nativeName": "Neue Linke/Nuova Sinistra",
     "englishName": "New Left",
     "abbreviation": "NL-NS",
@@ -230131,6 +230419,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader, founded, dissolved",
         "url": "https://it.wikipedia.org/w/index.php?oldid=138834933",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/New_Left_(Trentino-Alto_Adige/S%C3%BCdtirol)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Alexander Langer",
@@ -230692,7 +230985,9 @@
   {
     "id": "it-pcivg",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-36"
+    ],
     "nativeName": "Partito Comunista Italiano della Venezia Giulia",
     "englishName": "Italian Communist Party of Julian Venetia",
     "abbreviation": "PCIVG",
@@ -230725,6 +231020,11 @@
         "label": "Partito Comunista Italiano della Venezia Giulia · Wikipedia infobox",
         "url": "https://it.wikipedia.org/w/index.php?oldid=149412759",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Italian_Communist_Party_of_Julian_Venetia",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
@@ -231381,7 +231681,7 @@
     "id": "it-pdu",
     "country": "IT",
     "regions": [
-      "IT-TN"
+      "IT-BZ"
     ],
     "nativeName": "Partei der Unabhängigen",
     "englishName": "Party of Independents",
@@ -231425,6 +231725,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7141087?oldid=2501944580",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Party_of_Independents_(South_Tyrol)",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -231482,6 +231787,17 @@
       }
     ],
     "results": [
+      {
+        "election": "1979 European Parliament election in Italy",
+        "date": "1979-06-10",
+        "scope": "national",
+        "voteShare": 1.16,
+        "votes": 406656,
+        "seats": 1,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1979_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      },
       {
         "election": "1979 Italian general election",
         "date": "1979",
@@ -232522,7 +232838,9 @@
   {
     "id": "it-pnv",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Pour Notre Vallée",
     "englishName": "For Our Valley",
     "abbreviation": "PNV",
@@ -232560,6 +232878,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · dissolved",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=228282290",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/For_Our_Valley",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -232814,7 +233137,9 @@
   {
     "id": "it-popular-democrats",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Democratici Popolari",
     "englishName": "Popular Democrats",
     "abbreviation": "DP",
@@ -232853,6 +233178,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1165636?oldid=2017748310",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Popular_Democrats",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -233432,7 +233762,9 @@
   {
     "id": "it-progressive-valdostan-union",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Union Valdôtaine Progressiste",
     "englishName": "Progressive Valdostan Union",
     "abbreviation": "UVP",
@@ -233481,6 +233813,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6357092?oldid=2420195664",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Progressive_Valdostan_Union_(2013)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
@@ -234304,7 +234641,9 @@
   {
     "id": "it-pvda",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-23"
+    ],
     "nativeName": "Per la Valle d'Aosta",
     "englishName": "For Aosta Valley",
     "abbreviation": "PVdA",
@@ -234346,6 +234685,11 @@
         "label": "Wikidata (CC0) · position",
         "url": "https://www.wikidata.org/wiki/Q3400454",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/For_Aosta_Valley",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre-left"
@@ -234401,6 +234745,19 @@
     ],
     "historicalEvents": [
       "Merged into Federation of the Greens in 1990."
+    ],
+    "results": [
+      {
+        "election": "1989 European Parliament election in Italy",
+        "date": "1989-06-18",
+        "scope": "national",
+        "voteShare": 2.39,
+        "votes": 830980,
+        "seats": 2,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Italy",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -234562,7 +234919,9 @@
   {
     "id": "it-rhaetian-populars",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-25"
+    ],
     "nativeName": "Popolari Retici",
     "englishName": "Rhaetian Populars",
     "aliases": [],
@@ -234598,6 +234957,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q85797003?oldid=2171594890",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Rhaetian_Populars",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "http://www.popolariretici.it/index.php?option=com_content&view=category&layout=blog&id=8&Itemid=101",
@@ -235204,12 +235568,10 @@
     "regions": [
       "IT-BZ"
     ],
-    "nativeName": "Sozialdemokratische Partei Südtirols",
+    "nativeName": "Soziale Fortschrittspartei Südtirols",
     "englishName": "Social Progressive Party of South Tyrol",
     "abbreviation": "SFP",
-    "aliases": [
-      "Social Democratic Party of South Tyrol"
-    ],
+    "aliases": [],
     "formerNames": [],
     "status": "merged",
     "manualSelectable": true,
@@ -235248,16 +235610,24 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1133256?oldid=2242702639",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · SFP history and original name (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Social_Progressive_Party_of_South_Tyrol",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
       "Merged into Social Democratic Party of South Tyrol in 1978."
-    ]
+    ],
+    "distinctOrganization": true
   },
   {
     "id": "it-shb",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-BZ"
+    ],
     "nativeName": "Südtiroler Heimatbund",
     "englishName": "South Tyrolean Homeland Federation",
     "abbreviation": "SHB",
@@ -235300,6 +235670,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=266248277",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/South_Tyrolean_Homeland_Federation",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -235826,7 +236201,7 @@
     "id": "it-sps",
     "country": "IT",
     "regions": [
-      "IT-TN"
+      "IT-BZ"
     ],
     "nativeName": "Sozialdemokratische Partei Südtirols",
     "englishName": "Social Democratic Party of South Tyrol",
@@ -235872,6 +236247,11 @@
         "label": "Wikipedia (it, CC BY-SA 4.0) · leader",
         "url": "https://it.wikipedia.org/w/index.php?oldid=138834666",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_South_Tyrol",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
@@ -235983,7 +236363,19 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "leader": "Emma Bonino, Matteo Renzi"
+    "leader": "Emma Bonino, Matteo Renzi",
+    "results": [
+      {
+        "election": "2024 European Parliament election in Italy",
+        "date": "2024-06-09",
+        "scope": "national",
+        "voteShare": 3.78,
+        "seats": 0,
+        "totalSeats": 76,
+        "source": "https://results.elections.europa.eu/en/national-results/italy/2024-2029/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "it-sv",
@@ -236040,7 +236432,9 @@
   {
     "id": "it-team-a",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-BZ"
+    ],
     "nativeName": "Team Autonomie",
     "englishName": "Team Autonomies",
     "abbreviation": "Team A",
@@ -236071,6 +236465,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18618864?oldid=2469320883",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Team_Autonomies",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -236381,7 +236780,7 @@
     "id": "it-thp",
     "country": "IT",
     "regions": [
-      "IT-TN"
+      "IT-BZ"
     ],
     "nativeName": "Tiroler Heimatpartei",
     "englishName": "Tyrolean Homeland Party",
@@ -236391,12 +236790,16 @@
     "color": "#DD6600",
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1964",
+    "founded": "1963",
     "dissolved": "1968",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Josef Raffeiner",
-    "ideologies": [],
+    "ideologies": [
+      "Regionalism",
+      "Liberal conservatism",
+      "Conservatism"
+    ],
     "position": "centre-right to right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -236417,6 +236820,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7861550?oldid=2170002937",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Tyrolean_Homeland_Party",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -236997,7 +237405,9 @@
   {
     "id": "it-unitalia",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-BZ"
+    ],
     "nativeName": "Unitalia",
     "englishName": "Unitalia",
     "aliases": [],
@@ -237036,6 +237446,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1809106?oldid=2501942927",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Unitalia",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -237246,7 +237661,9 @@
   {
     "id": "it-uopa",
     "country": "IT",
-    "regions": [],
+    "regions": [
+      "IT-21"
+    ],
     "nativeName": "Unione Ossolana per l'Autonomia",
     "englishName": "Ossolan Union for Autonomy",
     "abbreviation": "UOPA",
@@ -237282,6 +237699,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4004918?oldid=2026425663",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · regional scope (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Ossolan_Union_for_Autonomy",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -237750,7 +238172,8 @@
     ],
     "historicalEvents": [
       "Merged into Progressive Democratic Autonomists in 1984."
-    ]
+    ],
+    "distinctOrganization": true
   },
   {
     "id": "it-valdostan-alliance",

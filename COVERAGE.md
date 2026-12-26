@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Italy, 26 December 2026
+
+The two national chambers and all 21 mapped regional areas have charts. Trento uses the [October 2023 election allocation](https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections), including three individual seats. Other charts retain their own observation dates. Mixed groups, vacancies and individual mandates do not imply party membership. Historical local movements use the containing map area where finer boundaries are unavailable.
+
+European Parliament results cover all Italian seats at each election from 1979 through 2024. The earlier tables cite the election articles. The [2014](https://results.elections.europa.eu/en/national-results/italy/2014-2019/constitutive-session/), [2019](https://results.elections.europa.eu/en/national-results/italy/2019-2024/constitutive-session/) and [2024](https://results.elections.europa.eu/en/national-results/italy/2024-2029/) tables use Parliament’s opening allocations. Count only vote-bearing list results when summing seats. Existing constituent-party seat notes can overlap them. Some unsuccessful tickets and raw vote counts remain missing.
+
+Coverage remains incomplete for municipal lists, past regional elections, membership changes since the snapshots, leadership and founding dates of smaller organizations, ideological classifications and licensed artwork. New historical tickets are recorded as inactive where only election participation is documented. Neutral fallback colors do not establish official branding.
+
 ## Nordic ballot and council results, 26 December 2026
 
 The offline ballot tables retain a source for votes and seats. Counts include separate nationwide totals where available. Rows are party or list results, including published aggregate categories, and do not represent individual candidates.

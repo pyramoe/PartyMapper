@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Italy, 26 December 2026
+
+Reviewed national profiles, historical identities and regional eligibility. Corrected the two La Civica records, distinguished the original and revived Forza Italia, and separated Lega from Lega Nord in election histories. Added 132 European Parliament list results across ten elections and 18 profiles for previously missing tickets.
+
+Added 36 council groups and lists, corrected ambiguous matches in Veneto, Lazio and Basilicata, and added the 2023 Trento provincial allocation. The Italy tests check the merged catalog, all ten delegation totals and the eligibility of linked parties in all 21 regional charts. See COVERAGE.md for snapshot limits and outstanding profile gaps.
+
 ## Nordic ballot and council results, 26 December 2026
 
 Added an offline election browser to the party details for Denmark, Finland, Iceland, Norway, Åland, the Faroe Islands and Greenland. The 69 tables include 4,771 result rows. The country totals and their component areas are separate views. The browser loads them on demand, with searchable names, votes, shares, seats and links to the underlying figures. Expanded local histories and updated 118 existing records across these jurisdictions. Added 32 Norwegian party, group and electoral list records. Oslo and Møre og Romsdal split from the remainder of Norway and inherit earlier region picks. The Sámi Parliament remains a separate layer.
