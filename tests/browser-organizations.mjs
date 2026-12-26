@@ -89,8 +89,13 @@ const misplaced = cases.flatMap(({ country, parties }) => parties.filter(({ id }
 assert.deepEqual(report.missing, []);
 assert.deepEqual(report.unpicked, []);
 assert.deepEqual(misplaced, []);
-// Families by their strongest member, then upper-house groups, then those without seats.
-for (const [country, ids] of Object.entries({ US: ['us-gop', 'us-rsc', 'us-main-street-partnership', 'us-dsa', 'us-dsa-mug'], CA: ['ca-ppc', 'ca-senate-centrist-coalition', 'ca-senators-group', 'ca-communist'], PT: ['pt-cdu', 'pt-pcp', 'pt-be'] })) {
+// Canadian parties with 2025 results precede Senate-only groups even with zero seats.
+// The RCP still exercises the no-result case after the two Senate groups.
+for (const [country, ids] of Object.entries({
+  US: ['us-gop', 'us-rsc', 'us-main-street-partnership', 'us-dsa', 'us-dsa-mug'],
+  CA: ['ca-ppc', 'ca-mlpc', 'ca-communist', 'ca-senate-centrist-coalition', 'ca-senators-group', 'ca-rcp'],
+  PT: ['pt-cdu', 'pt-pcp', 'pt-be'],
+})) {
   const order = report.orders[country];
   for (const id of ids) assert.ok(order.includes(id), country + ' missing ' + id);
   assert.deepEqual([...ids].sort((a, b) => order.indexOf(a) - order.indexOf(b)), ids);

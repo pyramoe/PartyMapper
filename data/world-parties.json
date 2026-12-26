@@ -8687,6 +8687,16 @@
         "seats": 3,
         "source": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2007080300141/file_contents/20250720sangi.pdf#page=1",
         "votes": 2864738
+      },
+      {
+        "date": "2026-02-08",
+        "election": "2026 Japanese general election",
+        "scope": "national",
+        "votes": 2519807,
+        "voteShare": 4.4,
+        "seats": 4,
+        "totalSeats": 465,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391287683"
       }
     ],
     "website": "https://www.jcp.or.jp/",
@@ -8745,6 +8755,21 @@
       {
         "url": "https://www.jcp.or.jp/akahata/aik3/2004-07-15/12_01.html",
         "label": "Akahata · Japanese Communist Party founding meeting in Shibuya, Tokyo"
+      },
+      {
+        "url": "https://www.jcp.or.jp/akahata/aik26/2026-10-15/2026101508_01_0.php",
+        "label": "Japanese Communist Party · 30th congress draft resolution, national membership as of 15 October 2026",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391287683",
+        "label": "2026 Japanese general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jcp.or.jp/english/17296/",
+        "label": "JCP · February 2026 election statement",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -8774,8 +8799,9 @@
       "Shibuya"
     ],
     "membership": {
-      "count": 250000,
-      "date": "2024"
+      "count": 230000,
+      "date": "2026-10",
+      "qualifier": "more than, party claim"
     },
     "leaderAsOf": "2026-12-01",
     "founders": [
@@ -10110,7 +10136,8 @@
     "country": "JP",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Japan_Revolutionary_Communist_League_(Revolutionary_Marxist_Faction)"
+      "https://en.wikipedia.org/wiki/Japan_Revolutionary_Communist_League_(Revolutionary_Marxist_Faction)",
+      "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E9%9D%A9%E5%91%BD%E7%9A%84%E5%85%B1%E7%94%A3%E4%B8%BB%E7%BE%A9%E8%80%85%E5%90%8C%E7%9B%9F%E9%9D%A9%E5%91%BD%E7%9A%84%E3%83%9E%E3%83%AB%E3%82%AF%E3%82%B9%E4%B8%BB%E7%BE%A9%E6%B4%BE"
     ],
     "sources": [
       {
@@ -10131,6 +10158,16 @@
         "label": "日本革命共产主义者同盟革命马克思主义派 · Wikipedia infobox",
         "url": "https://zh.wikipedia.org/w/index.php?oldid=95343959",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.npa.go.jp/bureau/security/kyokusa-2.pdf#page=2",
+        "label": "Japan National Police Agency · September 2024 report, p. 2, note 3 dates estimates to June 2022",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6157818.json?revision=2573906306",
+        "label": "Wikidata (CC0) · Q6157818",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -10144,7 +10181,12 @@
     ],
     "founders": [
       "Kuroda Kan'ichi"
-    ]
+    ],
+    "membership": {
+      "count": 5500,
+      "date": "2022-06",
+      "qualifier": "estimated group strength, National Police Agency"
+    }
   },
   {
     "id": "jp-jcp-af",
@@ -10270,7 +10312,7 @@
     "englishName": "Workers' Communist Party (Japan)",
     "abbreviation": "WCP",
     "color": "#DC2626",
-    "founded": "1999",
+    "founded": "1999-06",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -10294,6 +10336,11 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q10901424?oldid=2308275304",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10901424.json?revision=2308275304",
+        "label": "Wikidata (CC0) · Q10901424",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -10315,7 +10362,7 @@
     "englishName": "Communist Workers' Party (Japan)",
     "abbreviation": "CWP",
     "color": "#991B1B",
-    "founded": "1966",
+    "founded": "1966-11",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -10338,6 +10385,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5154537?oldid=2463992159",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Workers_Party_(Japan)",
+        "label": "Wikipedia · party profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -10395,11 +10447,21 @@
       {
         "label": "Official website",
         "url": "https://www.kakurokyo.org/"
+      },
+      {
+        "url": "https://www.npa.go.jp/bureau/security/kyokusa-2.pdf#page=2",
+        "label": "Japan National Police Agency · September 2024 report, p. 2, note 3 dates estimates to June 2022",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "membership": {
+      "count": 400,
+      "date": "2022-06",
+      "qualifier": "both factions combined, estimated group strength, National Police Agency"
+    }
   },
   {
     "id": "jp-bund",
@@ -10407,7 +10469,7 @@
     "englishName": "Communist League (Japan)",
     "abbreviation": "Bund",
     "color": "#B91C1C",
-    "founded": "1958",
+    "founded": "1958-12",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -10418,12 +10480,18 @@
     "country": "JP",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_League_(Japan)"
+      "https://en.wikipedia.org/wiki/Communist_League_(Japan)",
+      "https://ja.wikipedia.org/wiki/%E5%85%B1%E7%94%A3%E4%B8%BB%E7%BE%A9%E8%80%85%E5%90%8C%E7%9B%9F"
     ],
     "sources": [
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_League_(Japan)"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9421698.json?revision=2492789301",
+        "label": "Wikidata (CC0) · Q9421698",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -16035,7 +16103,8 @@
     "country": "CO",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Commons_(Colombian_political_party)"
+      "https://en.wikipedia.org/wiki/Commons_(Colombian_political_party)",
+      "https://es.wikipedia.org/wiki/Comunes_(Colombia)"
     ],
     "sources": [
       {
@@ -16051,6 +16120,11 @@
         "label": "Comunes · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=271010341",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q38366566.json?revision=2499600637",
+        "label": "Wikidata (CC0) · Q38366566",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -18856,7 +18930,8 @@
     "country": "CL",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Chile"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Chile",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_Chile"
     ],
     "sources": [
       {
@@ -18876,6 +18951,11 @@
       {
         "url": "https://pcchile.cl/historia/",
         "label": "Communist Party of Chile — origins as the Socialist Workers’ Party"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q317952.json?revision=2554944764",
+        "label": "Wikidata (CC0) · Q317952",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -28346,6 +28426,11 @@
       {
         "url": "https://pcdob.org.br/noticias/a-conferencia-de-fevereiro-de-1962-e-a-reorganizacao-do-pcdob/",
         "label": "PCdoB — February 1962 reorganization conference"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392520644",
+        "label": "2022 Brazilian general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -28385,6 +28470,18 @@
     ],
     "formationPlaces": [
       "São Paulo"
+    ],
+    "results": [
+      {
+        "date": "2022-10-02",
+        "election": "2022 Brazilian general election",
+        "scope": "national",
+        "votes": 1154712,
+        "voteShare": 1.06,
+        "seats": 6,
+        "totalSeats": 513,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392520644"
+      }
     ]
   },
   {
@@ -28976,6 +29073,11 @@
         "label": "Membership · Câmara dos Deputados, Mulheres no Poder, pp. 10–11",
         "url": "https://www2.camara.leg.br/a-camara/estruturaadm/secretarias/secretaria-da-mulher/observatorio-nacional-da-mulher-na-politica/mulheres-no-poder-camara-dos-deputados-senado-federal-assembleias-legislativas-governadoras-e-vices-prefeitas-e-vereadora-e-o-brasil-no-mundo#page=10",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392520644",
+        "label": "2022 Brazilian general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -29000,7 +29102,19 @@
     "membership": {
       "count": 11703,
       "date": "2026-10"
-    }
+    },
+    "results": [
+      {
+        "date": "2022-10-02",
+        "election": "2022 Brazilian general election",
+        "scope": "national",
+        "votes": 85511,
+        "voteShare": 0.08,
+        "seats": 0,
+        "totalSeats": 513,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392520644"
+      }
+    ]
   },
   {
     "id": "br-pstu",
@@ -30846,7 +30960,7 @@
     "englishName": "Communist Party of Ecuador – Red Sun",
     "abbreviation": "PCE-SR",
     "color": "#7F1D1D",
-    "founded": "1993",
+    "founded": "1993-06-01",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -39159,8 +39273,10 @@
     ],
     "parliamentaryRepresentation": [],
     "results": [],
-    "website": "https://pcmlv.wordpress.com/",
+    "website": "https://pcmlv.blogspot.com/",
     "wikipedia": [
+      "https://es.wikipedia.org/wiki/Partido_Comunista_Marxista_Leninista_de_Venezuela",
+      "https://fr.wikipedia.org/wiki/Parti_communiste_marxiste-l%C3%A9niniste_du_Venezuela",
       "https://en.wikipedia.org/wiki/List_of_political_parties_in_Venezuela"
     ],
     "country": "VE",
@@ -39169,11 +39285,32 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Venezuela"
+      },
+      {
+        "url": "https://pcmlv.blogspot.com/2026/",
+        "label": "PCMLV · 2026 publications",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6778661",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Partido_Comunista_Marxista_Leninista_de_Venezuela",
+        "label": "Wikipedia · party profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://fr.wikipedia.org/wiki/Parti_communiste_marxiste-l%C3%A9niniste_du_Venezuela",
+        "label": "Wikipedia · party profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "qid": "Q6778661"
   },
   {
     "id": "ve-ust",
@@ -43132,7 +43269,8 @@
     ],
     "website": "http://www.zenshin.org/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Revolutionary_Communist_League,_National_Committee"
+      "https://en.wikipedia.org/wiki/Revolutionary_Communist_League,_National_Committee",
+      "https://ja.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E7%9A%84%E5%85%B1%E7%94%A3%E4%B8%BB%E7%BE%A9%E8%80%85%E5%90%8C%E7%9B%9F%E5%85%A8%E5%9B%BD%E5%A7%94%E5%93%A1%E4%BC%9A"
     ],
     "qid": "Q2972178",
     "internationalAffiliations": [],
@@ -43148,6 +43286,16 @@
         "label": "Revolutionary Communist League, National Committee · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976711",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.npa.go.jp/bureau/security/kyokusa-2.pdf#page=2",
+        "label": "Japan National Police Agency · September 2024 report, p. 2, note 3 dates estimates to June 2022",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2972178.json?revision=2573905507",
+        "label": "Wikidata (CC0) · Q2972178",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -43162,7 +43310,12 @@
     ],
     "splitFrom": [
       "Japan Revolutionary Communist League"
-    ]
+    ],
+    "membership": {
+      "count": 4700,
+      "date": "2022-06",
+      "qualifier": "estimated group strength, National Police Agency"
+    }
   },
   {
     "id": "jp-jrcl",
@@ -43171,7 +43324,7 @@
     "englishName": "Japan Revolutionary Communist League",
     "abbreviation": "JRCL",
     "color": "#B91C1C",
-    "founded": "1957",
+    "founded": "1957-12",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -77844,7 +77997,8 @@
     "qid": "Q305317",
     "website": "https://www.sacp.org.za/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/South_African_Communist_Party"
+      "https://en.wikipedia.org/wiki/South_African_Communist_Party",
+      "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Kommunistiese_Party"
     ],
     "parliamentaryRepresentation": [],
     "results": [],
@@ -77879,6 +78033,11 @@
       {
         "url": "https://sahistory.org.za/dated-event/cpsa-founded",
         "label": "South African History Online — CPSA foundation"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q305317.json?revision=2555910226",
+        "label": "Wikidata (CC0) · Q305317",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Blade Nzimande (chairperson)",
@@ -92006,7 +92165,7 @@
       "Hizb ash-Sha'b al-Filastini"
     ],
     "formerNames": [],
-    "founded": "1982",
+    "founded": "1982-02",
     "status": "active",
     "position": "left to far-left",
     "ideologies": [
@@ -92078,6 +92237,11 @@
         "label": "Palästinensische Volkspartei · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=271735944",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1989200.json?revision=2548221564",
+        "label": "Wikidata (CC0) · Q1989200",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Bassam Al-Salhi",
@@ -92248,7 +92412,7 @@
     "abbreviation": "RPCP",
     "aliases": [],
     "formerNames": [],
-    "founded": "1982",
+    "founded": "1982-10",
     "status": "active",
     "position": "far-left",
     "ideologies": [
@@ -97153,7 +97317,7 @@
       "People's Union"
     ],
     "formerNames": [],
-    "founded": "1934",
+    "founded": "1934-03-31",
     "status": "active",
     "position": "far-left",
     "ideologies": [
@@ -97173,7 +97337,8 @@
     "qid": "Q1672366",
     "website": "https://www.iraqicp.com/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Iraqi_Communist_Party"
+      "https://en.wikipedia.org/wiki/Iraqi_Communist_Party",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%B9%D9%8A_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A"
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
@@ -97210,6 +97375,11 @@
         "label": "Iraqi Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391171613",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1672366.json?revision=2549954898",
+        "label": "Wikidata (CC0) · Q1672366",
+        "checkedAt": "2026-12-26"
       }
     ],
     "notes": "Publishes Ittihad al-Shaab (اتحاد الشعب) and contested Iraqi elections under the People's Union / Ittihad al-Shaab list; documented international contacts with Kommunistiska Partiet (K).",
@@ -104362,7 +104532,8 @@
     "qid": "Q3021536",
     "website": "https://www.ahewar.org/m.asp?i=426",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Labour_Party_(Syria)"
+      "https://en.wikipedia.org/wiki/Communist_Labour_Party_(Syria)",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%B9%D9%85%D9%84_%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%B9%D9%8A"
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
@@ -104384,6 +104555,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q3021536?oldid=2332807060",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3021536.json?revision=2332807060",
+        "label": "Wikidata (CC0) · Q3021536",
+        "checkedAt": "2026-12-26"
       }
     ],
     "colorSource": "Wikipedia · Communist Labour Party (Syria)",
@@ -119923,7 +120099,7 @@
     "abbreviation": "CPI",
     "aliases": [],
     "formerNames": [],
-    "founded": "1983",
+    "founded": "1983-09-02",
     "status": "active",
     "position": "far-left",
     "ideologies": [
@@ -119942,7 +120118,8 @@
     "qid": "Q2975893",
     "website": "http://www.cpiran.org",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Iran"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Iran",
+      "https://fa.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%DA%A9%D9%85%D9%88%D9%86%DB%8C%D8%B3%D8%AA_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
@@ -119960,6 +120137,11 @@
         "label": "Communist Party of Iran · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982393",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2975893.json?revision=2485911233",
+        "label": "Wikidata (CC0) · Q2975893",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founders": [
@@ -120755,7 +120937,8 @@
     "qid": "Q25352438",
     "website": "http://www.komalah.org/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Komalah_(CPI)"
+      "https://en.wikipedia.org/wiki/Komalah_(CPI)",
+      "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D9%85%D9%84%D9%87_%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86_%DA%A9%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86_%D8%AD%D8%B2%D8%A8_%DA%A9%D9%85%D9%88%D9%86%DB%8C%D8%B3%D8%AA_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
@@ -120773,6 +120956,11 @@
         "label": "Komalah (CPI) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389023802",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25352438.json?revision=2553367196",
+        "label": "Wikidata (CC0) · Q25352438",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Ibrahim Alizade (first secretary)",
@@ -123475,7 +123663,7 @@
       "ҲКТ"
     ],
     "formerNames": [],
-    "founded": "1924",
+    "founded": "1924-12-06",
     "status": "active",
     "position": "far-left",
     "ideologies": [
@@ -141056,7 +141244,7 @@
     "englishName": "Chinese Communist Party",
     "abbreviation": "CCP",
     "color": "#DD0000",
-    "founded": "1921",
+    "founded": "1921-07-23",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -141123,6 +141311,11 @@
         "label": "Membership · CPC Organization Department statistical bulletin",
         "url": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/ttzdxw/202606/t20260630_537001.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17427.json?revision=2585180920",
+        "label": "Wikidata (CC0) · Q17427",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -141996,7 +142189,7 @@
     "englishName": "Maoist Communist Party of China",
     "abbreviation": "MCPC",
     "color": "#991B1B",
-    "founded": "2008",
+    "founded": "2008-12-26",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -142395,7 +142588,7 @@
     "englishName": "Workers' Party of Korea",
     "abbreviation": "WPK",
     "color": "#CE1126",
-    "founded": "1949",
+    "founded": "1949-06-30",
     "position": "far-left",
     "ideologies": [
       "Juche",
@@ -142462,6 +142655,11 @@
         "label": "Partei der Arbeit Koreas · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272969638",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q49623.json?revision=2585172754",
+        "label": "Wikidata (CC0) · Q49623",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -150505,7 +150703,7 @@
     "englishName": "Communist Party of Vietnam",
     "abbreviation": "CPV",
     "color": "#DA251D",
-    "founded": "1930",
+    "founded": "1930-02-03",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -150581,6 +150779,11 @@
         "label": "Membership · 14th National Congress via Xinhua",
         "url": "https://english.news.cn/20260122/63177b23b2ab4035a616793abe3883e5/c.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q427325.json?revision=2567175785",
+        "label": "Wikidata (CC0) · Q427325",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -150947,7 +151150,7 @@
     "englishName": "Lao People's Revolutionary Party",
     "abbreviation": "LPRP",
     "color": "#CE1126",
-    "founded": "1955",
+    "founded": "1955-03-22",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -151022,6 +151225,11 @@
         "label": "Lao People's Revolutionary Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389756485",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q756180.json?revision=2549388361",
+        "label": "Wikidata (CC0) · Q756180",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -157051,7 +157259,7 @@
     "englishName": "Janatha Vimukthi Peramuna",
     "abbreviation": "JVP",
     "color": "#D90000",
-    "founded": "1965",
+    "founded": "1965-05-14",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -157066,7 +157274,18 @@
     ],
     "governmentRole": "government",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2015-08-17",
+        "election": "2015 Sri Lankan parliamentary election",
+        "scope": "national",
+        "votes": 544154,
+        "voteShare": 4.87,
+        "seats": 6,
+        "totalSeats": 225,
+        "source": "https://en.wikipedia.org/wiki/2015_Sri_Lankan_parliamentary_election"
+      }
+    ],
     "website": "https://www.jvpsrilanka.com/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Janatha_Vimukthi_Peramuna",
@@ -157109,6 +157328,16 @@
         "label": "Janatha Vimukthi Peramuna · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389560652",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1682545.json?revision=2560853273",
+        "label": "Wikidata (CC0) · Q1682545",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2015_Sri_Lankan_parliamentary_election",
+        "label": "2015 Sri Lankan parliamentary election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -159115,7 +159344,7 @@
     "englishName": "Communist Party of Nepal (Unified Marxist–Leninist)",
     "abbreviation": "CPN (UML)",
     "color": "#DC2626",
-    "founded": "1991",
+    "founded": "1991-01-06",
     "position": "left",
     "ideologies": [
       "Communism",
@@ -159153,7 +159382,8 @@
     ],
     "website": "https://cpnuml.org/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Unified_Marxist%E2%80%93Leninist)"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Unified_Marxist%E2%80%93Leninist)",
+      "https://ne.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2_%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%80_(%E0%A4%8F%E0%A4%95%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4_%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%A6%E0%A5%80-%E0%A4%B2%E0%A5%87%E0%A4%A8%E0%A4%BF%E0%A4%A8%E0%A4%B5%E0%A4%BE%E0%A4%A6%E0%A5%80)"
     ],
     "regions": [],
     "sources": [
@@ -159175,6 +159405,11 @@
       {
         "url": "https://generalelection.ekantipur.com/samanupatik?lng=nep",
         "label": "Kantipur · House of Representatives national proportional vote totals, single-party lists"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q426963.json?revision=2585113926",
+        "label": "Wikidata (CC0) · Q426963",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -159202,7 +159437,7 @@
     "englishName": "Nepali Communist Party",
     "abbreviation": "NCP",
     "color": "#B91C1C",
-    "founded": "2025",
+    "founded": "2025-11-05",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -159238,9 +159473,9 @@
         "votes": 811577
       }
     ],
-    "website": "https://www.cpnmc.org",
+    "website": "https://nepalicommunist.org.np/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Maoist_Centre)"
+      "https://en.wikipedia.org/wiki/Nepali_Communist_Party"
     ],
     "regions": [],
     "sources": [
@@ -159271,12 +159506,22 @@
       {
         "url": "https://generalelection.ekantipur.com/samanupatik?lng=nep",
         "label": "Kantipur · House of Representatives national proportional vote totals, single-party lists"
+      },
+      {
+        "url": "https://nepalicommunist.org.np/?page_id=2",
+        "label": "Nepali Communist Party · unification statement",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391913925",
+        "label": "Nepali Communist Party · unity conference and identifier (Wikipedia, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
     "quality": "verified",
-    "qid": "Q506537",
+    "qid": "Q136716194",
     "formerNames": [
       "Communist Party of Nepal (Maoist Centre)",
       "नेपाल कम्युनिस्ट पार्टी (माओवादी केन्द्र)"
@@ -160138,9 +160383,21 @@
     "internationalAffiliations": [],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2026-03-05",
+        "election": "2026 Nepalese general election",
+        "scope": "national",
+        "votes": 23867,
+        "voteShare": 0.22,
+        "seats": 0,
+        "totalSeats": 275,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387968698"
+      }
+    ],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(2014)"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(2014)",
+      "https://ne.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2_%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%80_(%E0%A4%AE%E0%A4%BE%E0%A4%93%E0%A4%B5%E0%A4%BE%E0%A4%A6%E0%A5%80)"
     ],
     "regions": [],
     "sources": [
@@ -160153,6 +160410,21 @@
         "label": "Communist Party of Nepal (Maoist) (2025) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389021005",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21055924.json?revision=2520835192",
+        "label": "Wikidata (CC0) · Q21055924",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387968698",
+        "label": "2026 Nepalese general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://gorkhapatraonline.com/news/180165",
+        "label": "Gorkhapatra · election registration of the party led by Netra Bikram Chand",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -160167,7 +160439,12 @@
     "splitFrom": [
       "CPN–Maoist"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "aliases": [
+      "नेपाल कम्युनिस्ट पार्टी (माओवादी)",
+      "Communist Party of Nepal (Maoist)",
+      "CPN (Maoist)"
+    ]
   },
   {
     "id": "np-cpn-ml",
@@ -160176,7 +160453,7 @@
     "englishName": "Communist Party of Nepal (Marxist–Leninist)",
     "abbreviation": "CPN (ML)",
     "color": "#A31621",
-    "founded": "2002",
+    "founded": "2002-02-15",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -160189,10 +160466,22 @@
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2026-03-05",
+        "election": "2026 Nepalese general election",
+        "scope": "national",
+        "votes": 6172,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 275,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387968698"
+      }
+    ],
     "website": "https://www.cpnml.org.np",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Marxist%E2%80%93Leninist)_(2002)"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Marxist%E2%80%93Leninist)_(2002)",
+      "https://ne.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2_%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%80_(%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%A6%E0%A5%80-%E0%A4%B2%E0%A5%87%E0%A4%A8%E0%A4%BF%E0%A4%A8%E0%A4%B5%E0%A4%BE%E0%A4%A6%E0%A5%80)"
     ],
     "regions": [],
     "sources": [
@@ -160209,6 +160498,16 @@
         "label": "Communist Party of Nepal (Marxist–Leninist) (2002) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391484963",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q974577.json?revision=2572736532",
+        "label": "Wikidata (CC0) · Q974577",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387968698",
+        "label": "2026 Nepalese general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -161960,7 +162259,7 @@
     "englishName": "Communist Party of Burma",
     "abbreviation": "CPB",
     "color": "#991B1B",
-    "founded": "1939",
+    "founded": "1939-08-15",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -161975,7 +162274,8 @@
     "results": [],
     "website": "http://www.cp-burma.org/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Burma"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Burma",
+      "https://my.wikipedia.org/wiki/%E1%80%97%E1%80%99%E1%80%AC%E1%80%95%E1%80%BC%E1%80%8A%E1%80%BA_%E1%80%80%E1%80%BD%E1%80%94%E1%80%BA%E1%80%99%E1%80%BC%E1%80%B0%E1%80%94%E1%80%85%E1%80%BA%E1%80%95%E1%80%AB%E1%80%90%E1%80%AE"
     ],
     "regions": [],
     "sources": [
@@ -161993,6 +162293,11 @@
         "label": "Communist Party of Burma · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390769642",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q777074.json?revision=2562551934",
+        "label": "Wikidata (CC0) · Q777074",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -173159,7 +173464,7 @@
     "englishName": "Communist Party of Pakistan",
     "abbreviation": "CPP",
     "color": "#CC0000",
-    "founded": "1948",
+    "founded": "1948-03-06",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -173175,7 +173480,8 @@
     "results": [],
     "website": "http://www.cpp.net.pk",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Pakistan"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Pakistan",
+      "https://ur.wikipedia.org/wiki/%DA%A9%D9%85%DB%8C%D9%88%D9%86%D8%B3%D9%B9_%D9%BE%D8%A7%D8%B1%D9%B9%DB%8C_%D8%A2%D9%81_%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86"
     ],
     "country": "PK",
     "regions": [],
@@ -173194,6 +173500,11 @@
         "label": "Коммунистическая партия Пакистана · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=156659030",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3298265.json?revision=2573077547",
+        "label": "Wikidata (CC0) · Q3298265",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -177332,7 +177643,8 @@
     "results": [],
     "website": "https://cpbbd.org/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Bangladesh"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Bangladesh",
+      "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BF"
     ],
     "country": "BD",
     "regions": [],
@@ -177346,6 +177658,16 @@
         "label": "Communist Party of Bangladesh · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391876440",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://bonikbarta.com/bangladesh/8QSXdvkpnJmviJrD",
+        "label": "Bonik Barta · CPB full membership, separate from group and associate members, 28 August 2022",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2177973.json?revision=2573147336",
+        "label": "Wikidata (CC0) · Q2177973",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -177355,7 +177677,12 @@
     "leader": "Abdullah Kafee Ratan",
     "headquarters": [
       "Dhaka"
-    ]
+    ],
+    "membership": {
+      "count": 8953,
+      "date": "2022",
+      "qualifier": "full members reported by Bonik Barta"
+    }
   },
   {
     "id": "bd-wpb",
@@ -177378,7 +177705,18 @@
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2024-01-07",
+        "election": "2024 Bangladeshi general election",
+        "scope": "national",
+        "votes": 252213,
+        "voteShare": 0.51,
+        "seats": 2,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391140138"
+      }
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Workers_Party_of_Bangladesh",
       "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BF"
@@ -177399,6 +177737,11 @@
         "label": "Workers Party of Bangladesh · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392123227",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391140138",
+        "label": "2024 Bangladeshi general election · Wikipedia (CC BY-SA 4.0) · includes candidates on the Awami League symbol and one reserved seat",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -177543,7 +177886,18 @@
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2024-01-07",
+        "election": "2024 Bangladeshi general election",
+        "scope": "national",
+        "votes": 1836,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391140138"
+      }
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Bangladesh_(Marxist%E2%80%93Leninist)_(Barua)",
       "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A7%80_%E0%A6%A6%E0%A6%B2_(%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A7%80-%E0%A6%B2%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A7%80)_(%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE)"
@@ -177564,6 +177918,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q3351508?oldid=2464982873",
         "label": "Wikidata (CC0) · organizationType, wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391140138",
+        "label": "2024 Bangladeshi general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -177763,7 +178122,8 @@
     "parliamentaryRepresentation": [],
     "results": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Purbo_Banglar_Communist_Party"
+      "https://en.wikipedia.org/wiki/Purbo_Banglar_Communist_Party",
+      "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AC_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BF"
     ],
     "country": "BD",
     "regions": [],
@@ -177777,6 +178137,11 @@
         "label": "পূর্ব বাংলার কমিউনিস্ট পার্টি · Wikipedia (bn, CC BY-SA 4.0) · founders",
         "url": "https://bn.wikipedia.org/w/index.php?oldid=8700963",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18207357.json?revision=2264235664",
+        "label": "Wikidata (CC0) · Q18207357",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -178944,7 +179309,7 @@
     "englishName": "Revolutionary Communist Party",
     "abbreviation": "RCP",
     "color": "#CC0000",
-    "founded": "2024",
+    "founded": "2024-12",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -178992,6 +179357,11 @@
         "label": "Membership · RCI national section reports, Swedish congress",
         "url": "https://marxist.se/vi-har-en-verklig-chans-rapport-fran-revolutionara-partiets-kongress-2026/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://marxist.com/pakistan-rcp-launched-amid-another-victory-for-the-mass-movement-in-kashmir",
+        "label": "Founding congress · December 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -179002,7 +179372,10 @@
       "count": 500,
       "date": "2026-04",
       "qualifier": "minimum"
-    }
+    },
+    "formationPlaces": [
+      "Lahore"
+    ]
   },
   {
     "id": "in-bjp",
@@ -179581,7 +179954,7 @@
     "englishName": "Communist Party of India (Marxist)",
     "abbreviation": "CPI(M)",
     "color": "#CC0000",
-    "founded": "1964",
+    "founded": "1964-11-07",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -179620,7 +179993,8 @@
     "country": "IN",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist)"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist)",
+      "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%80_(%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%A6%E0%A5%80)"
     ],
     "sources": [
       {
@@ -179650,6 +180024,11 @@
       {
         "url": "https://cpim.org/page-about-us/",
         "label": "Communist Party of India (Marxist) · founding congress in Calcutta, 31 October to 7 November 1964"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q234277.json?revision=2580673567",
+        "label": "Wikidata (CC0) · Q234277",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -179816,7 +180195,8 @@
     "country": "IN",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_India"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_India",
+      "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%80"
     ],
     "sources": [
       {
@@ -179845,6 +180225,11 @@
       {
         "url": "https://old.cpiml.org/text-iii-documents-on-party-foundation-and-party-building/",
         "label": "Communist movement in India · founding resolutions of the first Communist Conference at Kanpur"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q837159.json?revision=2557606504",
+        "label": "Wikidata (CC0) · Q837159",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -180334,12 +180719,24 @@
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2024-06-04",
+        "election": "2024 Indian general election",
+        "scope": "national",
+        "votes": 284269,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 543,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+      }
+    ],
     "website": "https://forwardbloc.org/",
     "country": "IN",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/All_India_Forward_Bloc"
+      "https://en.wikipedia.org/wiki/All_India_Forward_Bloc",
+      "https://hi.wikipedia.org/wiki/%E0%A4%91%E0%A4%B2_%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE_%E0%A4%AB%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A1_%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%95"
     ],
     "sources": [
       {
@@ -180351,6 +180748,16 @@
         "label": "All India Forward Bloc · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388920454",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1452315.json?revision=2506158307",
+        "label": "Wikidata (CC0) · Q1452315",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "label": "2024 Indian general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -180386,7 +180793,18 @@
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2024-06-04",
+        "election": "2024 Indian general election",
+        "scope": "national",
+        "votes": 480987,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 543,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+      }
+    ],
     "website": "https://sucicommunist.org/",
     "country": "IN",
     "regions": [],
@@ -180409,6 +180827,11 @@
         "label": "Socialist Unity Centre of India (Communist) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1387353173",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "label": "2024 Indian general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -206490,7 +206913,7 @@
     "englishName": "Communist Party of Swaziland",
     "abbreviation": "CPS",
     "color": "#991B1B",
-    "founded": "2011",
+    "founded": "2011-04-09",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -206534,6 +206957,11 @@
         "label": "Communist Party of Swaziland · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027883",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q24833821.json?revision=2478317211",
+        "label": "Wikidata (CC0) · Q24833821",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -207183,11 +207611,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Zimbabwe_Communist_Party",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Zimbabwe Communist Party · Central Committee",
+        "url": "https://zimcommunists.org/central-committee",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "website": "https://zimcommunists.org/",
+    "leader": "Ngqabutho Nicholas Mabhena (general secretary)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "zw-nca",
@@ -212361,7 +212797,7 @@
     "englishName": "Congress Party for the Independence of Madagascar",
     "abbreviation": "AKFM",
     "color": "#B20000",
-    "founded": "1958",
+    "founded": "1958-11-08",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -219379,7 +219815,7 @@
     "englishName": "Communist Party of Nigeria",
     "abbreviation": "CPN",
     "color": "#CC0000",
-    "founded": "1960",
+    "founded": "1960-11",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -224337,6 +224773,11 @@
         "label": "Communist Party of Kenya · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389017688",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://communistpartyofkenya.org/ITIKADI/Itikadi-Magazine-Final-2.pdf#page=109",
+        "label": "Itikadi · CP(K) membership, February 2023 issue, p. 109",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -224352,7 +224793,12 @@
     "founders": [
       "Johnstone Makau"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 46700,
+      "date": "2023-02",
+      "qualifier": "party report, before the 2024 split"
+    }
   },
   {
     "id": "ke-cpmk",
@@ -274824,7 +275270,7 @@
       "IKS"
     ],
     "formerNames": [],
-    "founded": "1975",
+    "founded": "1975-01",
     "status": "active",
     "governmentRole": "extraparliamentary",
     "position": "far-left",
@@ -274860,6 +275306,11 @@
         "label": "Official website",
         "url": "https://en.internationalism.org/",
         "retrievedAt": "2026-12-16T01:30:00.000Z"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/International_Communist_Current",
+        "label": "Wikipedia · party profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ]
   },

@@ -1551,7 +1551,7 @@
     "website": "https://psr.org.ro/",
     "color": "#E30615",
     "secondaryColors": [],
-    "founded": "2003",
+    "founded": "2003-07",
     "status": "active",
     "verifiedAt": "2026-12-02",
     "ideologies": [
@@ -1615,6 +1615,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1424442?oldid=2557205323",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1424442.json?revision=2557205323",
+        "label": "Wikidata (CC0) · Q1424442",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -1974,6 +1979,16 @@
         "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388967069",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://elcomun.es/2022/06/06/la-militancia-del-pce-se-reduce-a-7-713-militantes-a-las-puertas-del-xxi-congreso/",
+        "label": "El Común · PCE membership ahead of the 21st congress",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://hojasdebate.es/opinion/xxii-congreso-del-pce-mas-alla-del-continuismo-y-el-cambio-de-direccion/",
+        "label": "Hojas de Debate · confirms the census year as 2022",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -1981,7 +1996,12 @@
     "notes": "The PCE helped establish the United Left coalition in 1986.",
     "historicalEvents": [
       "International Communist Seminar (ICS) · participant"
-    ]
+    ],
+    "membership": {
+      "count": 7713,
+      "date": "2022",
+      "qualifier": "21st congress census"
+    }
   },
   {
     "id": "gb-left-unity",
@@ -4536,7 +4556,8 @@
         "election": "2019 European Parliament election in Greece",
         "voteShare": 5.35,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Greece"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Greece",
+        "votes": 302603
       },
       {
         "date": "2023-06-25",
@@ -4559,7 +4580,8 @@
         "election": "2024 European Parliament election in Greece",
         "voteShare": 9.25,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece"
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece",
+        "votes": 367796
       }
     ],
     "sources": [
@@ -4602,6 +4624,16 @@
       {
         "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
         "label": "Wikipedia (CC BY-SA 4.0) · 2023 parliamentary vote totals"
+      },
+      {
+        "url": "https://www.tandfonline.com/doi/full/10.1080/13608746.2012.757455",
+        "label": "South European Society and Politics · historical KKE membership estimate citing Vernardakis (2011), p. 76",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1377840964",
+        "label": "2019 European Parliament election in Greece · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -4626,7 +4658,8 @@
     "notes": "The Socialist Labour Party of Greece adopted the KKE name in 1924.",
     "historicalEvents": [
       "International Communist Seminar (ICS) · participant",
-      "Former ban in Greece (1936). Legalization followed in 1974."
+      "Former ban in Greece (1936). Legalization followed in 1974.",
+      "Vernardakis estimated that the KKE had about 40,000 members in the early 1990s, based on party funding data."
     ],
     "restrictionHistory": {
       "jurisdiction": "GR",
@@ -4902,7 +4935,24 @@
     "affiliations": [
       "European Communist Action"
     ],
-    "results": [],
+    "results": [
+      {
+        "date": "2023-07-23",
+        "election": "2023 Spanish general election",
+        "votes": 18218,
+        "voteShare": 0.07,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2023_Spanish_general_election"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Spain",
+        "votes": 15281,
+        "voteShare": 0.09,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Spain"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.eurcomact.org/parties/index.html",
@@ -4924,6 +4974,16 @@
         "label": "Workers' Communist Party of Spain · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391467152",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+        "label": "2023 Spanish general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Spain",
+        "label": "2024 European Parliament election in Spain · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -5778,7 +5838,8 @@
         "election": "2023 Turkish parliamentary election",
         "voteShare": 0.12,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election",
+        "votes": 62826
       }
     ],
     "sources": [
@@ -8145,13 +8206,19 @@
         "label": "New Communist Party of Yugoslavia · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392686814",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.politika.rs/sr/clanak/21515/drugovi-su-po-celom-svetu",
+        "label": "Politika · NKPJ membership claim reported on 3 February 2007",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
     "relationships": [],
     "notes": "The Serbia-based party formed in 1990 and retained the Yugoslav name after the breakup of Yugoslavia.",
     "historicalEvents": [
-      "International Communist Seminar (ICS) · participant"
+      "International Communist Seminar (ICS) · participant",
+      "In February 2007 the NKPJ claimed 17,000 members, about one third of whom were active."
     ],
     "leader": "Aleksandar Đenić (executive secretary)",
     "founders": [
@@ -8645,14 +8712,16 @@
         "election": "2019 European Parliament election in Germany",
         "voteShare": 0.05,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany",
+        "votes": 20396
       },
       {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in Germany",
         "voteShare": 0.04,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany"
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany",
+        "votes": 14951
       }
     ],
     "sources": [
@@ -8687,6 +8756,11 @@
         "label": "Membership · Deutsche Kommunistische Partei · Wikipedia (CC BY-SA)",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272865800",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/europawahl-2024/42_24_endgueltiges-ergebnis.html",
+        "label": "Federal Returning Officer · European election results",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -9271,7 +9345,18 @@
       "IMCWP / International Meeting of Communist and Workers' Parties"
     ],
     "affiliations": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2018-03-04",
+        "election": "2018 Italian general election",
+        "scope": "national",
+        "votes": 106816,
+        "voteShare": 0.33,
+        "seats": 0,
+        "totalSeats": 630,
+        "source": "https://en.wikipedia.org/wiki/2018_Italian_general_election"
+      }
+    ],
     "sources": [
       {
         "url": "https://pcpe.es/internacional-reunion-de-partidos-comunistas-en-copenhague/",
@@ -9289,6 +9374,11 @@
         "label": "Communist Party (Italy) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391463809",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2018_Italian_general_election",
+        "label": "2018 Italian general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -9339,7 +9429,18 @@
       "WAP / World Anti-Imperialist Platform"
     ],
     "affiliations": [],
-    "results": [],
+    "results": [
+      {
+        "date": "2022-09-25",
+        "election": "2022 Italian general election",
+        "scope": "national",
+        "votes": 24549,
+        "voteShare": 0.09,
+        "seats": 0,
+        "totalSeats": 400,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392895749"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.ilpartitocomunistaitaliano.it/",
@@ -9353,6 +9454,11 @@
         "label": "Italian Communist Party (2016) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389023820",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392895749",
+        "label": "2022 Italian general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -10038,6 +10144,11 @@
         "label": "UCP-CPSU · listed member party, independent of domestic legal status",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389001160",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://kprf.ru/ruso/246085.html",
+        "label": "Pravda · membership reported by KPB first secretary Sergei Syrankov, 4 August 2026",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -10063,7 +10174,12 @@
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Belarus"
       }
     ],
-    "governmentRole": "government"
+    "governmentRole": "government",
+    "membership": {
+      "count": 6000,
+      "date": "2026-08",
+      "qualifier": "more than, party claim"
+    }
   },
   {
     "id": "by-rpts",
@@ -14071,7 +14187,10 @@
     "predecessors": [
       "Azerbaijan Communist Party"
     ],
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "headquarters": [
+      "Baku"
+    ]
   },
   {
     "id": "by-fair-world",
@@ -87610,7 +87729,7 @@
       "Marxism"
     ],
     "color": "#A8112F",
-    "website": "https://emdefesadocomunismo.com.br/",
+    "website": "https://pcbr.org.br/",
     "status": "active",
     "mapSelectable": true,
     "distinctOrganization": true,
@@ -87645,13 +87764,25 @@
         "label": "European Communist Action · associated parties, Wikipedia",
         "url": "https://en.wikipedia.org/wiki/European_Communist_Action",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://pcbr.org.br/",
+        "label": "PCBR · official website",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.emdefesadocomunismo.com.br/esquerda-radical-ou-esquerda-revolucionaria-uma-critica-a-um-manifesto-etapista/",
+        "label": "Em Defesa do Comunismo · PCBR general secretary",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceNotes": [
       "Split from the Brazilian Communist Party (PCB), first known as PCB-RR. It is not registered with the electoral court. The Portuguese Wikipedia article with the same name covers a different party of 1968.",
       "Wikipedia lists it among the associated parties of European Communist Action, which are not official members."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "leader": "Gabriel Lazzari (general secretary)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "br-pcml",
@@ -91642,6 +91773,548 @@
         "label": "IST · joint statement, 2020 · signed as Revolutionary Left Current (Syria)",
         "url": "https://www.internationalsocialists.org/announcements/no-to-war-in-the-eastern-mediterranean",
         "checkedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "ar-pca-orientacion",
+    "country": "AR",
+    "regions": [],
+    "nativeName": "Partido Comunista Argentino",
+    "englishName": "Argentinian Communist Party",
+    "abbreviation": "PCA",
+    "aliases": [
+      "PCA (Orientación)",
+      "Argentine Communist Party"
+    ],
+    "formerNames": [],
+    "leader": "Tomás Oroño",
+    "color": "#B81A21",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "website": "https://orientacioncomunista.com.ar/",
+    "status": "active",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "distinctOrganization": true,
+    "organizationType": "political party",
+    "sourceNotes": [
+      "On 6 January 2023 the group announced its separate name to distinguish itself from the Partido Comunista de la Argentina. Both claim the 1918 tradition. Orientación is the publication of its Central Committee.",
+      "SolidNet lists this signatory under Other Parties, separately from the Communist Party of Argentina on the SolidNet list."
+    ],
+    "sources": [
+      {
+        "label": "PCA · separate name and political programme, 6 January 2023",
+        "url": "https://orientacioncomunista.com.ar/nuestro-camino-desemboca-en-la-victoria-comunicado-del-partido-comunista-argentino/"
+      },
+      {
+        "label": "Orientación · Central Committee publication and general secretary",
+        "url": "https://orientacioncomunista.com.ar/"
+      },
+      {
+        "label": "Orientación · year-end meeting, 18 December 2026",
+        "url": "https://orientacioncomunista.com.ar/acto-de-fin-de-ano-del-pca-discurso-de-cierra-de-tomas-orono/"
+      },
+      {
+        "label": "SolidNet · separate signatories to the statement on Cuba",
+        "url": "https://www.solidnet.org/article/Portuguese-CP-Joint-Statement-Stop-the-escalation-of-aggression-against-Cuba/"
+      }
+    ],
+    "leaderAsOf": "2026-12-18"
+  },
+  {
+    "id": "in-cpiml-1969",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "Communist Party of India (Marxist–Leninist)",
+    "englishName": "Communist Party of India (Marxist–Leninist)",
+    "abbreviation": "CPI(ML)",
+    "aliases": [
+      "CPI(ML) (1969)"
+    ],
+    "formerNames": [],
+    "color": "#BD1515",
+    "founded": "1969-04-22",
+    "dissolved": "1972",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Maoism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q1897136",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist%E2%80%93Leninist)"
+    ],
+    "sources": [
+      {
+        "label": "Communist Party of India (Marxist–Leninist) · history · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist%E2%80%93Leninist)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata · identifier",
+        "url": "https://www.wikidata.org/wiki/Q1897136",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Charu Majumdar",
+    "predecessors": [
+      "Communist Party of India (Marxist)"
+    ],
+    "sourceNotes": [
+      "The original party fractured in 1972. Later organizations using the name have separate records."
+    ]
+  },
+  {
+    "id": "in-cpiml-pw",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "Communist Party of India (Marxist–Leninist) People's War",
+    "englishName": "Communist Party of India (Marxist–Leninist) People's War",
+    "abbreviation": "CPI(ML) PW",
+    "aliases": [
+      "People's War Group",
+      "PWG"
+    ],
+    "formerNames": [],
+    "color": "#AF112B",
+    "founded": "1980",
+    "dissolved": "2004-09-21",
+    "status": "merged",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Maoism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q2715954",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist%E2%80%93Leninist)_People%27s_War"
+    ],
+    "sources": [
+      {
+        "label": "Communist Party of India (Marxist–Leninist) People's War · history · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist%E2%80%93Leninist)_People%27s_War",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata · identifier",
+        "url": "https://www.wikidata.org/wiki/Q2715954",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Muppala Lakshmana Rao",
+    "founders": [
+      "Kondapalli Seetharamaiah",
+      "Kolluri Chiranjeevi"
+    ],
+    "formerInternationalAffiliations": [
+      "CCOMPOSA / Coordination Committee of Maoist Parties and Organisations of South Asia"
+    ],
+    "sourceNotes": [
+      "Merged with the Maoist Communist Centre of India to form the Communist Party of India (Maoist)."
+    ]
+  },
+  {
+    "id": "in-mcci",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "Maoist Communist Centre of India",
+    "englishName": "Maoist Communist Centre of India",
+    "abbreviation": "MCCI",
+    "aliases": [
+      "MCC"
+    ],
+    "formerNames": [
+      "Maoist Communist Centre"
+    ],
+    "color": "#AD1717",
+    "founded": "1975",
+    "dissolved": "2004-09-21",
+    "status": "merged",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Maoism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q682473",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Maoist_Communist_Centre_of_India"
+    ],
+    "sources": [
+      {
+        "label": "Maoist Communist Centre of India · history · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Maoist_Communist_Centre_of_India",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata · identifier",
+        "url": "https://www.wikidata.org/wiki/Q682473",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "People’s War · merger date · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist%E2%80%93Leninist)_People%27s_War",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "Adopted the MCCI name in January 2003. Merged with People’s War to form the Communist Party of India (Maoist) in September 2004."
+    ]
+  },
+  {
+    "id": "in-cpiml-party-unity",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "Central Organising Committee, Communist Party of India (Marxist–Leninist) Party Unity",
+    "englishName": "Central Organising Committee, Communist Party of India (Marxist–Leninist) Party Unity",
+    "abbreviation": "CPI(ML) PU",
+    "aliases": [
+      "CPI(ML) Party Unity",
+      "Party Unity"
+    ],
+    "formerNames": [],
+    "color": "#BF2233",
+    "founded": "1982",
+    "dissolved": "1998-08-11",
+    "status": "merged",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q5061567",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist%E2%80%93Leninist)_Party_Unity"
+    ],
+    "sources": [
+      {
+        "label": "Central Organising Committee, Communist Party of India (Marxist–Leninist) Party Unity · history · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_India_(Marxist%E2%80%93Leninist)_Party_Unity",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata · identifier",
+        "url": "https://www.wikidata.org/wiki/Q5061567",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Narayan Sanyal",
+    "sourceNotes": [
+      "Opposed electoral participation. Merged into CPI(ML) People’s War in August 1998."
+    ]
+  },
+  {
+    "id": "ma-pcm",
+    "country": "MA",
+    "regions": [],
+    "nativeName": "الحزب الشيوعي المغربي",
+    "englishName": "Moroccan Communist Party",
+    "abbreviation": "PCM",
+    "aliases": [
+      "Parti communiste marocain",
+      "MCP"
+    ],
+    "formerNames": [],
+    "color": "#B21F2A",
+    "founded": "1943-11",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q3366226",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Moroccan_Communist_Party"
+    ],
+    "sources": [
+      {
+        "label": "Moroccan Communist Party · history · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Moroccan_Communist_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata · identifier",
+        "url": "https://www.wikidata.org/wiki/Q3366226",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Ali Yata",
+    "founders": [
+      "Léon Sultan"
+    ],
+    "sourceNotes": [
+      "Léon Sultan was the first general secretary. Ali Yata succeeded him in 1945. The Party of Liberation and Socialism succeeded the PCM in 1968."
+    ]
+  },
+  {
+    "id": "ma-pls",
+    "country": "MA",
+    "regions": [],
+    "nativeName": "حزب التحرر والاشتراكية",
+    "englishName": "Party of Liberation and Socialism",
+    "abbreviation": "PLS",
+    "aliases": [
+      "Parti de la libération et du socialisme"
+    ],
+    "formerNames": [],
+    "color": "#AD2036",
+    "founded": "1968",
+    "dissolved": "1974",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "left",
+    "ideologies": [
+      "Communism",
+      "Scientific socialism",
+      "Socialism",
+      "Marxism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q18407504",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Party_of_Liberation_and_Socialism"
+    ],
+    "sources": [
+      {
+        "label": "Party of Liberation and Socialism · history · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Party_of_Liberation_and_Socialism",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata · identifier",
+        "url": "https://www.wikidata.org/wiki/Q18407504",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "headquarters": [
+      "Rabat"
+    ],
+    "leader": "Ali Yata",
+    "predecessors": [
+      "Moroccan Communist Party"
+    ],
+    "sourceNotes": [
+      "Banned in 1969. The Party of Progress and Socialism succeeded it in 1974."
+    ]
+  },
+  {
+    "id": "eg-ecp-1921",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "الحزب الشيوعي المصري",
+    "englishName": "Egyptian Communist Party (1921)",
+    "abbreviation": "ECP",
+    "aliases": [
+      "الحزب الاشتراكي المصري"
+    ],
+    "formerNames": [
+      "Egyptian Socialist Party"
+    ],
+    "color": "#AD1735",
+    "founded": "1921-08",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q5348395",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Egyptian_Communist_Party_(1921)"
+    ],
+    "sources": [
+      {
+        "label": "Egyptian Communist Party (1921) · history · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Communist_Party_(1921)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata · identifier",
+        "url": "https://www.wikidata.org/wiki/Q5348395",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "formerInternationalAffiliations": [
+      "Comintern / Communist International"
+    ],
+    "transliteration": "Al-Hizb al-Shuyui al-Masri",
+    "historicalEvents": [
+      "The Egyptian Socialist Party took the communist name after joining the Comintern. Its branches fragmented after the 1924 crackdown. A Comintern report counted 467 dues-paying members and gave conflicting totals of 600 and 650."
+    ]
+  },
+  {
+    "country": "NP",
+    "regions": [],
+    "status": "active",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "distinctOrganization": true,
+    "organizationType": "political party",
+    "id": "np-cpn-united-2025",
+    "nativeName": "नेपाल कम्युनिष्ट पार्टी (संयुक्त)",
+    "englishName": "Communist Party of Nepal (United)",
+    "abbreviation": "CPN (United)",
+    "aliases": [
+      "Nepal Communist Party (Sainyukta)",
+      "Nepal Communist Party (United)"
+    ],
+    "color": "#A52129",
+    "leader": "Kedar Chandra Sharma (chairman)",
+    "leaderAsOf": "2026-03-05",
+    "headquarters": [
+      "Kathmandu"
+    ],
+    "historicalEvents": [
+      "Registered with the Election Commission in 2025. Contested the 2026 election with the sickle symbol."
+    ],
+    "sources": [
+      {
+        "url": "https://election.ekantipur.com/party/21/elected",
+        "label": "Kantipur · registration, chairman and office",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://election.onlinekhabar.com/party/cpn-united",
+        "label": "OnlineKhabar · candidates and Nepali name",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387968698",
+        "label": "2026 Nepalese general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2026-03-05",
+        "election": "2026 Nepalese general election",
+        "scope": "national",
+        "votes": 4515,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 275,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387968698"
+      }
+    ]
+  },
+  {
+    "country": "NP",
+    "regions": [],
+    "status": "active",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "distinctOrganization": true,
+    "organizationType": "political party",
+    "id": "np-cpn-marxist-pushpalal",
+    "nativeName": "नेपाल कम्युनिष्ट पार्टी मार्क्सवादी (पुष्पलाल)",
+    "englishName": "Communist Party of Nepal Marxist (Pushpalal)",
+    "abbreviation": "CPN Marxist (Pushpalal)",
+    "aliases": [
+      "Nepal Communist Party Marxist (Pushpalal)"
+    ],
+    "color": "#BD272B",
+    "sources": [
+      {
+        "url": "https://election.onlinekhabar.com/party/nekapa-maobadi-pushpalal",
+        "label": "OnlineKhabar · party and candidates",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://election.ekantipur.com/profile/2527",
+        "label": "Kantipur · parliamentary candidacy in Rupandehi",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387968698",
+        "label": "2026 Nepalese general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2026-03-05",
+        "election": "2026 Nepalese general election",
+        "scope": "national",
+        "votes": 4835,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 275,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1387968698"
       }
     ]
   }

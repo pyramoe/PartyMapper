@@ -134084,6 +134084,20 @@
     "mapLogoBase": "/data/logos/6a3dd9126d3f97e10875b31fb1468e5d800d954caf010d9e9ade45075b6bc73f.svg",
     "referenceEpGroup": "NI"
   },
+  "gr-kke-interior": {
+    "logo": "/data/logos/3ccd3979760810ddc6774f201ee87de9c6e1e04a3cc8a162b677d9b5678df3f5.png",
+    "sha256": "3ccd3979760810ddc6774f201ee87de9c6e1e04a3cc8a162b677d9b5678df3f5",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Kkeesoterikou_simaia.png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kkeesoterikou_simaia.png",
+    "author": "Belogiannhseditor",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "Flag of the Communist Party of Greece (Interior) from Wikimedia Commons",
+    "acquiredAt": "2026-12-26T02:46:28.603Z",
+    "logoVariants": []
+  },
   "gr-koe": {
     "logo": "/data/logos/982d95652e4afe501276f4af5f760f77499ac6020d9d3c5e4b44e80cbb10095f.png",
     "sha256": "982d95652e4afe501276f4af5f760f77499ac6020d9d3c5e4b44e80cbb10095f",
@@ -184717,18 +184731,28 @@
     "logoVariants": []
   },
   "my-cpm": {
-    "logo": "/data/logos/944f72acb5141c1417c698913f996f6cc01422daf836774187a1c0c9280fc198.png",
-    "sha256": "944f72acb5141c1417c698913f996f6cc01422daf836774187a1c0c9280fc198",
-    "format": "png",
-    "sanitized": false,
+    "logo": "/data/logos/f7e1dc4ca67e10c0d54fc8fe220d99e3aba35860f65a02f5f2e398849c614aa3.svg",
+    "sha256": "f7e1dc4ca67e10c0d54fc8fe220d99e3aba35860f65a02f5f2e398849c614aa3",
+    "format": "svg",
+    "sanitized": true,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Communist_Party_of_Malaya.svg",
     "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Flag_of_the_Communist_Party_of_Malaya.svg",
     "author": "Communist Party of Malaya, redraw by Molecule Extraction",
     "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T15:10:00Z",
-    "logoVariants": []
+    "evidence": "Party flag from Wikimedia Commons, sanitized SVG",
+    "acquiredAt": "2026-12-26T02:48:18.149Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/944f72acb5141c1417c698913f996f6cc01422daf836774187a1c0c9280fc198.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Communist_Party_of_Malaya.svg",
+        "sha256": "944f72acb5141c1417c698913f996f6cc01422daf836774187a1c0c9280fc198",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "author": "Communist Party of Malaya, redraw by Molecule Extraction"
+      }
+    ],
+    "originalSha256": "d2c0715f06549f561b39bcc0f27e853963dbc684842c70499622f0061d8d3e29"
   },
   "my-dap": {
     "logo": "/data/logos/306ab75cdd756db7ebc8c8e79ccf5edfbf5e68ed717c8598b2f4ac8601f1344c.svg",
@@ -185238,18 +185262,28 @@
     "logoVariants": []
   },
   "my-nkcp": {
-    "logo": "/data/logos/de94f4351220c5652c1ba4d27703465e25ba4b92b2e61f38bfefcdd6fa3b56d5.png",
-    "sha256": "de94f4351220c5652c1ba4d27703465e25ba4b92b2e61f38bfefcdd6fa3b56d5",
-    "format": "png",
-    "sanitized": false,
+    "logo": "/data/logos/4a188953fd0eed816863fe4a0b50d425be1e39fc2c4a6ac2eb289e63160cc876.svg",
+    "sha256": "4a188953fd0eed816863fe4a0b50d425be1e39fc2c4a6ac2eb289e63160cc876",
+    "format": "svg",
+    "sanitized": true,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_North_Kalimantan_Communist_Party.svg",
     "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Flag_of_the_North_Kalimantan_Communist_Party.svg",
     "author": "HapHaxion",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T15:10:00Z",
-    "logoVariants": []
+    "evidence": "Party flag from Wikimedia Commons, sanitized SVG",
+    "acquiredAt": "2026-12-26T02:48:18.170Z",
+    "logoVariants": [
+      {
+        "src": "/data/logos/de94f4351220c5652c1ba4d27703465e25ba4b92b2e61f38bfefcdd6fa3b56d5.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_North_Kalimantan_Communist_Party.svg",
+        "sha256": "de94f4351220c5652c1ba4d27703465e25ba4b92b2e61f38bfefcdd6fa3b56d5",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "HapHaxion"
+      }
+    ],
+    "originalSha256": "58e6a974a3dec0a136806d8e7bfd54b6985cd9c9e83ae8e5f2601d9f8a9258b3"
   },
   "my-or": {
     "logo": "/data/logos/1e6c13240af225be4654224c8e2aaee6f48e6863f2b423bc17531378a5c03a7d.svg",
@@ -237379,22 +237413,24 @@
     "logoVariants": []
   },
   "ve-pcmlv": {
-    "logo": null,
-    "sha256": null,
-    "format": null,
-    "sanitized": false,
-    "logoSource": null,
-    "author": null,
-    "license": null,
+    "logo": "/data/logos/32a369d57eccb0322f0b48c9e81fc41f390426a9450c711f2bef1f3594542449.svg",
+    "sha256": "32a369d57eccb0322f0b48c9e81fc41f390426a9450c711f2bef1f3594542449",
+    "format": "svg",
+    "sanitized": true,
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Marxist%E2%80%93Leninist_Communist_Party_of_Venezuela.svg",
+    "author": "Cesar David MP",
+    "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Initials fallback. Previous image represents WordPress.",
-    "acquiredAt": null,
+    "evidence": "Wikimedia Commons, PCMLV logo released into the public domain by Cesar David MP. Sanitized SVG.",
+    "acquiredAt": "2026-12-26T03:02:19.334Z",
     "logoVariants": [],
     "previousArtwork": {
       "logo": "/data/logos/cdae9c68044f1b74aa02ac5e04a403998f1fa9e5fef51002492617a93d8f2915.png",
       "logoSource": "https://s1.wp.com/i/webclip.png",
       "license": "Official party logo"
-    }
+    },
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_of_the_Marxist%E2%80%93Leninist_Communist_Party_of_Venezuela.svg",
+    "originalSha256": "9c46fc136832429e0ba47ba822b34584e567f72bfbf7718e666a91f1af9ba321"
   },
   "ve-pcv": {
     "logo": "/data/logos/deb06a63ab2c1012fbdc16792cd90c75b4e55d76b44c31f27083fc722f8906fd.svg",

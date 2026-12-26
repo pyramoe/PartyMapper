@@ -1856,6 +1856,11 @@
         "label": "Communist Party of Albania (1991) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390112650",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://euronews.al/kryetari-i-partise-komuniste-jam-vazhdues-i-vepres-se-enver-hoxhes/",
+        "label": "Euronews Albania · membership reported by Qemal Çiçollari, 29 November 2022",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -1890,7 +1895,12 @@
     "predecessors": [
       "PPSH"
     ],
-    "leaderAsOf": "2026-12-07"
+    "leaderAsOf": "2026-12-07",
+    "membership": {
+      "count": 5000,
+      "date": "2022-11",
+      "qualifier": "more than, party claim"
+    }
   },
   {
     "id": "al-pl",
@@ -3347,6 +3357,11 @@
         "label": "Armenian Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391353823",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2017_Armenian_parliamentary_election",
+        "label": "2017 Armenian parliamentary election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "1991",
@@ -3368,7 +3383,19 @@
     "europeanAffiliations": [],
     "formerNames": [],
     "leader": "Tachat Sargsyan",
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "results": [
+      {
+        "date": "2017-04-02",
+        "election": "2017 Armenian parliamentary election",
+        "scope": "national",
+        "votes": 11745,
+        "voteShare": 0.75,
+        "seats": 0,
+        "totalSeats": 105,
+        "source": "https://en.wikipedia.org/wiki/2017_Armenian_parliamentary_election"
+      }
+    ]
   },
   {
     "id": "am-hp",
@@ -3683,7 +3710,10 @@
     "formerNames": [],
     "founded": "2003-07-07",
     "leader": "Yuri Manoukian",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Yerevan"
+    ]
   },
   {
     "id": "am-uzh",
@@ -5543,6 +5573,11 @@
       {
         "url": "https://www.derfunke.at",
         "label": "Official website"
+      },
+      {
+        "url": "https://derfunke.at/23287-die-gruendung-der-revolutionaeren-kommunistischen-partei-in-oesterreich-ein-historischer-schritt",
+        "label": "Founding congress · 9 November 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -5563,7 +5598,10 @@
       "Der Funke"
     ],
     "formerNames": [],
-    "founded": "2024"
+    "founded": "2024-11-09",
+    "formationPlaces": [
+      "Vienna"
+    ]
   },
   {
     "id": "at-slp",
@@ -13689,7 +13727,10 @@
     "formerNames": [],
     "founded": "1990",
     "leader": "Boris Petkov",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Sofia"
+    ]
   },
   {
     "id": "bg-bulgarian-workers-party-communists",
@@ -18959,6 +19000,11 @@
         "label": "Membership · RCI national section reports, Revolution (Sweden)",
         "url": "https://marxist.se/10-000-revolutionara-kommunister/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://marxist.com/switzerland-founding-congress-of-the-revolutionary-communist-party-communism-is",
+        "label": "Founding congress · 10–12 May 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -18980,11 +19026,14 @@
       "Partito Comunista Rivoluzionario"
     ],
     "formerNames": [],
-    "founded": "2024",
+    "founded": "2024-05",
     "membership": {
       "count": 340,
       "date": "2026-12"
-    }
+    },
+    "formationPlaces": [
+      "Burgdorf"
+    ]
   },
   {
     "id": "ch-sp",
@@ -28250,7 +28299,7 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "founded": "2024",
+    "founded": "2024-06",
     "notes": "ECA · observer party.",
     "splitFrom": [
       "German Communist Party"
@@ -29118,6 +29167,11 @@
       {
         "url": "https://derkommunist.de",
         "label": "Official website"
+      },
+      {
+        "url": "https://marxist.com/germany-karl-marx-seminar-2025-a-new-milestone-for-the-rkp",
+        "label": "RCI · RKP membership growth in Germany during 2023–24",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -29138,7 +29192,12 @@
       "Der Funke"
     ],
     "formerNames": [],
-    "founded": "2024"
+    "founded": "2024",
+    "membership": {
+      "count": 300,
+      "date": "2024",
+      "qualifier": "approximately, party claim"
+    }
   },
   {
     "id": "de-sav",
@@ -69816,6 +69875,16 @@
       {
         "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
         "label": "Wikipedia (CC BY-SA 4.0) · 2023 parliamentary vote totals"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1377840964",
+        "label": "2019 European Parliament election in Greece · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386281740",
+        "label": "2024 European Parliament election in Greece · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -69837,7 +69906,8 @@
         "election": "2019 European Parliament election in Greece",
         "voteShare": 0.22,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Greece"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Greece",
+        "votes": 12231
       },
       {
         "date": "2023-06-25",
@@ -69852,7 +69922,8 @@
         "election": "2024 European Parliament election in Greece",
         "voteShare": 0.17,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece"
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Greece",
+        "votes": 6836
       }
     ],
     "splitFrom": [
@@ -104016,6 +104087,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "url": "https://cridacomunista.org/qui-som/",
+        "label": "Crida Comunista · organization profile",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -104030,7 +104106,8 @@
     "color": "#1B5E20",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://cridacomunista.org/"
   },
   {
     "id": "es-communist-initiative",
@@ -108647,6 +108724,11 @@
         "label": "League of Communists (Finland) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989845",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/League_of_Communists_(Finland)",
+        "label": "Wikipedia · party profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -108667,7 +108749,7 @@
     ],
     "formerNames": [],
     "qid": "Q6509016",
-    "founded": "2002",
+    "founded": "2002-09-14",
     "leader": "Kalevi Wahrman (chairperson)",
     "splitFrom": [
       "Communist Workers' Party – For Peace and Socialism"
@@ -114688,6 +114770,11 @@
         "label": "Membership · RCI national section reports, Revolution (Sweden)",
         "url": "https://marxist.se/10-000-revolutionara-kommunister/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://marxist.com/france-great-success-at-the-founding-congress-of-the-revolutionary-communist",
+        "label": "Founding congress · 30 November–1 December 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -114707,21 +114794,17 @@
       "Révolution"
     ],
     "formerNames": [],
-    "results": [
-      {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 0.01,
-        "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
-      }
-    ],
+    "results": [],
     "contextQid": "Q92766973",
     "membership": {
       "count": 350,
       "date": "2026-12",
       "qualifier": "minimum"
-    }
+    },
+    "founded": "2024",
+    "formationPlaces": [
+      "Ivry-sur-Seine"
+    ]
   },
   {
     "id": "fr-poc",
@@ -115967,6 +116050,16 @@
         "label": "URC · Qui sommes-nous",
         "url": "https://urcommuniste.fr/qui-sommes-nous/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "url": "https://urcommuniste.fr/qui-sommes-nous/",
+        "label": "URC · merger on 1 November 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://urcommuniste.fr/privacy-policy/",
+        "label": "URC · founding conference in Saint-Denis, 1–3 November 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -115987,6 +116080,15 @@
     "formerNames": [],
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Formed in 2024 from the ANC and the Rassemblement communiste. The latter states that it draws on Marxist–Leninist teachings."
+    ],
+    "website": "https://urcommuniste.fr/",
+    "founded": "2024-11-01",
+    "formationPlaces": [
+      "Saint-Denis"
+    ],
+    "predecessors": [
+      "Association nationale des communistes",
+      "Rassemblement communiste"
     ]
   },
   {
@@ -116585,7 +116687,17 @@
       "Straight Left",
       "Communist Campaign Group"
     ],
-    "leaderAsOf": "2026-12-17"
+    "leaderAsOf": "2026-12-17",
+    "results": [
+      {
+        "date": "2024-07-04",
+        "election": "2024 United Kingdom general election",
+        "votes": 2622,
+        "voteShare": 0.01,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/Communist_Party_of_Britain"
+      }
+    ]
   },
   {
     "id": "gb-cpgb-ml",
@@ -118517,6 +118629,11 @@
         "label": "Membership · Revolution Festival, The Communist",
         "url": "https://communist.red/revolution-festival-2026-upon-our-shoulders-rests-the-fate-of-humanity/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://communist.red/the-launch-of-the-revolutionary-communist-party-a-historic-step/",
+        "label": "Founding congress · 3–6 May 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -118537,7 +118654,7 @@
       "Socialist Appeal"
     ],
     "formerNames": [],
-    "founded": "2024",
+    "founded": "2024-05",
     "membership": {
       "count": 1500,
       "date": "2026-11",
@@ -121599,6 +121716,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
         "label": "Wikipedia (CC BY-SA 4.0) · 2023 parliamentary vote totals"
+      },
+      {
+        "url": "https://socialistaction.ca/2026/10/18/antarsya-meet-ccbf-forward-together/",
+        "label": "Socialist Action Canada · ANTARSYA coalition membership, 18 October 2026",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Antikapitalistiki Aristeri Synergasia gia tin Anatropi",
@@ -121663,7 +121785,12 @@
     ],
     "headquarters": [
       "Athens"
-    ]
+    ],
+    "membership": {
+      "count": 2000,
+      "date": "2026-10",
+      "qualifier": "more than, coalition total"
+    }
   },
   {
     "id": "gr-collective-of-struggle-for-the-revolutionary-uni",
@@ -151657,6 +151784,11 @@
         "label": "Communist Party of Macedonia (1992) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029998",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Macedonia_(1992)",
+        "label": "Wikipedia · party profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Komunistička partija na Makedonija",
@@ -151679,7 +151811,10 @@
     "founded": "1992",
     "qid": "Q6509022",
     "leader": "Pero Odzhaklieski",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Skopje"
+    ]
   },
   {
     "id": "mk-levica",
@@ -168018,6 +168153,16 @@
         "label": "Partido Comunista dos Trabalhadores Portugueses · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73235567",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Portuguese_legislative_election",
+        "label": "2025 Portuguese legislative election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jpn.up.pt/2024/03/07/pctp-mrpp-quer-eleger-um-deputado-nas-eleicoes-legislativas-de-2024/",
+        "label": "JornalismoPortoNet · PCTP/MRPP membership estimate, 7 March 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -168074,7 +168219,22 @@
     "leaderAsOf": "2026-12-14",
     "founders": [
       "Arnaldo Matos"
-    ]
+    ],
+    "results": [
+      {
+        "date": "2025-05-18",
+        "election": "2025 Portuguese legislative election",
+        "votes": 11896,
+        "voteShare": 0.19,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/2025_Portuguese_legislative_election"
+      }
+    ],
+    "membership": {
+      "count": 100,
+      "date": "2024-03",
+      "qualifier": "approximately"
+    }
   },
   {
     "id": "pt-pev",
@@ -209689,6 +209849,11 @@
         "label": "Membership · Türkiye Komünist Hareketi · Wikipedia (CC BY-SA)",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=38376084",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1355081914",
+        "label": "2023 Turkish parliamentary election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q24204943",
@@ -209718,7 +209883,8 @@
         "election": "2023 Turkish parliamentary election",
         "voteShare": 0.03,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election",
+        "votes": 17222
       }
     ],
     "leader": "Aysel Tekerek (chairperson)",
@@ -216460,7 +216626,10 @@
     "abbreviation": "ՀԱՄԿԿ",
     "position": "far-left",
     "leader": "Vazgen Safaryan",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Yerevan"
+    ]
   },
   {
     "id": "am-shant-alliance-nationalist-party",
@@ -246376,7 +246545,7 @@
     "nativeName": "Communist Workers Party of Turkey",
     "englishName": "Communist Workers Party of Turkey",
     "color": "#CB2027",
-    "founded": "1998",
+    "founded": "1998-11",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -246516,7 +246685,7 @@
     "nativeName": "Communist League",
     "englishName": "Communist League",
     "color": "#DC2626",
-    "founded": "1998",
+    "founded": "1988",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -246548,6 +246717,9 @@
     ],
     "splitFrom": [
       "Socialist Action"
+    ],
+    "headquarters": [
+      "London"
     ]
   },
   {

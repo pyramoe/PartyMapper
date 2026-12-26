@@ -1390,7 +1390,7 @@
     "englishName": "American Communist Party",
     "abbreviation": "ACP",
     "color": "#9E1B32",
-    "founded": "2024",
+    "founded": "2024-07-21",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -1426,6 +1426,11 @@
         "label": "Partido Comunista Americano · Wikipedia infobox",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=73805488",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131566835.json?revision=2556682967",
+        "label": "Wikidata (CC0) · Q131566835",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -3584,7 +3589,8 @@
     ],
     "website": "https://communist-party.ca/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Canada"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Canada",
+      "https://fr.wikipedia.org/wiki/Parti_communiste_du_Canada"
     ],
     "sources": [
       {
@@ -3600,6 +3606,16 @@
         "label": "Communist Party of Canada · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388967881",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2160378.json?revision=2549973517",
+        "label": "Wikidata (CC0) · Q2160378",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html",
+        "label": "2025 Canadian federal election · Elections Canada, table 8",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -3611,7 +3627,17 @@
     "headquarters": [
       "Toronto"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "results": [
+      {
+        "date": "2025-04-28",
+        "election": "2025 Canadian federal election",
+        "votes": 4685,
+        "voteShare": 0.02,
+        "seats": 0,
+        "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+      }
+    ]
   },
   {
     "id": "ca-mlpc",
@@ -3651,6 +3677,11 @@
         "label": "Communist Party of Canada (Marxist–Leninist) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390280193",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html",
+        "label": "2025 Canadian federal election · Elections Canada, table 8",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -3663,7 +3694,17 @@
     "founders": [
       "Hardial Bains"
     ],
-    "leaderAsOf": "2026-12-08"
+    "leaderAsOf": "2026-12-08",
+    "results": [
+      {
+        "date": "2025-04-28",
+        "election": "2025 Canadian federal election",
+        "votes": 4996,
+        "voteShare": 0.03,
+        "seats": 0,
+        "source": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html"
+      }
+    ]
   },
   {
     "id": "ca-libertarian",
@@ -4153,7 +4194,7 @@
       "La Riposte socialiste"
     ],
     "color": "#DA251D",
-    "founded": "2024",
+    "founded": "2024-05",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -4175,6 +4216,11 @@
         "label": "Membership · Revolution Festival, The Communist",
         "url": "https://communist.red/revolution-festival-2026-upon-our-shoulders-rests-the-fate-of-humanity/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.marxist.ca/article/the-fight-for-communism-has-begun",
+        "label": "Founding congress · 18–20 May 2024",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -4184,7 +4230,10 @@
       "count": 1000,
       "date": "2026-11",
       "qualifier": "minimum"
-    }
+    },
+    "formationPlaces": [
+      "Montréal"
+    ]
   },
   {
     "id": "ca-sa",
@@ -9827,7 +9876,7 @@
     "englishName": "Guadeloupean Communist Party",
     "abbreviation": "PCG",
     "color": "#B91C1C",
-    "founded": "1958",
+    "founded": "1958-03-30",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -9848,6 +9897,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q2575147?oldid=2449218241",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Guadeloupe_Communist_Party",
+        "label": "Wikipedia · party profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -16697,7 +16751,7 @@
     "englishName": "Communist Party of Mexico",
     "abbreviation": "PCM",
     "color": "#CC0000",
-    "founded": "1994",
+    "founded": "1994-11-20",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -16724,6 +16778,11 @@
         "label": "Communist Party of Mexico (1994) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392065419",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7141096.json?revision=2576478357",
+        "label": "Wikidata (CC0) · Q7141096",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -16906,7 +16965,6 @@
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
-    "website": "http://www.saint-jean-de-vaux.fr",
     "leader": "Manuel Fernández Flores",
     "headquarters": [
       "México D.F."
@@ -33285,6 +33343,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q2671974?oldid=2515924733",
         "label": "Wikidata (CC0) · organizationType, wikipedia"
+      },
+      {
+        "label": "Partido Comunista de Honduras · party website",
+        "url": "https://partidocomunista.hn/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -33297,7 +33360,8 @@
     "headquarters": [
       "Tegucigalpa"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://partidocomunista.hn/"
   },
   {
     "id": "hn-pst",
@@ -39205,7 +39269,8 @@
     ],
     "website": "https://particommunisteduquebec.ca/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Quebec"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Quebec",
+      "https://fr.wikipedia.org/wiki/Parti_communiste_du_Qu%C3%A9bec_(PCQ-PCC)"
     ],
     "qid": "Q3366209",
     "color": "#B91C1C",
@@ -39234,6 +39299,11 @@
         "label": "Wikidata (CC0) · headquarters · organizationType, founded",
         "url": "https://www.wikidata.org/wiki/Q3366209?oldid=2468915922",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3366209.json?revision=2468915922",
+        "label": "Wikidata (CC0) · Q3366209",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Adrien Welsh",

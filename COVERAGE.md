@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Communist party review, 26 December 2026
+
+Run `node scripts/audit-communist-parties.mjs` for a JSON review queue of canonical profiles across all statuses. The queue includes records identified by an English name, a Communist, Marxist–Leninist or Maoist ideology tag, or an IMCWP affiliation. It includes movements, international organizations and historical parties. It can miss untagged organizations and parties absent from the source catalogs. Meeting participation alone cannot establish ideology.
+
+The queue checks for website gaps only on active profiles and ignores generated stand-ins when checking artwork. A missing field may be inapplicable. A Wikipedia link can lead to a parent organization, and a recorded membership figure may be historical or estimated. A missing direct seat record does not imply zero seats, especially for members elected through coalitions.
+
+The new Argentine PCA still lacks verified artwork, a dedicated Wikipedia article, a founding date, membership and seat figures. The 2023 name announcement does not resolve competing claims to the 1918 founding. Leave these fields open pending independent evidence.
+
+The two new Nepalese election profiles lack dedicated articles, verified websites and licensed artwork. The 2025 registration of CPN (United) is recorded separately from its unknown founding date. The membership totals reported for the Egyptian party of 1921 conflict, so the historical note preserves the estimates.
+
 ## Sweden, 26 December 2026
 
 The [offline ballot tables](web/sweden-results.js) contain the 2022 and 2026 Riksdag elections, the 2024 European Parliament election and all 2026 regional and municipal councils. Each table links to Valmyndigheten’s vote and seat workbooks. Use the [corrected 2026 municipal workbook](https://www.val.se/valresultat-och-statistik/statistik-och-data/radata-val-2026.html). Sum district vote counts by ballot name for the nationwide elections, excluding invalid votes, electorate and turnout. The 2022 residual category contains 26 valid votes. For councils, use the regional and municipal count sheets and match mandates by area code and case-insensitive ballot name. Only positive vote counts appear. The data preserves ballot names even where no party profile exists.

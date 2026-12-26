@@ -1,5 +1,17 @@
 # PartyMapper work log
 
+## Communist party profiles, 26 December 2026
+
+Added the Partido Comunista Argentino that publishes *Orientación* separately from the Partido Comunista de la Argentina. Its January 2023 statement distinguishes the two names. Signing a joint declaration under “Other Parties” does not establish IMCWP membership.
+
+Added two 2026 Nepalese tickets and seven historical organizations from India, Morocco and Egypt. The United party registered in 2025 is separate from the records ending in 2005 and 2017. The Egyptian party founded in 1921 shares its Arabic name with a later party.
+
+Checked the assembled profiles after adding local-language articles, founding details, headquarters, leadership and twelve dated membership figures. The Japanese police estimates describe group strength in June 2022. The JCP figure is a lower bound from its October 2026 draft resolution. Kept earlier sources and recorded older KKE and NKPJ figures in party histories.
+
+Recorded separate Canadian federal results for the Communist and Marxist-Leninist parties, added British, Portuguese and Spanish results and filled German, Greek and Turkish vote totals. Removed a 2019 European result from the French PCR founded in 2024. Removed a French municipal website from Mexico’s PPS. Added the Greek KKE Interior flag and sanitized two Malaysian SVG flags, retaining the PNG variants.
+
+Added parliamentary results for Armenia, Bangladesh, Brazil, India, Italy, Japan, Nepal and Sri Lanka. Used lower-house totals and the proportional ballot for Japan and Nepal. Added the Venezuelan PCMLV’s public-domain artwork and linked its Spanish and French articles and current publication.
+
 ## Sweden, 26 December 2026
 
 Updated 68 existing records and added eight parties elected to regional councils and 14 historical Sámi lists. Sweden now has 11 individual county choices plus one group for the other counties. The Sámi Parliament remains a separate layer. Rebuild Sweden with the pinned Eurostat NUTS 3 file as described in docs/geography.md.
