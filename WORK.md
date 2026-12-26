@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## United Kingdom, Ireland and Crown Dependencies, 26 December 2026
+
+Checked the UK Parliament returns, devolved elections, Irish register and island election records. Added profiles for Scottish Common, Scottish Rural, Freedom Alliance, Open Party, Resume NI, IRB Home Affairs and the Guernsey Partnership of Independents. The new profiles use initials where licensed artwork is missing. Mebyon Kernow now has evidence of activity, reducing the count of manually selectable unverified profiles outside Egypt by one.
+
+Updated 133 records including seven additions, with 123 net new election returns. The UK picker now separates Westminster results from elections to Holyrood, the Senedd and the Northern Ireland Assembly. Regional returns no longer displace national results in the picker. Added tests for first preferences, seat totals, territorial scope and historical status in tests/isles.test.mjs. The Guernsey correction records September affiliations separately from the 2025 result. Remaining register, historical and artwork gaps are in COVERAGE.md.
+
 ## National election order, 26 December 2026
 
 The picker now checks the ballot's scope both when dating the election cycle and when ranking parties. Local vote shares and seat counts no longer affect national rows, estimates for parties with seats alone, or vote comparisons in auto-fill. Browser coverage checks Ukraine alongside the existing assembly checks. The default list in a fresh profile showed Batkivshchyna second (8.19%) and KMKSZ 43rd.

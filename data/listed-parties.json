@@ -148604,16 +148604,24 @@
         "label": "Membership · Wikidata P2124 (CC0)",
         "url": "https://www.wikidata.org/wiki/Q106205438?oldid=2537206093",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
-        "election": "2024 United Kingdom general election in Scotland",
-        "date": "2024",
+        "election": "2024 United Kingdom general election",
+        "date": "2024-07-04",
         "votes": 11784,
-        "voteShare": 0.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392361121",
-        "checkedAt": "2026-12-24"
+        "voteShare": 0.0409,
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26",
+        "scope": "national",
+        "seats": 0,
+        "totalSeats": 650
       },
       {
         "election": "2021 Scottish Parliament election",
@@ -148874,15 +148882,24 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q74394201?oldid=2245666379",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
         "election": "2024 United Kingdom general election",
-        "date": "2024",
+        "date": "2024-07-04",
         "votes": 6276,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389027729",
-        "checkedAt": "2026-12-24"
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26",
+        "scope": "national",
+        "voteShare": 0.0218,
+        "seats": 0,
+        "totalSeats": 650
       },
       {
         "election": "2019 United Kingdom general election",
@@ -149661,9 +149678,27 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q21997392?oldid=2473335755",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "website": "https://www.britishunionists.org/"
+    "website": "https://www.britishunionists.org/",
+    "results": [
+      {
+        "election": "2024 United Kingdom general election",
+        "date": "2024-07-04",
+        "scope": "national",
+        "votes": 614,
+        "voteShare": 0.0021,
+        "seats": 0,
+        "totalSeats": 650,
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "gb-burning-pink",
@@ -150542,9 +150577,7 @@
   {
     "id": "gb-cpgb",
     "country": "GB",
-    "regions": [
-      "GB-WLS"
-    ],
+    "regions": [],
     "nativeName": "Communist Party of Great Britain",
     "englishName": "Communist Party of Great Britain",
     "abbreviation": "CPGB",
@@ -150601,6 +150634,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q592068?oldid=2549143768",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Great_Britain",
+        "label": "Wikipedia · UK party history and electoral geography",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -152384,9 +152422,7 @@
   {
     "id": "gb-ilp",
     "country": "GB",
-    "regions": [
-      "GB-SCT"
-    ],
+    "regions": [],
     "nativeName": "Independent Labour Party",
     "englishName": "Independent Labour Party",
     "abbreviation": "ILP",
@@ -152431,6 +152467,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1507913?oldid=2549945557",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Independent_Labour_Party",
+        "label": "Wikipedia · UK party history and electoral geography",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -154069,9 +154110,27 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6551253?oldid=2245698207",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "website": "http://www.lincolnshireindependents.org.uk/"
+    "website": "http://www.lincolnshireindependents.org.uk/",
+    "results": [
+      {
+        "election": "2024 United Kingdom general election",
+        "date": "2024-07-04",
+        "scope": "national",
+        "votes": 4277,
+        "voteShare": 0.0148,
+        "seats": 0,
+        "totalSeats": 650,
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "gb-llais-gwynedd",
@@ -154469,11 +154528,11 @@
     "englishName": "National Action",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "banned",
     "manualSelectable": true,
     "founded": "2013",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "British fascism",
       "Anti-Islam",
@@ -154514,6 +154573,11 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · leader, headquarters",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242286131",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/national-action-becomes-first-extreme-right-wing-group-to-be-banned-in-uk",
+        "label": "Home Office · proscription effective December 2016",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Chris Lythgoe",
@@ -155534,9 +155598,25 @@
         "label": "Wikidata (CC0) · position",
         "url": "https://www.wikidata.org/wiki/Q6972995",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
+      {
+        "election": "2024 United Kingdom general election",
+        "date": "2024-07-04",
+        "scope": "national",
+        "votes": 247,
+        "voteShare": 0.0009,
+        "seats": 0,
+        "totalSeats": 650,
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26"
+      },
       {
         "election": "2017 United Kingdom general election",
         "date": "2017",
@@ -156919,9 +156999,7 @@
   {
     "id": "gb-ppuk",
     "country": "GB",
-    "regions": [
-      "GB-SCT"
-    ],
+    "regions": [],
     "nativeName": "Pirate Party UK",
     "englishName": "Pirate Party UK",
     "abbreviation": "PPUK",
@@ -156966,6 +157044,11 @@
         "label": "Wikidata (CC0) · position",
         "url": "https://www.wikidata.org/wiki/Q1574974",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pirate_Party_UK",
+        "label": "Wikipedia · UK party history and electoral geography",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -158737,10 +158820,7 @@
   {
     "id": "gb-sdp",
     "country": "GB",
-    "regions": [
-      "GB-NIR",
-      "GB-SCT"
-    ],
+    "regions": [],
     "nativeName": "Social Democratic Party",
     "englishName": "Social Democratic Party",
     "abbreviation": "SDP",
@@ -158782,6 +158862,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7550574?oldid=2574318893",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(UK,_1988)",
+        "label": "Wikipedia · UK party history and electoral geography",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true
@@ -159102,10 +159187,7 @@
   {
     "id": "gb-social-democratic-party",
     "country": "GB",
-    "regions": [
-      "GB-NIR",
-      "GB-SCT"
-    ],
+    "regions": [],
     "nativeName": "Social Democratic Party",
     "englishName": "Social Democratic Party",
     "abbreviation": "SDP",
@@ -159159,6 +159241,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q40052?oldid=2549848430",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(UK)",
+        "label": "Wikipedia · UK party history and electoral geography",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -161644,9 +161731,7 @@
   {
     "id": "gb-veritas",
     "country": "GB",
-    "regions": [
-      "GB-NIR"
-    ],
+    "regions": [],
     "nativeName": "Veritas",
     "englishName": "Veritas",
     "aliases": [],
@@ -161691,6 +161776,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q162246?oldid=2555406579",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Veritas_(political_party)",
+        "label": "Wikipedia · UK party history and electoral geography",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -161926,10 +162016,7 @@
   {
     "id": "gb-we",
     "country": "GB",
-    "regions": [
-      "GB-SCT",
-      "GB-WLS"
-    ],
+    "regions": [],
     "nativeName": "Women's Equality Party",
     "englishName": "Women's Equality Party",
     "abbreviation": "WE",
@@ -161974,6 +162061,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q20648714?oldid=2549843286",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Women's_Equality_Party",
+        "label": "Wikipedia · UK party history and electoral geography",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -198439,14 +198531,16 @@
     "regions": [],
     "nativeName": "Farmers' Alliance",
     "englishName": "Farmers' Alliance",
-    "aliases": [],
+    "aliases": [
+      "Farmers Alliance"
+    ],
     "formerNames": [],
     "color": "#14287F",
     "status": "active",
     "manualSelectable": true,
     "founded": "2023",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Liam McLaughlin",
     "leaderAsOf": "2026-12-01",
     "ideologies": [
@@ -198483,6 +198577,11 @@
         "label": "Electoral Commission (Ireland) · party register",
         "url": "https://www.electoralcommission.ie/app/uploads/2026/04/Register-of-Political-Parties-20-April-2026-ACT-website.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 039 · Dáil, European and local elections",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.farmersalliance.ie/",
@@ -198503,7 +198602,7 @@
     "manualSelectable": true,
     "founded": "2010-06-25",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Green politics",
       "Environmentalism"
@@ -198530,6 +198629,11 @@
         "label": "Electoral Commission (Ireland) · party register",
         "url": "https://www.electoralcommission.ie/app/uploads/2026/04/Register-of-Political-Parties-20-April-2026-ACT-website.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 029 · Dáil, European and local elections",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://fisnua.com",
@@ -198623,12 +198727,14 @@
     "country": "IE",
     "regions": [],
     "nativeName": "Glór",
-    "aliases": [],
+    "aliases": [
+      "Glór-Voice of the People"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Diarmaid Ó Cadhla",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -198643,11 +198749,17 @@
         "label": "Electoral Commission (Ireland) · party register",
         "url": "https://www.electoralcommission.ie/app/uploads/2026/04/Register-of-Political-Parties-20-April-2026-ACT-website.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 044 · Local elections only",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
       "Cork"
-    ]
+    ],
+    "englishName": "Voice of the People"
   },
   {
     "id": "ie-icp",
@@ -198821,7 +198933,7 @@
     "manualSelectable": true,
     "founded": "1992",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "John O'Donoghue",
     "leaderAsOf": "2026-12-01",
     "founders": [
@@ -198852,6 +198964,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2116749?oldid=2432327291",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 041 · Dáil nationwide, local elections in Killarney Municipal Area only",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -198998,7 +199115,7 @@
     "manualSelectable": true,
     "founded": "2018-12",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Carol Johnson",
     "leaderAsOf": "2026-12-01",
     "ideologies": [
@@ -199025,6 +199142,16 @@
         "label": "Electoral Commission (Ireland) · party register",
         "url": "https://www.electoralcommission.ie/app/uploads/2026/04/Register-of-Political-Parties-20-April-2026-ACT-website.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 048 · Dáil, European and local elections",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Irish_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 first preferences",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -199034,6 +199161,17 @@
         "votes": 884,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389029960",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2024 Irish general election",
+        "date": "2024-11-29",
+        "scope": "national",
+        "votes": 884,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 174,
+        "source": "https://en.wikipedia.org/wiki/2024_Irish_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://ipaw.ie",
@@ -199085,14 +199223,16 @@
     "regions": [],
     "nativeName": "Rabharta",
     "englishName": "Rabharta",
-    "aliases": [],
+    "aliases": [
+      "Rabharta (Munster and Leinster)"
+    ],
     "formerNames": [],
     "color": "#488A89",
     "status": "active",
     "manualSelectable": true,
     "founded": "2021-06-05",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Lorna Bogue",
     "leaderAsOf": "2026-12-08",
     "founders": [
@@ -199128,6 +199268,16 @@
         "label": "Electoral Commission (Ireland) · party register",
         "url": "https://www.electoralcommission.ie/app/uploads/2026/04/Register-of-Political-Parties-20-April-2026-ACT-website.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 045 · Local elections nationwide, Dáil in specified constituencies in Munster and Leinster, European elections in South and Dublin",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Irish_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 first preferences",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -199137,6 +199287,17 @@
         "votes": 626,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390247261",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2024 Irish general election",
+        "date": "2024-11-29",
+        "scope": "national",
+        "votes": 626,
+        "voteShare": 0.03,
+        "seats": 0,
+        "totalSeats": 174,
+        "source": "https://en.wikipedia.org/wiki/2024_Irish_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
@@ -199333,12 +199494,14 @@
     "regions": [],
     "nativeName": "United People",
     "englishName": "United People",
-    "aliases": [],
+    "aliases": [
+      "United People (UP)"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Jeffrey Rudd",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -199363,6 +199526,11 @@
         "label": "Electoral Commission (Ireland) · party register",
         "url": "https://www.electoralcommission.ie/app/uploads/2026/04/Register-of-Political-Parties-20-April-2026-ACT-website.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 050 · Dáil, European and local elections",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2015",
@@ -199373,7 +199541,8 @@
     ],
     "headquarters": [
       "Drogheda"
-    ]
+    ],
+    "abbreviation": "UP"
   },
   {
     "id": "il-abolish-income-tax",
@@ -209319,7 +209488,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -209337,8 +209506,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7233216?oldid=2570623837",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Manx Radio · campaign history",
+        "url": "https://www.manxradio.com/news/isle-of-man-news/tributes-paid-to-positive-action-group-founder/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "notes": "Public discussion and transparency campaign group. Its meetings do not imply that it fields election candidates."
   },
   {
     "id": "in-abjp",
@@ -238874,11 +239049,11 @@
     "aliases": [],
     "formerNames": [],
     "color": "#236192",
-    "status": "inactive",
+    "status": "defunct",
     "manualSelectable": true,
     "founded": "2021-07-16",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Mark Boleat",
     "ideologies": [
       "Conservative liberalism",
@@ -238908,21 +239083,34 @@
         "label": "Wikidata · statements (CC0)",
         "url": "https://www.wikidata.org/wiki/Q107566748",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Jersey Evening Post · dissolution",
+        "url": "https://jerseyeveningpost.com/news/2024/12/03/the-partys-over-jersey-alliance-officially-dissolved/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Jersey_general_election",
+        "label": "Wikipedia contributors · 2022 Jersey general election totals (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
         "election": "2022 Jersey general election",
-        "date": "2022",
-        "votes": 9480,
-        "seats": 8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389031996",
-        "checkedAt": "2026-12-24"
+        "date": "2022-06-22",
+        "votes": 9479,
+        "voteShare": 9.1,
+        "seats": 1,
+        "totalSeats": 49,
+        "source": "https://en.wikipedia.org/wiki/2022_Jersey_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
       "Jersey"
-    ]
+    ],
+    "dissolved": "2024-11"
   },
   {
     "id": "je-jeannot-party",
@@ -409464,6 +409652,376 @@
       {
         "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
         "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "gb-nir-resume",
+    "country": "GB",
+    "regions": [
+      "GB-NIR"
+    ],
+    "nativeName": "The Resume Party (NI)",
+    "englishName": "The Resume Party (NI)",
+    "abbreviation": "Resume",
+    "aliases": [
+      "Resume NI",
+      "Resume Party"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "leader": "Paul Simon Roberts",
+    "leaderAsOf": "2025-02-18",
+    "color": "#64748B",
+    "sources": [
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP14009",
+        "label": "Electoral Commission · Northern Ireland registration and officers, 18 February 2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.niassembly.gov.uk/globalassets/documents/raise/publications/2017-2022/2022/2422.pdf",
+        "label": "Northern Ireland Assembly · 2022 election report, table 5.1 and annex A",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.ark.ac.uk/elections/fa22.htm",
+        "label": "ARK Northern Ireland Elections · 2022 Assembly first preferences",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2022-05-05",
+        "election": "2022 Northern Ireland Assembly election",
+        "scope": "regional",
+        "votes": 13,
+        "seats": 0,
+        "totalSeats": 90,
+        "voteShare": 0.002,
+        "source": "https://www.ark.ac.uk/elections/fa22.htm",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "ie-irb-home-affairs",
+    "country": "IE",
+    "regions": [],
+    "nativeName": "IRB Home Affairs",
+    "englishName": "IRB Home Affairs",
+    "aliases": [],
+    "formerNames": [],
+    "status": "active",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "headquarters": [
+      "Doolin, County Clare"
+    ],
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "sources": [
+      {
+        "url": "https://www.electoralcommission.ie/media-release/irb-home-affairs-party-provisionally-registered-to-stand-candidates/",
+        "label": "An Coimisiún Toghcháin · application for local elections, 13 November 2026",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 058 · Local elections only",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "gg-gpi",
+    "country": "GG",
+    "regions": [],
+    "nativeName": "Guernsey Partnership of Independents",
+    "englishName": "Guernsey Partnership of Independents",
+    "abbreviation": "GPI",
+    "aliases": [],
+    "formerNames": [],
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founded": "2020",
+    "dissolved": "2021",
+    "sources": [
+      {
+        "label": "Guernsey Press · disbandment",
+        "url": "https://guernseypress.com/news/2021/09/01/guernsey-party-of-independents-disbands",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2020_Guernsey_general_election",
+        "label": "Wikipedia contributors · 2020 Guernsey general election totals (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://parliament.gg/parliamentary-business/billets/billet-xix-2021",
+        "label": "States of Guernsey · register and 2020 election review",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2020 Guernsey general election",
+        "date": "2020-10-07",
+        "votes": 153119,
+        "voteShare": 24.02,
+        "seats": 10,
+        "totalSeats": 38,
+        "source": "https://en.wikipedia.org/wiki/2020_Guernsey_general_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "gb-scottish-common",
+    "country": "GB",
+    "regions": [
+      "GB-SCT"
+    ],
+    "nativeName": "Scottish Common Party",
+    "englishName": "Scottish Common Party",
+    "abbreviation": "SCP",
+    "aliases": [],
+    "color": "#326E91",
+    "website": "https://scottishcommonparty.org.uk/",
+    "leader": "Muhammed Kamran Butt",
+    "leaderAsOf": "2026-11-02",
+    "status": "active",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "governmentRole": "extraparliamentary",
+    "sources": [
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP17976",
+        "label": "Electoral Commission · PP17976 · fielding areas and officers",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://scottishcommonparty.org.uk/",
+        "label": "Official website",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Scottish_Parliament_election",
+        "label": "Wikipedia contributors · 2026 Scottish Parliament election results (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.parliament.scot/msps/elections/2026-election-results",
+        "label": "Scottish Parliament · election returns",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Scottish Parliament election (list vote, total seats)",
+        "date": "2026-05-07",
+        "scope": "regional",
+        "votes": 1557,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 129,
+        "source": "https://en.wikipedia.org/wiki/2026_Scottish_Parliament_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "gb-scottish-rural",
+    "country": "GB",
+    "regions": [
+      "GB-SCT"
+    ],
+    "nativeName": "Scottish Rural Party",
+    "englishName": "Scottish Rural Party",
+    "abbreviation": "SRP",
+    "aliases": [],
+    "color": "#567D46",
+    "leader": "Alexander Fletcher",
+    "leaderAsOf": "2026-05-07",
+    "status": "active",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "governmentRole": "extraparliamentary",
+    "sources": [
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP18194",
+        "label": "Electoral Commission · PP18194 · fielding areas and officers",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Scottish_Parliament_election",
+        "label": "Wikipedia contributors · 2026 Scottish Parliament election results (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.parliament.scot/msps/elections/2026-election-results",
+        "label": "Scottish Parliament · election returns",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Scottish Parliament election (list vote, total seats)",
+        "date": "2026-05-07",
+        "scope": "regional",
+        "votes": 772,
+        "voteShare": 0.03,
+        "seats": 0,
+        "totalSeats": 129,
+        "source": "https://en.wikipedia.org/wiki/2026_Scottish_Parliament_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "gb-freedom-alliance",
+    "country": "GB",
+    "regions": [
+      "GB-ENG",
+      "GB-SCT",
+      "GB-WLS",
+      "GB-CON",
+      "GB-NE",
+      "GB-YKS"
+    ],
+    "nativeName": "Freedom Alliance",
+    "englishName": "Freedom Alliance",
+    "abbreviation": "FA",
+    "aliases": [],
+    "color": "#704A91",
+    "website": "https://www.freedomalliance.co.uk/",
+    "leader": "Martin Davies",
+    "leaderAsOf": "2026-12-06",
+    "status": "active",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "governmentRole": "extraparliamentary",
+    "sources": [
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP17509",
+        "label": "Electoral Commission · PP17509 · fielding areas and officers",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.freedomalliance.co.uk/",
+        "label": "Official website",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Scottish_Parliament_election",
+        "label": "Wikipedia contributors · 2026 Scottish Parliament election results (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.parliament.scot/msps/elections/2026-election-results",
+        "label": "Scottish Parliament · election returns",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Scottish Parliament election (constituency vote)",
+        "date": "2026-05-07",
+        "scope": "regional",
+        "votes": 212,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 129,
+        "source": "https://en.wikipedia.org/wiki/2026_Scottish_Parliament_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2024 United Kingdom general election",
+        "date": "2024-07-04",
+        "scope": "national",
+        "votes": 895,
+        "voteShare": 0.0031,
+        "seats": 0,
+        "totalSeats": 650,
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "gb-open-party",
+    "country": "GB",
+    "regions": [
+      "GB-ENG",
+      "GB-SCT",
+      "GB-WLS",
+      "GB-CON",
+      "GB-NE",
+      "GB-YKS"
+    ],
+    "nativeName": "Open Party",
+    "englishName": "Open Party",
+    "abbreviation": "OP",
+    "aliases": [
+      "Plaid Agored",
+      "The Open Party",
+      "Y Blaid Agored"
+    ],
+    "color": "#148081",
+    "website": "https://www.openparty.uk/",
+    "leader": "Richard Hadwin",
+    "leaderAsOf": "2026-05-20",
+    "status": "active",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "governmentRole": "extraparliamentary",
+    "sources": [
+      {
+        "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP17475",
+        "label": "Electoral Commission · PP17475 · fielding areas and officers",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.openparty.uk/",
+        "label": "Official website",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Senedd_election",
+        "label": "Wikipedia contributors · 2026 Senedd election results (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://senedd.wales/how-we-work/our-role/future-senedd-reform/frequently-asked-questions/",
+        "label": "Senedd · seats won in 2026",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Senedd election",
+        "date": "2026-05-07",
+        "scope": "regional",
+        "votes": 684,
+        "voteShare": 0.05,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://en.wikipedia.org/wiki/2026_Senedd_election",
         "checkedAt": "2026-12-26"
       }
     ]

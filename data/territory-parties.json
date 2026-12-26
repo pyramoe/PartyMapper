@@ -7615,6 +7615,11 @@
         "label": "Reform Jersey · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389018731",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2022_Jersey_general_election",
+        "label": "Wikipedia contributors · 2022 Jersey general election totals (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "representation": {
@@ -7628,6 +7633,16 @@
         "voteShare": null,
         "seats": 7,
         "source": "https://www.policy.je/papers/2026-general-election/"
+      },
+      {
+        "election": "2022 Jersey general election",
+        "date": "2022-06-22",
+        "votes": 12751,
+        "voteShare": 12.3,
+        "seats": 10,
+        "totalSeats": 49,
+        "source": "https://en.wikipedia.org/wiki/2022_Jersey_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "color": "#01547C",
@@ -7730,7 +7745,7 @@
       "Liberalism"
     ],
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "sources": [
       {
@@ -7763,6 +7778,11 @@
       {
         "url": "https://guernseypress.com/opinion/2025/04/14/gavin-st-pier-it-is-time-to-move-guernsey-forward",
         "label": "Guernsey Press · launch by five people, account by the party leader"
+      },
+      {
+        "label": "Guernsey Press · membership and origins",
+        "url": "https://guernseypress.com/news/2026/09/02/deputy-rochester-joins-forward-guernsey-party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "representation": {
@@ -7775,7 +7795,9 @@
         "election": "States of Deliberation election",
         "voteShare": 7.34,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2025_Guernsey_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Guernsey_general_election",
+        "votes": 31731,
+        "totalSeats": 38
       }
     ],
     "color": "#00C1B7",
@@ -7800,7 +7822,7 @@
       }
     ],
     "position": "centre",
-    "notes": "Forward Guernsey launched on 11 April 2025 and adopted the Future Guernsey manifesto. Its ideology and position are taken from Future Guernsey, the successor of the Guernsey Partnership of Independents.",
+    "notes": "Forward Guernsey launched in April 2025 with a manifesto developed by Future Guernsey. Its search aliases include earlier related groups. The Partnership of Independents contested the 2020 election separately and disbanded in 2021. Sally Rochester joined the three elected Forward deputies in September 2026.",
     "leader": "Gavin St Pier",
     "predecessors": [
       "Future Guernsey"
@@ -7875,7 +7897,9 @@
         "date": "2021-09-23",
         "voteShare": 3.33,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
+        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election",
+        "votes": 1964,
+        "totalSeats": 24
       }
     ],
     "leader": "Lamara Craine",
@@ -7974,7 +7998,9 @@
         "date": "2021-09-23",
         "voteShare": 5.1,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
+        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election",
+        "votes": 3006,
+        "totalSeats": 24
       }
     ],
     "governmentRole": "main-government",
@@ -8049,7 +8075,9 @@
         "date": "2021-09-23",
         "voteShare": 5.33,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election"
+        "source": "https://en.wikipedia.org/wiki/2021_Manx_general_election",
+        "votes": 3138,
+        "totalSeats": 24
       }
     ],
     "sourceNotes": [
@@ -8069,7 +8097,7 @@
       "Christian democracy"
     ],
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "sources": [
       {
@@ -8085,6 +8113,16 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390335067",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website and programme",
+        "url": "https://transformiom.com/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Manx Radio · new party in Douglas Central",
+        "url": "https://motorsport.manxradio.com/news/isle-of-man-news/eighth-candidate-to-stand-for-douglas-central/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "color": "#C80115",
@@ -8102,7 +8140,9 @@
         "totalSeats": 24,
         "source": "https://en.wikipedia.org/wiki/2026_Manx_general_election"
       }
-    ]
+    ],
+    "website": "https://transformiom.com/",
+    "founded": "2026"
   },
   {
     "id": "im-change",
@@ -8116,7 +8156,7 @@
       "Anti-environmentalism"
     ],
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "sources": [
       {
@@ -8141,6 +8181,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, position, article",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390731418",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Party website and programme",
+        "url": "https://change.co.im/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "color": "#297887",
@@ -8174,7 +8219,8 @@
     "position": "right",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/The_Change_Movement_(Isle_of_Man)"
-    ]
+    ],
+    "website": "https://change.co.im/"
   },
   {
     "id": "gi-gslp",

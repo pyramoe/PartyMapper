@@ -5502,7 +5502,7 @@
     "secondaryColors": [],
     "founded": "1970",
     "status": "active",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Communism",
       "Marxism",
@@ -5554,6 +5554,11 @@
         "label": "Wikipedia · party history and language links (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389288820",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx",
+        "label": "An Coimisiún Toghcháin · Register of Political Parties, 7 December 2026 · PPR 047 · Dáil, European and local elections",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -58975,6 +58980,11 @@
         "label": "Socialist Equality Party (Vereinigtes Königreich) · Wikipedia infobox",
         "url": "https://de.wikipedia.org/w/index.php?oldid=258058381",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -58997,7 +59007,20 @@
       "https://de.wikipedia.org/wiki/Socialist_Equality_Party_(Vereinigtes_K%C3%B6nigreich)"
     ],
     "color": "#960018",
-    "leader": "Chris Marsden"
+    "leader": "Chris Marsden",
+    "results": [
+      {
+        "election": "2024 United Kingdom general election",
+        "date": "2024-07-04",
+        "scope": "national",
+        "votes": 239,
+        "voteShare": 0.0008,
+        "seats": 0,
+        "totalSeats": 650,
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "gb-org-1124",
@@ -59206,6 +59229,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · headquarters, successors, predecessors, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389036505",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "label": "UK Parliament · 2024 results by party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q124134879",
@@ -59243,9 +59271,13 @@
       {
         "election": "2024 United Kingdom general election",
         "date": "2024-07-04",
-        "voteShare": 0.8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389036505",
-        "checkedAt": "2026-12-24"
+        "voteShare": 0.0021,
+        "source": "https://electionresults.parliament.uk/general-elections/6/political-parties",
+        "checkedAt": "2026-12-26",
+        "scope": "national",
+        "votes": 595,
+        "seats": 0,
+        "totalSeats": 650
       }
     ],
     "verifiedAt": "2026-12-24"

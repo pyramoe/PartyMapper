@@ -85,6 +85,9 @@ const positionLabel = (position) => String(position ?? "").replace(/^./u, (chara
 const isEpElection = (entry) => /european parliament/i.test(String(entry?.election ?? ""));
 const isPresidentialElection = (entry) => /\bpresidential\b/i.test(String(entry?.election ?? ""));
 const REGIONAL_PARLIAMENT_RULES = {
+  "GB-SCT": { election: /Scottish Parliament/i, chamber: /Scottish Parliament/i },
+  "GB-WLS": { election: /Senedd|Welsh Assembly/i, chamber: /Senedd|Welsh Assembly/i },
+  "GB-NIR": { election: /Northern Ireland Assembly/i, chamber: /Northern Ireland Assembly/i },
   "IQ-KR": { election: /kurdistan region/i, chamber: /kurdistan region parliament/i },
 };
 // A territory whose list shows the seats and results of its own parliament.
