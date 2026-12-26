@@ -22658,7 +22658,8 @@
       "https://en.wikipedia.org/wiki/Keystone_Party_of_Manitoba"
     ],
     "website": "https://keystonepartymb.ca/",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "ca-nb-pa",
@@ -27990,7 +27991,8 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Guadeloupe_Communist_Party"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "gp-uplg",
@@ -30827,7 +30829,8 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/RAIZ"
     ],
-    "website": "https://raizaruba.com/"
+    "website": "https://raizaruba.com/",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "aw-a21",
@@ -42982,10 +42985,21 @@
     "founded": "2012",
     "position": "left",
     "regions": [],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Junta Central Electoral · recognized parties and officers, December 2024, p. 14",
+        "url": "https://jce.gob.do/portaltransparencia/DesktopModules/Bring2mind/DMX/API/Entries/Download?PortalId=1&TabId=190&command=core_download&entryid=31650#page=14",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "aliases": [
+      "Partido Patria para Todos y Todas"
+    ],
+    "leader": "Fulgencio Marcelo Severino Cruz (president)",
+    "leaderAsOf": "2024-12-18"
   },
   {
     "id": "do-pacoredo",
@@ -60073,6 +60087,16 @@
       {
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · Partidos políticos de Guatemala, ideologies and positions",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176751202"
+      },
+      {
+        "label": "FIRMES · official website",
+        "url": "https://firmes.gt/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "englishName": "Firm",
@@ -60090,7 +60114,9 @@
       "Pragmatism",
       "Liberal conservatism",
       "Conservatism"
-    ]
+    ],
+    "website": "https://firmes.gt/",
+    "color": "#C8212B"
   },
   {
     "id": "gt-poder",
@@ -60124,6 +60150,11 @@
       {
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · Partidos políticos de Guatemala, ideologies and positions",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176751202"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "ideologies": [
@@ -60139,7 +60170,8 @@
     "leader": "Walfre Oswaldo Lara Matute (secretary-general)",
     "leaderAsOf": "2026-12-14",
     "englishName": "Party of Opportunities and Development",
-    "position": "centre-right"
+    "position": "centre-right",
+    "color": "#1C3769"
   },
   {
     "id": "gt-ppcd",
@@ -60168,6 +60200,11 @@
       {
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · Partidos políticos de Guatemala, ideologies and positions",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176751202"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "membership": {
@@ -60186,7 +60223,8 @@
       "Social democracy",
       "Humanism",
       "Socialism"
-    ]
+    ],
+    "color": "#172B51"
   },
   {
     "id": "gt-jaguar",
@@ -60215,6 +60253,11 @@
       {
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · Partidos políticos de Guatemala, ideologies and positions",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176751202"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "membership": {
@@ -60230,7 +60273,9 @@
     "ideologies": [
       "Liberal conservatism",
       "Conservatism"
-    ]
+    ],
+    "englishName": "Jaguar",
+    "color": "#165698"
   },
   {
     "id": "gt-xg",
@@ -60259,6 +60304,11 @@
       {
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · Partidos políticos de Guatemala, ideologies and positions",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176751202"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "membership": {
@@ -60275,7 +60325,9 @@
       "Economic liberalism",
       "Humanism",
       "Pragmatism"
-    ]
+    ],
+    "englishName": "XGuate",
+    "color": "#46B8E7"
   },
   {
     "id": "gt-pc",
@@ -60333,7 +60385,8 @@
     },
     "headquarters": [
       "Guatemala City"
-    ]
+    ],
+    "englishName": "Citizen Prosperity"
   },
   {
     "id": "gt-nt",
@@ -60362,6 +60415,11 @@
       {
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · Partidos políticos de Guatemala, ideologies and positions",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176751202"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "membership": {
@@ -60379,7 +60437,8 @@
       "Social conservatism",
       "Pragmatism",
       "Conservatism"
-    ]
+    ],
+    "color": "#1075B9"
   },
   {
     "id": "gt-servir",
@@ -60420,6 +60479,11 @@
       {
         "label": "Wikidata · Servir",
         "url": "https://www.wikidata.org/wiki/Q135069793"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "englishName": "Serve",
@@ -60446,7 +60510,8 @@
     "founded": "2023-11-05",
     "founders": [
       "Carlos Pineda"
-    ]
+    ],
+    "color": "#5EC2E7"
   },
   {
     "id": "gt-fg",
@@ -60550,6 +60615,11 @@
       {
         "label": "Spanish Wikipedia (CC BY-SA 4.0) · Partidos políticos de Guatemala, ideologies and positions",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176751202"
+      },
+      {
+        "label": "Tribunal Supremo Electoral · approximate map color from registered symbol, 16 November 2026",
+        "url": "https://tse.org.gt/images/descargas/LPP16112026.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "englishName": "Dignity",
@@ -60566,7 +60636,8 @@
     "ideologies": [
       "Plurinationalism",
       "Indigenism"
-    ]
+    ],
+    "color": "#D81B24"
   },
   {
     "id": "bb-fod",

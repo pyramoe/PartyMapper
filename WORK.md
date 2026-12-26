@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Active party profiles and artwork, 27 December 2026
+
+Added sourced profile fields across 29 UK entries, 26 Americas and world entries and five additional profiles. Added 19 new PNG files and linked 23 Sri Lankan records to 22 distinct election symbols, including three files already on disk. No statuses or IDs changed. Regenerated the base catalog coverage report. The import preview preserved all existing IDs. All 372 unit tests, all nine isolated offline browser suites and the Pages build passed. Earlier Chromium startup and desktop reload timeouts cleared in standalone checks and complete runs.
+
+Run `node scripts/active-coverage.mjs > active-report.json` for the editor's canonical active IDs and their missing fields. The audit checks native name, country, color, verification date, source link, founding date, website, ideology, position and preferred local artwork. It fails on unexpected artwork paths or missing or corrupt files. Add `--strict` to fail on any remaining gap. [Coverage](COVERAGE.md) details the unresolved fields and source limitations.
+
 ## International members and affiliates, 27 December 2026
 
 Added 13 catalog profiles and 69 party–international pairs. The archive now connects the London Bureau to 21 profiles and the Labour and Socialist International to 49. Preserved observer status for the German Communist Party Opposition and kept the Quebec section of Socialist Alternative distinct from the Canadian organization.

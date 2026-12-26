@@ -2762,7 +2762,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392294045",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "au-heart",
@@ -6590,6 +6591,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q22079712?oldid=2527419000",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "NZ Outdoors & Freedom · party board",
+        "url": "https://nzofp.co.nz/our-board",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
@@ -6627,7 +6633,8 @@
         "voteShare": 0.06
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://nzofp.co.nz/"
   },
   {
     "id": "nz-sc",
@@ -9962,7 +9969,8 @@
     "successors": [
       "Tax Cuts Japan",
       "Tax Cuts Japan and Yukoku Alliance"
-    ]
+    ],
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "jp-net",
@@ -11823,7 +11831,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391552922",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "kr-nrp",
@@ -12673,7 +12682,8 @@
       "https://ko.wikipedia.org/wiki/%EC%82%AC%ED%9A%8C%EB%B3%80%ED%98%81%EB%85%B8%EB%8F%99%EC%9E%90%EB%8B%B9"
     ],
     "website": "https://rp.jinbo.net/",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "kr-mts",
@@ -34058,7 +34068,8 @@
     "membership": {
       "count": 71477,
       "date": "2025-02-24"
-    }
+    },
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "bo-mnr",
@@ -58030,7 +58041,9 @@
     "nativeName": "Hau Māʻohi",
     "englishName": "Hau Māʻohi",
     "abbreviation": "HM",
-    "aliases": [],
+    "aliases": [
+      "Hau Ma'ohi - Paix et Nation Polynésienne"
+    ],
     "formerNames": [],
     "founded": "2016",
     "status": "active",
@@ -58045,7 +58058,15 @@
     "secondaryColors": [],
     "regions": [],
     "parliamentaryRepresentation": [],
-    "sources": []
+    "sources": [
+      {
+        "label": "TNTV · territorial campaign and leadership, 19 March 2023",
+        "url": "https://www.tntvnews.pf/polynesie/politique/territoriales/territoriales-hau-maohi-se-lance-sans-te-nati-et-here-aia/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Tauhiti Nena",
+    "leaderAsOf": "2023-03-19"
   },
   {
     "id": "pf-hotuatau",
@@ -125875,7 +125896,8 @@
     "qid": "Q7893745",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Unity_(Uzbekistan)"
-    ]
+    ],
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "uz-haqiqat",
@@ -152988,12 +153010,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/New_Youth_Forum",
         "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "新青年論壇 · organizational history and website",
+        "url": "https://www.nyforum.hk/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "qid": "Q7015163"
+    "qid": "Q7015163",
+    "website": "https://www.nyforum.hk/",
+    "founded": "2000"
   },
   {
     "id": "hk-rtpl",
@@ -184624,7 +184653,8 @@
     "headquarters": [
       "Lucknow"
     ],
-    "qid": "Q110661051"
+    "qid": "Q110661051",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "in-wpi",
@@ -210696,7 +210726,8 @@
     "qid": "Q98389907",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Sive_Siyinqaba_National_Movement"
-    ]
+    ],
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "sz-snpp",
@@ -212089,7 +212120,8 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Restoration_Party_(Zambia)"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "zm-ndc",
@@ -219391,7 +219423,8 @@
     "headquarters": [
       "Mogadishu"
     ],
-    "qid": "Q104871484"
+    "qid": "Q104871484",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "so-dps",
@@ -220694,7 +220727,8 @@
       "Fentahun Zere'atsion",
       "Mulugeta Hagos",
       "Zeru Gesese"
-    ]
+    ],
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "et-baytona",
@@ -225531,7 +225565,8 @@
     "successors": [
       "Progressive Union for Renewal"
     ],
-    "qid": "Q5255784"
+    "qid": "Q5255784",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "bj-rb",
@@ -230631,7 +230666,8 @@
       "Democratic Alliance of Rwanda"
     ],
     "qid": "Q7887686",
-    "website": "https://www.fdu-rwanda.com/"
+    "website": "https://www.fdu-rwanda.com/",
+    "leaderAsOf": "2026-12-24"
   },
   {
     "id": "rw-rnc",
@@ -253268,13 +253304,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ambazonia_Governing_Council",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Ambazonia Governing Council · landing page",
+        "url": "https://agovc.org/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "founded": "2013",
-    "qid": "Q63457502"
+    "qid": "Q63457502",
+    "website": "https://agovc.org/"
   },
   {
     "id": "co-eln",

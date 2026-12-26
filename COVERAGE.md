@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Active profiles and offline artwork, 27 December 2026
+
+With an empty personal workspace, 4,031 of 8,911 canonical active entries have all the fields checked by [the active profile audit](scripts/active-coverage.mjs). These include organizations and alliances. Of the 4,880 entries with gaps, 3,702 lack a website, 2,168 lack artwork, 1,676 lack position, 1,489 lack ideology, 1,447 lack a founding date, 1,134 lack a color, 665 lack a verification date and six lack a source link. Counts overlap. Field presence does not establish accuracy, recent activity or applicability. The base catalog report counts a different stage of merging.
+
+The [Sri Lankan electoral symbols](https://commons.wikimedia.org/wiki/Category:Symbols_of_political_parties_in_Sri_Lanka) cover 23 active IDs. They are ballot symbols, which may differ from organizational logos. The index credits Geoarthouse1124 and records each file's license. Two Mawbima Janatha Pakshaya entries retain separate IDs. The audit excludes generated monograms and checks all 6,454 distinct preferred files against their SHA-256 filenames.
+
+UK additions draw on party sites and histories. Localism reflects explicit support for local decisions. Registration alone does not establish formation. [New Youth Forum](https://www.nyforum.hk/) dates its formation to 2000. [TNTV](https://www.tntvnews.pf/polynesie/politique/territoriales/territoriales-hau-maohi-se-lance-sans-te-nati-et-here-aia/) documents Hau Ma'ohi leadership in March 2023. Eight Guatemalan map colors approximate [registered symbols](https://tse.org.gt/images/descargas/LPP16112026.pdf). Leadership observation dates record when sources were checked or published.
+
+The six active records without source links are mx-sep, mx-nci, mx-ls, mx-pcr, cu-pro and py-pnr. Similar names and foreign affiliates do not establish identity. Current activity needs individual review.
+
 ## International roster comparison, 27 December 2026
 
 Across 232 organizations, 5,525 of 5,712 party pairs have some roster or source evidence. The 187 labels without party-specific evidence remain open. There are also 189 separate affiliate records. These figures include historical, disputed and indirect links. They cannot establish that all current members are present.
