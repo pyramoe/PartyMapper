@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Parliamentary logo search, 26 December 2026
+
+Added 15 local files. Fourteen replace initials. Serbia’s BOSS already had PPDB artwork and now uses the [original transparent party emblem](https://www.boss.org.rs/). The index preserves earlier records and gives the source, evidence and reuse status for each new file. The two Papua New Guinea emblems come from a [low-resolution logo sheet](https://devpolicy.org/parliamentary-fragmentation-in-png-202100319-1/). Armenia’s New Era emblem comes from the final page of its [registered charter](https://personal-legal-old.azdarar.am/announcments/org/45/01632621/).
+
+Corrected both the reviewed C/Z match and the built Navarre chamber to use the existing Contigo Navarra–Zurekin Nafarroa profile and artwork. The [regional parliament](https://parlamentodenavarra.es/es/composicion-organos/gp-contigo-navarra-zurekin-nafarroa) confirms the identity. All three seats and the government designation stay unchanged.
+
+Checked the displayed artwork with the empty-workspace catalog and preferredLogo, including PPDB and aliases. The remaining gaps are recorded in COVERAGE.md. The [CEI ballot for Le Buffle](https://www.cei.ci/wp-content/uploads/2025/11/052.pdf#page=1) contains a watermarked stock picture. Kept initials there and where only unclear photos, former organizations or similarly named parties could be found.
+
 ## Communist party profiles, 26 December 2026
 
 Added the Partido Comunista Argentino that publishes *Orientación* separately from the Partido Comunista de la Argentina. Its January 2023 statement distinguishes the two names. Signing a joint declaration under “Other Parties” does not establish IMCWP membership.
