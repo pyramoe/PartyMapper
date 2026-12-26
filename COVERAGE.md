@@ -1,5 +1,33 @@
 # Party data coverage
 
+## International review of party and conference records, 26 December 2026
+
+Of 5,593 party–international pairs, 5,321 have at least one source or roster entry. All 232 organizations have links. For 166 organizations every pair has some evidence. For 159 of those, no pair is classified as uncertain. These counts include indirect connections, historical events and evidence against an affiliation. They do not measure verified current membership.
+
+The latest review added 105 observations for 104 pairs. Of 338 previously unsupported labels, 66 gained sources. Two of those sources remain inconclusive. Another 29 observations replaced an uncertain classification with a more specific finding, retaining the original source. Nine connections are new to the catalog. For the Kenyan party, two observations document separate contacts with Pan Africanism Today.
+
+| Outcome for the original 869 labels | Pairs |
+| --- | ---: |
+| Member, associate, observer, affiliate or former status, including historical records | 56 |
+| Listing without precise grade | 172 |
+| Attendance, representation, signature, cooperation or informal contact | 95 |
+| Lineage or alignment | 12 |
+| Individual or indirect connection | 108 |
+| Negative evidence during the period covered | 2 |
+| Same organization recorded in both catalogs | 1 |
+| Inconclusive | 151 |
+| Label only | 272 |
+
+[Mexico’s Chamber of Deputies](https://www.diputados.gob.mx/sedia/sia/spe/SPE-CI-A-11-09.pdf#page=50) lists Movimiento Bolivia Libre and Partido Roldosista Ecuatoriano in its COPPPAL membership register. The [ILPS guest list](https://peoplesstruggle.org/en/list-of-guest-delegations/) identifies a guest delegation. [Patriots Network event reports](https://patriots.network/event-medell-n-2025) distinguish conference support from membership. A listed speaker may not have attended. Individual links to WACL, the predecessor of WLFD, may predate the person’s party. Historical activity in a country does not establish a current national chapter.
+
+The largest unresolved groups are ICAPP (68 inconclusive and six labels) and Global Greens (28 inconclusive and 32 labels). Patriots Network has three inconclusive pairs and two labels left. All six remaining country labels for Hizb ut-Tahrir have sources, including one contested attribution in Azerbaijan. Three of its country records remain inconclusive. Run `node scripts/international-coverage.mjs` for current IDs.
+
+### Founding dates
+
+Fifteen profiles still have no verified founding year. The Greek and Finnish sources discussed below now appear in the relevant profiles. [Norway’s register](https://virksomhet.brreg.no/nb/oppslag/enheter/914248000) identifies the Conservative Group’s legal association. [Proff](https://www.proff.no/selskap/den-konservative-gruppen-i-nordisk-r%C3%A5d/oslo/medlemsorganisasjoner/IF4BI9S10PU) reports formation on 24 September 2013 and registration on 11 December 2014. The [2012 Nordic Council guide](https://norden.diva-portal.org/smash/get/diva2%3A702424/FULLTEXT01.pdf#page=20) already names the parliamentary group, so neither legal date establishes when it began.
+
+Earlier reviews below preserve their original totals.
+
 ## International sources and remaining gaps, 26 December 2026
 
 The catalog covers 232 internationals and 5,584 party–international pairs. Of these, 5,246 have a roster entry or a sourced observation. This includes negative evidence and reports of contact. The remaining 338 have only a label. The [coverage report script](scripts/international-coverage.mjs) lists the affected party IDs for each organization.

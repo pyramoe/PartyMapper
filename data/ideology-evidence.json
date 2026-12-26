@@ -1385,6 +1385,16 @@
     "url": "https://web.archive.org/web/20161224131949/http://africappc.net:80/en/?cat=5",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Conference statement (1985)",
+    "note": "WACL’s Dallas communiqué called for support for UNITA. The appeal was unilateral and does not establish membership.",
+    "url": "https://diasporiana.org.ua/wp-content/uploads/books/14395/file.pdf#page=383",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -3645,6 +3655,17 @@
     "url": "http://www.theicapp.org/upload/icapp_new/content/16837703421.pdf",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Individual chapter role (2026)",
+    "note": "Andrew John Clyde Landeryou, previously active in Australian Labor politics, was listed as the Australian chapter president. No representation of Labor is indicated.",
+    "url": "https://howlife.cna.com.tw/life/20260923s002.aspx",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "identitySource": "https://www.brisbanetimes.com.au/national/union-official-claims-asmar-gang-created-slush-fund-to-influence-labor-appointments-20240925-p5kdbd.html"
    }
   ]
  },
@@ -4041,7 +4062,19 @@
     "sourceType": "official"
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ict",
+    "relationship": "informal",
+    "role": "Sympathiser group for Oceania",
+    "note": "The ICT identifies Internationalist Communists Oceania as its sympathiser group for Australia, New Zealand and the rest of Oceania.",
+    "url": "https://www.leftcom.org/en/articles/2020-10-07/in-times-of-lockdown-how-to-contact-and-work-towards-joining-the-cwo",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
  },
  "au-independent-eff": {
   "checkedAt": "2026-12-24",
@@ -4238,6 +4271,17 @@
     "url": "http://www.theicapp.org/upload/icapp_new/content/16792626441.pdf",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Executive meeting attendee (1992)",
+    "note": "ABN Correspondence lists Victorian Liberal politician Bruce Skeggs at the joint WLFD and Asian-Pacific executive meetings in Taiwan.",
+    "url": "https://www.voltairenet.org/IMG/pdf/abn_correspondence_1992.pdf#page=34",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "identitySource": "https://www.parliament.vic.gov.au/4afc6b/globalassets/hansard-historical-documents/weekly/1996/19961112-19961113-hansard-lc.pdf#page=130"
    }
   ]
  },
@@ -8365,13 +8409,23 @@
   "relationships": [
    {
     "international": "epp",
-    "relationship": "uncertain",
+    "relationship": "indirect",
     "period": "current",
-    "role": "PPDB listing only",
-    "note": "PPDB lists euEPP among the party’s alliances. This secondary record does not verify membership or its dates.",
-    "url": "https://platelru.github.io/ppdb/party/bgDB/",
-    "sourceType": "ppdb",
-    "checkedAt": "2026-12-26"
+    "role": "Constituent party link",
+    "note": "The source names Democrats for a Strong Bulgaria, a constituent of Democratic Bulgaria. It does not list the electoral alliance as a separate member.",
+    "url": "https://www.epp.eu/parties-and-partners/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "epp",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "PPDB listing only",
+     "note": "PPDB lists euEPP among the party’s alliances. This secondary record does not verify membership or its dates.",
+     "url": "https://platelru.github.io/ppdb/party/bgDB/",
+     "sourceType": "ppdb",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -9132,13 +9186,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Revival leader Kostadin Kostadinov took part in the Patriots Network conference in Sofia in February 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-sofia",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -16243,6 +16307,16 @@
     "url": "https://www.blackrosefed.org/solidarity-with-the-struggle-against-war-in-sudan/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "anarkismo",
+    "relationship": "indirect",
+    "role": "Connection through the successor network",
+    "note": "The history of Anarkismo lists this group in the International Coordination of Organized Anarchism, which maintains Anarkismo.net. The later roster does not establish membership in the earlier network.",
+    "url": "https://theanarchistlibrary.org/library/miguel-g-gomez-anarkismo-net-20-years-of-networking",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -17360,6 +17434,16 @@
     "note": "Named among ICOA member signatories in December 2025.",
     "url": "https://www.blackrosefed.org/solidarity-with-the-struggle-against-war-in-sudan/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "anarkismo",
+    "relationship": "indirect",
+    "role": "Connection through the successor network",
+    "note": "The history of Anarkismo lists this group in the International Coordination of Organized Anarchism, which maintains Anarkismo.net. The later roster does not establish membership in the earlier network.",
+    "url": "https://theanarchistlibrary.org/library/miguel-g-gomez-anarkismo-net-20-years-of-networking",
+    "sourceType": "independent",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -18721,6 +18805,18 @@
     "url": "https://en.wikipedia.org/w/index.php?oldid=1393122344",
     "sourceType": "wikipedia",
     "note": "The source describes the party as a whole, of which this is the local section."
+   }
+  ],
+  "relationships": [
+   {
+    "international": "idu",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "Taiwan party listing",
+    "note": "The IDU lists the Nationalist Party (KMT) under Taiwan. It does not confirm separate membership for the mainland record.",
+    "url": "https://idu.org/members/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -22477,13 +22573,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "AfD politicians Dimitri Schulz and Harald Weyel took part in the Patriots Network conference in Sofia in February 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-sofia",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -22694,6 +22800,16 @@
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Legislator at conference (1983)",
+    "note": "Die Tageszeitung reports that Markus Berger of the CDU parliamentary group travelled to Taiwan for the WACL congress.",
+    "url": "https://taz.de/Die-Helfer-der-Killer-im-Zweireiher/%211839513/",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -22874,6 +22990,16 @@
     "note": "Named among ICOA member signatories in December 2025.",
     "url": "https://www.blackrosefed.org/solidarity-with-the-struggle-against-war-in-sudan/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "anarkismo",
+    "relationship": "indirect",
+    "role": "Connection through the successor network",
+    "note": "The history of Anarkismo lists this group in the International Coordination of Organized Anarchism, which maintains Anarkismo.net. The later roster does not establish membership in the earlier network.",
+    "url": "https://theanarchistlibrary.org/library/miguel-g-gomez-anarkismo-net-20-years-of-networking",
+    "sourceType": "independent",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -23849,7 +23975,29 @@
     "note": "ParlGov party family: Christian democracy."
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "epp",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "Constituent party link",
+    "note": "The source names the CDU and CSU separately. It does not list the electoral alliance as a separate member.",
+    "url": "https://www.epp.eu/parties-and-partners/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "idu",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "Constituent party link",
+    "note": "The source names the CDU and CSU separately. It does not list the electoral alliance as a separate member.",
+    "url": "https://idu.org/members/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
+   }
+  ]
  },
  "de-zentrum": {
   "checkedAt": "2026-12-24",
@@ -23866,7 +24014,19 @@
     "note": "ParlGov party family: Christian democracy."
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "ecpp",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Reported former member",
+    "note": "The German-language account lists the German Centre Party among former members of the European Christian Political Movement.",
+    "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Christliche_Politische_Partei",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26"
+   }
+  ]
  },
  "dj-ard": {
   "checkedAt": "2026-12-24",
@@ -25227,6 +25387,18 @@
     "sourceType": "web",
     "note": "Rated Eurosceptic by country experts in The PopuList 4.0."
    }
+  ],
+  "relationships": [
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Party member at congress (1988)",
+    "note": "Der rechte rand reports that Pia Kjærsgaard attended a WACL congress while a member of the Progress Party. This is an individual appearance.",
+    "url": "https://www.der-rechte-rand.de/wp-content/uploads/drr135.pdf#page=27",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
   ]
  },
  "dk-radical-socialists": {
@@ -25643,13 +25815,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Rafael Paz, the party’s National District president took part in the Patriots Network conference in Santo Domingo in November 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-international-conference-in-santo-domingo",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -25915,6 +26097,16 @@
     "note": "Member",
     "url": "https://uplalatinoamerica.org/miembros/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "patriots-network",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "PQDC president Elías Wessin Chávez took part in the Patriots Network conference in Santo Domingo in November 2026.",
+    "url": "https://patriots.network/news-santo-domingo-conference",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -26926,6 +27118,18 @@
     "confidence": "medium",
     "url": "https://es.wikipedia.org/w/index.php?oldid=176226831",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "copppal",
+    "relationship": "member",
+    "role": "Member in the parliamentary register",
+    "note": "The Mexican Chamber of Deputies study lists Partido Roldosista Ecuatoriano in the Ecuador entry of section 4, the COPPPAL member directory.",
+    "url": "https://www.diputados.gob.mx/sedia/sia/spe/SPE-CI-A-11-09.pdf",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -31013,13 +31217,23 @@
   "relationships": [
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "People’s Power MP Eka Sepashvili took part in the Patriots Network conference in Sofia in February 2026.",
+    "url": "https://imedi.ge/ge/politika/425940/eka-sepashvili-bulgaretis-dedaqalaq-sopiashi-organizatsia-patriotta-gaertianebis-patriots-network--saertashoriso-konperentsiaze-sitkvit-gamovida",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -33106,6 +33320,18 @@
     "url": "https://tr.wikipedia.org/w/index.php?oldid=38795915",
     "sourceType": "wikipedia"
    }
+  ],
+  "relationships": [
+   {
+    "international": "iem",
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Movement representative at party congress",
+    "note": "Aydınlık reports that International Eurasian Movement representative Valeriy Karovin spoke at a Vatan Party congress.",
+    "url": "https://www.aydinlik.com.tr/haber/duginin-temsilcisi-vatan-kurultayinda-zafer-kazanmislarin-kongresindeyim-41742",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
+   }
   ]
  },
  "epm-ua-nk": {
@@ -33833,6 +34059,16 @@
     "note": "The federation profile assigns this affiliation to Democratic Union of Catalonia (UDC).",
     "url": "https://en.wikipedia.org/wiki/Convergence_and_Union",
     "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "epp",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "Constituent party link",
+    "note": "The source names Unió Democràtica de Catalunya, a former constituent of CiU. It does not list the electoral alliance as a separate member.",
+    "url": "https://www.epp.eu/files/uploads/2017/02/EPP_Annualreview-2016.pdf#page=24",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -36175,13 +36411,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Vox MP José María Sánchez took part in the Patriots Network conference in Sofia in February 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-sofia",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -36529,6 +36775,16 @@
     "note": "Party represented at the inauguration of the APPI bureau in November 2026.",
     "url": "https://www.africagovernancecentre.org/news/african-political-parties-initiative-announces-inaugural-bureau-leadership",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "ffn",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly delegation",
+    "note": "Ethiopian News Agency reported that Adem Farah led the Prosperity Party delegation to the November 2026 General Assembly in Moscow.",
+    "url": "https://www.ena.et/web/eng/w/eng_9943503",
+    "sourceType": "web",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -38306,6 +38562,18 @@
     "sourceType": "web",
     "note": "Stated only by the organization's own name."
    }
+  ],
+  "relationships": [
+   {
+    "international": "ail",
+    "relationship": "uncertain",
+    "role": "Declared intention to join the French section",
+    "note": "The report on the French launch names the Corsican reconstruction committee among organizations announcing plans to join. It does not record formal admission.",
+    "url": "https://causedupeuple.net/2026/03/07/lancement-reussit-de-la-ligue-anti-imperialiste-france/",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
   ]
  },
  "fr-dlf": {
@@ -39497,6 +39765,16 @@
     "url": "https://patriots.network/map",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Legislator at conference (1986)",
+    "note": "Le Monde records a French Front National deputy at the Luxembourg conference. This concerns an individual under the party’s earlier name.",
+    "url": "https://www.lemonde.fr/archives/article/1986/09/11/un-kaleidoscope-contre-les-rouges_2928289_1819218.html",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -40483,6 +40761,16 @@
     "note": "Full member",
     "url": "https://idu.org/members/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Legislator at conference (1986)",
+    "note": "A contemporary report identifies Conservative MP Piers Merchant as a speaker at the annual WACL conference.",
+    "url": "https://www.thesparrowsnest.org.uk/collections/public_archive/15279.pdf#page=4",
+    "sourceType": "independent",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -42500,6 +42788,18 @@
     "url": "https://www.parlgov.org/",
     "sourceType": "web",
     "note": "ParlGov party family: Conservative."
+   }
+  ],
+  "relationships": [
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Hosted visit (2024)",
+    "note": "In the House of Lords, Ulster Unionist peer Lord Rogan declared a recent visit to Taiwan as a guest of WLFD.",
+    "url": "https://hansard.parliament.uk/pdf/lords/2024-10-17#page=8",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -44968,13 +45268,23 @@
   "relationships": [
    {
     "international": "ilps",
-    "relationship": "uncertain",
+    "relationship": "member",
+    "role": "Identified as a member by ILPS",
+    "note": "The League introduces the Greek organization’s statement on attacks on Iran by explicitly describing it as an ILPS member organization.",
+    "url": "https://peoplesstruggle.org/en/defeat-the-us-israel-plans-expose-the-greek-and-cypriot-governments-complicity-in-the-attacks-on-iran/",
+    "sourceType": "official",
     "period": "current",
-    "role": "PPDB listing only",
-    "note": "PPDB lists intILPS among the party’s alliances. This secondary record does not verify membership or its dates.",
-    "url": "https://platelru.github.io/ppdb/party/grKOE/",
-    "sourceType": "ppdb",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "ilps",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "PPDB listing only",
+     "note": "PPDB lists intILPS among the party’s alliances. This secondary record does not verify membership or its dates.",
+     "url": "https://platelru.github.io/ppdb/party/grKOE/",
+     "sourceType": "ppdb",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -45192,6 +45502,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392548597",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "patriots-network",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Scheduled speaker",
+    "note": "Niki spokesman Dimos Thanasoulas was listed for the October 2025 Dublin conference. The speaker list alone does not confirm attendance.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-meeting-in-dublin",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -45742,13 +46064,23 @@
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Observer or associate listing",
-    "note": "The Global Greens table groups observers with associates and gives no individual grade.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "member",
+    "period": "historical",
+    "role": "Member reported in 2012",
+    "note": "Section 2.5 of Detlef Nolte’s survey lists this party among the Global Greens members. The classification reflects that survey only.",
+    "url": "https://www.academia.edu/5973541/International_Party_Networks_in_Latin_America",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Observer or associate listing",
+     "note": "The Global Greens table groups observers with associates and gives no individual grade.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    },
    {
     "international": "fpva",
@@ -46431,6 +46763,16 @@
     "note": "Party affiliation of an officer elected at the founding delegates’ conference in Winneba in December 2022.",
     "url": "https://www.westafricapeoplesorganisation.org/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -47292,13 +47634,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "cooperation",
+    "period": "historical",
+    "role": "Joint event",
+    "note": "The network reports holding a joint event with the Honduran National Party in Tegucigalpa in September 2025.",
+    "url": "https://patriots.network/event-tegucigalpa-2025",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    },
    {
     "international": "odca",
@@ -48954,6 +49306,16 @@
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "patriots-eu",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "Constituent party link",
+    "note": "The source names Fidesz as a member party. It does not list the electoral alliance as a separate member.",
+    "url": "https://patriots.eu/parties/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -48993,6 +49355,18 @@
     "url": "https://popu-list.org/",
     "sourceType": "web",
     "note": "Rated populist by country experts in The PopuList 4.0."
+   }
+  ],
+  "relationships": [
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Party chair’s league role (1992–1993)",
+    "note": "Euronews reports that Independent Smallholders’ Party leader József Torgyán was elected league president in August 1992 and served until October 1993. The office was personal.",
+    "url": "https://hu.euronews.com/2017/01/22/eletenek-85-eveben-elhunyt-torgyan-jozsef-a-fuggetlen-kisgazdapart-volt-elnoke",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -59892,13 +60266,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Lega MP Simone Billi took part in the Patriots Network conference in Bucharest in June 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-bucharest-in-june-2026",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -62669,6 +63053,16 @@
     "url": "http://www.theicapp.org/upload/icapp_new/content/16837703421.pdf",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Legislators on organizing committees (1970)",
+    "note": "A Japanese court filing reports that individual Liberal Democratic Party legislators served on promotional committees for WACL events. This is the filing’s account, not a judicial finding.",
+    "url": "https://socioanalysis.net/slapp/wp-content/uploads/2020/09/nakano_slapp_20200925_counterclaim.pdf#page=19",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -62965,13 +63359,23 @@
   "relationships": [
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Scheduled speaker",
+    "note": "Sanseitō leader Sōhei Kamiya was listed for the September 2026 Madrid conference. The speaker list alone does not confirm attendance.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-madrid-september-2026",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -64529,6 +64933,16 @@
     "note": "Named among ICOA member signatories in December 2025.",
     "url": "https://www.blackrosefed.org/solidarity-with-the-struggle-against-war-in-sudan/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "anarkismo",
+    "relationship": "indirect",
+    "role": "Connection through the successor network",
+    "note": "The history of Anarkismo lists this group in the International Coordination of Organized Anarchism, which maintains Anarkismo.net. The later roster does not establish membership in the earlier network.",
+    "url": "https://theanarchistlibrary.org/library/miguel-g-gomez-anarkismo-net-20-years-of-networking",
+    "sourceType": "independent",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -69632,13 +70046,23 @@
    },
    {
     "international": "epp",
-    "relationship": "uncertain",
-    "role": "Reported affiliation",
+    "relationship": "indirect",
     "period": "current",
-    "note": "The party profile reports a link to European People's Party. The listing does not independently confirm formal membership.",
-    "url": "https://en.wikipedia.org/wiki/New_Unity",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "role": "Constituent party link",
+    "note": "The source names Unity (Vienotība), a constituent of New Unity. It does not list the electoral alliance as a separate member.",
+    "url": "https://www.epp.eu/parties-and-partners/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "epp",
+     "relationship": "uncertain",
+     "role": "Reported affiliation",
+     "period": "current",
+     "note": "The party profile reports a link to European People's Party. The listing does not independently confirm formal membership.",
+     "url": "https://en.wikipedia.org/wiki/New_Unity",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -72318,13 +72742,23 @@
   "relationships": [
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Democracy at Home leader Vasile Costiuc took part in the Patriots Network conference in Bucharest in June 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-bucharest-in-june-2026",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -76753,6 +77187,16 @@
     "url": "https://www.odca.org.mx/organismos/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Senate pre-candidate’s chapter role (2018)",
+    "note": "Red Noroeste identifies PAN Senate pre-candidate César Jáuregui Robles as president of the league’s Mexican chapter. This is a personal role.",
+    "url": "https://www.rednoroeste.com.mx/politica/cesar-jauregui-precandidato-al-senado/",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -78356,6 +78800,16 @@
     "url": "https://web.archive.org/web/20161224131949/http://africappc.net:80/en/?cat=5",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Member at conference (1986)",
+    "note": "Le Monde reports comments by RENAMO member Marcos Muledzera at the WACL conference in Luxembourg.",
+    "url": "https://www.lemonde.fr/archives/article/1986/09/11/un-kaleidoscope-contre-les-rouges_2928289_1819218.html",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -79236,6 +79690,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389915580",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "ffn",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly delegation",
+    "note": "Voice of Nigeria reports that the Action Democratic Party confirmed its delegation attended the 2026 General Assembly in Moscow.",
+    "url": "https://von.gov.ng/adp-reaffirms-yabagi-sani-as-national-chairman/",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -80364,13 +80830,23 @@
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Observer or associate listing",
-    "note": "The Global Greens table groups observers with associates and gives no individual grade.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "member",
+    "period": "historical",
+    "role": "Member reported in 2012",
+    "note": "Section 2.5 of Detlef Nolte’s survey lists this party among the Global Greens members. The classification reflects that survey only.",
+    "url": "https://www.academia.edu/5973541/International_Party_Networks_in_Latin_America",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Observer or associate listing",
+     "note": "The Global Greens table groups observers with associates and gives no individual grade.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    },
    {
     "international": "fpva",
@@ -80849,13 +81325,23 @@
   "relationships": [
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Conference participant",
+    "note": "Patriots Network records FVD participation at its Amsterdam conference on 15 March 2025.",
+    "url": "https://patriots.network/event-amsterdam-2025",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -84641,6 +85127,16 @@
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "role": "Travel assistance for a Māori Party MP",
+    "note": "New Zealand’s 2009 parliamentary register records WLFD support for Rāhui Katene’s travel and accommodation for a World Peace Day conference in Taiwan. The disclosure concerns the MP personally.",
+    "url": "https://www3.parliament.nz/media/2044/register2009-4.pdf#page=35",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -85370,13 +85866,23 @@
    },
    {
     "international": "fsp",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "PPDB listing only",
-    "note": "PPDB lists intFSP among the party’s alliances. This secondary record does not verify membership or its dates.",
-    "url": "https://platelru.github.io/ppdb/party/peNP/",
-    "sourceType": "ppdb",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "Constituent movement at a forum meeting",
+    "note": "The Peruvian delegate’s 2019 account identifies his organization as Movimiento Patria Ciudadana, a constituent of Nuevo Perú. The account documents representation through that movement.",
+    "url": "https://nuestrabandera.pe/2019/06/25/el-foro-de-sao-paulo-y-las-tareas-solidarias/",
+    "sourceType": "self-declared",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "fsp",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "PPDB listing only",
+     "note": "PPDB lists intFSP among the party’s alliances. This secondary record does not verify membership or its dates.",
+     "url": "https://platelru.github.io/ppdb/party/peNP/",
+     "sourceType": "ppdb",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -85766,13 +86272,23 @@
   "relationships": [
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Scheduled speaker",
+    "note": "Senator Alejandro Muñante was listed for the September 2026 Madrid conference. The speaker list alone does not confirm attendance.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-madrid-september-2026",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -86584,13 +87100,23 @@
   "relationships": [
    {
     "international": "ilps",
-    "relationship": "uncertain",
-    "role": "Reported affiliation",
-    "period": "current",
-    "note": "The party profile reports a link to International League of Peoples' Struggle. The listing does not independently confirm formal membership.",
-    "url": "https://en.wikipedia.org/wiki/Gabriela_Women%27s_Party",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "Women’s alliance on the assembly roster",
+    "note": "The sixth assembly lists GABRIELA Alliance of Filipino Women and several chapters. The listing names the broader alliance and does not establish separate attendance by its electoral party.",
+    "url": "https://peoplesstruggle.org/en/organizations/",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "ilps",
+     "relationship": "uncertain",
+     "role": "Reported affiliation",
+     "period": "current",
+     "note": "The party profile reports a link to International League of Peoples' Struggle. The listing does not independently confirm formal membership.",
+     "url": "https://en.wikipedia.org/wiki/Gabriela_Women%27s_Party",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -89209,13 +89735,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Scheduled speaker",
+    "note": "MEP Jacek Ozdoba was listed for the October 2025 Dublin conference. The speaker list alone does not confirm attendance.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-meeting-in-dublin",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -90356,6 +90892,16 @@
     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "ilps",
+    "relationship": "individual",
+    "role": "Keynote speaker at the seventh assembly",
+    "note": "ILPS identifies Leila Khaled of the PFLP as the keynote speaker at the June 2024 assembly in Penang. The report does not assign the front a membership grade.",
+    "url": "https://peoplesstruggle.org/en/ilps-successfully-holds-the-7th-international-assembly/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -90746,13 +91292,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "cooperation",
+    "period": "historical",
+    "role": "Conference support",
+    "note": "Patriots Network credits Chega with supporting its February 2025 conference in Lisbon.",
+    "url": "https://patriots.network/event-lisbon-2025",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -91539,12 +92095,32 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
+    "relationship": "cooperation",
+    "period": "historical",
+    "role": "Joint conference",
+    "note": "The network describes its April 2026 Asunción conference as a joint event with the Colorado Party.",
+    "url": "https://patriots.network/event-asunci-n-2026",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Regional conference (1977)",
+    "note": "France Amérique Latine identifies Colorado Party member Juan Manuel Frutos at the Asunción conference of CAL, WACL’s Latin American branch.",
+    "url": "https://www.franceameriquelatine.org/cinquantenaire-plan-condor-multinationales-anticommunisme-camilo-morales-fal/",
+    "sourceType": "independent",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -92096,13 +92672,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "AUR president George Simion and first vice-president Dan Dungaciu took part in the Patriots Network conference in Bucharest in June 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-bucharest-in-june-2026",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -94711,6 +95297,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1388967345",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "iem",
+    "relationship": "identity",
+    "period": "current",
+    "role": "Same organization",
+    "note": "This catalogue record names the International Eurasian Movement itself. It is not a separate member.",
+    "url": "https://www.wikidata.org/wiki/Q2152544",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -104186,6 +104784,16 @@
     "sourceType": "self-declared",
     "period": "historical",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -106608,6 +107216,18 @@
     "sourceType": "web",
     "note": "Signed the Paris Declaration of the World Anti-imperialist Platform."
    }
+  ],
+  "relationships": [
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
   ]
  },
  "tz-znp": {
@@ -106862,6 +107482,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1388981239",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Leader’s personal role",
+    "note": "A Kyiv university conference paper identifies Congress of Ukrainian Nationalists chair Slava Stetsko as a regular WACL delegate. It does not say she represented the party at the league.",
+    "url": "https://ethnic-studies.knu.ua/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D1%96%D0%B0%D0%BB%D0%B8/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D1%96%D0%B0%D0%BB%D0%B8_%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D1%96%D0%B9/%D0%A6i%D0%BD%D0%B0_%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8_2025_1.pdf#page=164",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -109297,6 +109929,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1392341231",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "patriots-network",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Republicans for National Renewal director Mark Ivanyo took part in the Patriots Network conference in Sofia in February 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-sofia",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -112776,6 +113420,16 @@
     "url": "https://ipa-aip.org/statement/palestine-solidarity/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -115855,13 +116509,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "DOMiNO MP Igor Peternel took part in the Patriots Network conference in Sofia in February 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-sofia",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -117532,6 +118196,16 @@
     "url": "https://progressive-alliance.info/parties-and-organisations/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -117815,12 +118489,32 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "Local club partnership",
+    "note": "The April 2025 agreement involved the Metropolitan Republican Club of Manhattan. The announcement does not identify a national party agreement.",
+    "url": "https://patriots.network/event-new-york-2025",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Legislator at conference (1985)",
+    "note": "The Texas Observer reports that Republican congressman Tom Loeffler spoke at the Dallas meeting of WACL.",
+    "url": "https://issues.texasobserver.org/pdf/ustxtxb_obs_1985_09_27_issue.pdf#page=12",
+    "sourceType": "independent",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -119082,6 +119776,16 @@
     "url": "https://www.westafricapeoplesorganisation.org/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -119582,6 +120286,16 @@
     "url": "https://cronologia.github.io/fsp/archive/primary/declaracion-xxv-2019.html",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "ilps",
+    "relationship": "listed",
+    "role": "Local event in the US chapter calendar",
+    "note": "ILPS US lists the PSL among organizers of a San Diego action on January 20. Inclusion in the public calendar establishes only an event listing.",
+    "url": "https://www.ilps.us/j20-actions",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -119707,6 +120421,16 @@
     "url": "https://www.westafricapeoplesorganisation.org/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -119819,6 +120543,36 @@
     "role": "Regional statement endorser",
     "period": "historical",
     "note": "The party endorsed a Cuba solidarity statement issued by Pan Africanism Today in its capacity as the IPA’s regional organization in sub-Saharan Africa.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "ilps",
+    "relationship": "informal",
+    "role": "Regional solidarity statement",
+    "note": "The Africa and West Asia committee issued a statement supporting CPM-K secretary general Booker Ngesa Omole. This shows public support without establishing admission.",
+    "url": "https://peoplesstruggle.org/en/on-the-attempted-assassination-of-mr-booker-ngesa-omole/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "informal",
+    "role": "Interview with the PAT coordinator",
+    "note": "The Kenyan party’s channel published a September 2024 interview with Jonis Alasow, identified as PAT coordinator. This records a media contact only.",
+    "url": "https://www.youtube.com/watch?v=crXdXOtI80w",
+    "sourceType": "self-declared",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
     "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
     "sourceType": "independent",
     "checkedAt": "2026-12-26"
@@ -122547,6 +123301,16 @@
     "url": "https://uplalatinoamerica.org/miembros/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "wlfd",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Founder’s earlier involvement",
+    "note": "Militarist Monitor reports Roberto D’Aubuisson’s personal participation at a WACL convention in 1980. This predates his founding of ARENA in 1981.",
+    "url": "https://militarist-monitor.org/world_anti-communist_league/",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -122716,6 +123480,16 @@
     "note": "Member",
     "url": "https://uplalatinoamerica.org/miembros/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "patriots-network",
+    "relationship": "cooperation",
+    "period": "historical",
+    "role": "Conference support",
+    "note": "Patriots Network credits Colombia’s Democratic Center with supporting its May 2025 conference in Medellín.",
+    "url": "https://patriots.network/event-medell-n-2025",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -125362,6 +126136,16 @@
     "url": "https://africangreens.org/african-greens-federation-members",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "listed",
+    "period": "historical",
+    "role": "Reported network affiliation",
+    "note": "The French-language party profile identifies AECO as part of the Global Greens network without giving a date of admission or a membership grade.",
+    "url": "https://fr.wikipedia.org/wiki/Alliance_des_%C3%A9cologistes_congolais_%E2%80%93_Les_Verts",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -126995,13 +127779,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Vlaams Belang’s Filip Dewinter took part in the Patriots Network conference in Paris in May 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-may-2026-paris-france",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -127070,13 +127864,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Conference participation",
+    "note": "Republika MEP Milan Mazurek took part in the Patriots Network conference in Sofia in February 2026.",
+    "url": "https://rega-net.org/en/news/events/patriots-network-conference-in-sofia",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -127725,13 +128529,23 @@
    },
    {
     "international": "patriots-network",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Country map listing only",
-    "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
-    "url": "https://patriots.network/map",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "relationship": "cooperation",
+    "period": "historical",
+    "role": "Conference support",
+    "note": "Patriots Network credits the BJP with supporting its November 2025 conference in New Delhi.",
+    "url": "https://patriots.network/event-new-delhi-2025",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "patriots-network",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Country map listing only",
+     "note": "The network names this party on its country map and explicitly disclaims formal affiliation based on inclusion.",
+     "url": "https://patriots.network/map",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -129351,6 +130165,16 @@
     "note": "Party affiliation of an officer elected at the founding delegates’ conference in Winneba in December 2022.",
     "url": "https://www.westafricapeoplesorganisation.org/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -132651,13 +133475,23 @@
   "relationships": [
    {
     "international": "epp",
-    "relationship": "uncertain",
-    "role": "Reported affiliation",
+    "relationship": "indirect",
     "period": "current",
-    "note": "The party profile reports a link to European People's Party. The listing does not independently confirm formal membership.",
-    "url": "https://en.wikipedia.org/wiki/GERB%E2%80%93SDS",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "role": "Constituent party link",
+    "note": "The source names GERB and the Union of Democratic Forces separately. It does not list the electoral alliance as a separate member.",
+    "url": "https://www.epp.eu/parties-and-partners/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "epp",
+     "relationship": "uncertain",
+     "role": "Reported affiliation",
+     "period": "current",
+     "note": "The party profile reports a link to European People's Party. The listing does not independently confirm formal membership.",
+     "url": "https://en.wikipedia.org/wiki/GERB%E2%80%93SDS",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -134136,13 +134970,23 @@
   "relationships": [
    {
     "international": "hizb-ut-tahrir",
-    "role": "Reported presence",
-    "relationship": "uncertain",
-    "note": "The 2003 Crisis Group study documents reports from southern Kazakhstan beginning in 2000, without establishing a national office.",
-    "url": "https://www.files.ethz.ch/isn/28372/058_radical_islam_central_asia.pdf",
+    "relationship": "listed",
+    "role": "Local group reported by the Shymkent prosecutor",
+    "note": "The city prosecutor’s Russian-language report identifies a local group of 22 people. This is an official attribution limited to Shymkent. It does not demonstrate a national headquarters.",
+    "url": "https://www.gov.kz/memleket/entities/prokuratura-shymkent/press/news/details/813418?lang=ru",
     "sourceType": "independent",
+    "period": "historical",
     "checkedAt": "2026-12-26",
-    "period": "historical"
+    "previousObservation": {
+     "international": "hizb-ut-tahrir",
+     "role": "Reported presence",
+     "relationship": "uncertain",
+     "note": "The 2003 Crisis Group study documents reports from southern Kazakhstan beginning in 2000, without establishing a national office.",
+     "url": "https://www.files.ethz.ch/isn/28372/058_radical_islam_central_asia.pdf",
+     "sourceType": "independent",
+     "checkedAt": "2026-12-26",
+     "period": "historical"
+    }
    }
   ]
  },
@@ -134606,6 +135450,16 @@
     "url": "https://www.gp.org/international_committee_report_2009",
     "sourceType": "web",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "member",
+    "period": "historical",
+    "role": "Member reported in 2012",
+    "note": "Section 2.5 of Detlef Nolte’s survey lists this party among the Global Greens members. The classification reflects that survey only.",
+    "url": "https://www.academia.edu/5973541/International_Party_Networks_in_Latin_America",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -134645,6 +135499,351 @@
     "note": "The Wales Green Party remained a branch of the Green Party of England and Wales following its 2018 vote. The account reports its parent’s Greens/EFA connection before Brexit.",
     "url": "https://en.wikipedia.org/wiki/Green_parties_in_the_United_Kingdom",
     "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "ph-milf": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "attendance",
+    "role": "Guest delegation",
+    "note": "The ILPS guest list names Mohagher Igbal for the Moro Islamic Liberation Front under the Philippines. Guest status does not establish membership.",
+    "url": "https://peoplesstruggle.org/en/list-of-guest-delegations/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "it-internationalist-communist-party": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ict",
+    "relationship": "lineage",
+    "role": "Co-founder of the predecessor bureau",
+    "note": "The ICT’s Italian history records that the PCInt and the British CWO established the International Bureau for the Revolutionary Party in 1983.",
+    "url": "https://www.leftcom.org/it/articles/2020-01-30/la-tendenza-comunista-internazionalista",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "be-ht": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "hizb-ut-tahrir",
+    "relationship": "listed",
+    "role": "Activity documented in Belgium",
+    "note": "A 2017 Belgian parliamentary reply reports meetings and conferences in Belgium. It does not establish the structure of a national branch.",
+    "url": "https://www.dekamer.be/QRVA/pdf/54/54K0113.pdf#page=179",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "fr-ht": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "hizb-ut-tahrir",
+    "relationship": "non-member",
+    "role": "No active chapter in the period studied",
+    "note": "Kirstine Sinclair’s comparative study explicitly reports no active French chapter at the time of writing. This is negative evidence limited to that period.",
+    "url": "https://findresearcher.sdu.dk/ws/portalfiles/portal/283201275/MD_IKS_Kirstine_SInclair_Locating_the_Ideal_State.pdf#page=4",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "cn-ht": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "hizb-ut-tahrir",
+    "relationship": "listed",
+    "role": "Reported presence in China",
+    "note": "The 2018 AFPC survey includes China among countries with a reported presence of unknown strength. It gives no membership count or separate chapter status.",
+    "url": "https://almanac.afpc.org/uploads/documents/Hizb-ut%20Tahrir%202018%20Website.pdf#page=6",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "az-ht": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "hizb-ut-tahrir",
+    "relationship": "uncertain",
+    "role": "Reported arrests in Azerbaijan",
+    "note": "Eurasianet reports police allegations of individual ties to the organization. The report does not confirm a national office or an adjudicated finding.",
+    "url": "https://eurasianet.org/azerbaijan-crackdown-extends-to-religious-group",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "bo-free-bolivia-movement": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "copppal",
+    "relationship": "member",
+    "role": "Member in the parliamentary register",
+    "note": "Section 4 of the Mexican Chamber of Deputies study lists Movimiento Bolivia Libre among COPPPAL members under Bolivia.",
+    "url": "https://www.diputados.gob.mx/sedia/sia/spe/SPE-CI-A-11-09.pdf#page=50",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "gb-aif": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "attendance",
+    "role": "Founding organization of the UK chapter",
+    "note": "ILPS names Anti-Imperialist Front UK among the founding organizations represented at the London assembly. The listing concerns the national chapter.",
+    "url": "https://peoplesstruggle.org/en/ilps-uk-successfully-launches-its-founding-assembly-in-london/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "us-frso": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "attendance",
+    "role": "Keynote at the US political conference",
+    "note": "The US chapter reports that FRSO political secretary Mick Kelly delivered the second keynote at its national assembly and political conference.",
+    "url": "https://www.ilps.us/communique",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "us-apl": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "indirect",
+    "role": "Resist NATO coalition signatory",
+    "note": "The ILPS US campaign page lists the American Party of Labor among coalition signatories. The connection is through the 2024 coalition, with no separate ILPS membership established.",
+    "url": "https://www.ilps.us/resistnato",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "ec-pcmle": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "cooperation",
+    "role": "Host of a seminar attended by ILPS",
+    "note": "The September 2025 ILPS regional bulletin records its representatives attending the Quito seminar co-hosted by PCMLE and Juventud Revolucionaria del Ecuador.",
+    "url": "https://peoplesstruggle.org/wp-content/uploads/2025/12/Newsletter-ILPS-LAC-September-2025.pdf#page=32",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "mx-mult": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "listed",
+    "role": "Mexican chapter organization",
+    "note": "The September 2026 announcement in Mexico City names the organization among eight constituent groups of the Mexican chapter. The report concerns chapter participation.",
+    "url": "https://www.notimx.mx/2026/09/anuncia-liga-internacional-de-la-lucha.html?m=0",
+    "sourceType": "independent",
+    "period": "current",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "mx-fcpch": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "listed",
+    "role": "Mexican chapter organization",
+    "note": "The September 2026 announcement in Mexico City names the organization among eight constituent groups of the Mexican chapter. The report concerns chapter participation.",
+    "url": "https://www.notimx.mx/2026/09/anuncia-liga-internacional-de-la-lucha.html?m=0",
+    "sourceType": "independent",
+    "period": "current",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "am-constitutional-rights-union": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "sovintern",
+    "relationship": "attendance",
+    "role": "First forum delegation",
+    "note": "The Armenian party’s Russian-language report identifies chairman Hayk Babukhanyan as the head of its delegation to the first Moscow forum.",
+    "url": "https://iravunk.com/sim/?l=ru&p=339324",
+    "sourceType": "self-declared",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "np-nsn": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "sovintern",
+    "relationship": "member",
+    "role": "Reported member of the platform",
+    "note": "An August 2026 Italian translation of a Nepal Socialist Network communiqué identifies NESON as a member of Sovintern in its introduction.",
+    "url": "https://futurasocieta.org/movimento-rinascita-comunista/solidarieta-ai-compagni-e-a-tutto-il-popolo-del-nepal-colpito-dalla-devastante-alluvione-di-rasuwa/",
+    "sourceType": "independent",
+    "period": "current",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "za-ht": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "hizb-ut-tahrir",
+    "relationship": "listed",
+    "role": "Reported presence in South Africa",
+    "note": "The 2018 AFPC survey notes a presence of unknown strength in South Africa without describing an autonomous national chapter.",
+    "url": "https://almanac.afpc.org/uploads/documents/Hizb-ut%20Tahrir%202018%20Website.pdf#page=6",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "sa-ht": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "hizb-ut-tahrir",
+    "relationship": "individual",
+    "role": "Reported members in the Hijaz",
+    "note": "A Naval Postgraduate School study reports individual members in the Hijaz. It does not identify a national branch or establish present activity.",
+    "url": "https://calhoun.nps.edu/server/api/core/bitstreams/88c73242-438b-4a57-bd99-378a2acf7905/content#page=32",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "zm-sp": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "pat",
+    "relationship": "signatory",
+    "period": "historical",
+    "role": "Endorser of the 2026 Cuba solidarity letter",
+    "note": "Janata Weekly reproduces the Pan Africanism Today Secretariat’s letter and its list of endorsers. The signature establishes support for this statement only.",
+    "url": "https://janataweekly.org/articles/cuba-is-not-afraid-cuba-deepens-democracy-even-in-crisis-international-solidarity-with-cuba-6-articles",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "za-srwp": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "pat",
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Shared leadership in 2022",
+    "note": "The amaBhungane investigation identified Andile Zitho as a PAT director and a senior SRWP treasurer. These were personal offices.",
+    "url": "https://amabhungane.org/220727-who-killed-new-frame/",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "tn-third-rep": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "dua",
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Correspondence reported by the party leadership",
+    "note": "In an Arabic post reproduced by FindGlocal, party leader Olfa Hamdi reported receiving a letter from Democrat Union of Africa chair Louisa Atta-Agyemang.",
+    "url": "https://www.findglocal.com/XX/Unknown/2371211079773326/Olfa-Hamdi-%D8%A3%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D9%85%D8%AF%D9%8A",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "epm-ie-np": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "patriots-network",
+    "relationship": "cooperation",
+    "period": "historical",
+    "role": "Conference support",
+    "note": "Patriots Network credits the Irish National Party with supporting its October 2025 conference in Dublin.",
+    "url": "https://patriots.network/event-dublin-2025",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "md-acum": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "epp",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "Constituent party link",
+    "note": "The source names PAS and PPDA as the two member parties forming ACUM. It does not list the electoral alliance as a separate member.",
+    "url": "https://www.epp.eu/press-releases/moldovas-acum-led-government-a-historic-milestone-for-the-recovery-of-moldovan-democracy/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "ro-adu": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "epp",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "Constituent party link",
+    "note": "The source names the People’s Movement Party (PMP), a constituent of the 2024 United Right Alliance. It does not list the electoral alliance as a separate member.",
+    "url": "https://www.epp.eu/parties-and-partners/",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]

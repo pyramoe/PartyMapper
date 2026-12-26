@@ -355,6 +355,8 @@ function affiliationLinks(labels, party) {
     if (entry && !array(party.rosterLinks).some(link => internationalForLabel(link.international) === entry)) {
       const ties = array(party.internationalTies).filter(tie => tie.international.id === entry.id);
       if (!ties.length) qualification = " (unverified)";
+      else if (ties.every(tie => tie.relationship === "non-member")) qualification = " (reported unaffiliated during the period studied)";
+      else if (ties.every(tie => tie.relationship === "identity")) qualification = " (same organization)";
       else if (ties.every(tie => tie.relationship === "uncertain")) qualification = " (uncertain)";
       else if (ties.every(tie => ["indirect", "individual"].includes(tie.relationship))) qualification = " (indirect)";
       else if (ties.every(tie => tie.period === "historical")) qualification = " (historical)";
@@ -804,7 +806,10 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   const ties = array(party.internationalTies).map((tie) => {
     const role = tie.role || TIES[tie.relationship] || tie.relationship;
     const details = [tie.international.name, role, tie.period, tie.note !== role && tie.note];
-    return el("span", {}, details.filter(Boolean).join(" · "), " ", sourceLink(tie.url, "Source"));
+    const prior = tie.previousObservation;
+    return el("span", {}, details.filter(Boolean).join(" · "), " ", sourceLink(tie.url, "Source"),
+      tie.identitySource ? sourceLink(tie.identitySource, " · Party identification") : null,
+      prior ? sourceLink(prior.url, " · Earlier report (" + prior.role + ")") : null);
   });
   add("Ties to internationals", ties.length ? ties : null);
   add("EP group", epList.length ? epList.join(", ") : null);

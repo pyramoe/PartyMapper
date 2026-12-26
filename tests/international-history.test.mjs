@@ -76,7 +76,7 @@ test('the follow-up review preserves the original 869 cases and qualifies the ev
     }
   }
   assert.equal(reviewed + missing, 869);
-  assert.ok(reviewed >= 531);
+  assert.ok(reviewed >= 597);
   assert.deepEqual(byKey.get('si/gp-ps').evidence, ['Indirect']);
   assert.deepEqual(byKey.get('icapp/af-jamiat').evidence, ['Uncertain']);
   assert.deepEqual(byKey.get('odca/pa-alianza').relationship, ['member']);
@@ -100,7 +100,7 @@ test('each international has a catalog connection and a date or documented date 
 test('new sources qualify earlier labels without erasing the earlier evidence', () => {
   const tie = (org, id) => links.find(row => row.internationalId === org && row.party === id).observations[0];
   const revised = links.flatMap(row => row.observations.filter(item => item.previousObservation));
-  assert.ok(revised.length >= 33);
+  assert.ok(revised.length >= 62);
   for (const item of revised) {
     const prior = item.previousObservation;
     assert.equal(prior.international, item.international.id);
@@ -118,6 +118,28 @@ test('new sources qualify earlier labels without erasing the earlier evidence', 
   assert.equal(tie('fpva', 'pe-pvp').relationship, 'non-member');
   assert.equal(tie('fpva', 'ca-qc-climat').relationship, 'observer');
   assert.equal(tie('gg', 'ca-pvq').relationship, 'alignment');
+});
+
+test('network events, historical membership and negative findings retain distinct grades', () => {
+  const pair = (org, id) => links.find(row => row.internationalId === org && row.party === id);
+  for (const id of ['bo-free-bolivia-movement', 'ec-pre']) {
+    const row = pair('copppal', id);
+    assert.deepEqual(row.relationship, ['member']);
+    assert.deepEqual(row.period, ['historical']);
+  }
+  assert.deepEqual(pair('ilps', 'ph-milf').relationship, ['attendance']);
+  assert.deepEqual(pair('ilps', 'ps-pflp').relationship, ['individual']);
+  assert.deepEqual(pair('hizb-ut-tahrir', 'fr-ht').relationship, ['non-member']);
+  assert.deepEqual(pair('iem', 'ru-iem').relationship, ['identity']);
+  assert.deepEqual(pair('wlfd', 'au-lp').relationship, ['individual']);
+  assert.match(pair('wlfd', 'au-lp').observations[0].identitySource, /^https:/);
+  const kenya = pair('pat', 'ke-cpmk');
+  assert.equal(kenya.observations.length, 2);
+  assert.deepEqual(new Set(kenya.relationship), new Set(['informal', 'signatory']));
+  const speaker = pair('patriots-network', 'pl-pis').observations[0];
+  assert.equal(speaker.previousObservation.relationship, 'uncertain');
+  assert.equal(speaker.relationship, 'individual');
+  assert.match(speaker.note, /does not confirm attendance/);
 });
 
 test('dated preparatory events stay distinct from founding years', () => {

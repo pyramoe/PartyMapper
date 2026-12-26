@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Third international source review, 26 December 2026
+
+Added 105 observations for 104 pairs and three source entries covering Nordic parliamentary groups and the Middle East regional meeting. Profile links now expose earlier findings and party identification sources where present. The profile distinguishes negative evidence and records for the same organization. Preserved previous observations when replacing 29 uncertain classifications. Extended the history tests to cover these cases and multiple contacts for one party.
+
+The [coverage review](COVERAGE.md#international-review-of-party-and-conference-records-26-december-2026) records 272 labels without support, 151 inconclusive ties and 15 missing founding years. It also distinguishes the Conservative Group’s Norwegian legal dates from its earlier work in the Nordic Council.
+
 ## Second international source review, 26 December 2026
 
 Added 102 sourced observations across 96 previously flagged pairs and six additional connections. Preserved all 33 superseded observations and the original review. Checked local-language coverage, party statements, participant lists and conference minutes. Kept historical events, charter alignment, signatories, individual representatives and indirect links distinct from admission. Added ten sources for eight founding histories. [Coverage and unresolved cases](COVERAGE.md#international-sources-and-remaining-gaps-26-december-2026) records the remaining 338 unsupported labels, 178 inconclusive cases and 15 undated profiles.
