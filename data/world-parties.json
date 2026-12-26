@@ -3058,6 +3058,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q63511906?oldid=1818713722",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://kevinbonham.blogspot.com/2021/08/party-registration-crackdown-tracker.html",
+        "label": "Membership · Kevin Bonham · Great Australian Party reported 1,574 members on its revised electoral registration submission"
       }
     ],
     "status": "active",
@@ -3102,7 +3106,12 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 1574,
+      "date": "2021-12-13",
+      "qualifier": "claimed"
+    }
   },
   {
     "id": "au-vs",
@@ -3331,6 +3340,10 @@
         "label": "Socialist Alternative (Australia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392682952",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://redflag.org.au/article/how-does-socialist-alternative-fit-into-the-socialist-tradition/",
+        "label": "Membership · Red Flag · Socialist Alternative reports more than 750 members"
       }
     ],
     "status": "active",
@@ -3343,7 +3356,12 @@
     ],
     "splitFrom": [
       "International Socialist Organisation"
-    ]
+    ],
+    "membership": {
+      "count": 750,
+      "date": "2026-03-21",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "au-sep",
@@ -4796,6 +4814,10 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded",
         "url": "https://de.wikipedia.org/w/index.php?oldid=272529085",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://elections.nz/assets/Greens-Financial-Statements-2025.pdf#page=5",
+        "label": "Membership · Green Party of Aotearoa New Zealand · annual report for the year ended March 2025, statement of service performance, p. 5"
       }
     ],
     "status": "active",
@@ -4814,7 +4836,11 @@
     "predecessors": [
       "Values Party"
     ],
-    "leaderAsOf": "2026-12-21"
+    "leaderAsOf": "2026-12-21",
+    "membership": {
+      "count": 4600,
+      "date": "2025-03-31"
+    }
   },
   {
     "id": "nz-act",
@@ -7111,7 +7137,8 @@
         "date": "2024-10-27",
         "voteShare": 26.73,
         "seats": 191,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 14582690
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -7371,6 +7398,10 @@
         "label": "Liberal Democratic Party (Japan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392459839",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -7443,7 +7474,8 @@
         "date": "2024-10-27",
         "voteShare": 21.2,
         "seats": 148,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 11564222
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -7503,6 +7535,10 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · founded",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241874371",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -7576,7 +7612,8 @@
         "date": "2024-10-27",
         "voteShare": 9.36,
         "seats": 38,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 5105127
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -7646,6 +7683,10 @@
         "label": "Membership · Cabinet Office of Japan, party survey",
         "url": "https://www.gender.go.jp/policy/seijibunya/pdf/r07.pdf#page=13",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -7711,7 +7752,8 @@
         "date": "2024-10-27",
         "voteShare": 11.32,
         "seats": 28,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 6172434
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -7772,6 +7814,10 @@
         "label": "Membership · 国民民主党 · corrected national roll, 462 special and 13,857 ordinary registered members, excluding supporters",
         "url": "https://new-kokumin.jp/news/business/20260903_1",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -7829,7 +7875,8 @@
         "date": "2024-10-27",
         "voteShare": 10.93,
         "seats": 24,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 5964415
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -7954,6 +8001,10 @@
       {
         "url": "https://www.komei.or.jp/en/news/detail/20141117_15619",
         "label": "Komeito · 50th anniversary and party founder"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -8014,7 +8065,8 @@
         "date": "2024-10-27",
         "voteShare": 6.98,
         "seats": 9,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 3805060
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -8064,6 +8116,10 @@
         "label": "Party of Life (Japan) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392229152",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -8122,7 +8178,8 @@
         "date": "2024-10-27",
         "voteShare": 6.16,
         "seats": 8,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 3362966
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -8168,6 +8225,10 @@
         "label": "Japanese Communist Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388967821",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -8239,7 +8300,8 @@
         "date": "2024-10-27",
         "voteShare": 3.43,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 1870347
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -8289,6 +8351,10 @@
         "label": "Membership · Cabinet Office of Japan, party survey",
         "url": "https://www.gender.go.jp/policy/seijibunya/pdf/r07.pdf#page=35",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -8353,7 +8419,8 @@
         "date": "2024-10-27",
         "voteShare": 2.1,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Japanese_general_election",
+        "votes": 1145622
       },
       {
         "election": "2025 Japanese House of Councillors election",
@@ -8398,6 +8465,10 @@
         "label": "Membership · 日本保守党 (2023-) · Wikipedia (CC BY-SA)",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=112143885",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 proportional ballot vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Japanese_general_election"
       }
     ],
     "status": "active",
@@ -12326,6 +12397,10 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q19825637",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://news.nextapple.com/politics/20250705/DA2F5CF4679294610205064BB54753B7",
+        "label": "Membership · Next Apple · party chair Wang Wan-yu reported approximately 1,000 members"
       }
     ],
     "status": "active",
@@ -12342,7 +12417,12 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Freddy Lim"
-    ]
+    ],
+    "membership": {
+      "count": 1000,
+      "date": "2025-07-05",
+      "qualifier": "estimate"
+    }
   },
   {
     "id": "tw-tsp",
@@ -22568,6 +22648,10 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q102333715?oldid=2541631046",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503169-1"
       }
     ],
     "status": "active",
@@ -22582,7 +22666,12 @@
     "leaderAsOf": "2026-12-20",
     "founders": [
       "Vladimir Cerrón"
-    ]
+    ],
+    "membership": {
+      "count": 154897,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-ap",
@@ -22700,6 +22789,10 @@
         "label": "Alliance for Progress (Peru) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388990904",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2502614-1"
       }
     ],
     "status": "active",
@@ -22714,7 +22807,12 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "César Acuña Peralta"
-    ]
+    ],
+    "membership": {
+      "count": 295860,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-avp",
@@ -22759,6 +22857,10 @@
         "label": "Avanza País · founders",
         "url": "https://avanzapais.org.pe/nosotros/pedrocenas/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2502615-1"
       }
     ],
     "status": "active",
@@ -22775,7 +22877,12 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Pedro Cenas Casamayor"
-    ]
+    ],
+    "membership": {
+      "count": 32139,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-sp",
@@ -22820,6 +22927,10 @@
         "label": "We Are Peru · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392562304",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503149-1"
       }
     ],
     "status": "active",
@@ -22841,7 +22952,12 @@
     "splitFrom": [
       "Christian People's Party"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "membership": {
+      "count": 224256,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-pp",
@@ -22896,6 +23012,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q46993087?oldid=2480586259",
         "label": "Wikidata (CC0) · founded, wikipedia"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503191-1"
       }
     ],
     "status": "active",
@@ -22914,7 +23034,12 @@
     ],
     "founders": [
       "José Luna Gálvez"
-    ]
+    ],
+    "membership": {
+      "count": 45452,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-apra",
@@ -23027,6 +23152,10 @@
         "label": "Christian People's Party (Peru) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980388",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503183-1"
       }
     ],
     "status": "active",
@@ -23055,7 +23184,12 @@
     "splitFrom": [
       "Christian Democratic Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 30135,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-pnp",
@@ -23194,6 +23328,10 @@
         "label": "Agricultural People's Front of Peru · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985273",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Defensoría del Pueblo and JNE · registered members on the approved general election primary roll, 14 November 2025, table 1.2",
+        "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/01/Acta-01.set_.-2025-II.pdf#page=1"
       }
     ],
     "status": "active",
@@ -23219,7 +23357,12 @@
     "founders": [
       "Ezequiel Ataucusi Gamonal"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 41479,
+      "date": "2025",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-vn",
@@ -23424,13 +23567,22 @@
         "label": "PPDB · peFe · leadership",
         "url": "https://platelru.github.io/ppdb/party/peFe/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/api/visor_html/2502620-1"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "leader": "Álvaro Paz de la Barra",
-    "leaderAsOf": "2026-08"
+    "leaderAsOf": "2026-08",
+    "membership": {
+      "count": 36293,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-demver",
@@ -23462,6 +23614,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q136333198?oldid=2465476044",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503143-1"
       }
     ],
     "status": "active",
@@ -23470,7 +23626,12 @@
     "qid": "Q136333198",
     "leader": "Álex Gonzales",
     "leaderAsOf": "2026-08",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 41708,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-fep",
@@ -23577,6 +23738,10 @@
         "label": "New Peru for Good Living · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029122",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503565-1"
       }
     ],
     "status": "active",
@@ -23590,7 +23755,12 @@
     "splitFrom": [
       "Broad Front"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 35748,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-ps",
@@ -39467,6 +39637,10 @@
         "label": "Frente de la Esperanza 2021 · Wikipedia (es, CC BY-SA 4.0) · headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176457152",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503151-1"
       }
     ],
     "status": "active",
@@ -39483,7 +39657,12 @@
     ],
     "headquarters": [
       "Lima"
-    ]
+    ],
+    "membership": {
+      "count": 44020,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-npbv",
@@ -39562,6 +39741,10 @@
         "label": "People's Liberty · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392485180",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2502628-1"
       }
     ],
     "status": "active",
@@ -39573,7 +39756,12 @@
     "headquarters": [
       "Lima"
     ],
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "membership": {
+      "count": 31919,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-pm",
@@ -39613,6 +39801,10 @@
         "label": "Modern Peru · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038921",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503189-1"
       }
     ],
     "status": "active",
@@ -39623,7 +39815,12 @@
     "headquarters": [
       "Lima"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 40921,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-pp1",
@@ -39663,6 +39860,10 @@
         "label": "Peru First · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034820",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503172-1"
       }
     ],
     "status": "active",
@@ -39673,7 +39874,12 @@
     "headquarters": [
       "Lima"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 70682,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-plg",
@@ -39714,6 +39920,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q124057420?oldid=2581209669",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/api/visor_html/2503537-1"
       }
     ],
     "status": "active",
@@ -39723,7 +39933,12 @@
     "headquarters": [
       "Lima"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 28928,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-pte",
@@ -39766,6 +39981,10 @@
         "label": "Partido de los Trabajadores y Emprendedores · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176612667",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://actualidadpenal.pe/normas-legales/resolucion-0727-2026-jne/56557b2d-3f6e-42f6-8d51-9a5fc20ed5a1"
       }
     ],
     "status": "active",
@@ -39782,7 +40001,12 @@
       "Napoleón Becerra García"
     ],
     "leader": "Napoleón Becerra",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 29940,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-prog",
@@ -39821,6 +40045,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q130218791?oldid=2255999679",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503538-1"
       }
     ],
     "status": "active",
@@ -39831,7 +40059,12 @@
     "headquarters": [
       "Lima"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 41867,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-uyp",
@@ -39917,6 +40150,10 @@
         "label": "Peru Action · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030321",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Defensoría del Pueblo and JNE · registered members on the approved general election primary roll, 14 November 2025, table 1.2",
+        "url": "https://www.defensoria.gob.pe/wp-content/uploads/2026/01/Acta-01.set_.-2025-II.pdf#page=1"
       }
     ],
     "status": "active",
@@ -39931,7 +40168,12 @@
     "headquarters": [
       "Lima"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 27768,
+      "date": "2025",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "pe-vdp",
@@ -39970,6 +40212,10 @@
         "label": "Voices of the People · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389040843",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503571-1"
       }
     ],
     "status": "active",
@@ -39984,7 +40230,12 @@
     "predecessors": [
       "Todas las Voces"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "membership": {
+      "count": 25686,
+      "date": "2026",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "sr-pvf",
@@ -45276,7 +45527,8 @@
         "date": "2024-02-14",
         "voteShare": 16.72,
         "seats": 110,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 25384673
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -45327,6 +45579,10 @@
         "label": "Kawula17 · founders",
         "url": "https://www.kawula17.id/partai/partai-demokrasi-indonesia-perjuangan-pdi-p",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -45387,7 +45643,8 @@
         "date": "2024-02-14",
         "voteShare": 15.29,
         "seats": 102,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 23208488
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -45423,6 +45680,10 @@
         "label": "Membership · Partai Golongan Karya · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30346644",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -45479,7 +45740,8 @@
         "date": "2024-02-14",
         "voteShare": 13.22,
         "seats": 86,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 20071345
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -45520,6 +45782,10 @@
         "label": "Membership · Partai Gerakan Indonesia Raya · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30196610",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -45579,7 +45845,8 @@
         "date": "2024-02-14",
         "voteShare": 10.62,
         "seats": 68,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 16115358
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -45619,6 +45886,10 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Abdurrahman Wahid · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1393116346",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -45674,7 +45945,8 @@
         "date": "2024-02-14",
         "voteShare": 9.66,
         "seats": 69,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 14660328
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -45715,6 +45987,10 @@
         "label": "Membership · Partai NasDem · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30272620",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -45771,7 +46047,8 @@
         "date": "2024-02-14",
         "voteShare": 8.42,
         "seats": 53,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 12781241
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -45811,6 +46088,10 @@
         "label": "Detik, 27 December 2008 · founders",
         "url": "https://news.detik.com/parpol/d-1059860/partai-keadilan-sejahtera-8",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -45870,7 +46151,8 @@
         "date": "2024-02-14",
         "voteShare": 7.43,
         "seats": 44,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 11283053
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -45910,6 +46192,10 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Susilo Bambang Yudhoyono · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392026114",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -45965,7 +46251,8 @@
         "date": "2024-02-14",
         "voteShare": 7.24,
         "seats": 48,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 10984639
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -46000,6 +46287,10 @@
         "label": "Membership · Partai Amanat Nasional · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30210066",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46040,7 +46331,8 @@
         "date": "2024-02-14",
         "voteShare": 3.87,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 5878708
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -46085,6 +46377,10 @@
         "label": "Membership · Partai Persatuan Pembangunan · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30351292",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46133,7 +46429,8 @@
         "date": "2024-02-14",
         "voteShare": 2.81,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 4260108
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -46182,6 +46479,10 @@
         "label": "Membership · Partai Solidaritas Indonesia · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30185913",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46225,7 +46526,8 @@
         "date": "2024-02-14",
         "voteShare": 1.29,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 1955131
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -46274,6 +46576,10 @@
         "label": "Membership · Partai Persatuan Indonesia · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30347512",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46318,7 +46624,8 @@
         "date": "2024-02-14",
         "voteShare": 0.84,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 1282000
       }
     ],
     "wikipedia": [
@@ -46348,6 +46655,10 @@
         "label": "Membership · Partai Gelombang Rakyat Indonesia · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30340885",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46387,7 +46698,8 @@
         "date": "2024-02-14",
         "voteShare": 0.72,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 1094599
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -46438,6 +46750,10 @@
         "label": "Membership · Partai Hati Nurani Rakyat · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30346662",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46476,7 +46792,8 @@
         "date": "2024-02-14",
         "voteShare": 0.64,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 972898
       }
     ],
     "wikipedia": [
@@ -46506,6 +46823,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q108940356?oldid=2550306384",
         "label": "Wikidata (CC0) · organizationType, wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46547,7 +46868,8 @@
         "date": "2024-02-14",
         "voteShare": 0.42,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 642550
       }
     ],
     "wikipedia": [
@@ -46578,6 +46900,10 @@
         "label": "Membership · Partai Ummat · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30340896",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46621,7 +46947,8 @@
         "date": "2024-02-14",
         "voteShare": 0.32,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 484487
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -46672,6 +46999,10 @@
         "label": "Membership · Partai Bulan Bintang · Wikipedia (CC BY-SA)",
         "url": "https://id.wikipedia.org/w/index.php?oldid=30222568",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46712,7 +47043,8 @@
         "date": "2024-02-14",
         "voteShare": 0.27,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 406884
       },
       {
         "election": "2019 Indonesian legislative election",
@@ -46755,6 +47087,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q49707489?oldid=2463915041",
         "label": "Wikidata (CC0) · organizationType, founded, wikipedia"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -46788,7 +47124,8 @@
         "date": "2024-02-14",
         "voteShare": 0.22,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election",
+        "votes": 326803
       }
     ],
     "wikipedia": [
@@ -46814,6 +47151,10 @@
         "label": "Nusantara Awakening Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390198519",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indonesian_general_election"
       }
     ],
     "status": "active",
@@ -49562,6 +49903,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q5255692?oldid=2485804125",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "main-government",
@@ -49571,7 +49916,8 @@
         "date": "2024-04-17",
         "voteShare": 19.31,
         "seats": 11,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 66808
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -49656,6 +50002,10 @@
         "label": "National Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "main-opposition",
@@ -49665,7 +50015,8 @@
         "date": "2024-04-17",
         "voteShare": 24.07,
         "seats": 15,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 83280
       }
     ],
     "leader": "Jeremiah Manele",
@@ -49728,6 +50079,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q7558648?oldid=2548203903",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "opposition",
@@ -49737,7 +50092,8 @@
         "date": "2024-04-17",
         "voteShare": 13.48,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 46662
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -49814,6 +50170,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q111634793?oldid=1656356618",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "opposition",
@@ -49823,7 +50183,8 @@
         "date": "2024-04-17",
         "voteShare": 3.19,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 11045
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -49904,6 +50265,10 @@
         "label": "National Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "opposition",
@@ -49913,7 +50278,8 @@
         "date": "2024-04-17",
         "voteShare": 4.89,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 16906
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -49991,6 +50357,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q7558646?oldid=1621037519",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "opposition",
@@ -50000,7 +50370,8 @@
         "date": "2024-04-17",
         "voteShare": 4.55,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 15735
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -50079,6 +50450,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q125689678?oldid=2171641514",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "opposition",
@@ -50088,7 +50463,8 @@
         "date": "2024-04-17",
         "voteShare": 3,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 10389
       }
     ],
     "colorSource": "Wikipedia · Umi for Change Party",
@@ -50145,6 +50521,10 @@
         "label": "National Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "governmentRole": "opposition",
@@ -50154,7 +50534,8 @@
         "date": "2024-04-17",
         "voteShare": 1.59,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 5515
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -50228,7 +50609,7 @@
         "retrievedAt": "2026-12-17T13:41:41.369Z"
       },
       {
-        "label": "2024 Solomon Islands general election · Wikipedia",
+        "label": "2024 Solomon Islands general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -50248,7 +50629,8 @@
         "date": "2024-04-17",
         "voteShare": 1.62,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 5593
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -50385,6 +50767,10 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "results": [
@@ -50393,7 +50779,8 @@
         "date": "2024-04-17",
         "voteShare": 1.74,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 6034
       }
     ]
   },
@@ -50419,6 +50806,10 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "results": [
@@ -50427,7 +50818,8 @@
         "date": "2024-04-17",
         "voteShare": 0.32,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 1116
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -50494,6 +50886,10 @@
         "label": "Asia Pacific Greens Federation · full member",
         "url": "https://asiapacificgreens.org/who-we-are/our-members/full-members/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "results": [
@@ -50502,7 +50898,8 @@
         "date": "2024-04-17",
         "voteShare": 0.26,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 893
       },
       {
         "election": "2019 Solomon Islands general election",
@@ -50550,6 +50947,10 @@
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_the_Solomon_Islands",
         "label": "Wikipedia party list"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
       }
     ],
     "results": [
@@ -50558,7 +50959,8 @@
         "date": "2024-04-17",
         "voteShare": 0.1,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Solomon_Islands_general_election",
+        "votes": 349
       }
     ]
   },
@@ -50939,6 +51341,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q24907935?oldid=2501943370",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
     "governmentRole": "main-government",
@@ -50948,7 +51354,8 @@
         "date": "2025-01-16",
         "voteShare": 11.07,
         "seats": 9,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 16183
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51028,6 +51435,10 @@
         "label": "Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
     "governmentRole": "government",
@@ -51037,7 +51448,8 @@
         "date": "2025-01-16",
         "voteShare": 6.42,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 9383
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51135,6 +51547,10 @@
         "label": "Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
     "governmentRole": "government",
@@ -51144,7 +51560,8 @@
         "date": "2025-01-16",
         "voteShare": 14.7,
         "seats": 7,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 21473
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51234,6 +51651,10 @@
         "label": "Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
     "governmentRole": "government",
@@ -51243,7 +51664,8 @@
         "date": "2025-01-16",
         "voteShare": 6.61,
         "seats": 5,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 9666
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51335,6 +51757,10 @@
         "label": "Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
     "governmentRole": "government",
@@ -51344,7 +51770,8 @@
         "date": "2025-01-16",
         "voteShare": 11.72,
         "seats": 5,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 17119
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51432,6 +51859,10 @@
         "label": "Parliament · parliamentary representation (Wikipedia)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
     "governmentRole": "main-opposition",
@@ -51441,7 +51872,8 @@
         "date": "2025-01-16",
         "voteShare": 15.51,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 22663
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51524,6 +51956,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q114839951?oldid=1759958971",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
       }
     ],
     "governmentRole": "opposition",
@@ -51533,7 +51969,8 @@
         "date": "2025-01-16",
         "voteShare": 5.52,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 8069
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51612,7 +52049,7 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982651"
       },
       {
-        "label": "2025 Vanuatuan general election · Wikipedia",
+        "label": "2025 Vanuatuan general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -51632,7 +52069,8 @@
         "date": "2025-01-16",
         "voteShare": 2.45,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 3578
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51706,7 +52144,7 @@
         "label": "Wikipedia"
       },
       {
-        "label": "2025 Vanuatuan general election · Wikipedia",
+        "label": "2025 Vanuatuan general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -51721,7 +52159,8 @@
         "date": "2025-01-16",
         "voteShare": 2.39,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 3499
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51795,7 +52234,7 @@
         "retrievedAt": "2026-12-17T13:41:41.375Z"
       },
       {
-        "label": "2025 Vanuatuan general election · Wikipedia",
+        "label": "2025 Vanuatuan general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -51824,7 +52263,8 @@
         "date": "2025-01-16",
         "voteShare": 2.12,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 3102
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51907,7 +52347,7 @@
         "retrievedAt": "2026-12-17T13:41:41.375Z"
       },
       {
-        "label": "2025 Vanuatuan general election · Wikipedia",
+        "label": "2025 Vanuatuan general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -51923,7 +52363,8 @@
         "date": "2025-01-16",
         "voteShare": 1.78,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 2606
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -51990,7 +52431,7 @@
         "label": "Wikipedia"
       },
       {
-        "label": "2025 Vanuatuan general election · Wikipedia",
+        "label": "2025 Vanuatuan general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -52010,7 +52451,8 @@
         "date": "2025-01-16",
         "voteShare": 1.56,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 2281
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52075,7 +52517,7 @@
         "label": "Wikipedia"
       },
       {
-        "label": "2025 Vanuatuan general election · Wikipedia",
+        "label": "2025 Vanuatuan general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23"
       }
@@ -52086,7 +52528,8 @@
         "date": "2025-01-16",
         "voteShare": 0.69,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 1012
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52148,7 +52591,7 @@
         "label": "Wikipedia"
       },
       {
-        "label": "2025 Vanuatuan general election · Wikipedia",
+        "label": "2025 Vanuatuan general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-23"
       }
@@ -52159,7 +52602,8 @@
         "date": "2025-01-16",
         "voteShare": 0.32,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 462
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52215,7 +52659,7 @@
         "checkedAt": "2026-12-23"
       },
       {
-        "label": "2025 Vanuatuan general election · participation (Wikipedia)",
+        "label": "2025 Vanuatuan general election · participation (Wikipedia) · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-25"
       },
@@ -52230,7 +52674,8 @@
         "date": "2025-01-16",
         "voteShare": 1.27,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 1849
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52304,7 +52749,7 @@
         "checkedAt": "2026-12-23"
       },
       {
-        "label": "2025 Vanuatuan general election · participation (Wikipedia)",
+        "label": "2025 Vanuatuan general election · participation (Wikipedia) · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-25"
       }
@@ -52315,7 +52760,8 @@
         "date": "2025-01-16",
         "voteShare": 0.9,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 1310
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52376,7 +52822,7 @@
         "label": "Wikipedia"
       },
       {
-        "label": "2025 Vanuatuan general election · participation (Wikipedia)",
+        "label": "2025 Vanuatuan general election · participation (Wikipedia) · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
         "checkedAt": "2026-12-25"
       },
@@ -52391,7 +52837,8 @@
         "date": "2025-01-16",
         "voteShare": 0.7,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 1020
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52520,7 +52967,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52529,7 +52976,8 @@
         "date": "2025-01-16",
         "voteShare": 1.62,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 2373
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -52555,7 +53003,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52564,7 +53012,8 @@
         "date": "2025-01-16",
         "voteShare": 0.74,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 1082
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -52590,7 +53039,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52599,7 +53048,8 @@
         "date": "2025-01-16",
         "voteShare": 0.58,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 853
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52643,7 +53093,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52652,7 +53102,8 @@
         "date": "2025-01-16",
         "voteShare": 0.5,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 735
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -52678,7 +53129,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52687,7 +53138,8 @@
         "date": "2025-01-16",
         "voteShare": 0.49,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 710
       },
       {
         "election": "2022 Vanuatuan general election",
@@ -52731,7 +53183,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52740,7 +53192,8 @@
         "date": "2025-01-16",
         "voteShare": 0.47,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 689
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -52766,7 +53219,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52775,7 +53228,8 @@
         "date": "2025-01-16",
         "voteShare": 0.24,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 344
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -52801,7 +53255,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52810,7 +53264,8 @@
         "date": "2025-01-16",
         "voteShare": 0.16,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 238
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -52836,7 +53291,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52845,7 +53300,8 @@
         "date": "2025-01-16",
         "voteShare": 0.11,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 160
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -52871,7 +53327,7 @@
       {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
-        "label": "Wikipedia (2025 election)"
+        "label": "Wikipedia (2025 election) · legislative election vote totals"
       }
     ],
     "results": [
@@ -52880,7 +53336,8 @@
         "date": "2025-01-16",
         "voteShare": 0.1,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Vanuatuan_general_election",
+        "votes": 152
       }
     ],
     "verifiedAt": "2025-01-16"
@@ -67534,7 +67991,8 @@
         "date": "2025-05-12",
         "voteShare": 10.47,
         "seats": 27,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 5286538
       }
     ],
     "sources": [
@@ -67543,7 +68001,7 @@
         "url": "https://en.wikipedia.org/wiki/Partido_Federal_ng_Pilipinas"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -67638,7 +68096,8 @@
         "date": "2025-05-12",
         "voteShare": 32.87,
         "seats": 103,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 16596698
       }
     ],
     "sources": [
@@ -67647,7 +68106,7 @@
         "url": "https://en.wikipedia.org/wiki/Lakas%E2%80%93CMD"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -67720,7 +68179,8 @@
         "date": "2025-05-12",
         "voteShare": 12.05,
         "seats": 32,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 6080987
       }
     ],
     "sources": [
@@ -67733,7 +68193,7 @@
         "url": "http://nup.org.ph/"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -67813,7 +68273,8 @@
         "date": "2025-05-12",
         "voteShare": 11.83,
         "seats": 31,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 5974201
       }
     ],
     "sources": [
@@ -67822,7 +68283,7 @@
         "url": "https://en.wikipedia.org/wiki/Nationalist_People%27s_Coalition"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -67905,7 +68366,8 @@
         "date": "2025-05-12",
         "voteShare": 9.36,
         "seats": 22,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 4724803
       }
     ],
     "sources": [
@@ -67914,7 +68376,7 @@
         "url": "https://en.wikipedia.org/wiki/Nacionalista_Party"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -67999,7 +68461,8 @@
         "date": "2025-05-12",
         "voteShare": 1.32,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 666067
       }
     ],
     "sources": [
@@ -68012,7 +68475,7 @@
         "url": "https://pdplaban.org.ph/"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68096,7 +68559,8 @@
         "date": "2025-05-12",
         "voteShare": 3.08,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 1555941
       }
     ],
     "sources": [
@@ -68105,7 +68569,7 @@
         "url": "https://en.wikipedia.org/wiki/Liberal_Party_(Philippines)"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68298,7 +68762,8 @@
         "date": "2025-05-12",
         "voteShare": 0.27,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 134137
       }
     ],
     "sources": [
@@ -68307,7 +68772,7 @@
         "url": "https://en.wikipedia.org/wiki/Katipunan_ng_Nagkakaisang_Pilipino"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68387,7 +68852,8 @@
         "date": "2025-05-12",
         "voteShare": 0.53,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 269949
       }
     ],
     "sources": [
@@ -68396,7 +68862,7 @@
         "url": "https://en.wikipedia.org/wiki/Pwersa_ng_Masang_Pilipino"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68464,7 +68930,8 @@
         "date": "2025-05-12",
         "voteShare": 2.66,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 1341540
       }
     ],
     "sources": [
@@ -68473,7 +68940,7 @@
         "url": "https://en.wikipedia.org/wiki/Aksyon_Demokratiko"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68539,7 +69006,8 @@
         "date": "2025-05-12",
         "voteShare": 0.62,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 314981
       }
     ],
     "sources": [
@@ -68548,7 +69016,7 @@
         "url": "https://en.wikipedia.org/wiki/Laban_ng_Demokratikong_Pilipino"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68621,7 +69089,8 @@
         "date": "2025-05-12",
         "voteShare": 0.25,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 127646
       }
     ],
     "sources": [
@@ -68630,7 +69099,7 @@
         "url": "https://en.wikipedia.org/wiki/Centrist_Democratic_Party_of_the_Philippines"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68699,7 +69168,8 @@
         "date": "2025-05-12",
         "voteShare": 0.58,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 292665
       }
     ],
     "sources": [
@@ -68708,7 +69178,7 @@
         "url": "https://en.wikipedia.org/wiki/People%27s_Reform_Party"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68778,7 +69248,8 @@
         "date": "2025-05-12",
         "voteShare": 0.28,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 142655
       }
     ],
     "sources": [
@@ -68787,7 +69258,7 @@
         "url": "https://en.wikipedia.org/wiki/United_Nationalist_Alliance"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68851,7 +69322,8 @@
         "date": "2025-05-12",
         "voteShare": 1.07,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 542710
       }
     ],
     "sources": [
@@ -68860,7 +69332,7 @@
         "url": "https://en.wikipedia.org/wiki/Hugpong_sa_Tawong_Lungsod"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -68924,7 +69396,8 @@
         "date": "2025-05-12",
         "voteShare": 0.3,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 150189
       }
     ],
     "sources": [
@@ -68933,7 +69406,7 @@
         "url": "https://en.wikipedia.org/wiki/Makatizens_United_Party"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -69080,7 +69553,8 @@
         "date": "2025-05-12",
         "voteShare": 0.23,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
+        "source": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections",
+        "votes": 116622
       }
     ],
     "sources": [
@@ -69089,7 +69563,7 @@
         "url": "https://en.wikipedia.org/wiki/Partido_Navote%C3%B1o"
       },
       {
-        "label": "2025 Philippine House elections",
+        "label": "2025 Philippine House elections · district ballot vote totals",
         "url": "https://en.wikipedia.org/wiki/2025_Philippine_House_of_Representatives_elections"
       },
       {
@@ -81960,6 +82434,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q20894741?oldid=2568227277",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://mindanews.com/top-stories/2024/02/ubjp-milfs-political-party-gears-up-for-first-bangsamoro-parliamentary-election/",
+        "label": "Membership · MindaNews · party president reported more than 20,000 members at the February 2024 general assembly"
       }
     ],
     "colorSource": "Wikipedia · United Bangsamoro Justice Party",
@@ -81970,7 +82448,12 @@
     ],
     "leaderAsOf": "2026-12-21",
     "verifiedAt": "2026-12-23",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 20000,
+      "date": "2024-02",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "ph-rpmp",
@@ -139776,6 +140259,10 @@
         "label": "HUN Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030698",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://journal.num.edu.mn/soc/article/download/9907/8632#page=1",
+        "label": "Membership · National University of Mongolia · self-reported party count in Supreme Court records, 2021"
       }
     ],
     "status": "active",
@@ -139792,7 +140279,12 @@
       "Ulaanbaatar"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 1024,
+      "date": "2021",
+      "qualifier": "claimed"
+    }
   },
   {
     "id": "mn-nc",
@@ -140009,6 +140501,10 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · dissolved, leader, headquarters, successors, split from, results, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389013320",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://journal.num.edu.mn/soc/article/download/9907/8632#page=1",
+        "label": "Membership · National University of Mongolia · party-reported membership before the 2021 merger, citing Supreme Court records"
       }
     ],
     "status": "defunct",
@@ -140028,7 +140524,12 @@
     ],
     "founders": [
       "Nambaryn Enkhbayar"
-    ]
+    ],
+    "membership": {
+      "count": 35000,
+      "date": "2021",
+      "qualifier": "claimed"
+    }
   },
   {
     "id": "mn-trp",
@@ -153464,7 +153965,8 @@
         "seats": 159,
         "totalSeats": 225,
         "voteShare": 61.56,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 6863186
       }
     ],
     "website": "https://www.npp.lk/",
@@ -153488,6 +153990,10 @@
         "label": "National People's Power · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389053149",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -153642,7 +154148,8 @@
         "seats": 40,
         "totalSeats": 225,
         "voteShare": 17.66,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 1968716
       }
     ],
     "website": "https://sjb.lk/",
@@ -153660,6 +154167,10 @@
         "label": "Samagi Jana Balawegaya · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029168",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -153715,7 +154226,8 @@
         "seats": 8,
         "totalSeats": 225,
         "voteShare": 2.31,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 257813
       }
     ],
     "wikipedia": [
@@ -153759,6 +154271,10 @@
         "label": "Ilankai Tamil Arasu Kachchi · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389008800",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -153825,7 +154341,8 @@
         "seats": 5,
         "totalSeats": 225,
         "voteShare": 4.49,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 500835
       }
     ],
     "website": "http://www.newdemocraticfront.net/",
@@ -153843,6 +154360,10 @@
         "label": "New Democratic Front (Sri Lanka) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390197193",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -153897,7 +154418,8 @@
         "seats": 3,
         "totalSeats": 225,
         "voteShare": 3.14,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 350429
       }
     ],
     "website": "https://slpp.org/",
@@ -153921,6 +154443,10 @@
         "label": "Sri Lanka Podujana Peramuna · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389867792",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -153982,7 +154508,8 @@
         "seats": 3,
         "totalSeats": 225,
         "voteShare": 0.78,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 87038
       }
     ],
     "website": "https://www.slmc.lk/",
@@ -154005,6 +154532,10 @@
         "label": "Sri Lanka Muslim Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982603",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -154053,7 +154584,8 @@
         "seats": 1,
         "totalSeats": 225,
         "voteShare": 1.6,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 178006
       }
     ],
     "website": "https://sarvajanabalaya.com",
@@ -154080,6 +154612,10 @@
         "label": "Sarvajana Balaya · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038692",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -154132,7 +154668,8 @@
         "seats": 1,
         "totalSeats": 225,
         "voteShare": 0.59,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 66234
       }
     ],
     "website": "https://www.unp.lk/",
@@ -154164,6 +154701,10 @@
         "label": "United National Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391805753",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -154214,7 +154755,8 @@
         "seats": 1,
         "totalSeats": 225,
         "voteShare": 0.59,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 65382
       }
     ],
     "wikipedia": [
@@ -154231,6 +154773,10 @@
         "label": "Democratic Tamil National Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389035007",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -154348,7 +154894,8 @@
         "seats": 1,
         "totalSeats": 225,
         "voteShare": 0.3,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 33911
       }
     ],
     "wikipedia": [
@@ -154374,6 +154921,10 @@
       {
         "url": "https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=1",
         "label": "Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 6"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -154428,7 +154979,8 @@
         "seats": 1,
         "totalSeats": 225,
         "voteShare": 0.16,
-        "source": "https://www.results.elections.gov.lk/allisland.php"
+        "source": "https://www.results.elections.gov.lk/allisland.php",
+        "votes": 17710
       }
     ],
     "wikipedia": [
@@ -154454,6 +155006,10 @@
       {
         "url": "https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=7",
         "label": "Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 65"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Sri_Lankan_parliamentary_election"
       }
     ],
     "status": "active",
@@ -175224,7 +175780,8 @@
         "seats": 240,
         "totalSeats": 543,
         "voteShare": 36.56,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 235974144
       },
       {
         "election": "2025 Bodoland Territorial Council election",
@@ -175359,6 +175916,10 @@
         "label": "Membership · BJP president via PTI",
         "url": "https://www.theweek.in/wire-updates/national/2025/09/14/mds17-ap-ld-nadda.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -175501,7 +176062,8 @@
         "seats": 99,
         "totalSeats": 543,
         "voteShare": 21.19,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 136758952
       },
       {
         "election": "2025 Jaintia Hills Autonomous District Council election",
@@ -175597,6 +176159,10 @@
         "label": "Membership · Times of India",
         "url": "https://timesofindia.indiatimes.com/india/congress-enrols-2-6-crore-members-stage-set-for-party-polls/articleshow/90870893.cms",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -175669,7 +176235,8 @@
         "seats": 4,
         "totalSeats": 543,
         "voteShare": 1.76,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 11342553
       }
     ],
     "website": "https://cpim.org/",
@@ -175698,6 +176265,10 @@
         "label": "印度共产党（马克思主义） · Wikipedia infobox",
         "url": "https://zh.wikipedia.org/w/index.php?oldid=95131595",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -175755,7 +176326,8 @@
         "seats": 3,
         "totalSeats": 543,
         "voteShare": 1.11,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 7147800
       }
     ],
     "website": "https://aamaadmiparty.org/",
@@ -175779,6 +176351,10 @@
         "label": "Aam Aadmi Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510556",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -175837,7 +176413,8 @@
         "seats": 2,
         "totalSeats": 543,
         "voteShare": 0.49,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 3157184
       }
     ],
     "website": "https://communistparty.in/",
@@ -175865,6 +176442,10 @@
         "label": "印度共产党 · Wikipedia infobox",
         "url": "https://zh.wikipedia.org/w/index.php?oldid=94485688",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -175920,7 +176501,8 @@
         "seats": 2,
         "totalSeats": 543,
         "voteShare": 0.27,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1736761
       }
     ],
     "website": "https://cpiml.net/",
@@ -175945,6 +176527,10 @@
         "label": "Communist Party of India (Marxist–Leninist) Liberation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391469968",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -175998,7 +176584,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.22,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1400215
       }
     ],
     "website": "https://www.aimim.org/",
@@ -176022,6 +176609,10 @@
         "label": "All India Majlis-e-Ittehadul Muslimeen · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388924547",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -176075,7 +176666,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.09,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 587363
       }
     ],
     "website": "http://www.rsp.org.in/",
@@ -176099,6 +176691,10 @@
         "label": "Revolutionary Socialist Party (India) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391483568",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -176142,7 +176738,8 @@
         "seats": 0,
         "totalSeats": 543,
         "voteShare": 2.04,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 13153830
       }
     ],
     "website": "https://www.bspindia.org/",
@@ -176161,6 +176758,10 @@
         "label": "Bahujan Samaj Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390249805",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -176228,7 +176829,8 @@
         "seats": 0,
         "totalSeats": 543,
         "voteShare": 0.06,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 417930
       },
       {
         "election": "2025 Khasi Hills Autonomous District Council election",
@@ -176281,6 +176883,10 @@
         "label": "Garo Hills Autonomous District Council · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Garo_Hills_Autonomous_District_Council",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177066,7 +177672,8 @@
         "seats": 37,
         "totalSeats": 543,
         "voteShare": 4.58,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 29549389
       }
     ],
     "website": "https://samajwadiparty.in/",
@@ -177094,6 +177701,10 @@
         "label": "Samajwadi Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389091813",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177141,7 +177752,8 @@
         "seats": 2,
         "totalSeats": 543,
         "voteShare": 0.14,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 893460
       }
     ],
     "website": "http://www.rashtriyalokdal.com/",
@@ -177163,6 +177775,10 @@
         "label": "Rashtriya Lok Dal · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392429843",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177212,7 +177828,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.13,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 808245
       }
     ],
     "country": "IN",
@@ -177232,6 +177849,10 @@
         "label": "Apna Dal (Soneylal) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389656936",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177278,7 +177899,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.11,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 691820
       }
     ],
     "country": "IN",
@@ -177305,6 +177927,10 @@
         "label": "Aazad Samaj Party (Kanshi Ram) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392834205",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177537,7 +178163,8 @@
         "seats": 29,
         "totalSeats": 543,
         "voteShare": 4.37,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 28213393
       }
     ],
     "website": "https://aitcofficial.org/",
@@ -177567,6 +178194,10 @@
         "label": "Garo Hills Autonomous District Council · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Garo_Hills_Autonomous_District_Council",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177731,7 +178362,8 @@
         "seats": 22,
         "totalSeats": 543,
         "voteShare": 1.82,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 11754710
       }
     ],
     "website": "https://dmk.in/",
@@ -177763,6 +178395,10 @@
         "label": "Membership · DMK membership drive via ThePrint",
         "url": "https://theprint.in/politics/commander-to-ceo-how-stalin-has-shaped-dmk-into-a-machine-permanently-in-poll-mode/2736667/?amp=",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177824,7 +178460,8 @@
         "seats": 2,
         "totalSeats": 543,
         "voteShare": 0.15,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 990237
       }
     ],
     "country": "IN",
@@ -177854,6 +178491,10 @@
       {
         "url": "https://chandigarh.gov.in/cadmin/uploads/1795430214_571cf49c5074127132b5.pdf#page=22",
         "label": "Election Commission of India · Tamil Nadu party headquarters, no. 6"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177904,7 +178545,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.08,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 542213
       }
     ],
     "website": "https://www.mdmk.org.in/",
@@ -177930,6 +178572,10 @@
         "label": "Marumalarchi Dravida Munnetra Kazhagam · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1387721311",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -177974,7 +178620,8 @@
         "seats": 0,
         "totalSeats": 543,
         "voteShare": 1.39,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 8952587
       }
     ],
     "website": "https://aiadmk.com/",
@@ -178007,6 +178654,10 @@
         "label": "Membership · AIADMK general secretary via The New Indian Express",
         "url": "https://www.newindianexpress.com/amp/story/states/tamil-nadu/2026/Nov/22/s-p-velumani-merely-one-among-aiadmks-two-crore-members-says-palaniswami",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178058,7 +178709,8 @@
         "seats": 0,
         "totalSeats": 543,
         "voteShare": 0.56,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 3600088
       }
     ],
     "website": "https://www.naamtamilar.org/",
@@ -178085,6 +178737,10 @@
         "label": "Naam Tamilar Katchi · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390585285",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178127,7 +178783,8 @@
         "seats": 0,
         "totalSeats": 543,
         "voteShare": 0.29,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1879689
       }
     ],
     "website": "http://www.anbumani4cm.com/",
@@ -178154,6 +178811,10 @@
         "label": "Pattali Makkal Katchi · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388149647",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178490,7 +179151,8 @@
         "seats": 16,
         "totalSeats": 543,
         "voteShare": 1.98,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 12775270
       }
     ],
     "website": "https://www.telugudesam.org/",
@@ -178527,6 +179189,10 @@
         "label": "Membership · The New Indian Express · Lokesh, 2024–26 enrolment total",
         "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/05/launch-of-tdp-membership-drive-today",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178583,7 +179249,8 @@
         "seats": 4,
         "totalSeats": 543,
         "voteShare": 2.06,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 13316134
       }
     ],
     "website": "https://www.ysrcongress.com/",
@@ -178609,6 +179276,10 @@
         "label": "YSR Congress Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388353519",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178659,7 +179330,8 @@
         "seats": 2,
         "totalSeats": 543,
         "voteShare": 0.23,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1454138
       }
     ],
     "website": "https://www.janasenaparty.org/",
@@ -178692,6 +179364,10 @@
         "label": "Membership · The New Indian Express · Janasena active membership, 21.52 lakh",
         "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Sep/03/janasena-party-launches-youth-wing-jai-kottu-at-pithapuram-in-andhra",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178741,7 +179417,8 @@
         "seats": 0,
         "totalSeats": 543,
         "voteShare": 0.57,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 3657237
       }
     ],
     "website": "https://brsonline.in/",
@@ -178773,6 +179450,10 @@
         "label": "Membership · Times of India · most recent reported BRS roll, 61 lakh",
         "url": "https://timesofindia.indiatimes.com/city/hyderabad/brs-to-begin-membership-drive-from-feb-ahead-of-party-plenary/articleshow/116863755.cms",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178829,7 +179510,8 @@
         "seats": 12,
         "totalSeats": 543,
         "voteShare": 1.25,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 8039663
       }
     ],
     "website": "https://janatadalunited.org/",
@@ -178863,6 +179545,10 @@
         "label": "Membership · Insaaf Times · JD(U) statement, over one crore members",
         "url": "https://english.insaaftimes.com/jdu-membership-crosses-10-million-public-trust-organizational-growth-bihar/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178920,7 +179606,8 @@
         "seats": 5,
         "totalSeats": 543,
         "voteShare": 0.44,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 2810250
       }
     ],
     "country": "IN",
@@ -178944,6 +179631,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q108829795?oldid=2532541136",
         "label": "Wikidata (CC0) · organizationType, founded"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -178995,7 +179686,8 @@
         "seats": 4,
         "totalSeats": 543,
         "voteShare": 1.57,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 10107402
       }
     ],
     "website": "https://rjd.co.in/",
@@ -179026,6 +179718,10 @@
         "label": "Membership · Amar Ujala · RJD national membership list for organizational elections",
         "url": "https://www.amarujala.com/amp/bihar/patna/rjd-national-president-election-rjd-membership-seven-lakh-more-than-target-organizational-election-dates-2025-05-16",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -179086,7 +179782,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.08,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 494960
       }
     ],
     "website": "http://www.hamsecular.org/",
@@ -179107,6 +179804,10 @@
         "label": "Hindustani Awam Morcha (Secular) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388366532",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -179337,7 +180038,8 @@
         "seats": 9,
         "totalSeats": 543,
         "voteShare": 1.48,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 9567779
       }
     ],
     "country": "IN",
@@ -179367,6 +180069,10 @@
         "label": "Membership · Times of India · Shiv Sena (UBT), primary membership forms filed with Election Commission",
         "url": "https://timesofindia.indiatimes.com/city/mumbai/sena-ubt-sends-20l-members-papers-to-ec-shinde-camp-10-3l/articleshow/96071716.cms",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -179425,7 +180131,8 @@
         "seats": 8,
         "totalSeats": 543,
         "voteShare": 0.92,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 5921162
       }
     ],
     "country": "IN",
@@ -179450,6 +180157,10 @@
         "label": "Nationalist Congress Party – Sharadchandra Pawar · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389907790",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -179500,7 +180211,8 @@
         "seats": 7,
         "totalSeats": 543,
         "voteShare": 1.15,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 7401447
       }
     ],
     "website": "http://shivsena.org/",
@@ -179526,6 +180238,14 @@
         "label": "Shiv Sena · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392915958",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://timesofindia.indiatimes.com/city/mumbai/sena-ubt-sends-20l-members-papers-to-ec-shinde-camp-10-3l/articleshow/96071716.cms",
+        "label": "Membership · Times of India · 10.3 lakh primary membership forms submitted by the Shinde faction to the Election Commission by this date"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -179540,7 +180260,12 @@
     ],
     "founders": [
       "Bal Thackeray"
-    ]
+    ],
+    "membership": {
+      "count": 1030000,
+      "date": "2022-12-08",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "in-ncp",
@@ -179576,7 +180301,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.32,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 2059179
       }
     ],
     "website": "https://ncp.org.in/",
@@ -179604,6 +180330,10 @@
         "label": "Nationalist Congress Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392432240",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -179860,7 +180590,8 @@
         "seats": 3,
         "totalSeats": 543,
         "voteShare": 0.27,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1716186
       }
     ],
     "website": "https://iuml.com/",
@@ -179891,6 +180622,10 @@
         "label": "Membership · The Commune · IUML president, membership reported across 17 states",
         "url": "https://thecommunemag.com/muslim-community-directed-us-to-back-vijay-says-iuml-chief-kader-mohideen-seeks-5-political-representation/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -179949,7 +180684,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.06,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 364631
       }
     ],
     "country": "IN",
@@ -179974,6 +180710,10 @@
         "label": "Kerala Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388358167",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -180178,7 +180918,8 @@
         "seats": 3,
         "totalSeats": 543,
         "voteShare": 0.41,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 2652955
       }
     ],
     "country": "IN",
@@ -180205,6 +180946,14 @@
         "label": "Jharkhand Mukti Morcha · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389532591",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.jagran.com/jharkhand/ranchi-jharkhand-politics-jmm-strengthens-roots-with-65-million-members-40010953.html",
+        "label": "Membership · Dainik Jagran · over 65 lakh JMM members reported after the first phase of enrolment"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -180222,7 +180971,12 @@
       "Shibu Soren",
       "A. K. Roy"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "membership": {
+      "count": 6500000,
+      "date": "2025-10-15",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "in-ajsu",
@@ -180254,7 +181008,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.07,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 458677
       }
     ],
     "country": "IN",
@@ -180274,6 +181029,10 @@
         "label": "All Jharkhand Students Union · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388354358",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -180379,7 +181138,8 @@
         "seats": 2,
         "totalSeats": 543,
         "voteShare": 0.34,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 2173701
       }
     ],
     "country": "IN",
@@ -180410,6 +181170,10 @@
         "label": "Janata Dal (Secular) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392820901",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -180519,7 +181283,8 @@
         "seats": 0,
         "totalSeats": 543,
         "voteShare": 1.46,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 9412674
       }
     ],
     "website": "https://bjdodisha.org.in/",
@@ -180550,6 +181315,10 @@
         "label": "Membership · The New Indian Express · BJD completed enrolment, 47 lakh",
         "url": "https://www.newindianexpress.com/states/odisha/2024/Dec/17/bjd-organisational-polls-in-january",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -180603,7 +181372,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.28,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1814318
       }
     ],
     "website": "https://shiromaniakalidal.org.in/",
@@ -180635,6 +181405,10 @@
         "label": "Membership · Indian Express · SAD enrolment claim, disputed",
         "url": "https://indianexpress.com/article/cities/chandigarh/sad-membership-target-33-lakh-giani-harpreet-9847784/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -180860,7 +181634,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.09,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 596955
       }
     ],
     "website": "http://joinrlp.org",
@@ -180891,6 +181666,10 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q7295306",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -181237,7 +182016,8 @@
         "seats": 2,
         "totalSeats": 543,
         "voteShare": 0.18,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1147041
       }
     ],
     "website": "http://www.jknc.in/",
@@ -181264,6 +182044,10 @@
         "label": "Jammu & Kashmir National Conference · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388576866",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -181778,7 +182562,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 1298707
       }
     ],
     "website": "https://agpofficial.in",
@@ -181815,6 +182600,10 @@
         "label": "Thengal Kachari Autonomous Council · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Thengal_Kachari_Autonomous_Council",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -181879,7 +182668,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.08,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 488995
       },
       {
         "election": "2025 Bodoland Territorial Council election",
@@ -181918,6 +182708,10 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Urkhao Gwra Brahma · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1379472579",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -182208,7 +183002,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.03,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 164396
       }
     ],
     "website": "https://www.sikkimkrantikarimorcha.org/",
@@ -182229,6 +183024,10 @@
         "label": "Sikkim Krantikari Morcha · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392804130",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -182351,7 +183150,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.03,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 208552
       },
       {
         "election": "2025 Lai Autonomous District Council election",
@@ -182385,6 +183185,10 @@
         "label": "2025 Lai Autonomous District Council election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lai_Autonomous_District_Council",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -182551,7 +183355,8 @@
         "seats": 1,
         "totalSeats": 543,
         "voteShare": 0.09,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391653284",
+        "votes": 571078
       },
       {
         "election": "2025 Khasi Hills Autonomous District Council election",
@@ -182603,6 +183408,10 @@
       {
         "url": "https://theprint.in/politics/meghalayas-kejriwal-all-about-ardent-basaiawmoit-party-vpp-in-spotlight-after-shillong-win/2181793/",
         "label": "ThePrint · VPP founder in Meghalaya"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
       }
     ],
     "status": "active",
@@ -198047,7 +198856,8 @@
         "seats": 15,
         "totalSeats": 61,
         "voteShare": 21.06,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164",
+        "votes": 175972
       }
     ],
     "website": "http://www.botswanacongressparty.org.bw/",
@@ -198080,6 +198890,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q4894021?oldid=2515940067",
         "label": "Wikidata (CC0) · organizationType, founded"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
       }
     ],
     "status": "active",
@@ -198131,7 +198945,8 @@
         "seats": 4,
         "totalSeats": 61,
         "voteShare": 30.47,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164",
+        "votes": 254583
       }
     ],
     "website": "https://www.bdp.org.bw/",
@@ -198165,6 +198980,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392237233",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
       }
     ],
     "status": "active",
@@ -198214,7 +199033,8 @@
         "seats": 36,
         "totalSeats": 61,
         "voteShare": 37.21,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164",
+        "votes": 310869
       }
     ],
     "website": "http://www.udc.org.bw/",
@@ -198233,6 +199053,10 @@
         "label": "Umbrella for Democratic Change · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389019293",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
       }
     ],
     "status": "active",
@@ -198281,7 +199105,7 @@
         "checkedAt": "2026-12-15"
       },
       {
-        "label": "2024 Botswana general election · Wikipedia",
+        "label": "2024 Botswana general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -198294,6 +199118,10 @@
         "label": "Front national du Botswana · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=231701646",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://guardiansun.co.bw/news/bnf-seeks-to-avoid-anc-pitfalls-after-sa-visit/news",
+        "label": "Guardian Sun · Botswana National Front membership database, party claim, excluding card issuance targets"
       }
     ],
     "status": "active",
@@ -198315,7 +199143,9 @@
         "scope": "national",
         "seats": 23,
         "totalSeats": 61,
-        "source": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Botswana_general_election",
+        "votes": 193173,
+        "voteShare": 23.12
       }
     ],
     "leader": "Duma Boko (president)",
@@ -198325,7 +199155,12 @@
     ],
     "founders": [
       "Kenneth Koma"
-    ]
+    ],
+    "membership": {
+      "count": 150000,
+      "date": "2025-01-15",
+      "qualifier": "claimed"
+    }
   },
   {
     "id": "bw-bpf",
@@ -198356,7 +199191,8 @@
         "seats": 5,
         "totalSeats": 61,
         "voteShare": 8.26,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164",
+        "votes": 68978
       }
     ],
     "website": "https://www.bpf-party.co.bw/",
@@ -198390,6 +199226,10 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Biggie Butale · founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1349795123",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
       }
     ],
     "status": "active",
@@ -198441,7 +199281,8 @@
         "seats": 0,
         "totalSeats": 61,
         "voteShare": 0.14,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164",
+        "votes": 1146
       }
     ],
     "country": "BW",
@@ -198464,6 +199305,10 @@
         "label": "Botswana Movement for Democracy · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389010792",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
       }
     ],
     "status": "active",
@@ -198509,7 +199354,7 @@
         "checkedAt": "2026-12-15"
       },
       {
-        "label": "2024 Botswana general election · Wikipedia",
+        "label": "2024 Botswana general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -198543,7 +199388,9 @@
         "scope": "national",
         "seats": 4,
         "totalSeats": 61,
-        "source": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Botswana_general_election",
+        "votes": 31636,
+        "voteShare": 3.79
       }
     ],
     "leader": "Motlatsi Molapisi",
@@ -198668,7 +199515,7 @@
         "checkedAt": "2026-12-15"
       },
       {
-        "label": "2024 Botswana general election · Wikipedia",
+        "label": "2024 Botswana general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -198707,7 +199554,9 @@
         "scope": "national",
         "seats": 6,
         "totalSeats": 61,
-        "source": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Botswana_general_election",
+        "votes": 46799,
+        "voteShare": 5.6
       }
     ],
     "leader": "Ndaba Gaolathe",
@@ -198747,7 +199596,8 @@
         "seats": 0,
         "totalSeats": 61,
         "voteShare": 0.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392922164",
+        "votes": 4152
       }
     ],
     "country": "BW",
@@ -198770,6 +199620,10 @@
         "url": "https://www.wikidata.org/wiki/Q123824625?oldid=2465923872",
         "label": "Wikidata (CC0) · P159 · organizationType, founded",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
       }
     ],
     "status": "active",
@@ -199070,7 +199924,8 @@
         "seats": 29,
         "totalSeats": 120,
         "voteShare": 24.81,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 128517
       }
     ],
     "country": "LS",
@@ -199090,6 +199945,10 @@
         "label": "Democratic Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389013550",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199137,7 +199996,8 @@
         "seats": 5,
         "totalSeats": 120,
         "voteShare": 4.02,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 20843
       }
     ],
     "website": "http://ad.org.ls/",
@@ -199156,6 +200016,10 @@
         "label": "Alliance of Democrats (Lesotho) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389288033",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199206,7 +200070,8 @@
         "seats": 4,
         "totalSeats": 120,
         "voteShare": 3.34,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 17281
       }
     ],
     "website": "http://mec.org.ls/",
@@ -199230,6 +200095,10 @@
         "label": "Mouvement pour un changement économique · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=235528802",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199278,7 +200147,8 @@
         "seats": 6,
         "totalSeats": 120,
         "voteShare": 5.65,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 29285
       }
     ],
     "website": "https://bap.org.ls/",
@@ -199307,6 +200177,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199356,7 +200230,8 @@
         "seats": 8,
         "totalSeats": 120,
         "voteShare": 7.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 37809
       }
     ],
     "website": "http://www.abc.org.ls/",
@@ -199385,6 +200260,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199432,7 +200311,8 @@
         "seats": 1,
         "totalSeats": 120,
         "voteShare": 0.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 4655
       }
     ],
     "country": "LS",
@@ -199464,6 +200344,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199509,7 +200393,8 @@
         "seats": 0,
         "totalSeats": 120,
         "voteShare": 0.34,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 1767
       }
     ],
     "country": "LS",
@@ -199536,6 +200421,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1314792?oldid=2171587001",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199579,7 +200468,8 @@
         "seats": 1,
         "totalSeats": 120,
         "voteShare": 1.42,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 7367
       }
     ],
     "country": "LS",
@@ -199606,6 +200496,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q304032?oldid=2564644560",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199657,7 +200551,8 @@
         "seats": 3,
         "totalSeats": 120,
         "voteShare": 2.38,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 12326
       }
     ],
     "website": "http://www.lcd2012.org.ls/",
@@ -199691,6 +200586,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199747,7 +200646,8 @@
         "seats": 2,
         "totalSeats": 120,
         "voteShare": 2.07,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 10738
       }
     ],
     "country": "LS",
@@ -199775,6 +200675,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -199951,7 +200855,8 @@
         "seats": 1,
         "totalSeats": 120,
         "voteShare": 0.72,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 3717
       }
     ],
     "country": "LS",
@@ -199961,7 +200866,7 @@
     ],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election",
         "checkedAt": "2026-12-15"
       },
@@ -200024,7 +200929,8 @@
         "seats": 0,
         "totalSeats": 120,
         "voteShare": 0.37,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+        "votes": 1911
       }
     ],
     "country": "LS",
@@ -200047,6 +200953,10 @@
         "label": "Basutoland Congress Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979313",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2022 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
       }
     ],
     "status": "active",
@@ -200315,7 +201225,8 @@
         "seats": 51,
         "totalSeats": 96,
         "voteShare": 53.38,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 583300
       }
     ],
     "website": "http://www.swapoparty.org/",
@@ -200344,6 +201255,10 @@
         "label": "SWAPO · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392075589",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200400,7 +201315,8 @@
         "seats": 2,
         "totalSeats": 96,
         "voteShare": 1.54,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 16828
       }
     ],
     "country": "NA",
@@ -200418,6 +201334,10 @@
         "label": "United Democratic Front (Namibia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979840",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200467,7 +201387,8 @@
         "seats": 5,
         "totalSeats": 96,
         "voteShare": 5.48,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 59839
       }
     ],
     "website": "http://www.dtaofnamibia.org/",
@@ -200486,6 +201407,10 @@
         "label": "Popular Democratic Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979831",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200535,7 +201460,8 @@
         "seats": 5,
         "totalSeats": 96,
         "voteShare": 5.21,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 56971
       }
     ],
     "website": "https://www.lpmparty.org",
@@ -200554,6 +201480,10 @@
         "label": "Landless People's Movement (Namibia) · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389027801",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200605,7 +201535,8 @@
         "seats": 6,
         "totalSeats": 96,
         "voteShare": 6.61,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 72227
       }
     ],
     "country": "NA",
@@ -200633,6 +201564,10 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q19891949",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200684,7 +201619,8 @@
         "seats": 20,
         "totalSeats": 96,
         "voteShare": 20.21,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 220809
       }
     ],
     "country": "NA",
@@ -200707,6 +201643,10 @@
         "label": "Independent Patriots for Change · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389030375",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200759,7 +201699,8 @@
         "seats": 1,
         "totalSeats": 96,
         "voteShare": 0.53,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 5763
       }
     ],
     "country": "NA",
@@ -200781,6 +201722,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q124382755?oldid=2440878140",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200823,7 +201768,8 @@
         "seats": 1,
         "totalSeats": 96,
         "voteShare": 1,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 10942
       }
     ],
     "country": "NA",
@@ -200846,6 +201792,10 @@
         "label": "Republican Party (Namibia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979850",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200896,7 +201846,8 @@
         "seats": 1,
         "totalSeats": 96,
         "voteShare": 0.98,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 10687
       }
     ],
     "website": "http://www.nudoofnamibia.org",
@@ -200915,6 +201866,10 @@
         "label": "National Unity Democratic Organisation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391173963",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -200965,7 +201920,8 @@
         "seats": 1,
         "totalSeats": 96,
         "voteShare": 1.05,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 11484
       }
     ],
     "website": "http://www.swanu.org.na",
@@ -200998,6 +201954,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1560963?oldid=2575730074",
         "label": "Wikidata (CC0) · founded"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -201041,7 +202001,8 @@
         "seats": 1,
         "totalSeats": 96,
         "voteShare": 0.66,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 7219
       }
     ],
     "website": "http://www.app.org.na/",
@@ -201068,6 +202029,10 @@
       {
         "url": "https://www.namibian.com.na/ecn-registers-new-political-party/",
         "label": "The Namibian · APP co-founders"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -201116,7 +202081,7 @@
         "checkedAt": "2026-12-15"
       },
       {
-        "label": "2024 Namibian general election · Wikipedia",
+        "label": "2024 Namibian general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -201155,7 +202120,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 96,
-        "source": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Namibian_general_election",
+        "votes": 11743,
+        "voteShare": 1.07
       }
     ],
     "leader": "Epafras Mukwiilongo",
@@ -201197,7 +202164,8 @@
         "seats": 1,
         "totalSeats": 96,
         "voteShare": 0.61,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 6647
       }
     ],
     "country": "NA",
@@ -201216,6 +202184,10 @@
       {
         "url": "https://radiowave.com.na/lukato-vows-to-tackle-housing-land-and-job-creation-in-parliament/",
         "label": "Radiowave · NDP founder and parliamentary priorities"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -201316,7 +202288,8 @@
         "seats": 0,
         "totalSeats": 96,
         "voteShare": 0.3,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 3308
       }
     ],
     "website": "http://www.rdp.org.na",
@@ -201335,6 +202308,10 @@
         "label": "Rally for Democracy and Progress (Namibia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389000997",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -201384,7 +202361,8 @@
         "seats": 0,
         "totalSeats": 96,
         "voteShare": 0.16,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 1800
       }
     ],
     "website": "http://www.cod.org.na",
@@ -201403,6 +202381,10 @@
         "label": "Congress of Democrats · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979821",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -201474,7 +202456,8 @@
         "seats": 0,
         "totalSeats": 96,
         "voteShare": 0.13,
-        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf"
+        "source": "https://www.ecn.na/wp-content/uploads/2025/03/Results-publication-2024PNA.pdf",
+        "votes": 1452
       }
     ],
     "country": "NA",
@@ -201492,6 +202475,10 @@
         "label": "Christian Democratic Voice · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028733",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
       }
     ],
     "status": "active",
@@ -202689,7 +203676,8 @@
         "seats": 60,
         "totalSeats": 156,
         "voteShare": 35.7,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 1722718
       }
     ],
     "website": "http://www.patriotic-front.com",
@@ -202708,6 +203696,10 @@
         "label": "Patriotic Front (Zambia) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980190",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -202764,7 +203756,8 @@
         "seats": 82,
         "totalSeats": 156,
         "voteShare": 46.22,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 2230324
       }
     ],
     "website": "http://upndzambia.org/",
@@ -202788,6 +203781,10 @@
         "label": "Parti unifié pour le développement national · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=239163569",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -202883,7 +203880,8 @@
         "seats": 0,
         "totalSeats": 156,
         "voteShare": 0.26,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 12742
       }
     ],
     "website": "https://unipzambia.org/",
@@ -202902,6 +203900,10 @@
         "label": "United National Independence Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391468548",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -202951,7 +203953,8 @@
         "seats": 0,
         "totalSeats": 156,
         "voteShare": 1.27,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 61325
       }
     ],
     "country": "ZM",
@@ -202973,6 +203976,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q105742191?oldid=2540823530",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -203019,7 +204026,8 @@
         "seats": 1,
         "totalSeats": 156,
         "voteShare": 0.27,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 13178
       }
     ],
     "website": "https://www.facebook.com/PNUP2021/",
@@ -203047,6 +204055,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q110223694?oldid=2171640096",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -203093,7 +204105,8 @@
         "seats": 0,
         "totalSeats": 156,
         "voteShare": 0.08,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 3665
       }
     ],
     "website": "http://www.mmdzambia.org/",
@@ -203117,6 +204130,10 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · Movimiento para la Democracia Multipartidista · headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=166276798",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -203159,7 +204176,8 @@
         "seats": 0,
         "totalSeats": 156,
         "voteShare": 1.05,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 50886
       }
     ],
     "country": "ZM",
@@ -203181,6 +204199,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q108364844?oldid=2171640085",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -203334,7 +204356,8 @@
         "seats": 0,
         "totalSeats": 156,
         "voteShare": 0.08,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 4006
       }
     ],
     "website": "http://www.fddzambia.or.zm",
@@ -203353,6 +204376,10 @@
         "label": "Forum for Democracy and Development · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388980179",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2021 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election"
       }
     ],
     "status": "active",
@@ -203450,7 +204477,8 @@
         "seats": 0,
         "totalSeats": 156,
         "voteShare": 0.07,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1378003734",
+        "votes": 3585
       }
     ],
     "country": "ZM",
@@ -203460,7 +204488,7 @@
     ],
     "sources": [
       {
-        "label": "Wikipedia",
+        "label": "Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2021_Zambian_general_election",
         "checkedAt": "2026-12-15"
       },
@@ -203596,7 +204624,7 @@
         "checkedAt": "2026-12-15"
       },
       {
-        "label": "2022 Lesotho general election · Wikipedia",
+        "label": "2022 Lesotho general election · Wikipedia · legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election",
         "checkedAt": "2026-12-23"
       },
@@ -203636,7 +204664,9 @@
         "scope": "national",
         "seats": 1,
         "totalSeats": 120,
-        "source": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election"
+        "source": "https://en.wikipedia.org/wiki/2022_Lesotho_general_election",
+        "votes": 4485,
+        "voteShare": 0.87
       }
     ],
     "founded": "2017",
@@ -205307,7 +206337,8 @@
         "seats": 78,
         "totalSeats": 229,
         "voteShare": 25.74,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 1351820
       }
     ],
     "website": "http://dppmw.org/",
@@ -205326,6 +206357,10 @@
         "label": "Democratic Progressive Party (Malawi) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391100372",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205376,7 +206411,8 @@
         "seats": 4,
         "totalSeats": 229,
         "voteShare": 3.22,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 169307
       }
     ],
     "country": "MW",
@@ -205404,6 +206440,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747377",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205453,7 +206493,8 @@
         "seats": 8,
         "totalSeats": 229,
         "voteShare": 5.01,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 263164
       }
     ],
     "website": "https://www.facebook.com/UTMofficialpage/",
@@ -205482,6 +206523,10 @@
         "label": "The Nation, 28 October 2024 · headquarters",
         "url": "https://mwnation.com/utm-in-turmoil/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205532,7 +206577,8 @@
         "seats": 52,
         "totalSeats": 229,
         "voteShare": 20.82,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 1093646
       }
     ],
     "country": "MW",
@@ -205559,6 +206605,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1037389?oldid=2575754638",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205614,7 +206664,8 @@
         "seats": 3,
         "totalSeats": 229,
         "voteShare": 1.32,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 69079
       }
     ],
     "website": "http://www.peoplespartymalawi.net/",
@@ -205638,6 +206689,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747377",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205685,7 +206740,8 @@
         "seats": 1,
         "totalSeats": 229,
         "voteShare": 0.63,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 33134
       }
     ],
     "country": "MW",
@@ -205709,6 +206765,10 @@
       {
         "url": "https://times.mw/kondwani-nankhumwa-launches-peoples-development-party/",
         "label": "The Times · launch of the People’s Development Party"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205746,7 +206806,8 @@
         "seats": 1,
         "totalSeats": 229,
         "voteShare": 0.2,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 10579
       }
     ],
     "country": "MW",
@@ -205769,6 +206830,10 @@
       {
         "url": "https://orpp.mw/political-parties/",
         "label": "Malawi Office of the Registrar of Political Parties · registered leaders"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205808,7 +206873,8 @@
         "seats": 1,
         "totalSeats": 229,
         "voteShare": 0.17,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 8712
       }
     ],
     "country": "MW",
@@ -205833,6 +206899,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747377",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",
@@ -205901,7 +206971,8 @@
         "seats": 3,
         "totalSeats": 229,
         "voteShare": 1.06,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+        "votes": 55490
       }
     ],
     "country": "MW",
@@ -205929,6 +207000,10 @@
         "label": "National Assembly · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388747377",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 legislative election vote totals",
+        "url": "https://en.wikipedia.org/wiki/2025_Malawian_general_election"
       }
     ],
     "status": "active",

@@ -5489,6 +5489,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q125358549?oldid=2322374976",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://rdnewsnow.com/2026/10/30/alberta-reupublican-party-leader-resigns/",
+        "label": "rdnewsNOW · party leader’s claim of nearly 35,000 members"
       }
     ],
     "status": "active",
@@ -5505,7 +5509,12 @@
       "https://en.wikipedia.org/wiki/Republican_Party_of_Alberta"
     ],
     "website": "https://albertarepublicans.com/",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 35000,
+      "date": "2026-10-30",
+      "qualifier": "approximate"
+    }
   },
   {
     "id": "ca-ab-prolife",
@@ -28442,6 +28451,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q108571088?oldid=2171629105",
         "label": "Wikidata (CC0) · organizationType, wikipedia"
+      },
+      {
+        "label": "La Estrella de Panamá · Tribunal Electoral registered members, 15 August 2024",
+        "url": "https://www.laestrella.com.pa/panama/politica/el-53-de-los-panamenos-estan-inscritos-en-partidos-politicos-IX8275479"
       }
     ],
     "status": "active",
@@ -28454,7 +28467,11 @@
     ],
     "leader": "José Alberto Álvarez",
     "leaderAsOf": "2026-07-09",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "membership": {
+      "count": 21530,
+      "date": "2024-08-15"
+    }
   },
   {
     "id": "pa-fad",
@@ -28495,6 +28512,10 @@
       {
         "label": "Wikidata (CC0) · founded, wikipedia · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q15984906?oldid=2458463045"
+      },
+      {
+        "label": "La Prensa · Tribunal Electoral registered members, 3 December 2026",
+        "url": "https://www.prensa.com/politica/elecciones-2029-18-agrupaciones-buscan-ser-partido-politico/"
       }
     ],
     "status": "active",
@@ -28509,7 +28530,11 @@
     "colorSource": "Wikipedia · Broad Front for Democracy",
     "headquarters": [
       "Panama City"
-    ]
+    ],
+    "membership": {
+      "count": 44694,
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "pa-ppp",

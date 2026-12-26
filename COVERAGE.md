@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Parliamentary votes and membership rolls, 26 December 2026
+
+This pass fills 198 vote totals and five vote shares across 12 countries. The new totals include 47 Indian Lok Sabha results, 27 Vanuatu results, 18 Indonesian legislative results, 17 Philippine district results and nine Japanese proportional ballot results. The 57 membership additions include 29 Peruvian primary rolls and five parliamentary caucuses. Of the 57, 39 are lower bounds, six are estimates or approximations and five are marked as claims. Caucus members may overlap and are counted separately from the parent party.
+
+There are 252 distinct updated profiles, including 144 linked to national seats and 171 with representation at any level. Together with the preceding profile pass, this covers 437 IDs across 71 country and territory codes, including 278 active profiles linked to national seats. Where the source and recorded results disagree, including Bharat Adivasi Party's percentage and Revolution for Prosperity's seat count, this pass leaves the conflicting records unchanged.
+
+Among 1,650 active profiles linked directly to positive seats in national chamber groups, 920 now have all eight fields checked, up from 863. The check looks for founding date, website or registered campaign page, Wikipedia, ideology, position, leader, headquarters and founders in the loaded editor. The number missing five or more fell from 104 to 82. Some parliamentary groups have no meaningful founding date, headquarters or common ideology.
+
 ## Parliamentary profile gaps, 26 December 2026
 
 Compared eight basic fields on active profiles linked to national chambers. The 195 profiles updated in this pass span 64 countries and territories. Of these, 142 have national seats and 154 have positive representation at some level in the editor. Added 95 founder lists, 59 office locations, 13 founding dates and 30 web links, including 25 Facebook campaign pages identified by the Philippine Commission on Elections. Founder lists can be partial. Registered offices and contact locations are distinguished in the sources.

@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Parliamentary votes and membership rolls, 26 December 2026
+
+Matched existing results by party, election year, seat count and any recorded vote share. Compared all 18,350 results in the six affected datasets with the preceding revision. Only missing vote totals and shares changed in the results. Japan uses proportional votes and the Philippines uses district votes in this pass. Botswana's UDC total includes member-party votes and should not be added to them.
+
+Checked membership figures against the editor catalog. The Peruvian rolls count eligible party members, excluding ineligible members and avoiding combined alliance totals. German and British caucus counts describe the group at the reported date. They do not update current seats. Unverified targets and turnout were excluded.
+
 ## Parliamentary profile gaps, 26 December 2026
 
 Reviewed parliamentary records first, then extended coverage to smaller parties listed in the same sources. Election registers in Sri Lanka, Pakistan, India and the Dominican Republic provide office locations. Philippine campaign links come from the 2025 COMELEC register. The Canadian Senate debate of 27 November 2024 identifies all eleven original members of the Canadian Senators Group. Parliamentary group founders refer to the formation of that group. Earlier organizations and later registrations can have different dates.
