@@ -1,5 +1,16 @@
 # PartyMapper work log
 
+## Parliamentary vote records and founding histories, 26 December 2026
+
+Compared all 13,369 existing results in the four edited catalogs against the prior revision. Dates, seat counts and election identities are unchanged. Checked all 165 vote totals and all 27 founding fields in the loaded catalog. Japan uses the nationwide proportional column in the 2025 House of Councillors report. Bhutan’s primary and general rounds are separate. Rodrigues uses island-wide list votes alongside combined seats.
+
+Left São Tomé and Príncipe’s disputed MCIPS total and the Thai Progress Party’s 2023 seat discrepancy unresolved. The Finnish Centre entry records both predecessor locations. The Icelandic Social Democratic Alliance entry names its electoral alliance members. Founding lists can be partial. Separate the Albanian electoral alliance epm-al-nsb from the movement al-shqiperia-behet when checking websites. The British crossbench website still names an earlier convenor.
+
+Next sources to check
+
+- Verify websites for [Kerala Congress](https://www.keralacongress.org.in/public/about), [Apna Dal (Soneylal)](https://apnadal.in/join), [AJSU](https://ajsuparty.in/) and [Creemos Colombia](https://creemoscolombia.org/). Avoid the gambling redirect on the former Bharat Adivasi Party domain.
+- Review stated principles in the [Kenyan UDP platform](https://uniteddemocraticparty.co.ke/), [NAP-K annual report](https://www.agenda.or.ke/NAP-K.pdf#page=13), [Primero los Salteños platform](https://www.electoral.gob.ar/nuevo/paginas/pdf/plataformas/2025/GENERALES/17%20501%20-%20Plataforma.pdf#page=1), [APB Súmate statutes](https://web.oep.org.bo/wp-content/uploads/2024/12/ESTATUTO_ORGANICO_-APB_SUMATE.pdf#page=5) and [MAS-IPSP program](https://web.oep.org.bo/wp-content/uploads/2025/05/PROGRAMA-DE-GOBIERNO-MAS-IPSP.pdf#page=2).
+
 ## Parliamentary ballots and party origins, 26 December 2026
 
 Checked the loaded profiles and matched all 171 vote totals to election dates, percentages and seats. Used party-list ballots in Mongolia and Thailand and national lists in Andorra. Thai shares use 35,030,579 valid list votes. The 22 represented parties account for 500 seats at the election, including 58 for Kla Tham. The later parliamentary snapshot remains separate. Two identical th-nop observations carry the same result.

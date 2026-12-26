@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary vote records and founding histories, 26 December 2026
+
+Updated 184 profiles across 38 countries and territories, including 112 linked directly to national seats and 115 with seats at any level. Added 165 parliamentary vote totals across 157 organizations in 29 countries and territories. Of those results, 109 include elected seats. Filled 147 existing vote counts and added 18 zero-seat results in Nepal and Thailand. Filled 38 missing shares including the new rows and corrected nine shares in Bhutan, the Dominican Republic and Japan.
+
+Added founding locations for 20 parties and founding organizations for seven. The active base catalog’s tracked field gaps are unchanged. Japan’s proportional counts do not represent constituency votes. Coalition results must be kept separate from those of individual members.
+
 ## Parliamentary ballots and party origins, 26 December 2026
 
 Updated 223 profiles across 40 countries and territories. Of these, 146 are directly linked to national seats and 171 have seats at some level. Added 171 parliamentary vote totals across 16 countries and territories. Multiple source observations can describe a single ballot. Corrections cover election seat counts in Spain, New Zealand, Thailand and the Dominican Republic.
