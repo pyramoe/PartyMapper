@@ -1,5 +1,13 @@
 # Party data coverage
 
+## International directory audit, 26 December 2026
+
+Added 94 [Socialist International](https://www.socialistinternational.org/about-us/members/) directory records, a separate [CHP suspension](https://ankahaber.net/haber/sosyalist-enternasyonal-yeni-parti-nin-uyelik-basvurusunu-kabul-etti-efd7a29e), 26 [Liberal International](https://liberal-international.org/our-members/regions/) and 68 [International Democracy Union](https://idu.org/members/) records. The Libyan Future Movement still needs identity verification. Ten LI listings, including international federations and support groups, lack matching party records. Directory listings for ended parties do not establish continued activity. Absence from a list alone does not establish a departure.
+
+The [Centre Group](https://mittengruppen.org/en/about-us/parties/) lists Sambandsflokkurin twice. Recorded 30 distinct parties, with no inference about seats. The [Nordic Council annual report](https://pub.norden.org/politiknord2025-715/partigrupper-i-nordisk-rad.html) supports eight Social Democratic, seven Conservative and three Nordic Freedom affiliations for 2024.
+
+The registry gained seven founding years, eleven websites, seven Wikipedia articles and thirteen Wikidata IDs. Still unset are 31 founding dates, 53 websites and 72 each of Wikipedia links and Wikidata IDs. The [Asia Pacific Democracy Union](https://apdemocracy.com/) gives 1983 while the existing record dates formation to June 1982. Retained the original date pending reconciliation. Some networks have no independent article or website. Seventeen bodies have no direct party link in the merged catalog, including trade union, peace and youth organizations. Membership of a related organization is insufficient to identify a party as a member.
+
 ## Founding dates, locations and party histories, 26 December 2026
 
 Updated 91 profiles across 46 countries, all with recorded seats and 82 directly linked to nonregional chambers. Added four previously missing founding dates, refined 60 dates and corrected three years. Added 45 formation locations, four founder lists or additions, three French Wikipedia links and predecessor, successor and name information. No election totals, seat counts or geographic restrictions changed.

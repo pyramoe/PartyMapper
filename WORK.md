@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## International directory audit, 26 December 2026
+
+Reviewed all 201 registry profiles and added 38 sourced fields to 31 organizations. Added 237 relationship records across 230 parties, covering seven international and Nordic groups. Preserved domestic status and distinguished observer, consultative, associate, suspended and historical ties. Added regression checks for these distinctions and the four Nordic lists.
+
+Run `node scripts/international-coverage.mjs` to list missing registry fields, distinct linked parties and IDs with labels alone. This checks the merged offline catalog. It cannot certify completeness against external directories. See [coverage](COVERAGE.md#international-directory-audit-26-december-2026) for the outstanding checks.
+
 ## Founding dates, locations and party histories, 26 December 2026
 
 Verified all new fields in the loaded catalog, including the curated Spanish IU record that otherwise masks the date in the base file. Checked every changed field against the previous revision. The first joint lists of Progressief Nederland and Repubblica Futura predate their constituent assemblies. Ecolo’s two founding meetings are recorded by location without choosing a single day.
