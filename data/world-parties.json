@@ -14405,6 +14405,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1452567?oldid=2506670739",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "label": "Alianza Verde · party history identifying co-founder González",
+        "url": "https://nuevo.alianzaverde.org.co/nosotros/historia"
       }
     ],
     "status": "active",
@@ -14415,7 +14419,10 @@
       "Bogotá"
     ],
     "leader": "Antonio Navarro Wolff, Carlos Amaya (co-presidents)",
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "founders": [
+      "Carlos Ramón González Merchán"
+    ]
   },
   {
     "id": "co-pcc-con",
@@ -14827,6 +14834,14 @@
         "label": "Chamber of Representatives · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391877134",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Semana · co-founder of the party through its predecessor Nuevo Partido",
+        "url": "https://www.semana.com/nacion/articulo/renuncia-oscar-ivan-zuluaga-la/359881-3/"
+      },
+      {
+        "label": "Caracol Radio · founding president Carlos Ignacio Cuervo",
+        "url": "https://caracol.com.co/radio/2011/04/06/nacional/1302108600_451242.html"
       }
     ],
     "status": "active",
@@ -14843,7 +14858,11 @@
     ],
     "leaderAsOf": "2026-12-01",
     "governmentRole": "government",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Óscar Iván Zuluaga",
+      "Carlos Ignacio Cuervo"
+    ]
   },
   {
     "id": "co-cr",
@@ -15983,6 +16002,10 @@
         "label": "La Fuerza de la Paz · Wikipedia infobox",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=235293010",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Fundación Paz y Reconciliación · profile of founder Roy Barreras",
+        "url": "https://www.pares.com.co/elecciones-2026/"
       }
     ],
     "status": "active",
@@ -16004,6 +16027,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391877134"
       }
+    ],
+    "founders": [
+      "Roy Barreras"
     ]
   },
   {
@@ -22498,6 +22524,10 @@
         "label": "Chamber of Deputies · seat chart",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388772795",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Partido del Buen Gobierno · founder and president",
+        "url": "https://partidodelbuengobierno.pe/llamamiento/"
       }
     ],
     "status": "active",
@@ -22514,7 +22544,10 @@
     },
     "leaderAsOf": "2026-12-01",
     "governmentRole": "opposition",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Jorge Nieto Montesinos"
+    ]
   },
   {
     "id": "pe-an",
@@ -201726,6 +201759,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
+      },
+      {
+        "url": "https://www.lac.org.na/laws/2022/7952.pdf#page=1",
+        "label": "Electoral Commission of Namibia · Government Gazette 7952, notice 352, registered party office"
       }
     ],
     "status": "active",
@@ -201738,6 +201775,9 @@
     "organizationType": "political party",
     "founders": [
       "Festus Thomas"
+    ],
+    "headquarters": [
+      "Omashaka, Ondangwa"
     ]
   },
   {
@@ -202188,6 +202228,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
+      },
+      {
+        "url": "https://nbcnews.na/sites/default/files/elections/09/The%20NDP%20Manisfesto%202025%20-%202029.pdf#page=1",
+        "label": "National Democratic Party · 2025–2029 manifesto, national headquarters"
       }
     ],
     "status": "active",
@@ -202200,6 +202244,9 @@
     "leaderAsOf": "2026-11-28",
     "founders": [
       "Martin Lukato"
+    ],
+    "headquarters": [
+      "Queensland Village, Zambezi Region"
     ]
   },
   {
@@ -204572,6 +204619,10 @@
         "label": "Citizens First · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041489",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.lusakatimes.com/2023/05/19/provide-alternative-solutions-to-the-tangible-achievements-of-the-new-dawn-government-hh/",
+        "label": "Lusaka Times · Citizens First party secretariat"
       }
     ],
     "status": "active",
@@ -204595,6 +204646,9 @@
     ],
     "founders": [
       "Harry Kalaba"
+    ],
+    "headquarters": [
+      "Woodlands, Lusaka"
     ]
   },
   {
@@ -205330,6 +205384,10 @@
       {
         "url": "https://zambianobserver.com/its-now-time-to-fix-the-fixer-says-kbf/",
         "label": "Zambian Observer · KBF launch of Zambia Must Prosper"
+      },
+      {
+        "url": "https://www.africa-press.net/zambia/all-news/thieves-break-into-kbf-law-firm-zambia-must-prosper-secretariat",
+        "label": "Africa Press · Zambia Must Prosper party secretariat"
       }
     ],
     "status": "active",
@@ -205350,6 +205408,9 @@
     ],
     "founders": [
       "Kelvin Fube Bwalya"
+    ],
+    "headquarters": [
+      "Rhodespark, Lusaka"
     ]
   },
   {
@@ -207903,13 +207964,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Malagasy_parliamentary_election",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.studiosifaka.org/articles/actualites/item/8661-parlement-antoine-rajerison-se-plaint-du-nomadisme-politique-des-deputes.html",
+        "label": "Studio Sifaka · president of FIVOI, 9 February 2026"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "contextQid": "Q84034791",
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "leader": "Antoine Rajerison",
+    "leaderAsOf": "2026-02-09",
+    "organizationType": "political party"
   },
   {
     "id": "mg-mmm",
@@ -207947,6 +208015,14 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Malagasy_Miara-Miainga",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.malagasy-miara-miainga.mg/mentions-legales",
+        "label": "Malagasy Miara-Miainga · president and official publication"
+      },
+      {
+        "url": "https://www.cnda.fr/content/download/222222/file/Rapport%20de%20mission%20en%20R%C3%A9publique%20de%20Madagascar.pdf#page=20",
+        "label": "OFPRA and CNDA · Madagascar mission, section 1.2.2, headquarters of MMM"
       }
     ],
     "status": "active",
@@ -207955,7 +208031,14 @@
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
       "IDC.Africa / Centrist Democrat International Africa"
-    ]
+    ],
+    "website": "https://www.malagasy-miara-miainga.mg/",
+    "headquarters": [
+      "Antananarivo"
+    ],
+    "leader": "Hajo Andrianainarivelo",
+    "leaderAsOf": "2026-12-26",
+    "organizationType": "political party"
   },
   {
     "id": "mg-tgv",
@@ -232492,6 +232575,14 @@
       {
         "url": "https://ejscenter.org/ejs-amujae-leaders/telia-urey/",
         "label": "Ellen Johnson Sirleaf Presidential Center · Telia Urey biography, ALP founder"
+      },
+      {
+        "url": "https://hotpepperliberia.com/alp-endorses-pres-weah-in-november-14-run-off/",
+        "label": "Hot Pepper Liberia · ALP headquarters, 2023"
+      },
+      {
+        "url": "https://frontpageafricaonline.com/musicians-soccer-stars-pledge-support-to-all-liberian-party/",
+        "label": "FrontPage Africa · ALP national headquarters, Nippy Town, Old Road"
       }
     ],
     "status": "active",
@@ -232503,6 +232594,9 @@
     "organizationType": "political party",
     "founders": [
       "Benoni Urey"
+    ],
+    "headquarters": [
+      "Old Road, Monrovia"
     ]
   },
   {
@@ -235000,6 +235094,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
         "label": "Wikipedia · 2023 House of Representatives votes and percentages"
+      },
+      {
+        "url": "https://necliberia.org/others.php?e49c7921cb156014099756961908d03f94e3584c=MTk2Ng%3D%3D",
+        "label": "National Elections Commission of Liberia · MPC headquarters inspection in Monrovia"
       }
     ],
     "status": "active",
@@ -235029,7 +235127,10 @@
     ],
     "colorSource": "Wikipedia · Movement for Progressive Change",
     "leader": "Simeon Freeman",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "headquarters": [
+      "Monrovia"
+    ]
   },
   {
     "id": "lr-ndc",
@@ -235059,6 +235160,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2023_Liberian_general_election#House_of_Representatives",
         "label": "Wikipedia · 2023 House of Representatives votes and percentages"
+      },
+      {
+        "url": "https://hotpepperliberia.com/ndc-reacts-to-pres-boakais-third-state-of-the-nation-address-applauds-leadership-highlights-gains-proffers-recommendations/",
+        "label": "Hot Pepper Liberia · NDC chairman responding to the 2026 State of the Nation Address"
       }
     ],
     "status": "active",
@@ -235087,7 +235192,9 @@
         "voteShare": 1.03
       }
     ],
-    "colorSource": "Wikipedia · National Democratic Coalition (Liberia)"
+    "colorSource": "Wikipedia · National Democratic Coalition (Liberia)",
+    "leader": "Ciapha Gbollie (chairman)",
+    "leaderAsOf": "2026-02-01"
   },
   {
     "id": "lr-volt",
@@ -273004,7 +273111,9 @@
     "nativeName": "Kababaihan Kabalikatan para sa Kapakanan at Kaunlaran ng Bayan",
     "englishName": "Kababaihan Kabalikatan para sa Kapakanan at Kaunlaran ng Bayan",
     "abbreviation": "4K",
-    "aliases": [],
+    "aliases": [
+      "4K Party-list"
+    ],
     "formerNames": [],
     "status": "active",
     "ideologies": [
@@ -273051,6 +273160,10 @@
       {
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_Partylist.pdf",
         "label": "COMELEC · 2025 certified party-list ballot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/4K_Partylist",
+        "label": "English Wikipedia (CC BY-SA 4.0) · 4K Partylist"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -273065,7 +273178,10 @@
     ],
     "website": "https://4kpartylist.com/",
     "governmentRole": "opposition",
-    "organizationType": "party-list organization"
+    "organizationType": "party-list organization",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/4K_Partylist"
+    ]
   },
   {
     "id": "ph-list-abamin",
@@ -273737,7 +273853,9 @@
     "aliases": [],
     "formerNames": [],
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Anti-poverty"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#1D2C57",
@@ -273796,6 +273914,10 @@
       {
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/ListOfApprovedFC_ROCP/Approved_ROCP_PARTYLIST.pdf",
         "label": "COMELEC · registered online campaign platforms, 2025 party-list ballot no. 32"
+      },
+      {
+        "url": "https://businessweekmindanao.com/ako-ilocano-ako-partylist-to-continue-advocacies-as-it-seeks-reelection/",
+        "label": "Business Week National · targeted medical aid and poverty relief, 10 March 2025"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -275018,6 +275140,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/Galing_sa_Puso_Party",
         "label": "Wikipedia (CC BY-SA 4.0) · Galing sa Puso Party"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/ListOfApprovedFC_ROCP/Approved_ROCP_PARTYLIST.pdf#page=31",
+        "label": "COMELEC · registered online campaign platforms for party-list organizations, May 2025, p. 31"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -275034,7 +275160,9 @@
     "governmentRole": "government",
     "leader": "Jose Gay Padiernos (chairperson)",
     "leaderAsOf": "2024-10-02",
-    "organizationType": "party-list organization"
+    "organizationType": "party-list organization",
+    "website": "https://www.tiktok.com/@gppartylist",
+    "websiteEvidence": "TikTok campaign page registered with COMELEC for the 2025 election"
   },
   {
     "id": "ph-list-kamalayan",
@@ -275499,6 +275627,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
         "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/ListOfApprovedFC_ROCP/Approved_ROCP_PARTYLIST.pdf#page=18",
+        "label": "COMELEC · registered online campaign platforms for party-list organizations, May 2025, p. 18"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -275515,7 +275647,9 @@
     "governmentRole": "government",
     "leader": "Shernee Tan-Tambut (president)",
     "leaderAsOf": "2024-09-30",
-    "organizationType": "party-list organization"
+    "organizationType": "party-list organization",
+    "website": "https://www.facebook.com/ktpzso",
+    "websiteEvidence": "Facebook campaign page registered with COMELEC for the 2025 election"
   },
   {
     "id": "ph-list-lpgma",
@@ -275887,7 +276021,8 @@
     "englishName": "Manila Teachers Savings and Loan Association",
     "abbreviation": "Manila Teachers",
     "aliases": [
-      "MANILA TEACHERS' SAVINGS AND LOAN ASSOCIATION, INC."
+      "MANILA TEACHERS' SAVINGS AND LOAN ASSOCIATION, INC.",
+      "MTSLAI"
     ],
     "formerNames": [],
     "status": "active",
@@ -275968,6 +276103,18 @@
       {
         "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/ListOfApprovedFC_ROCP/Approved_ROCP_PARTYLIST.pdf",
         "label": "COMELEC · registered online campaign platforms, 2025 party-list ballot no. 36"
+      },
+      {
+        "url": "https://manilateacherspartylist.com/our-history",
+        "label": "Manila Teachers Party-List · original association, founder and first electoral participation in 2016"
+      },
+      {
+        "url": "https://ph.jobstreet.com/companies/manila-teachers-mutual-aid-system-inc-168550869944952",
+        "label": "Manila Teachers · Jobstreet organization history, original savings association established in 1960"
+      },
+      {
+        "url": "https://www.facebook.com/ManilaTeacherPartylist",
+        "label": "Manila Teachers · COMELEC registered campaign page, 2025"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -275985,8 +276132,12 @@
     "leader": "Virgilio Lacson (chairperson)",
     "leaderAsOf": "2024-10-01",
     "organizationType": "party-list organization",
-    "website": "https://www.facebook.com/ManilaTeacherPartylist",
-    "websiteEvidence": "Facebook campaign page registered with COMELEC for the 2025 election"
+    "website": "https://manilateacherspartylist.com/our-history",
+    "websiteEvidence": "Official party-list history",
+    "founded": "1960-05-20",
+    "founders": [
+      "Prudencio S. Lacson"
+    ]
   },
   {
     "id": "ph-list-murang-kuryente",
@@ -276174,11 +276325,16 @@
     "englishName": "Aurora Integrated Multi-Purpose Cooperative",
     "abbreviation": "One Coop",
     "aliases": [
-      "AURORA INTEGRATED MULTI-PURPOSE COOPERATIVE (AIMCOOP)"
+      "AURORA INTEGRATED MULTI-PURPOSE COOPERATIVE (AIMCOOP)",
+      "AIMCoop",
+      "One Coop"
     ],
     "formerNames": [],
     "status": "active",
-    "ideologies": [],
+    "ideologies": [
+      "Co-operatism",
+      "Anti-poverty"
+    ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "color": "#148DF6",
@@ -276233,6 +276389,18 @@
       {
         "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
         "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://coops4dev.coop/sites/default/files/2020-03/Philippines%20Key%20Figures%20National%20Report_.pdf#page=5",
+        "label": "International Co-operative Alliance · Philippine country report, founding year of the registered cooperative, p. 5"
+      },
+      {
+        "url": "https://ica.coop/es/node/17435",
+        "label": "International Co-operative Alliance · main office, co-operatism and poverty reduction"
+      },
+      {
+        "url": "https://scitechanddigital.news/wp-content/uploads/2024/11/Comelec-May-2025-party-list-1.pdf#page=8",
+        "label": "2025 party-list ballot · One Coop and AIMCoop identity"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -276247,7 +276415,11 @@
     ],
     "website": "https://www.facebook.com/92OneCoopPartylist/",
     "governmentRole": "government",
-    "organizationType": "party-list organization"
+    "organizationType": "party-list organization",
+    "founded": "1967",
+    "headquarters": [
+      "Aurora, Zamboanga del Sur"
+    ]
   },
   {
     "id": "ph-list-philreca",
@@ -276592,6 +276764,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2022_Philippine_House_of_Representatives_elections",
         "label": "2022 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/ListOfApprovedFC_ROCP/Approved_ROCP_PARTYLIST.pdf#page=18",
+        "label": "COMELEC · registered online campaign platforms for party-list organizations, May 2025, p. 18"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -276608,7 +276784,9 @@
     "governmentRole": "opposition",
     "leader": "Rowena Kristina Amara Velasco (president)",
     "leaderAsOf": "2024-10-01",
-    "organizationType": "party-list organization"
+    "organizationType": "party-list organization",
+    "website": "https://www.facebook.com/PusongPinoyPartylist102",
+    "websiteEvidence": "Facebook campaign page registered with COMELEC for the 2025 election"
   },
   {
     "id": "ph-list-sagip",
@@ -276693,6 +276871,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
         "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/ListOfApprovedFC_ROCP/Approved_ROCP_PARTYLIST.pdf#page=15",
+        "label": "COMELEC · registered online campaign platforms for party-list organizations, May 2025, p. 15"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -276712,7 +276894,9 @@
     "leader": "Paolo Marcoleta (president)",
     "leaderAsOf": "2026-07-01",
     "governmentRole": "opposition",
-    "organizationType": "party-list organization"
+    "organizationType": "party-list organization",
+    "website": "https://www.instagram.com/sagippartylist/",
+    "websiteEvidence": "Instagram campaign page registered with COMELEC for the 2025 election"
   },
   {
     "id": "ph-list-senior-citizens",
@@ -277305,7 +277489,10 @@
     "ideologies": [
       "Trade unionism",
       "Labourism",
-      "Socialism"
+      "Socialism",
+      "Local autonomy",
+      "Land reform",
+      "Pluralism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -277381,6 +277568,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2019_Philippine_House_of_Representatives_elections",
         "label": "2019 party-list results · votes, valid vote share and seats (Wikipedia, CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://tucp.org.ph/history-of-the-party-list/",
+        "label": "TUCP · establishment of the party-list and its legislative priorities"
       }
     ],
     "verifiedAt": "2026-12-18",
@@ -277396,7 +277587,8 @@
     "website": "http://tucp.org.ph/tucp-partylist-the-trade-union-congress-party/",
     "qid": "Q7831992",
     "governmentRole": "government",
-    "organizationType": "party-list organization"
+    "organizationType": "party-list organization",
+    "founded": "2004-01"
   },
   {
     "id": "ph-list-united-senior-citizens",
@@ -292082,6 +292274,14 @@
         "label": "Defendamos Córdoba · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176832173",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Defendamos Córdoba · official electoral board website",
+        "url": "https://juntadefendamoscordoba.com/"
+      },
+      {
+        "label": "Defendamos Córdoba · alliance filing and procedural address in Córdoba",
+        "url": "https://juntadefendamoscordoba.com/wp-content/uploads/2025/08/ACTA-CONSTITUVA-ALIANZA-DEFENDAMOS-CORDOBA.pdf#page=1"
       }
     ],
     "qid": "Q138354775",
@@ -292089,7 +292289,12 @@
       "https://es.wikipedia.org/wiki/Defendamos_C%C3%B3rdoba"
     ],
     "leader": "Natalia de la Sota",
-    "leaderAsOf": "2026-12-20"
+    "leaderAsOf": "2026-12-20",
+    "website": "https://juntadefendamoscordoba.com/",
+    "headquarters": [
+      "Córdoba"
+    ],
+    "organizationType": "Electoral coalition"
   },
   {
     "id": "ar-por-san-juan",
@@ -292138,6 +292343,10 @@
       {
         "label": "Letra P · organization of the electoral alliance",
         "url": "https://www.letrap.com.ar/politica/san-juan-marcelo-orrego-cerro-su-frente-provincial-disputar-contra-lla-y-el-peronismo-unac-y-gioja-n5417765"
+      },
+      {
+        "label": "Canal 13 San Juan · campaign headquarters in the provincial capital",
+        "url": "https://www.canal13sanjuan.com/politica/sin-la-libertad-avanza--marcelo-orrego-presento-el-frente--por-san-juan-_a6893be2073637f8f3875afee?output=amp"
       }
     ],
     "founded": "2025",
@@ -292146,6 +292355,9 @@
     "organizationType": "Electoral coalition",
     "founders": [
       "Marcelo Orrego"
+    ],
+    "headquarters": [
+      "San Juan"
     ]
   },
   {
@@ -292200,13 +292412,24 @@
       {
         "label": "Diario Neuquino · leadership of La Neuquinidad",
         "url": "https://diarioneuquino.com.ar/karina-montecinos-se-suma-a-la-neuquinidad-y-genera-cortocircuitos-con-la-conduccion-nacional-de-la-cc-ari/"
+      },
+      {
+        "label": "La Neuquinidad · official 2025 alliance election board site",
+        "url": "https://laneuquinidad.com.ar/juntaelectoral/"
+      },
+      {
+        "label": "LM Neuquén · election board address during the 2025 election, notice in case 6569/2025, p. 26",
+        "url": "https://media.lmneuquen.com/adjuntos/195/documentos/007/948/0007948165.pdf#page=26"
       }
     ],
-    "website": "https://www.facebook.com/profile.php/?id=61578077113172",
+    "website": "https://laneuquinidad.com.ar/juntaelectoral/",
     "founded": "2025",
     "leader": "Rolando Figueroa",
     "leaderAsOf": "2025-07-22",
-    "organizationType": "Electoral coalition"
+    "organizationType": "Electoral coalition",
+    "headquarters": [
+      "Neuquén"
+    ]
   },
   {
     "id": "ar-frente-civico-santiago",
@@ -294209,7 +294432,9 @@
     "color": "#4338CA",
     "ideologies": [
       "Nationalism",
-      "Anti-immigration"
+      "Anti-immigration",
+      "Sovereigntism",
+      "Social justice"
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/The_Nationalists_/_J%C3%ABl_Linu_Moom"
@@ -294262,13 +294487,19 @@
       {
         "url": "https://dge.sn/declarations-de-candidatures-recues-en-vue-des-elections-legislatives-anticipees-du-17-novembre-2024/",
         "label": "Direction générale des Élections · 2024 list names and coalition designations"
+      },
+      {
+        "url": "https://jellinumoom.com/",
+        "label": "Jël Liñu Moom · sovereignty and social justice platform"
       }
     ],
     "leader": "Tahirou Sarr",
     "leaderAsOf": "2026-12-01",
     "aliases": [
-      "Les Nationalistes Jël Linu Moom"
-    ]
+      "Les Nationalistes Jël Linu Moom",
+      "Les Nationalistes / Jël Liñu Moom"
+    ],
+    "website": "https://jellinumoom.com/"
   },
   {
     "id": "sn-kiraay",
@@ -295186,6 +295417,10 @@
       {
         "label": "Klix · leadership decision at the founding assembly",
         "url": "https://www.klix.ba/vijesti/bih/osnovana-nova-stranka-crvene-linije-rusmir-pobric-na-celu-ocekuje-se-pridruzivanje-bivsih-nip-ovaca/260209209"
+      },
+      {
+        "url": "https://crvenelinije.ba/clanci/program-crvenih-linija-za-drzavni-nivo-vlasti-2026-2030",
+        "label": "Crvene linije · 2026–2030 national programme on European integration and regulatory relief for small businesses"
       }
     ],
     "qid": "Q139694046",
@@ -295197,6 +295432,10 @@
     "leaderAsOf": "2026-02-09",
     "formationPlaces": [
       "Sarajevo"
+    ],
+    "ideologies": [
+      "Pro-Europeanism",
+      "Small business interests"
     ]
   },
   {
@@ -304647,7 +304886,24 @@
         "label": "Le Mauricien · founding congress, 10 May 2026",
         "url": "https://www.lemauricien.com/actualites/politique/fron-militan-progresis-paul-berenger-relance-le-combat-politique-avec-un-nouveau-parti/706879/",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://lexpress.mu/node/557785",
+        "label": "L’Express · founding congress of Fron Militan Progresis"
+      },
+      {
+        "url": "https://topfm.mu/fron-militan-progresis-une-3e-force-politique-selon-les-auditeurs-de-top-fm",
+        "label": "Top FM · launched by Paul Bérenger and former MMM members"
       }
+    ],
+    "founders": [
+      "Paul Bérenger"
+    ],
+    "formationPlaces": [
+      "Vacoas-Phoenix"
+    ],
+    "splitFrom": [
+      "Mouvement Militant Mauricien"
     ]
   },
   {
@@ -304782,7 +305038,21 @@
         "label": "Midi Madagasikara · call to vote for the opposition",
         "url": "https://midi-madagasikara.mg/kolekitifa-anny-malagasy-appel-a-voter-pour-les-candidats-de-lopposition-aux-legislatives/",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://newsmada.com/2024/08/27/opposition-le-kolektifa-anny-malagasy-seclipse/",
+        "label": "Newsmada · Kôlektifa founding member organizations and origin"
       }
+    ],
+    "splitFrom": [
+      "Collectif des candidats"
+    ],
+    "founders": [
+      "Anjomara sy Rivo-baovao",
+      "Malagasy Tonga Saina",
+      "Firaisankinan’ny Tia Tanindrazana",
+      "Malagasy Miara-Miainga",
+      "FMI Malagasy"
     ]
   },
   {
@@ -304913,11 +305183,16 @@
         "label": "El Deber · indigenous organization wins a seat",
         "url": "https://eldeber.com.bo/pais/por-primera-vez-una-organizacion-indigena-gana-un-diputado-sin-un-partido-politico-destaca-el-tse_527428",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "CEJIS · formation of the Yuqui Indigenous Council, p. 182",
+        "url": "https://www.cejis.org/wp-content/uploads/2021/09/piav_2021.pdf#page=182"
       }
     ],
     "aliasIds": [
       "bo-yuqui-bia-recuate-indigenous-council"
-    ]
+    ],
+    "founded": "1992"
   },
   {
     "id": "ar-elijo-catamarca",
@@ -305077,7 +305352,14 @@
         "label": "Jornada · Terenzi on the bloc",
         "url": "https://www.diariojornada.com.ar/395365/politica/terenzi_marca_agenda_y_limites_no_todo_se_puede_acompanar",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "La Voz de Madryn · organizer of the 2025 alliance",
+        "url": "https://www.lavozdemadryn.com/2025/07/se-lanza-despierta-chubut-el-nuevo-frente-politico-que-respalda-al-gobernador-torres/"
       }
+    ],
+    "founders": [
+      "Ignacio Torres"
     ]
   },
   {
@@ -305193,9 +305475,18 @@
       {
         "label": "Diario Alfil · change of name to Encuentro Federal",
         "url": "https://diarioalfil.com.ar/amp/7384/hacemos-coalicion-federal-corto-el-show-libertario-en-diputados"
+      },
+      {
+        "label": "La Noticia 1 · officers among the original deputies of Hacemos Coalición Federal",
+        "url": "https://www.lanoticia1.com/noticia/con-pichetto-a-la-cabeza-algunos-ex-juntos-conformaron-un-nuevo-bloque-en-diputados"
       }
     ],
-    "founded": "2023-12"
+    "founded": "2023-12",
+    "founders": [
+      "Miguel Ángel Pichetto",
+      "Carlos Gutiérrez",
+      "Juan Manuel López"
+    ]
   },
   {
     "id": "ar-argentina-federal",
@@ -305336,6 +305627,14 @@
         "label": "Assembly of the Representatives of the People · blocs, 11 May 2023",
         "url": "https://arp.tn/blog/1/post/7929",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.arp.tn/document/download/119213#page=39",
+        "label": "Assembly of the Representatives of the People · National Independent Bloc presidency, December 2025 proceedings"
+      },
+      {
+        "url": "https://www.tunisienumerique.com/reformes-economiques-et-sportives-les-priorites-du-bloc-national-independant-pour-2026-video/",
+        "label": "Tunisie Numérique · interview with caucus president Tarek Rebai"
       }
     ],
     "parliamentaryRepresentation": [
@@ -305345,7 +305644,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388759840"
       }
-    ]
+    ],
+    "leader": "Tarek Rebai (president)",
+    "leaderAsOf": "2025-12-16"
   },
   {
     "id": "tn-honesty-and-work",
@@ -305419,6 +305720,10 @@
         "label": "Assembly of the Representatives of the People · blocs, 11 May 2023",
         "url": "https://arp.tn/blog/1/post/7929",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.arp.tn/deputy/details/856",
+        "label": "Assembly of the Representatives of the People · Al Ahrar caucus president"
       }
     ],
     "parliamentaryRepresentation": [
@@ -305428,7 +305733,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388759840"
       }
-    ]
+    ],
+    "leader": "Saber Masmoudi (president)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "tn-for-the-people-to-triumph",
@@ -305748,6 +306055,10 @@
         "label": "House of Councillors · Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392755422",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.qab.co.jp/news/2016072782130.html",
+        "label": "Ryukyu Asahi Broadcasting · founding policy opposing new bases, helipads and troop deployment, 27 July 2016"
       }
     ],
     "parliamentaryRepresentation": [
@@ -305757,6 +306068,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392755422"
       }
+    ],
+    "ideologies": [
+      "Anti-militarism"
     ]
   },
   {
@@ -305846,6 +306160,10 @@
         "label": "Marcela Pagano · Wikipedia",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176684374",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "EFE via SWI · parliamentary split in August 2025",
+        "url": "https://www.swissinfo.ch/spa/el-oficialismo-se-divide-en-el-congreso-argentino-con-la-creaci%C3%B3n-de-un-nuevo-bloque/89868705"
       }
     ],
     "parliamentaryRepresentation": [
@@ -305855,6 +306173,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://www.diputados.gov.ar/diputados/"
       }
+    ],
+    "splitFrom": [
+      "La Libertad Avanza"
     ]
   },
   {

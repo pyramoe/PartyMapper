@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Parliamentary records and profile research, 26 December 2026
+
+Matched votes to the same national election date, seat count and any recorded vote share. Kept Norwegian Sámi and European Parliament results separate. Ireland uses first preferences. Alliance and constituent results should not be added together. The eight totals hidden by curated records belong to fi-vas, no-sv, no-r, is-j, pt-be, be-pvda-ptb, nl-sp and at-kpo.
+
+Added sources for Senegalese and Bosnian policy priorities, Malagasy political organizations, Argentine campaign offices, Philippine party lists and the Romanian UPR parliamentary group. The Chamber dates the UPR name change to May, following the February announcement. Excluded unsupported personal and coalition websites.
+
 ## Parliamentary votes and membership rolls, 26 December 2026
 
 Matched existing results by party, election year, seat count and any recorded vote share. Compared all 18,350 results in the six affected datasets with the preceding revision. Only missing vote totals and shares changed in the results. Japan uses proportional votes and the Philippines uses district votes in this pass. Botswana's UDC total includes member-party votes and should not be added to them.

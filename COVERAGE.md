@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary records and profile research, 26 December 2026
+
+Updated 169 profiles in 28 countries and territories, including 122 linked directly to national seats and 144 with seats at any level. Added raw vote totals for 119 parties and vote shares for seven. Some elections appear in more than one source observation. The loaded catalog still takes eight results from a separate curated record and needs the same vote totals there.
+
+The profile changes include 14 founder lists, 12 office locations, six leaders, four founding dates and one Wikipedia page. Added eight web links and replaced three social links with official pages, retaining the previous links as evidence. Campaign and parliamentary pages are labeled. Dates for AIMCoop and Manila Teachers refer to the founding of the savings institutions.
+
 ## Parliamentary votes and membership rolls, 26 December 2026
 
 This pass fills 198 vote totals and five vote shares across 12 countries. The new totals include 47 Indian Lok Sabha results, 27 Vanuatu results, 18 Indonesian legislative results, 17 Philippine district results and nine Japanese proportional ballot results. The 57 membership additions include 29 Peruvian primary rolls and five parliamentary caucuses. Of the 57, 39 are lower bounds, six are estimates or approximations and five are marked as claims. Caucus members may overlap and are counted separately from the parent party.
