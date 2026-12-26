@@ -351,10 +351,16 @@ export function sourceLink(url, label) {
 function affiliationLinks(labels, party) {
   return labels.flatMap((label, index) => {
     const entry = internationalForLabel(label);
-    const unverified = entry && !array(party.rosterLinks).some(link => internationalForLabel(link.international) === entry)
-      && !array(party.internationalTies).some(tie => tie.international.id === entry.id);
+    let qualification = null;
+    if (entry && !array(party.rosterLinks).some(link => internationalForLabel(link.international) === entry)) {
+      const ties = array(party.internationalTies).filter(tie => tie.international.id === entry.id);
+      if (!ties.length) qualification = " (unverified)";
+      else if (ties.every(tie => tie.relationship === "uncertain")) qualification = " (uncertain)";
+      else if (ties.every(tie => ["indirect", "individual"].includes(tie.relationship))) qualification = " (indirect)";
+      else if (ties.every(tie => tie.period === "historical")) qualification = " (historical)";
+    }
     return [index ? "; " : null, sourceLink(entry?.website ?? entry?.wikipedia, label) ?? label,
-      unverified ? " (unverified)" : null];
+      qualification];
   });
 }
 

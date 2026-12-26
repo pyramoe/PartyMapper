@@ -46,3 +46,53 @@ test('one pair keeps all observations and makes unsupported labels countable', (
   assert.ok(links.find(row => row.party === 'af-isisk' && row.internationalId === 'islamic-state').aliases.includes('Daesh'));
   assert.ok(links.find(row => row.party === 'de-cdu' && row.internationalId === 'epp').aliases.includes('Europäische Volkspartei'));
 });
+
+test('the follow-up review preserves the original 869 cases and qualifies the evidence', () => {
+  const review = readData('international-roster-review');
+  const byKey = new Map(links.map(row => [row.internationalId + '/' + row.party, row]));
+  let reviewed = 0, missing = 0;
+  for (const { international, unresolved } of review.groups) {
+    for (const group of unresolved) for (const party of group.parties) {
+      const row = byKey.get(international + '/' + party);
+      assert.ok(row, international + '/' + party);
+      const [tie] = row.observations;
+      if (tie.evidence === 'Unverified label') {
+        missing++;
+        assert.equal(tie.reason, group.reason);
+        continue;
+      }
+      reviewed++;
+      assert.equal(tie.earlierReview.reason, group.reason);
+      assert.equal(tie.earlierReview.url, group.url);
+      assert.ok(tie.url && tie.note && tie.sourceType && tie.role && tie.checkedAt);
+      if (tie.relatedParty) {
+        assert.equal(tie.evidence, 'Indirect');
+        assert.ok(byKey.has(international + '/' + tie.relatedParty));
+      }
+      if (tie.role === 'Eligible to attend' || tie.role === 'Country map listing only') {
+        assert.equal(tie.evidence, 'Uncertain');
+        assert.equal(tie.relationship, 'uncertain');
+      }
+    }
+  }
+  assert.equal(reviewed + missing, 869);
+  assert.ok(reviewed >= 468);
+  assert.deepEqual(byKey.get('si/gp-ps').evidence, ['Indirect']);
+  assert.deepEqual(byKey.get('icapp/af-jamiat').evidence, ['Uncertain']);
+  assert.deepEqual(byKey.get('odca/pa-alianza').relationship, ['member']);
+  assert.deepEqual(byKey.get('li/pa-national-liberal-party').period, ['historical']);
+});
+
+test('each international has a catalog connection and a date or documented date gap', () => {
+  for (const org of organizations) {
+    assert.ok(org.linkedParties > 0, org.id);
+    assert.ok(org.founded || (org.foundingNote && org.sources.length), org.id);
+  }
+  const get = id => organizations.find(org => org.id === id);
+  assert.equal(get('white-international').founded, '1920');
+  assert.equal(get('sipdic').founded, '1925');
+  assert.notEqual(get('white-international').qid, get('sipdic').qid);
+  assert.ok(links.some(row => row.internationalId === 'sipdic' && row.party === 'cz-kdu-csl'));
+  assert.ok(!links.some(row => row.internationalId === 'white-international' && row.party === 'cz-kdu-csl'));
+  assert.deepEqual(links.find(row => row.internationalId === 'sipdic' && row.party === 'de-bvp').relationship, ['attendance']);
+});

@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## International affiliation follow-up, 26 December 2026
+
+Reviewed the 869 label-only pairs and added evidence to 468. The directory preserves the earlier review in each follow-up observation. The profile now distinguishes uncertain, indirect and historical evidence. The coverage script reports uncertain and indirect party IDs separately. The [coverage breakdown](COVERAGE.md#international-affiliation-follow-up-26-december-2026) records remaining gaps and source limitations.
+
+Added at least one sourced connection to every previously unlinked international, distinguished the two historical White Internationals, and recorded a founding note for each missing date. The new tests check all 869 original pairs, related profiles, conference eligibility and the separation of the two historical organizations.
+
 ## International directory, 26 December 2026
 
 Added a searchable **International affiliations** collection and organization counts in **Internationals**. The browser and `node scripts/international-coverage.mjs` count the same canonical pairs. Moved the December review to runtime data so unresolved records show why verification failed. Archived records stay outside the map menus and ideology inheritance.

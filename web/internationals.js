@@ -194,7 +194,12 @@ export function internationalDirectory(parties, registry, history = {}, review =
       if (!pairs.has(org)) pairs.set(org, []);
       pairs.get(org).push({ ...observation, evidence });
     }
-    for (const tie of party.internationalTies ?? []) add(tie.international.id, 'Research', tie);
+    for (const tie of party.internationalTies ?? []) {
+      const prior = unresolved.get(tie.international.id + '/' + party.id);
+      const kind = tie.relationship === 'uncertain' ? 'Uncertain'
+        : ['indirect', 'individual'].includes(tie.relationship) ? 'Indirect' : 'Research';
+      add(tie.international.id, kind, prior ? { ...tie, earlierReview: prior } : tie);
+    }
     for (const link of party.rosterLinks ?? []) add(link.international, 'Roster', link);
     for (const past of archive.get(party.id) ?? []) add(past.international, 'Archive', { ...past, period: 'historical' });
     for (const label of [...party.internationalAffiliations ?? [], ...party.europeanAffiliations ?? []]) {

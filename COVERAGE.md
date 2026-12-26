@@ -1,5 +1,33 @@
 # Party data coverage
 
+## International affiliation follow-up, 26 December 2026
+
+All 232 international profiles now have a catalog connection. The [directory](docs/party-database.md#check-an-international-affiliation) covers 5,578 pairs, including 5,177 with some evidence and 401 supported only by a label. A documented connection can be a meeting, a public statement or a shared leader. It does not necessarily mean membership.
+
+### Review of the 869 labels
+
+The [December review](data/international-roster-review.json) preserves the original 869 cases and the earlier reasons for uncertainty. New observations in [ideology evidence](data/ideology-evidence.json) cover 468 pairs. Of these, 278 use Wikipedia party profiles or rosters and 11 rely on PPDB listings alone. Secondary reports may repeat the source of the original label. They require independent confirmation before being treated as verified current membership.
+
+| Outcome | Pairs |
+| --- | ---: |
+| Historical listing without a confirmed grade | 157 |
+| Historical member, observer, associate, affiliate or former member | 26 |
+| Attendance, representation, lineage or alignment | 29 |
+| Current member | 3 |
+| Indirect or individual connection only | 46 |
+| Uncertain, including 82 ICAPP eligibility entries and 23 Patriots Network map listings | 207 |
+| Label only | 401 |
+
+The [2018 ICAPP eligibility list](http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf) accounts for 54 item references already recorded in the review. The [2014 appendix](https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties) supplies 28 others. Neither establishes attendance. The [Patriots Network map](https://patriots.network/map) disclaims membership. The [ALBA chapter declaration](https://albamovimientos.net/declaracion-de-la-brigada-internacionalista-de-juventudes-fidel-castro/) identifies two Venezuelan organizations. [Metro Libre](https://www.metrolibre.com/politica/organizacion-democrata-cristiana-acoge-al-partido-politico-alianza-JJ19104049) reports Panama’s Alianza admission. The [Nicaraguan party reorganization](https://www.laprensani.com/2022/03/31/politica/2975473-social-cristianos-se-transforman-en-el-partido-humanista-social-cristiano-phsc) explains the successor qualification for VHSC.
+
+### Missing links and dates
+
+Added 43 historical observations for the 30 previously unlinked organizations. Another 15 describe the [Christian democratic secretariat](https://idc-cdi.com/history/) founded in 1925. Its nickname overlaps with a [different 1920 project](https://real.mtak.hu/71040/1/PUGW_Vol_XV_David_Turbucz_u.pdf#page=13). Both have separate identifiers and historical entries.
+
+All 23 previously missing dates now have source notes. Eight have years for formation, formal organization or the start of a distinct organization. They cover CERCI, ILTT, El Comunista, CE-IOR, REVOLUTION, MECYO, IDC.Africa and the 1920 White International. Check the founding note for the specific milestone, particularly IDC.Africa’s [statutory registration](https://idc-cdi.com/organization/africa/) after earlier meetings.
+
+Fifteen remain undated. They include Pathfinder, Socialismo o Barbarie, Maoist Road, the Arab, Middle Eastern, South American, Pan-African and Balkan meeting series, Workers’ International Network, European Left Youth Network, African Socialist International, Axis of Resistance, the southern African liberation movements forum and two Nordic Council groups. A first known publication, precursor or meeting does not always determine a founding year.
+
 ## International organizations and affiliations, 26 December 2026
 
 The [directory](docs/party-database.md#check-an-international-affiliation) covers 207 registry profiles and 24 historical profiles. There are 5,520 distinct party–organization pairs, up from 5,133. Of these, 4,651 have roster, research or archival evidence. The remaining 869 show the source and reason from the [review](data/international-roster-review.json). Evidence can document a non-member or historical contact. Thirty organizations have no linked party profile, and 23 have no recorded founding year.

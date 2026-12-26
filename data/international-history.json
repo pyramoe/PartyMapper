@@ -620,7 +620,7 @@
     "Anti-communism"
    ],
    "position": null,
-   "founded": null,
+   "founded": "1920",
    "dissolved": null,
    "status": "historical",
    "website": null,
@@ -638,9 +638,25 @@
     {
      "label": "Wikidata",
      "url": "https://www.wikidata.org/wiki/Q136172189"
+    },
+    {
+     "url": "https://real.mtak.hu/71040/1/PUGW_Vol_XV_David_Turbucz_u.pdf#page=13",
+     "label": "Dávid Turbucz · foundation of the Weiße Internationale in 1920",
+     "checkedAt": "2026-12-26"
+    },
+    {
+     "url": "https://bradscholars.brad.ac.uk/bitstreams/519a0107-2b2e-4767-a01a-b454f4d91c14/download#page=9",
+     "label": "University of Bradford · The White International and the events of 1920",
+     "checkedAt": "2026-12-26"
+    },
+    {
+     "url": "https://idc-cdi.com/history/",
+     "label": "IDC-CDI · Christian democratic secretariat founded in 1925",
+     "checkedAt": "2026-12-26"
     }
    ],
-   "inheritance": "none"
+   "inheritance": "none",
+   "foundingNote": "Dávid Turbucz dates the counter-revolutionary project associated with Horthy and Ludendorff to 1920. The Christian democratic secretariat founded in Paris in 1925 shared its nickname."
   },
   {
    "id": "lsi",
@@ -858,6 +874,48 @@
     }
    ],
    "inheritance": "none"
+  },
+  {
+   "id": "sipdic",
+   "name": "International Secretariat of Democratic Parties of Christian Inspiration",
+   "abbreviation": "SIPDIC",
+   "aliases": [
+    "White International",
+    "Secrétariat international des partis démocratiques d’inspiration chrétienne"
+   ],
+   "category": "Conservative / Christian democratic",
+   "tendency": "Christian democracy",
+   "type": "Interwar party secretariat",
+   "scope": "Europe",
+   "ideologies": [
+    "Christian democracy"
+   ],
+   "position": null,
+   "founded": "1925",
+   "dissolved": "1939",
+   "status": "dissolved",
+   "website": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "qid": "Q131303063",
+   "rosterLabels": [],
+   "inheritance": "none",
+   "sources": [
+    {
+     "label": "IDC-CDI · establishment in Paris in December 1925",
+     "url": "https://idc-cdi.com/history/",
+     "checkedAt": "2026-12-26"
+    },
+    {
+     "label": "Wikipedia · member parties and attending non-members",
+     "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+     "checkedAt": "2026-12-26"
+    },
+    {
+     "label": "PPDB · Christian democratic White International",
+     "url": "https://platelru.github.io/ppdb/party/intWI/",
+     "checkedAt": "2026-12-26"
+    }
+   ]
   }
  ],
  "relationships": [
@@ -2049,6 +2107,390 @@
    "party": "se-jl",
    "role": "Listed member party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391713339",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "fr-pdp",
+   "relationship": "former",
+   "role": "Founding member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "de-zentrum",
+   "relationship": "former",
+   "role": "Founding member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "it-italian-people-s-party",
+   "relationship": "former",
+   "role": "Founding member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "be-catholic-party",
+   "relationship": "former",
+   "role": "Founding member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "pl-pschd",
+   "relationship": "former",
+   "role": "Founding member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "cz-kdu-csl",
+   "relationship": "listed",
+   "role": "Listed party",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "ch-christian-democratic-people-s-party",
+   "relationship": "listed",
+   "role": "Listed party",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "hu-kszgp",
+   "relationship": "listed",
+   "role": "Listed party",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "nl-rksp",
+   "relationship": "former",
+   "role": "Observer, then member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "at-csp",
+   "relationship": "former",
+   "role": "Joined in 1931",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "es-udc",
+   "relationship": "former",
+   "role": "Joined in 1936",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "de-bvp",
+   "relationship": "attendance",
+   "role": "Attended meetings as a non-member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "si-slovene-people-s-party",
+   "relationship": "attendance",
+   "role": "Attended meetings as a non-member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "sk-hsls-ssnj",
+   "relationship": "attendance",
+   "role": "Attended meetings as a non-member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "international": "sipdic",
+   "party": "cz-dcvp",
+   "relationship": "attendance",
+   "role": "Attended meetings as a non-member",
+   "url": "https://en.wikipedia.org/wiki/International_Secretariat_of_Democratic_Parties_of_Christian_Inspiration",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "de-kapd",
+   "international": "kai",
+   "relationship": "lineage",
+   "period": "historical",
+   "role": "Founder through the Essen faction",
+   "note": "Members of the Essen faction formed the international in 1922. The Berlin faction opposed its formation.",
+   "url": "https://en.wikipedia.org/wiki/Communist_Workers%27_International",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "de-kpd-o",
+   "international": "ico",
+   "relationship": "former",
+   "period": "historical",
+   "role": "German opposition section",
+   "note": "Brandler’s KPO helped organize the opposition network in Berlin in 1930.",
+   "url": "https://en.wikipedia.org/wiki/International_Communist_Opposition",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "se-socialist-party",
+   "international": "ico",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Swedish affiliate",
+   "note": "Kilbom and Flyg’s organization was affiliated at the time of Sweden’s 1932 election.",
+   "url": "https://en.wikipedia.org/wiki/International_Communist_Opposition",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "es-boc",
+   "international": "ico",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Catalan affiliate",
+   "note": "The Bloc was affiliated before its 1935 merger into POUM.",
+   "url": "https://en.wikipedia.org/wiki/International_Communist_Opposition",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "ch-communist-party-opposition",
+   "international": "ico",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Swiss affiliate",
+   "note": "The Schaffhausen opposition group later merged with the Social Democrats in 1936.",
+   "url": "https://en.wikipedia.org/wiki/International_Communist_Opposition",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "hr-hss",
+   "international": "krestintern",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Peasant party affiliate, 1924–1925",
+   "note": "Radić affiliated the Croatian Republican Peasant Party briefly under its name at the time.",
+   "url": "https://en.wikipedia.org/wiki/Krestintern",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "de-bvp",
+   "international": "white-international",
+   "relationship": "cooperation",
+   "period": "historical",
+   "role": "Support for the plans in Bavaria",
+   "note": "The party supported planning in 1920. Representatives also met with Freikorps units at Regensburg. This does not establish formal membership.",
+   "url": "https://en.wikipedia.org/wiki/White_International",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "it-lega",
+   "international": "the-movement",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Reported member in March 2019",
+   "note": "The retrospective account identifies the party among the founding network’s early members.",
+   "url": "https://en.wikipedia.org/wiki/The_Movement_%28right-wing_populist_group%29",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "it-fdi",
+   "international": "the-movement",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Reported member in March 2019",
+   "note": "The retrospective account identifies the party among the founding network’s early members.",
+   "url": "https://en.wikipedia.org/wiki/The_Movement_%28right-wing_populist_group%29",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "be-pp",
+   "international": "the-movement",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Reported member in March 2019",
+   "note": "The retrospective account identifies the party among the founding network’s early members.",
+   "url": "https://en.wikipedia.org/wiki/The_Movement_%28right-wing_populist_group%29",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "epm-me-pzp",
+   "international": "the-movement",
+   "relationship": "informal",
+   "period": "historical",
+   "role": "Leadership discussions about joining",
+   "note": "Balkan Insight reported that the party leader met representatives and sought entry in February 2019. This report does not establish admission.",
+   "url": "https://dev.balkaninsight.com/2019/02/04/montenegro-opposition-leader-to-join-steve-bannon-movement-02-04-2019/bi",
+   "sourceType": "independent",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "int-gci-icg",
+   "international": "icg",
+   "relationship": "identity",
+   "period": "historical",
+   "role": "Same organization",
+   "note": "The group’s own account dates its common international organization to 1978. The catalog profile represents that organization itself.",
+   "url": "https://libcom.org/book/export/html/1810",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "es-org-1363",
+   "international": "for",
+   "relationship": "lineage",
+   "period": "historical",
+   "role": "Self-described political lineage",
+   "note": "Emancipación traces its political lineage through the FOR and describes attempts to reconstitute the group.",
+   "url": "https://emancipacion.marxismo.school/en/",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "es-org-1363",
+   "international": "iwu-1948",
+   "relationship": "lineage",
+   "period": "historical",
+   "role": "Self-described political lineage",
+   "note": "Emancipación traces its political lineage through the postwar Workers Union, which reorganized as the FOR in 1958.",
+   "url": "https://emancipacion.marxismo.school/en/",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "in-inc",
+   "international": "lai",
+   "relationship": "attendance",
+   "period": "historical",
+   "role": "Representation at the founding congress",
+   "note": "Jawaharlal Nehru represented the Congress at Brussels in 1927.",
+   "url": "https://en.wikipedia.org/wiki/League_Against_Imperialism",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "za-anc",
+   "international": "lai",
+   "relationship": "attendance",
+   "period": "historical",
+   "role": "Representation at the founding congress",
+   "note": "Josiah Tshangana Gumede attended the Brussels congress in 1927 for the ANC.",
+   "url": "https://en.wikipedia.org/wiki/League_Against_Imperialism",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "cn-kmt",
+   "international": "lai",
+   "relationship": "attendance",
+   "period": "historical",
+   "role": "Representation at the founding congress",
+   "note": "European representatives of the Chinese Kuomintang attended the Brussels congress in 1927.",
+   "url": "https://en.wikipedia.org/wiki/League_Against_Imperialism",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "fi-communist-party-of-finland",
+   "international": "mopr",
+   "relationship": "cooperation",
+   "period": "historical",
+   "role": "Leadership of Finnish Red Aid",
+   "note": "The historical Finnish communist party directed the national Red Aid organization during the 1930s.",
+   "url": "https://en.wikipedia.org/wiki/International_Red_Aid",
+   "sourceType": "wikipedia",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "gr-kke",
+   "international": "bcf",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Constituent party at the 1920 conference",
+   "note": "The Sofia resolutions identify the party under its contemporary name among the four organizations constituting the federation.",
+   "url": "https://www.marxists.org/history/international/social-democracy/balkans/1920/resolutions.htm",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "bg-bulgarian-communist-party",
+   "international": "bcf",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Constituent party at the 1920 conference",
+   "note": "The Sofia resolutions identify the party under its contemporary name among the four organizations constituting the federation.",
+   "url": "https://www.marxists.org/history/international/social-democracy/balkans/1920/resolutions.htm",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "rs-league-of-communists-of-yugoslavia",
+   "international": "bcf",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Constituent party at the 1920 conference",
+   "note": "The Sofia resolutions identify the party under its contemporary name among the four organizations constituting the federation.",
+   "url": "https://www.marxists.org/history/international/social-democracy/balkans/1920/resolutions.htm",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "ro-ps",
+   "international": "bcf",
+   "relationship": "former",
+   "period": "historical",
+   "role": "Constituent party at the 1920 conference",
+   "note": "The Sofia resolutions identify the party under its contemporary name among the four organizations constituting the federation.",
+   "url": "https://www.marxists.org/history/international/social-democracy/balkans/1920/resolutions.htm",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "us-cpusa",
+   "international": "kim",
+   "relationship": "cooperation",
+   "period": "historical",
+   "role": "Support through the Young Communist League",
+   "note": "A 1921 party circular records recognition of the US youth league by the international and the party’s decision to support that league.",
+   "url": "https://www.marxists.org/history/usa/parties/cpusa/1921/06/0606-dirba-yclcircular.pdf",
+   "sourceType": "web",
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "party": "fr-psu",
+   "international": "irmt",
+   "relationship": "lineage",
+   "period": "historical",
+   "role": "Merger of the French section into the party",
+   "note": "Serge Marquis identifies the AMR as the French section and describes its merger into the PSU in the mid-1970s. This does not establish PSU membership.",
+   "url": "https://blogs.mediapart.fr/serge-marquis/blog/090215/gilbert-marquis-mon-pere",
+   "sourceType": "independent",
    "checkedAt": "2026-12-26"
   }
  ]

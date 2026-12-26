@@ -11,6 +11,8 @@ const report = organizations.map(entry => {
   return {
     id: entry.id, status: entry.status, linkedParties: entry.linkedParties,
     withRosterOrEvidence: entry.linkedParties - labelsOnly.length, labelsOnly,
+    uncertain: links.filter(link => link.internationalId === entry.id && link.evidence.includes('Uncertain')).map(link => link.party).sort(),
+    indirect: links.filter(link => link.internationalId === entry.id && link.evidence.includes('Indirect')).map(link => link.party).sort(),
     missing: ['founded', 'website', 'wikipedia', 'qid'].filter(key => !entry[key]),
   };
 });
