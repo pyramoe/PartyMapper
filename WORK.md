@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## ICAPP and Global Greens archive review, 26 December 2026
+
+Added 91 observations across nine networks. Linked ICAPP records to the relevant pages of the 2018 Moscow volume and added second sources for nine eligibility records. The profile now links supplementary sources. Revised two European Green Party role labels and qualified 31 earlier ideology notes that attributed global membership to a directory. Preserved the original sources and all superseded observations.
+
+All ICAPP and Global Greens labels now have evidence, including limited and negative results. The [coverage review](COVERAGE.md#icapp-and-global-greens-archive-review-26-december-2026) distinguishes the two rosters and lists outstanding cases. Across the catalog 228 labels, 133 inconclusive records and 15 founding dates remain open. Added regression tests for the two archive sections, regional status, candidates and observers.
+
 ## Third international source review, 26 December 2026
 
 Added 105 observations for 104 pairs and three source entries covering Nordic parliamentary groups and the Middle East regional meeting. Profile links now expose earlier findings and party identification sources where present. The profile distinguishes negative evidence and records for the same organization. Preserved previous observations when replacing 29 uncertain classifications. Extended the history tests to cover these cases and multiple contacts for one party.

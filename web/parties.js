@@ -809,6 +809,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     const prior = tie.previousObservation;
     return el("span", {}, details.filter(Boolean).join(" · "), " ", sourceLink(tie.url, "Source"),
       tie.identitySource ? sourceLink(tie.identitySource, " · Party identification") : null,
+      tie.additionalSource ? sourceLink(tie.additionalSource, " · Additional source") : null,
       prior ? sourceLink(prior.url, " · Earlier report (" + prior.role + ")") : null);
   });
   add("Ties to internationals", ties.length ? ties : null);

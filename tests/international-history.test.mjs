@@ -76,7 +76,7 @@ test('the follow-up review preserves the original 869 cases and qualifies the ev
     }
   }
   assert.equal(reviewed + missing, 869);
-  assert.ok(reviewed >= 597);
+  assert.ok(reviewed >= 641);
   assert.deepEqual(byKey.get('si/gp-ps').evidence, ['Indirect']);
   assert.deepEqual(byKey.get('icapp/af-jamiat').evidence, ['Uncertain']);
   assert.deepEqual(byKey.get('odca/pa-alianza').relationship, ['member']);
@@ -100,7 +100,7 @@ test('each international has a catalog connection and a date or documented date 
 test('new sources qualify earlier labels without erasing the earlier evidence', () => {
   const tie = (org, id) => links.find(row => row.internationalId === org && row.party === id).observations[0];
   const revised = links.flatMap(row => row.observations.filter(item => item.previousObservation));
-  assert.ok(revised.length >= 62);
+  assert.ok(revised.length >= 88);
   for (const item of revised) {
     const prior = item.previousObservation;
     assert.equal(prior.international, item.international.id);
@@ -140,6 +140,43 @@ test('network events, historical membership and negative findings retain distinc
   assert.equal(speaker.previousObservation.relationship, 'uncertain');
   assert.equal(speaker.relationship, 'individual');
   assert.match(speaker.note, /does not confirm attendance/);
+});
+
+test('ICAPP separates the Moscow delegate roster from its eligibility appendix', () => {
+  const rows = links.filter(row => row.internationalId === 'icapp');
+  assert.ok(rows.length >= 374);
+  const observations = rows.flatMap(row => row.observations);
+  assert.ok(observations.every(tie => tie.evidence !== 'Unverified label'));
+  const volume = observations.filter(tie => tie.url?.includes('15919265621.pdf'));
+  assert.ok(volume.length >= 62);
+  for (const tie of volume) {
+    const page = Number(new URL(tie.url).hash.slice('#page='.length));
+    if (page >= 281 && page <= 292) {
+      assert.equal(tie.relationship, 'uncertain');
+    } else {
+      assert.ok(page >= 23 && page <= 34, tie.url);
+      assert.ok(['attendance', 'individual', 'indirect'].includes(tie.relationship));
+    }
+  }
+  const get = id => rows.find(row => row.party === id).observations[0];
+  assert.match(get('au-np').additionalSource, /#page=281$/);
+  assert.equal(get('sg-sdp').relationship, 'indirect');
+  assert.equal(get('ge-gd').relationship, 'uncertain');
+  assert.equal(get('rs-sns').relationship, 'attendance');
+});
+
+test('Global Greens distinguishes regional roles and worldwide membership', () => {
+  const rows = links.filter(row => row.internationalId === 'gg');
+  assert.ok(rows.length >= 173);
+  assert.ok(rows.every(row => !row.evidence.includes('Unverified label')));
+  const get = id => rows.find(row => row.party === id).observations[0];
+  for (const id of ['ax-hallbart', 'epm-hu-parbeszed', 'ps-pgp', 'tw-trees', 'ni-pven']) {
+    assert.equal(get(id).relationship, 'indirect', id);
+  }
+  assert.equal(get('tr-ysp').relationship, 'applicant');
+  assert.equal(get('bj-verts').relationship, 'individual');
+  assert.equal(get('ug-gfu').relationship, 'member');
+  assert.equal(get('cz-pirati').relationship, 'uncertain');
 });
 
 test('dated preparatory events stay distinct from founding years', () => {

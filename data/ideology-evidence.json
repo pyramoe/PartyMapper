@@ -918,13 +918,24 @@
    },
    {
     "international": "icapp",
-    "relationship": "uncertain",
+    "relationship": "indirect",
+    "role": "Contact through the Lebanese organization",
+    "note": "At a 2012 briefing in Yerevan, the ARF’s Kiro Manoyan reported that the Lebanese organization declined the Baku invitation. This records a contact with that branch only.",
+    "url": "https://news.am/hy/news/130319",
+    "sourceType": "independent",
     "period": "historical",
-    "role": "Eligible to attend",
-    "note": "Item 15 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "relatedParty": "lb-arf",
+    "previousObservation": {
+     "international": "icapp",
+     "relationship": "uncertain",
+     "period": "historical",
+     "role": "Eligible to attend",
+     "note": "Item 15 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    },
    {
     "international": "sd-group",
@@ -1279,7 +1290,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -1295,13 +1306,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Delegate elected as a coordination substitute in 2010",
+    "note": "The Kampala congress report identifies Gregorio Nsumbu Mbala as the party’s delegate and records the election of that delegate as a substitute for Africa on Global Greens Coordination. The office belonged to the individual.",
+    "url": "https://rwandagreendemocrats.org/african-greens-congress-report-15-19-april-2010-kampala-uganda",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -4032,8 +4053,18 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 22 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "agf",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Guests at the 2012 Dakar congress",
+    "note": "The congress report identifies Australian Greens leader Bob Brown and whip Rachel Siewert as guest speakers on the second day.",
+    "url": "https://africangreens.org/african-greens-second-congress-report/",
+    "sourceType": "web",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -4352,10 +4383,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Australia item 4. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Australia item 4. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. Item 20 names the Nationals within the Liberal/National coalition.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281"
    }
   ]
  },
@@ -9487,7 +9519,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 30 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=282",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -9809,7 +9841,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -9821,6 +9853,16 @@
     "note": "The October 2010 report identifies Benin’s party through its leader Toussaint Hinvi.",
     "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Delegate elected as a coordination substitute in 2010",
+    "note": "The Kampala congress report identifies Aimé Padonou as the party’s delegate and records the election of that delegate as a substitute for Africa on Global Greens Coordination. The office belonged to the individual.",
+    "url": "https://rwandagreendemocrats.org/african-greens-congress-report-15-19-april-2010-kampala-uganda",
+    "sourceType": "web",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -15222,7 +15264,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -15335,7 +15377,29 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
+   }
+  ],
+  "relationships": [
+   {
+    "international": "gg",
+    "relationship": "uncertain",
+    "role": "Reported affiliation without a verified grade",
+    "note": "The party profile reports a global connection and separately describes an African observer role. The Global Greens directory refers readers to regional lists. A separate worldwide grade remains unverified.",
+    "url": "https://en.wikipedia.org/wiki/Rally_of_Congolese_Ecologists_%E2%80%93_The_Greens",
+    "sourceType": "wikipedia",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "agf",
+    "relationship": "uncertain",
+    "role": "Reported observer in an African federation",
+    "note": "The party profile names an African federation without an admission date. It does not show whether the status applied to the present AGF or an earlier body.",
+    "url": "https://en.wikipedia.org/wiki/Rally_of_Congolese_Ecologists_%E2%80%93_The_Greens",
+    "sourceType": "wikipedia",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -15513,7 +15577,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -15529,13 +15593,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "African federation report to Global Greens (2010)",
+    "note": "The African Greens Federation named Mouvement des Verts de Centrafrique in its October 2010 membership report to Global Greens Coordination. The roster covers the regional federation.",
+    "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -15629,7 +15703,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -15641,6 +15715,16 @@
     "note": "Member",
     "url": "https://africangreens.org/african-greens-federation-members",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "role": "African Greens Federation link",
+    "note": "The African federation’s member directory lists Movement des Verts Congolais. It gives no separate worldwide grade.",
+    "url": "https://africangreens.org/african-greens-federation-members",
+    "sourceType": "directory",
+    "period": "current",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -16824,7 +16908,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -16840,13 +16924,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "African federation report to Global Greens (2010)",
+    "note": "The African Greens Federation named Parti Ecologique Ivoirien in its October 2010 membership report to Global Greens Coordination. The roster covers the regional federation.",
+    "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -20900,8 +20994,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 9 on the Moscow assembly participant roster, PDF page 24. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=24",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -20960,7 +21054,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 49 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=282",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -21075,7 +21169,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 48 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=282",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -22034,6 +22128,16 @@
     "note": "The European Parliament lists 1 MEP under PIRÁTI (Czechia) in this group.",
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "uncertain",
+    "role": "Domestic election agreement only",
+    "note": "The Czech Greens announced an electoral memorandum with the Pirates in 2025. This national agreement does not establish a Global Greens relationship for the Pirates.",
+    "url": "https://www.zeleni.cz/demokracie-potrebuje-spojence-pirati-a-zeleni-uzaviraji-memorandum-o-spolupraci-do-voleb/",
+    "sourceType": "official",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -24750,13 +24854,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
+    "relationship": "indirect",
+    "role": "European Green Party link",
+    "note": "The European federation identifies SF – Green Left as a full member. Its roster does not establish payment of the separate Global Greens fee.",
+    "url": "https://europeangreens.eu/our-member-parties/dk/",
+    "sourceType": "directory",
     "period": "current",
-    "role": "Observer or associate listing",
-    "note": "The Global Greens table groups observers with associates and gives no individual grade.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Observer or associate listing",
+     "note": "The Global Greens table groups observers with associates and gives no individual grade.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -26676,7 +26790,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -26688,6 +26802,16 @@
     "note": "Listed as an associate in the India Greens Party’s federation directory.",
     "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Global dues requirement recorded in 2018",
+    "note": "On admission to the African Greens Federation, the party was among those advised that voting rights required payment of dues to both the federation and Global Greens. The minutes do not establish payment or global membership.",
+    "url": "https://africangreens.org/african-greens-federation-fourth-congress-proceedings-may-2018-burkina-faso/",
+    "sourceType": "web",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -29090,8 +29214,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 2 on the Moscow assembly participant roster, PDF page 23. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=23",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -30128,6 +30252,16 @@
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as an affiliated member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/es/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -30361,13 +30495,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
+    "relationship": "indirect",
+    "role": "European Green Party link",
+    "note": "The European federation identifies Verdes Equo as a full member. Its roster does not establish payment of the separate Global Greens fee.",
+    "url": "https://europeangreens.eu/our-member-parties/es/",
+    "sourceType": "directory",
     "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -31781,9 +31925,19 @@
    {
     "international": "egp",
     "relationship": "associate",
-    "role": "Associate member",
+    "role": "Affiliated member",
     "period": "current",
-    "note": "Associate member",
+    "note": "Affiliated member",
+    "url": "https://europeangreens.eu/our-member-parties/hu/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as an affiliated member. The directory does not specify a separate Global Greens status.",
     "url": "https://europeangreens.eu/our-member-parties/hu/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
@@ -32003,13 +32157,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
+    "relationship": "indirect",
+    "role": "European Green Party link",
+    "note": "The European federation identifies Verdi – Grüne – Vërc as a full member. Its roster does not establish payment of the separate Global Greens fee.",
+    "url": "https://europeangreens.eu/our-member-parties/it/",
+    "sourceType": "directory",
     "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -35106,6 +35270,16 @@
     "role": "Full member",
     "period": "current",
     "note": "Full member",
+    "url": "https://europeangreens.eu/our-member-parties/es/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as a full member. The directory does not specify a separate Global Greens status.",
     "url": "https://europeangreens.eu/our-member-parties/es/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
@@ -40267,7 +40441,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -43218,6 +43392,18 @@
     "url": "https://en.wikipedia.org/w/index.php?oldid=1393035140",
     "sourceType": "wikipedia"
    }
+  ],
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "uncertain",
+    "role": "Eligible coalition in 2018",
+    "note": "Item 61 in the eligibility appendix names the Georgian Dream – Democratic Georgia coalition. The participant roster for Moscow names the Labour Party of Georgia. Coalition eligibility does not establish a Georgian Dream delegation.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
   ]
  },
  "ge-georgian-unity": {
@@ -43434,7 +43620,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 68 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -43618,19 +43804,29 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Observer or associate listing",
-    "note": "The Global Greens table groups observers with associates and gives no individual grade.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "Observer in the Americas federation",
+    "note": "The US Greens’ committee report records consensus on observer status for Les Verts-Guyane in the FPVA. This documents the connection through the regional federation.",
+    "url": "https://www.gp.org/international_committee_report_2009",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Observer or associate listing",
+     "note": "The Global Greens table groups observers with associates and gives no individual grade.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    },
    {
     "international": "fpva",
@@ -48557,6 +48753,16 @@
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as a full member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/hr/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -50345,7 +50551,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -50361,13 +50567,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "role": "Reported observer",
+    "relationship": "indirect",
+    "role": "Asia Pacific Greens Federation link",
+    "note": "The Asia Pacific federation lists the Atjeh Green Party as an associate member. This records the regional grade only.",
+    "url": "https://asiapacificgreens.org/who-we-are/our-members/associate-members/",
+    "sourceType": "directory",
     "period": "current",
-    "note": "The party profile specifies observer status. The global list groups observers with associates.",
-    "url": "https://en.wikipedia.org/wiki/Atjeh_Green_Party",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "role": "Reported observer",
+     "period": "current",
+     "note": "The party profile specifies observer status. The global list groups observers with associates.",
+     "url": "https://en.wikipedia.org/wiki/Atjeh_Green_Party",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -51355,8 +51571,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 18 on the Moscow assembly participant roster, PDF page 25. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=25",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -51440,7 +51656,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -52279,10 +52495,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Israel item 11. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Israel item 11. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. Item 124 names Balad within the Joint List.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=285"
    }
   ]
  },
@@ -52418,6 +52635,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1389005217",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "gg",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Future leader attended as an activist",
+    "note": "Eran Ben-Yemini attended the May 2008 Global Greens congress as an environmental activist. His later leadership of the Green Movement began after that congress, so the attendance was personal.",
+    "url": "https://en.wikipedia.org/wiki/Green_Party_(Israel)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -52848,6 +53077,16 @@
     "url": "https://pes.eu/international/pes-mission-middle-east/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Participant at the 2008 congress",
+    "note": "Haaretz reported that Mosi Raz of Meretz represented Israel at the Global Greens congress in São Paulo in May 2008.",
+    "url": "https://en.wikipedia.org/wiki/Green_Party_(Israel)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -53131,7 +53370,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 130 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=285",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -53206,7 +53445,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 129 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=285",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -53256,7 +53495,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 125 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=285",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -53467,7 +53706,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 71 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -53545,7 +53784,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 72 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -53752,7 +53991,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 84 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=284",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -54959,7 +55198,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 75 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -55083,7 +55322,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -55202,7 +55441,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 78 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -55993,7 +56232,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 117 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=284",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -56751,7 +56990,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 111 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=284",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -57182,6 +57421,20 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1360707739",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "indirect",
+    "role": "Constituent party in the conference",
+    "note": "Tasnim lists the Islamic Coalition Party among the front’s constituents in 2016. The 2018 ICAPP assembly roster names that party at entry 19, without listing a delegation from the entire front.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=25",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "identitySource": "https://www.tasnimnews.ir/fa/news/1395/07/13/1203991/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%AC%D8%A8%D9%87%D9%87-%D9%BE%DB%8C%D8%B1%D9%88%D8%A7%D9%86-%D8%AE%D8%B7-%D8%A7%D9%85%D8%A7%D9%85-%D9%88-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D9%88%DB%8C%D8%A7",
+    "relatedParty": "ir-icp-motalefeh"
    }
   ]
  },
@@ -60283,6 +60536,16 @@
      "sourceType": "directory",
      "checkedAt": "2026-12-26"
     }
+   },
+   {
+    "international": "icapp",
+    "relationship": "individual",
+    "role": "Official listed with an observer association",
+    "note": "The 2018 Moscow observer list identifies a League official as president of the Lombardy–Russia association. The association held the observer place.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=34",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -62541,7 +62804,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -62553,6 +62816,16 @@
     "note": "Associate member",
     "url": "https://asiapacificgreens.org/who-we-are/our-members/associate-members/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "role": "Asia Pacific Greens Federation link",
+    "note": "The Asia Pacific federation lists the Jordan Democratic Nature Party as an associate member. This records the regional grade only.",
+    "url": "https://asiapacificgreens.org/who-we-are/our-members/associate-members/",
+    "sourceType": "directory",
+    "period": "current",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -62827,7 +63100,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 139 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=285",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -63587,7 +63860,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -63599,6 +63872,16 @@
     "note": "Listed as an associate in the India Greens Party’s federation directory.",
     "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "role": "African federation associate in a regional listing",
+    "note": "The India Greens Party’s directory identifies Afrogreens Party of Kenya under this regional grade. Its historical snapshot does not confirm current worldwide membership.",
+    "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+    "sourceType": "directory",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -64257,8 +64540,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 28 on the Moscow assembly participant roster, PDF page 27. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=27",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -66501,7 +66784,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 182 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=286",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -66894,10 +67177,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Lebanon item 11. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Lebanon item 11. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. Item 176 names SSNP under the Amal–Hezbollah bloc.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=286"
    }
   ]
  },
@@ -69337,13 +69621,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
+    "relationship": "indirect",
+    "role": "European Green Party link",
+    "note": "The European federation identifies déi gréng as a full member. Its roster does not establish payment of the separate Global Greens fee.",
+    "url": "https://europeangreens.eu/our-member-parties/lu/",
+    "sourceType": "directory",
     "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -70698,6 +70992,16 @@
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as a full member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/lv/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -71508,7 +71812,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -71520,6 +71824,16 @@
     "note": "Listed as an associate in the India Greens Party’s federation directory.",
     "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Global dues requirement recorded in 2018",
+    "note": "On admission to the African Greens Federation, the party was among those advised that voting rights required payment of dues to both the federation and Global Greens. The minutes do not establish payment or global membership.",
+    "url": "https://africangreens.org/african-greens-federation-fourth-congress-proceedings-may-2018-burkina-faso/",
+    "sourceType": "web",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -72040,7 +72354,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -78443,10 +78757,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Malaysia item 11 (UPKO). The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Malaysia item 11 (UPKO). The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. The Malaysian coalition note names UPKO under Barisan Nasional.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=287"
    }
   ]
  },
@@ -78690,7 +79005,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -78702,6 +79017,16 @@
     "note": "Member",
     "url": "https://africangreens.org/african-greens-federation-members",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "role": "African Greens Federation link",
+    "note": "The African federation’s member directory lists Partido Ecologista Movimento da Tara. It gives no separate worldwide grade.",
+    "url": "https://africangreens.org/african-greens-federation-members",
+    "sourceType": "directory",
+    "period": "current",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -79543,7 +79868,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -79909,7 +80234,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -81832,6 +82157,16 @@
     "note": "The European Parliament lists 4 MEPs under Netherlands - PRO Europa (Netherlands) in this group.",
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "GroenLinks merger",
+    "note": "The European Green Party described the June 2026 merger of GroenLinks and PvdA and the debate about European affiliation. The merger does not establish transfer of GroenLinks’ Global Greens status.",
+    "url": "https://europeangreens.eu/news/europese-groenen-verwelkomen-nieuwe-nederlandse-partij-pro-en-start-van-aansluiti/",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -83794,7 +84129,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -84659,7 +84994,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 221 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=288",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -85000,7 +85335,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 220 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=288",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -86210,7 +86545,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -86219,10 +86554,11 @@
     "relationship": "uncertain",
     "period": "current",
     "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding. Per Gahrton distinguishes this party from the Americas federation member Partido Ecologista Alternativa Verde del Perú.",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
     "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "https://www.jstor.org/content/oa_book_monograph/j.ctt183p8rr"
    },
    {
     "international": "fpva",
@@ -90889,7 +91225,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 343 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=292",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    },
@@ -90957,7 +91293,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -90969,6 +91305,16 @@
     "note": "Full member",
     "url": "https://asiapacificgreens.org/who-we-are/our-members/full-members/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "role": "Asia Pacific Greens Federation link",
+    "note": "The Asia Pacific federation lists the Green Party of Palestine as a full member. This records the regional grade only.",
+    "url": "https://asiapacificgreens.org/who-we-are/our-members/full-members/",
+    "sourceType": "directory",
+    "period": "current",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -91578,6 +91924,16 @@
     "url": "https://www.europeaninterest.eu/animal-politics-eu-present-collective-manifesto-ahead-eu-elections/",
     "sourceType": "independent",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as an affiliated member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/pt/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -91627,6 +91983,16 @@
     "note": "PCP members of the European Parliament invited the Portuguese delegation of the Train of 1000, an educational initiative co-organized by FIR, to visit Parliament in 2012.",
     "url": "https://www.pcp.pt/comboio-dos-1000-auschwitz-birkenau-encontro-internacional-da-juventude",
     "sourceType": "web",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "CDU electoral coalition",
+    "note": "The PCP identifies Os Verdes as a partner in the CDU electoral coalition. The green party’s international ties do not establish Global Greens membership for the PCP.",
+    "url": "https://www.pcp.pt/cdu-forca-mais-consequente-na-defesa-afirmacao-dignificacao-do-poder-local",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -92385,7 +92751,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -94890,6 +95256,16 @@
     "note": "The EPP directory records suspension under Article 9 of its statutes.",
     "url": "https://www.epp.eu/parties-and-partners",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "role": "Observer delegation in Moscow",
+    "note": "The 2018 assembly lists the Serbian Progressive Party under observers, entry 7, with deputy chairman Marko Đurić and three other delegates.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=34",
+    "sourceType": "directory",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -97425,6 +97801,16 @@
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "agf",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Observer at the 2012 Dakar congress",
+    "note": "Bodil Ceballos addressed the congress as the representative of the Swedish Greens in its observer session.",
+    "url": "https://africangreens.org/african-greens-second-congress-report/",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -98836,6 +99222,16 @@
     "url": "https://europeangreens.eu/our-member-parties/si/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as a full member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/si/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -100089,7 +100485,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -100105,13 +100501,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "African federation full member in a regional listing",
+    "note": "The India Greens Party’s directory identifies Sierra Leone Green Party under this regional grade. Its historical snapshot does not confirm current worldwide membership.",
+    "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -100805,7 +101211,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -101234,7 +101640,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -101250,13 +101656,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "African federation report to Global Greens (2010)",
+    "note": "The African Greens Federation named Democratic Green Party of Somalia in its October 2010 membership report to Global Greens Coordination. The roster covers the regional federation.",
+    "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -101273,7 +101689,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -102267,8 +102683,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 62 on the Moscow assembly participant roster, PDF page 31. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=31",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    },
@@ -103257,7 +103673,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    },
    {
     "ideologies": [
@@ -103994,6 +104410,18 @@
     "confidence": "medium",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1388977974",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly participant (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists the Thai Nation Party (Chart Thai) at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -105169,6 +105597,16 @@
     "url": "https://medyanews.net/eu-conference-urges-democratic-peace-justice-and-freedom-for-ocalan-in-turkey-and-the-middle-east/",
     "sourceType": "independent",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "lineage",
+    "period": "historical",
+    "role": "Earlier Green Left Party candidacy",
+    "note": "The US Greens’ 2018 statement concerned the Green Left Party before its later change of name. It does not confirm the worldwide status of DEM today.",
+    "url": "https://www.gp.org/demand_release_of_turkish_green_cochairs",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -105382,6 +105820,18 @@
     "confidence": "high",
     "url": "https://www.hdp.org.tr/tr/parti-programi/8",
     "sourceType": "official"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "Electoral list of a Green party",
+    "note": "In May 2023 HDP candidates ran under Yeşil Sol Parti, which the European Green Party identified as its member. The electoral arrangement does not establish Global Greens membership for HDP.",
+    "url": "https://europeangreens.eu/news/twocritical-weeks-ahead-turkeys-democracy/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -106292,13 +106742,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "applicant",
+    "role": "Candidate member in 2018",
+    "note": "In February 2018 the Green Party of the United States explicitly described the Green Left Party as a candidate member of Global Greens. It did not confirm full membership.",
+    "url": "https://www.gp.org/demand_release_of_turkish_green_cochairs",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -106678,6 +107138,16 @@
     "url": "https://cald.org/about-cald/members/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "indirect",
+    "role": "Observer council at the Seoul assembly",
+    "note": "At the fourth ICAPP assembly in 2006, CALD’s secretary general named Taiwan’s Democratic Progressive Party among the council’s core members. CALD held observer status. This documents representation through the council only.",
+    "url": "https://cald.org/news-articles/cald-participates-in-fourth-icapp-general-assembly-in-seoul/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -106818,6 +107288,16 @@
     "note": "Taiwan’s Presidential Office lists KMT honorary chair Wu Po-hsiung and secretary-general Tseng Yung-chuan among the attendees. This establishes attendance by officials only.",
     "url": "https://www.president.gov.tw/NEWS/18355",
     "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "uncertain",
+    "role": "No invitation to the 2004 Beijing meeting",
+    "note": "At the August 2004 press briefing, the host department stated that it had not invited any Taiwan parties to the third assembly. This excludes an invitation to that meeting only. Other contacts remain unconfirmed.",
+    "url": "https://news.sina.com.cn/c/2004-08-19/11483437174s.shtml",
+    "sourceType": "independent",
     "period": "historical",
     "checkedAt": "2026-12-26"
    }
@@ -106989,12 +107469,32 @@
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
+    "relationship": "indirect",
+    "role": "Asia Pacific associate in a regional listing",
+    "note": "The India Greens Party’s directory identifies Trees Party Taiwan under this regional grade. Its historical snapshot does not confirm current worldwide membership.",
+    "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
+   },
+   {
+    "international": "apgf",
+    "relationship": "associate",
+    "role": "Former listing as an associate",
+    "note": "The India Greens Party directory lists Trees Party Taiwan separately from Taiwan Friends of the Global Greens under Asia Pacific associates. The present federation directory omits it.",
+    "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+    "sourceType": "directory",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -108189,6 +108689,28 @@
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
     "note": "Listed as a member party of the Global Greens."
+   }
+  ],
+  "relationships": [
+   {
+    "international": "agf",
+    "relationship": "member",
+    "period": "current",
+    "role": "Self-reported member",
+    "note": "Green Forum Uganda identifies both the Africa Greens Federation and Global Greens as organizations to which it belongs. It does not specify a membership grade.",
+    "url": "https://greenforumug.org/",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "member",
+    "period": "current",
+    "role": "Self-reported member",
+    "note": "Green Forum Uganda identifies both the Africa Greens Federation and Global Greens as organizations to which it belongs. It does not specify a membership grade.",
+    "url": "https://greenforumug.org/",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -112112,7 +112634,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 325 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=291",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -114121,7 +114643,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -114472,7 +114994,7 @@
     "confidence": "medium",
     "url": "https://globalgreens.org/member-parties/",
     "sourceType": "official",
-    "note": "Listed as a member party of the Global Greens."
+    "note": "An earlier review attributed membership to the Global Greens directory. Its current page refers readers to regional lists. The party’s worldwide membership remains unconfirmed."
    }
   ],
   "relationships": [
@@ -114488,13 +115010,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "African federation report to Global Greens (2010)",
+    "note": "The African Greens Federation named National Revolution Green Party in its October 2010 membership report to Global Greens Coordination. The roster covers the regional federation.",
+    "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -115346,6 +115878,16 @@
     "url": "https://www.heraldonline.co.zw/southern-african-liberation-movements-convene-in-historic-unity-summit/",
     "sourceType": "independent",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Conference observer (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists the African National Congress as an observer at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -115825,6 +116367,16 @@
     "note": "Member",
     "url": "https://www.copppal.org/partidos-miembros/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "individual",
+    "role": "COPPPAL observer delegation",
+    "note": "The 2018 Moscow roster identifies Domingo Jiménez of the Dominican Liberation Party in COPPPAL’s observer delegation. The party does not have a separate observer entry.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=34",
+    "sourceType": "directory",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -116619,13 +117171,23 @@
    },
    {
     "international": "icapp",
-    "relationship": "uncertain",
+    "relationship": "indirect",
+    "role": "Observer council at the Seoul assembly",
+    "note": "The 2006 Seoul address names the Singapore Democratic Party among the core members of CALD, an ICAPP observer. It does not identify a separate SDP delegation.",
+    "url": "https://cald.org/news-articles/cald-participates-in-fourth-icapp-general-assembly-in-seoul/",
+    "sourceType": "official",
     "period": "historical",
-    "role": "Eligible to attend",
-    "note": "Item 265 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
-    "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "icapp",
+     "relationship": "uncertain",
+     "period": "historical",
+     "role": "Eligible to attend",
+     "note": "Item 265 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
+     "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=289",
+     "sourceType": "directory",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -118268,7 +118830,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 345 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=292",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -118861,6 +119423,16 @@
     "url": "https://www.appf.europa.eu/cmsdata/304061/EFA%20List%20of%20Full%20Members%202026-02-23.pdf",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "greens-efa",
+    "relationship": "indirect",
+    "period": "historical",
+    "role": "Host of EFA assembly",
+    "note": "In April 2011 Jill Evans, leader of the EFA delegation in the European Parliament, credited Ålands Framtid with arranging the EFA assembly in Mariehamn. This records contact with the parliamentary delegation only.",
+    "url": "https://www.greens-efa.eu/de/artikel/press/europes-regionalists-and-nationalists-gather-in-aland",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -118910,9 +119482,19 @@
    {
     "international": "egp",
     "relationship": "associate",
-    "role": "Associate member",
+    "role": "Affiliated member",
     "period": "current",
-    "note": "Associate member",
+    "note": "Affiliated member",
+    "url": "https://europeangreens.eu/our-member-parties/fi/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as an affiliated member. The directory does not specify a separate Global Greens status.",
     "url": "https://europeangreens.eu/our-member-parties/fi/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
@@ -119055,6 +119637,16 @@
     "note": "Mohan Baidhya sent greetings to the third ICOR conference on 15 October 2017. The greeting does not establish formal membership.",
     "url": "https://archive.icor.info/2017/greeting-messages-to-the-3rd-world-conference-of-icor",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Workshop co-host (2014)",
+    "note": "The G. P. Koirala Foundation identifies the CPN-Maoist and the separate Unified CPN-Maoist as co-hosts of ICAPP’s January 2014 workshop on human trafficking in Kathmandu.",
+    "url": "https://gpkf.org.np/icapp-workshop-on-human-trafficking-held-in-nepal-january-2014/",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -119905,6 +120497,16 @@
     "note": "Listed in the Comrades directory. No formal membership grade is stated.",
     "url": "https://sovintern.org/en/comrades",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly participant (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists the Communist Party of Sri Lanka at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -123131,6 +123733,16 @@
     "url": "https://en.wikipedia.org/wiki/International_Democracy_Union#Former_members",
     "sourceType": "wikipedia",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "upla",
+    "relationship": "member",
+    "role": "Historical membership",
+    "note": "Nueva Sociedad’s survey of Latin American party networks lists Acción Democrática Nacionalista among the parties of the Unión de Partidos Latinoamericanos.",
+    "url": "https://library.fes.de/pdf-files/nuso/nuso-245.pdf#page=85",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -124051,6 +124663,16 @@
     "url": "https://www.philstar.com/headlines/2006/01/27/318688/cdi-asia-pacific-chapter-be-launched",
     "sourceType": "independent",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly participant (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists the original Philippine Lakas–Christian Muslim Democrats at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -124443,7 +125065,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 179 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=286",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -125571,6 +126193,16 @@
     "url": "https://secure.gpus.org/cgi-bin/vote/propdetail?pid=1303",
     "sourceType": "independent",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "agf",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Observer at the 2012 Dakar congress",
+    "note": "Bob Marsh represented the US Greens in the observer session and invited African Greens to the party’s convention.",
+    "url": "https://africangreens.org/african-greens-second-congress-report/",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -125654,13 +126286,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "role": "Reported associate",
+    "relationship": "indirect",
+    "role": "European Green Party link",
+    "note": "The European federation identifies Zeleno Dvizhenie as a full member. Its roster does not establish payment of the separate Global Greens fee.",
+    "url": "https://europeangreens.eu/our-member-parties/bg/",
+    "sourceType": "directory",
     "period": "current",
-    "note": "The party profile specifies associate status. The global list groups observers with associates.",
-    "url": "https://en.wikipedia.org/wiki/Green_Movement_(Bulgaria)",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "role": "Reported associate",
+     "period": "current",
+     "note": "The party profile specifies associate status. The global list groups observers with associates.",
+     "url": "https://en.wikipedia.org/wiki/Green_Movement_(Bulgaria)",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -125679,13 +126321,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "role": "Reported affiliation",
-    "period": "current",
-    "note": "The party profile reports a link to Global Greens. The listing does not independently confirm formal membership.",
-    "url": "https://en.wikipedia.org/wiki/Green_Party_Northern_Ireland",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "European federation listing in 2012",
+    "note": "The roster compiled by Giorgio Grimaldi lists the Green Party in Northern Ireland separately within the European Green Party. This is a historical regional connection.",
+    "url": "https://www.fondazionecsf.it/images/pdf/2412_Download_PDF_Grimaldi.pdf#page=351",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "role": "Reported affiliation",
+     "period": "current",
+     "note": "The party profile reports a link to Global Greens. The listing does not independently confirm formal membership.",
+     "url": "https://en.wikipedia.org/wiki/Green_Party_Northern_Ireland",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    },
    {
     "international": "greens-efa",
@@ -125791,6 +126443,16 @@
     "url": "https://europeangreens.eu/our-member-parties/es/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as an affiliated member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/es/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -125881,6 +126543,16 @@
     "url": "https://www.europarl.europa.eu/meps/en/full-list/all",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as a full member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/lt/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -125909,13 +126581,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "role": "Reported affiliation",
+    "relationship": "indirect",
+    "role": "European Green Party link",
+    "note": "The European federation identifies Građanski Pokret URA as an associated member. Its roster does not establish payment of the separate Global Greens fee.",
+    "url": "https://europeangreens.eu/our-member-parties/me/",
+    "sourceType": "directory",
     "period": "current",
-    "note": "The party profile reports a link to Global Greens. The listing does not independently confirm formal membership.",
-    "url": "https://en.wikipedia.org/wiki/United_Reform_Action",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "role": "Reported affiliation",
+     "period": "current",
+     "note": "The party profile reports a link to Global Greens. The listing does not independently confirm formal membership.",
+     "url": "https://en.wikipedia.org/wiki/United_Reform_Action",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -125953,6 +126635,16 @@
     "role": "Full member",
     "period": "current",
     "note": "Full member",
+    "url": "https://europeangreens.eu/our-member-parties/pt/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as a full member. The directory does not specify a separate Global Greens status.",
     "url": "https://europeangreens.eu/our-member-parties/pt/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
@@ -126005,6 +126697,16 @@
     "note": "The party profile reports a link to Progressive International. The listing does not independently confirm formal membership.",
     "url": "https://en.wikipedia.org/wiki/Green%E2%80%93Left_Front",
     "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "period": "current",
+    "role": "European Green Party link",
+    "note": "The European Green Party, the European federation of Global Greens, lists this party as an associated member. The directory does not specify a separate Global Greens status.",
+    "url": "https://europeangreens.eu/our-member-parties/rs/",
+    "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -126164,13 +126866,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "African federation report to Global Greens (2010)",
+    "note": "The African Greens Federation named Ghana Green Movement in its October 2010 membership report to Global Greens Coordination. The roster covers the regional federation.",
+    "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -126186,6 +126898,16 @@
     "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Delegate elected as a coordination substitute in 2010",
+    "note": "The Kampala congress report identifies Mohamed Tounkara as the party’s delegate and records the election of that delegate as a substitute for Africa on Global Greens Coordination. The office belonged to the individual.",
+    "url": "https://rwandagreendemocrats.org/african-greens-congress-report-15-19-april-2010-kampala-uganda",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -126200,6 +126922,16 @@
     "note": "Named in the October 2010 membership report to Global Greens.",
     "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Delegate elected to Global Greens Coordination in 2010",
+    "note": "The Kampala congress elected Nigerian Green Movement delegate Nma Emeruwah to represent Africa on Global Greens Coordination. Fellow delegate Idris Muslim took the African administrative post.",
+    "url": "https://rwandagreendemocrats.org/african-greens-congress-report-15-19-april-2010-kampala-uganda",
+    "sourceType": "web",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -126254,13 +126986,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "African federation report to Global Greens (2010)",
+    "note": "The African Greens Federation named Parti Tunisie Verte in its October 2010 membership report to Global Greens Coordination. The roster covers the regional federation.",
+    "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -126279,13 +127021,23 @@
    },
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "role": "Reported affiliation",
-    "period": "current",
-    "note": "The party profile reports a link to Global Greens. The listing does not independently confirm formal membership.",
-    "url": "https://en.wikipedia.org/wiki/Green_Party_for_Progress",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Global dues requirement recorded in 2018",
+    "note": "On admission to the African Greens Federation, the party was among those advised that voting rights required payment of dues to both the federation and Global Greens. The minutes do not establish payment or global membership.",
+    "url": "https://africangreens.org/african-greens-federation-fourth-congress-proceedings-may-2018-burkina-faso/",
+    "sourceType": "web",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "role": "Reported affiliation",
+     "period": "current",
+     "note": "The party profile reports a link to Global Greens. The listing does not independently confirm formal membership.",
+     "url": "https://en.wikipedia.org/wiki/Green_Party_for_Progress",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -126300,6 +127052,16 @@
     "note": "Named in the October 2010 membership report to Global Greens.",
     "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "informal",
+    "period": "historical",
+    "role": "Leadership role in preparing 2012 congress resolutions",
+    "note": "Patrick Sindane co-chaired the African Greens session that submitted resolutions to the Global Greens congress in Dakar. The 2010 Kampala congress report identifies his party as the South African Social-Green Alliance.",
+    "url": "https://africangreens.org/african-greens-second-congress-report/",
+    "sourceType": "web",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -126731,6 +127493,17 @@
     "url": "https://pp-international.net/pirate-parties/",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "ppeu",
+    "relationship": "participant",
+    "period": "historical",
+    "role": "Coordinator listed in 2013",
+    "note": "The European Pirate Party’s November 2013 coordinator list names Martin Tibenský, a member of the Slovak Pirate Party’s preparatory committee, as the Slovak contact.",
+    "url": "https://wiki.ppeu.net/doku.php?id=wgcommon%3Acoordinators",
+    "sourceType": "official",
+    "checkedAt": "2026-12-26",
+    "identitySource": "https://www.ssn.sk/podujatia/tk-slovenskej-piratskej-strany/"
    }
   ]
  },
@@ -126745,6 +127518,16 @@
     "note": "Observer member in the directory. Domestic record is defunct.",
     "url": "https://pp-international.net/pirate-parties/",
     "sourceType": "directory",
+    "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "ppeu",
+    "relationship": "uncertain",
+    "period": "historical",
+    "role": "Unconfirmed contact in 2013",
+    "note": "The November 2013 European Pirate Party coordinator list includes the Spanish party’s address but explicitly marks it unconfirmed. This does not establish membership.",
+    "url": "https://wiki.ppeu.net/doku.php?id=wgcommon%3Acoordinators",
+    "sourceType": "official",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -128182,8 +128965,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 1 on the Moscow assembly participant roster, PDF page 23. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=23",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -128657,8 +129440,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 22 on the Moscow assembly participant roster, PDF page 26. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=26",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -128807,8 +129590,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 27 on the Moscow assembly participant roster, PDF page 26. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=26",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -129137,8 +129920,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 40 on the Moscow assembly participant roster, PDF page 28. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=28",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -129197,8 +129980,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 45 on the Moscow assembly participant roster, PDF page 29. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=29",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -129227,8 +130010,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 51 on the Moscow assembly participant roster, PDF page 29. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=29",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -129257,8 +130040,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 50 on the Moscow assembly participant roster, PDF page 29. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=29",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -129362,8 +130145,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 55 on the Moscow assembly participant roster, PDF page 31. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=31",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -129422,8 +130205,8 @@
     "relationship": "attendance",
     "role": "Listed participant (2018)",
     "period": "historical",
-    "note": "2018 ICAPP General Assembly participant list. This records a listing, not formal membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "note": "Entry 59 on the Moscow assembly participant roster, PDF page 31. This documents a listing for that event only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=31",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -132210,13 +132993,23 @@
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "European federation full member in a regional listing",
+    "note": "The India Greens Party’s directory identifies Verds d’Andorra under this regional grade. Its historical snapshot does not confirm current worldwide membership.",
+    "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -132225,13 +133018,23 @@
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Reported member",
-    "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "European federation full member in a regional listing",
+    "note": "The India Greens Party’s directory identifies Zelena Partija Bulgaria under this regional grade. Its historical snapshot does not confirm current worldwide membership.",
+    "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Reported member",
+     "note": "The secondary Global Greens member table names the party. Direct confirmation of current global membership remains outstanding.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    }
   ]
  },
@@ -132240,13 +133043,23 @@
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "period": "current",
-    "role": "Observer or associate listing",
-    "note": "The Global Greens table groups observers with associates and gives no individual grade.",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
-    "sourceType": "wikipedia",
-    "checkedAt": "2026-12-26"
+    "relationship": "indirect",
+    "role": "Earlier Asia Pacific federation membership",
+    "note": "Per Gahrton’s Green Parties, Green Future records Hariyali Nepal Party as a past member of the Asia Pacific federation in its Nepal appendix. The later global grade remains unconfirmed.",
+    "url": "https://www.jstor.org/content/oa_book_monograph/j.ctt183p8rr",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "period": "current",
+     "role": "Observer or associate listing",
+     "note": "The Global Greens table groups observers with associates and gives no individual grade.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
    },
    {
     "international": "apgf",
@@ -132268,9 +133081,20 @@
     "relationship": "uncertain",
     "period": "current",
     "role": "Observer or associate listing",
-    "note": "The Global Greens table groups observers with associates and gives no individual grade.",
+    "note": "The Global Greens table groups observers with associates and gives no individual grade. The European federation recorded a pending application in 2014. That application does not establish a global grade.",
     "url": "https://en.wikipedia.org/w/index.php?oldid=1384398796",
     "sourceType": "wikipedia",
+    "checkedAt": "2026-12-26",
+    "additionalSource": "https://www.datocms-assets.com/87481/1699127911-egp-activity-report-2014.pdf#page=5"
+   },
+   {
+    "international": "egp",
+    "relationship": "applicant",
+    "role": "Pending application in 2014",
+    "note": "The European Green Party’s 2014 activity report lists Zeleni Srbije among five applicants awaiting a decision at year end. This does not establish admission.",
+    "url": "https://www.datocms-assets.com/87481/1699127911-egp-activity-report-2014.pdf#page=5",
+    "sourceType": "official",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -133985,12 +134809,32 @@
   "relationships": [
    {
     "international": "gg",
-    "relationship": "uncertain",
-    "role": "Reported associate",
-    "period": "current",
-    "note": "The party profile reports associate status. Verdes en Alianza is separately listed in the global table.",
-    "url": "https://en.wikipedia.org/wiki/Ecologist_Green_Party_of_Nicaragua",
-    "sourceType": "wikipedia",
+    "relationship": "indirect",
+    "role": "Provisional membership in the Americas federation",
+    "note": "The 2002 report documents provisional non-voting membership in FPVA for Partido Verde Ecologista de Nicaragua. It does not establish a separate global grade or identify the party as Verdes en Alianza.",
+    "url": "https://gpus.org/fpva-report-2002/",
+    "sourceType": "official",
+    "period": "historical",
+    "checkedAt": "2026-12-26",
+    "previousObservation": {
+     "international": "gg",
+     "relationship": "uncertain",
+     "role": "Reported associate",
+     "period": "current",
+     "note": "The party profile reports associate status. Verdes en Alianza is separately listed in the global table.",
+     "url": "https://en.wikipedia.org/wiki/Ecologist_Green_Party_of_Nicaragua",
+     "sourceType": "wikipedia",
+     "checkedAt": "2026-12-26"
+    }
+   },
+   {
+    "international": "fpva",
+    "relationship": "provisional",
+    "role": "Provisional non-voting member (2002)",
+    "note": "The US Greens’ report of the federation meeting records unanimous approval of provisional membership without a vote for Partido Verde Ecologista de Nicaragua.",
+    "url": "https://gpus.org/fpva-report-2002/",
+    "sourceType": "official",
+    "period": "historical",
     "checkedAt": "2026-12-26"
    }
   ]
@@ -134273,10 +135117,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Armenia item 2. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Armenia item 2. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. Item 13 names Prosperous Armenia under the Tsarukyan Alliance.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281"
    }
   ]
  },
@@ -134348,10 +135193,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Kyrgyzstan item 1. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Kyrgyzstan item 1. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. Item 167 lists Ata-Zhurt.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=286"
    }
   ]
  },
@@ -134363,10 +135209,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Kyrgyzstan item 6. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Kyrgyzstan item 6. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. Item 172 lists the Butun Kyrgyzstan–Emgek alliance.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=286"
    }
   ]
  },
@@ -134393,10 +135240,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Malaysia item 9. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), Malaysia item 9. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. The Malaysian coalition note names PBS under Barisan Nasional.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=287"
    }
   ]
  },
@@ -134448,10 +135296,11 @@
     "relationship": "uncertain",
     "period": "historical",
     "role": "Eligible to attend",
-    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), East Timor item 5. The list establishes eligibility only. It does not confirm attendance or membership.",
+    "note": "ICAPP’s 22nd Standing Committee, Appendix X (May 2014), East Timor item 5. The list establishes eligibility only. It does not confirm attendance or membership. The 2018 appendix also records eligibility. Item 51 names KHUNTO in the Alliance for Change and Progress.",
     "url": "https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties",
     "sourceType": "directory",
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-26",
+    "additionalSource": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283"
    }
   ]
  },
@@ -134524,7 +135373,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 1 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134539,7 +135388,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 3 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134554,7 +135403,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 5 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134569,7 +135418,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 27 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=282",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134584,7 +135433,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 257 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=289",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134599,7 +135448,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 128 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=285",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134614,7 +135463,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 73 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=283",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134629,7 +135478,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 81 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=284",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134704,7 +135553,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 183 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=286",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134719,7 +135568,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 237 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=288",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134734,7 +135583,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 238 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=288",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134749,7 +135598,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 239 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=288",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134764,7 +135613,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 236 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=288",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134779,7 +135628,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 248 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=289",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134794,7 +135643,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 308 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=291",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134809,7 +135658,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 300 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=290",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134824,7 +135673,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 315 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=291",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134839,7 +135688,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 320 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=291",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -134854,7 +135703,7 @@
     "period": "historical",
     "role": "Eligible to attend",
     "note": "Item 317 on ICAPP’s 3 August 2018 list confirms eligibility only. It does not establish attendance or membership.",
-    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=291",
     "sourceType": "directory",
     "checkedAt": "2026-12-26"
    }
@@ -135435,6 +136284,16 @@
     "url": "https://www.jstor.org/content/oa_book_monograph/j.ctt183p8rr",
     "sourceType": "independent",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "gg",
+    "relationship": "indirect",
+    "role": "Americas federation observer in a regional listing",
+    "note": "The India Greens Party’s directory identifies Partido Verde Ecologista under this regional grade. Its historical snapshot does not confirm current worldwide membership.",
+    "url": "https://indiagreensparty.org/greens-worldwide/greens-worldwide/",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
    }
   ]
  },
@@ -135844,6 +136703,126 @@
     "note": "The source names the People’s Movement Party (PMP), a constituent of the 2024 United Right Alliance. It does not list the electoral alliance as a separate member.",
     "url": "https://www.epp.eu/parties-and-partners/",
     "sourceType": "official",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "il-raam": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "uncertain",
+    "role": "Constituent of an eligible list",
+    "note": "Item 124 of the 2018 appendix includes the United Arab List under the Joint List. The entry documents coalition eligibility only.",
+    "url": "http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=285",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "tw-pfp": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "uncertain",
+    "role": "No invitation to the 2004 Beijing meeting",
+    "note": "At the August 2004 press briefing, the host department stated that it had not invited any Taiwan parties to the third assembly. This excludes an invitation to that meeting only. Other contacts remain unconfirmed.",
+    "url": "https://news.sina.com.cn/c/2004-08-19/11483437174s.shtml",
+    "sourceType": "independent",
+    "period": "historical",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "kr-mdp": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly participant (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists the Millennium Democratic Party of South Korea at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "fj-soqosoqo-duavata-ni-lewenivanua": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly participant (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists the United Fiji Party (SDL) at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "za-sacp": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Conference observer (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists the South African Communist Party as an observer at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "mn-cw-rp": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly participant (2004)",
+    "note": "Xinhua’s account of the host department’s roster lists Mongolia’s Civil Will–Republican Party at ICAPP’s third conference in Beijing in September 2004.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "mm-usda": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "icapp",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "General Assembly participant (2004)",
+    "note": "The Beijing conference roster published by Xinhua names Myanmar’s Union Solidarity and Development Association, six years before the formation of its successor party.",
+    "url": "https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-26"
+   }
+  ]
+ },
+ "il-the-greens": {
+  "checkedAt": "2026-12-26",
+  "relationships": [
+   {
+    "international": "gg",
+    "relationship": "individual",
+    "period": "historical",
+    "role": "Participant at the 2008 congress",
+    "note": "Haaretz reported that Hadas Shachnai of the Greens represented Israel at the Global Greens congress in São Paulo in May 2008.",
+    "url": "https://en.wikipedia.org/wiki/Green_Party_(Israel)",
+    "sourceType": "wikipedia",
     "checkedAt": "2026-12-26"
    }
   ]

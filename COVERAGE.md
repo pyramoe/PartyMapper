@@ -1,5 +1,50 @@
 # Party data coverage
 
+## ICAPP and Global Greens archive review, 26 December 2026
+
+All 374 ICAPP pairs and all 173 Global Greens pairs now have a citation or roster entry. Of these, 70 ICAPP and six Global Greens records remain inconclusive. Sources include negative findings, regional rosters and personal contacts. They do not all establish party membership.
+
+Across 232 organizations, 5,386 of 5,614 pairs have evidence. The latest review covered 44 previously unsupported labels, revised 26 inconclusive records and added 21 pairs. Eight of the newly sourced labels remain inconclusive. The [live report](scripts/international-coverage.mjs) lists the parties behind each count.
+
+| Original 869 labels after archive review | Pairs |
+| --- | ---: |
+| Member, associate, observer, affiliate or former status | 59 |
+| Applicant | 1 |
+| Listing without precise grade | 172 |
+| Participation, representation, signature, cooperation or informal contact | 100 |
+| Lineage or alignment | 13 |
+| Individual or indirect connection | 160 |
+| Negative evidence during the period covered | 2 |
+| Same organization recorded in both catalogs | 1 |
+| Inconclusive | 133 |
+| Label only | 228 |
+
+### ICAPP
+
+The [Moscow volume’s participant and observer section](http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=23) spans PDF pages 23–34. The [eligibility appendix](http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf#page=281) spans pages 281–292. The archive server refused HTTPS and some transfers timed out. Both sections were recovered using byte ranges. Page numbers refer to the PDF viewer, not the printed pagination.
+
+* 298 pairs record event participation or a roster entry. This includes observers. The [2004 Beijing roster](https://news.sina.com.cn/c/2004-09-04/12313582751s.shtml) and [Kathmandu workshop report](https://gpkf.org.np/icapp-workshop-on-human-trafficking-held-in-nepal-january-2014/) account for ten additions.
+* Six are personal or indirect. For example, the [Seoul speech](https://cald.org/news-articles/cald-participates-in-fourth-icapp-general-assembly-in-seoul/) identifies the Taiwan DPP and Singapore SDP as members of CALD, an observer. The speech does not identify separate party delegations.
+* Of the 68 cases with eligibility evidence only, 44 cite 2018 alone, 15 cite the [2014 appendix](https://doczz.net/doc/608128/here---international-conference-of-asian-political-parties) alone and nine have both. Some are named only within coalitions.
+* The remaining two concern Taiwan’s KMT and People First Party. The [Chinese host’s briefing](https://news.sina.com.cn/c/2004-08-19/11483437174s.shtml) rules out invitations to the 2004 assembly only.
+
+### Global Greens
+
+The [admission rule](https://globalgreens.org/wp-content/uploads/2021/06/GlobalGreens_Rulebook_210602.pdf) requires federation notification and payment for the year. The [worldwide directory](https://globalgreens.org/member-parties/) refers to regional rosters. Fifty-one pairs record indirect or individual ties. For example, the [2002 FPVA report](https://gpus.org/fpva-report-2002/) establishes provisional non-voting status for Nicaragua’s PVEN in the Americas federation. [Green Forum Uganda](https://greenforumug.org/) separately claims both regional and global membership.
+
+| Unresolved party | What remains unclear |
+| --- | --- |
+| Congolese REC | A party profile lists a global link and a regional observer role without an admission record. |
+| Czech Pirates | The [electoral memorandum](https://www.zeleni.cz/demokracie-potrebuje-spojence-pirati-a-zeleni-uzaviraji-memorandum-o-spolupraci-do-voleb/) concerns domestic cooperation. |
+| Greens of Serbia | The [European federation report](https://www.datocms-assets.com/87481/1699127911-egp-activity-report-2014.pdf#page=5) records a pending application in 2014. The worldwide grade is unclear. |
+| Green Party of Nigeria | Secondary sources disagree on the grade. The Nigerian Green Movement is a distinct organization. |
+| Partido Verde del Perú | The FPVA member was a different Peruvian party. The global claim lacks independent confirmation. |
+| South African Green Alliance | A secondary listing does not establish a date or grade. The South African Socialist Green Alliance has its own record. |
+
+### Other gaps
+
+The largest remaining groups of unsupported labels are the International Peoples’ Assembly (15), Africa Liberal Network (14) and IDC.Africa (14). Fifteen founding years remain unresolved. The [2009 WIN document](https://oaklandsocialist.com/2013/07/08/preparing-for-revolution/), [Socialismo o Barbarie proposal](https://socialismoobarbarie.org/webanterior/vida_mov/00_bases_politicas_corriente_sob.htm) and [Windhoek gathering](https://neweralive.na/former-liberation-movements-leaders-congregate-in-windhoek/) document activity without dating formation. Earlier reviews below retain their original totals and individual founding timelines.
+
 ## International review of party and conference records, 26 December 2026
 
 Of 5,593 party–international pairs, 5,321 have at least one source or roster entry. All 232 organizations have links. For 166 organizations every pair has some evidence. For 159 of those, no pair is classified as uncertain. These counts include indirect connections, historical events and evidence against an affiliation. They do not measure verified current membership.
