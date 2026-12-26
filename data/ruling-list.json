@@ -16988,6 +16988,16 @@
           "label": "Wikipedia (en, CC BY-SA 4.0) · party infobox",
           "url": "https://en.wikipedia.org/w/index.php?oldid=1392745760",
           "checkedAt": "2026-12-25"
+        },
+        {
+          "label": "Wikipedia contributors · List of largest political parties (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392520625",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2025_Ontario_general_election",
+          "label": "2025 Ontario general election · Wikipedia contributors (CC BY-SA 4.0)",
+          "checkedAt": "2026-12-26"
         }
       ],
       "websiteEvidence": "Reported website",
@@ -16996,7 +17006,35 @@
       "headquarters": [
         "Toronto"
       ],
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-25",
+      "listedMembership": {
+        "article": "Progressive_Conservative_Party_of_Ontario",
+        "figure": "133,000 (2018)",
+        "measure": "Claimed membership"
+      },
+      "parliamentaryRepresentation": [
+        {
+          "chamber": "Legislative Assembly of Ontario",
+          "seats": 79,
+          "totalSeats": 124,
+          "checkedAt": "2026-12-23",
+          "url": "https://en.wikipedia.org/w/index.php?oldid=1392745619",
+          "region": "CA-ON"
+        }
+      ],
+      "results": [
+        {
+          "election": "2025 Ontario general election",
+          "date": "2025-02-27",
+          "scope": "regional",
+          "votes": 2158452,
+          "voteShare": 42.97,
+          "seats": 80,
+          "totalSeats": 124,
+          "source": "https://en.wikipedia.org/wiki/2025_Ontario_general_election",
+          "checkedAt": "2026-12-26"
+        }
+      ]
     },
     "ca-ontario-liberal-party": {
       "listed": [

@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Largest political parties, 26 December 2026
+
+Matched 190 entries in the active tables and 40 in the former-party table of [Wikipedia revision 1392520625](https://en.wikipedia.org/w/index.php?oldid=1392520625) to distinct catalog profiles. Added the historical German Nazi Party, Agricultural League and Czech National Partnership. Their aliases are in the European research file. Each profile carries the article slug, reported figure and measure in `listedMembership`. Party details show the list claim separately from the recent count used by sorting and auto-fill. The list includes voter registrations, automatic enrollment, ranges and some undated claims. Its grouping does not override documented mergers or dissolutions.
+
+Added ten attributed local images and expanded seat records from the existing chamber snapshots. Kept historical affiliations separate from current international memberships. Added provincial and national election results and corrected Ethiopian and Zimbabwean results. See COVERAGE.md for outstanding sources and artwork. The largest-parties regression tests check the merged catalog and selected historical, electoral and membership distinctions.
+
+The integrated tree passed all 339 unit tests and the Pages build. An initial two-worker run timed out in browser.mjs while reloading the desktop after the mobile workflow. The standalone editor test and a complete serial run of all nine browser suites then passed with isolated profiles and remote requests blocked. After merging concurrent Spanish, Italian and UK updates, all 348 unit tests, the Pages build and all nine browser suites passed with the default two workers.
+
 ## UK registers and island party histories, 26 December 2026
 
 Open any United Kingdom party's details and expand **Browse UK party registrations**. Search by Electoral Commission number, registered name, alternative name or ballot description. The 388 current and 1,375 former registrations are available offline. The register keeps separate entries for Northern Ireland, Great Britain and minor parties. Its external links open only on request.

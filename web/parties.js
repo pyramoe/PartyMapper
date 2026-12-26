@@ -782,6 +782,10 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
     const { count, date, qualifier } = party.membership;
     add("Reported membership", [count.toLocaleString("en"), qualifier, date].filter(Boolean).join(" · "));
   }
+  if (party.listedMembership) {
+    const { measure, figure } = party.listedMembership;
+    add(measure + " (Wikipedia list)", figure);
+  }
   add(party.status === "defunct" ? "Ended" : "Dissolved", party.dissolved);
   add("Legal status", party.legalStatus);
   if (party.restriction) {

@@ -4493,11 +4493,30 @@
       {
         "url": "https://lafranceinsoumise.fr/",
         "label": "Official website"
+      },
+      {
+        "label": "Wikipedia contributors · List of largest political parties (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392520625",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
     "relationships": [],
-    "epGroup": "The Left"
+    "epGroup": "The Left",
+    "listedMembership": {
+      "article": "La_France_Insoumise",
+      "figure": "370,000 (2023)",
+      "measure": "Claimed membership"
+    },
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 70,
+        "totalSeats": 577,
+        "checkedAt": "2026-12-23",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
+    ]
   },
   {
     "id": "es-podemos",
@@ -4945,6 +4964,11 @@
         "label": "Wikipedia contributors · 2015 Melilla Assembly election · We Can (Podemos) (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1370711955",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · List of largest political parties (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392520625",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -4962,8 +4986,20 @@
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      },
+      {
+        "chamber": "Congress of Deputies",
+        "seats": 2,
+        "totalSeats": 350,
+        "checkedAt": "2026-12-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392990798"
       }
-    ]
+    ],
+    "listedMembership": {
+      "article": "Podemos_(Spanish_political_party)",
+      "figure": "138,800 (2021)",
+      "measure": "Claimed membership"
+    }
   },
   {
     "id": "pl-razem",
