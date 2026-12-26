@@ -1,5 +1,14 @@
 # Party data coverage
 
+## Spain, 26 December 2026
+
+The editor resolves 559 Spanish profiles and 1,111 election observations, up from 499 and 551 after deduplicating aliases. Results include national lists and regional or member-party observations that can overlap. Sum only the returns for a single ballot at the same level.
+
+- **Congress.** Expanded 1977–2023 coverage using election-specific tables and the [Interior Ministry's historical series](https://interior.gob.es/opencms/pdf/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones-descargables/elecciones-y-partidos-politicos/Las_elecciones_generales_en_Espana_1977-2016_126170281.pdf). The [2026 return](https://en.wikipedia.org/wiki/2026_Spanish_general_election) covers 48 lists, 27,931,307 list votes and 350 seats. The [proclaimed candidacies](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103) distinguish UPN–PP in Navarre. Its two seats split between the parties in the chamber. Vote totals reflect the available count and may change with final overseas returns.
+- **European Parliament.** All nine elections from 1987 through 2024 account for the original Spanish seat allocations. The [Junta Electoral Central](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13092) reports 34 lists, 17,402,783 list votes and 61 seats in 2024. Percentages include blank ballots in the valid-vote denominator.
+- **Regional elections.** The most recent recorded ballots for 17 autonomous communities and both autonomous cities have 200 list returns covering all seats. Canary Islands figures pair island-constituency votes with total seats across both tiers. Chamber snapshots can show subsequent changes. PNV covers the Basque Country and Navarre. Nafarroa Bai is confined to Navarre.
+- **Gaps.** Pre-1977 elections, independents, historical losing lists, earlier regional cycles and some recent non-winning regional lists remain incomplete. Of the 559 profiles, 243 have no election observation, 44 lack ideology, 86 lack a founding date, 167 lack a logo and 534 have no recent membership figure. These counts include alliances and non-electoral organizations. The 2026 PANCAL–URCI candidacy remains separate from the historical record pending evidence of continuity. BNG's January 2020 membership is a dated lower bound excluding supporters.
+
 ## Danish directory cleanup, 26 December 2026
 
 The Danish picker omits 127 active-labelled entries and five historical entries supported only by the general party list (English Wikipedia revision 1392306984). Some had an organizer or a founding year. None had election results, policy information, a website or a separate party history. Ny Retning remains because it has separate artwork evidence. The earlier records remain in Git history if better sources emerge. This cleanup does not establish that the omitted groups ceased operating.

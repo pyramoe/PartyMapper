@@ -800,7 +800,11 @@ export function createMap(container,{onSelect,geography,onViewChange} = {}) {
     });
     for (const id of crossBorder.supersededLeaders) regionalMarkerGroups.delete(id);
     for (const id of crossBorder.hideMarkers) hiddenRegionalMarkers.add(id);
-    for (const [id, group] of crossBorder.markerGroups) regionalMarkerGroups.set(id, group);
+    for (const [id, group] of crossBorder.markerGroups) {
+      // The larger cross-border group can choose a region hidden by its national group.
+      hiddenRegionalMarkers.delete(id);
+      regionalMarkerGroups.set(id, group);
+    }
     if (crossBorder.joins.length) {
       const borderJoinWidth = Math.max(2.4, clamp(numberOr(settings.borderWidth,1),0,8) + 1.4);
       const sharedCross = new Map();

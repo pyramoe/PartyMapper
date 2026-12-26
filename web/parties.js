@@ -1176,7 +1176,15 @@ export function nestParties(ranked, lookup = () => undefined, lift = true) {
         const listed = near.filter((id) => ids.includes(id) && place.has(id) && partyTier(ranked[place.get(id)]) === partyTier(party)
           // A group that holds territory is only listed inside a party or front that holds it too.
           && (!party.territorialControl || ranked[place.get(id)].territorialControl)).map((id) => place.get(id));
-        if (listed.length) return Math.min(...listed);
+        if (listed.length) {
+          // A regional party can belong to both a party and a broad alliance.
+          // Prefer the party or joint list even when the alliance ranks higher.
+          const direct = listed.filter(index => {
+            const coalition = ranked[index].coalition;
+            return !coalition || coalition.jointList;
+          });
+          return Math.min(...(direct.length ? direct : listed));
+        }
       }
       for (const id of ids) seen.add(id);
       level = ids.map(lookup).filter(Boolean);

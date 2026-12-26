@@ -2846,7 +2846,26 @@
           "ES-CT"
         ],
         "status": "defunct",
-        "mapSelectable": true
+        "mapSelectable": true,
+        "results": [
+          {
+            "date": "2016-06-26",
+            "election": "2016 Spanish general election",
+            "votes": 483488,
+            "voteShare": 2.01,
+            "seats": 8,
+            "totalSeats": 350,
+            "source": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+            "checkedAt": "2026-12-26"
+          }
+        ],
+        "sources": [
+          {
+            "label": "English Wikipedia contributors · 2016 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+            "url": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+            "checkedAt": "2026-12-26"
+          }
+        ]
       },
       {
         "id": "fr-cdc-66",

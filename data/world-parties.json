@@ -260007,7 +260007,13 @@
       "IPA / International Peoples' Assembly"
     ],
     "logoUrl": "/data/logos/3f14e53aad83a58ac16b7d1e4f348faf7f093a1d3cdcd9629c09701bc1d0c8cb.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Diario Jaén · socialist platform",
+        "url": "https://www.diariojaen.es/historico/socialismo-21-nace-en-la-capital-como-una-tribuna-para-la-izquierda-BJDJ5366",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "nativeName": "Socialismo 21",
     "reportedStatus": "active",
     "quality": "needs-review",
@@ -260017,6 +260023,9 @@
     ],
     "sourceNotes": [
       "International Peoples' Assembly"
+    ],
+    "ideologies": [
+      "Socialism"
     ]
   },
   {
@@ -261509,6 +261518,21 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Valencian_regional_election",
+        "label": "2023 Valencian regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Castilian-Manchegan_regional_election",
+        "label": "2023 Castilian-Manchegan regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Murcian_regional_election",
+        "label": "2023 Murcian regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "nativeName": "Partido Comunista de los Pueblos de España",
@@ -263695,6 +263719,41 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Workers%27_Communist_Party_of_Spain"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Basque_regional_election",
+        "label": "2024 Basque regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Andalusian_regional_election",
+        "label": "2026 Andalusian regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Madrilenian_regional_election",
+        "label": "2023 Madrilenian regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Aragonese_regional_election",
+        "label": "2026 Aragonese regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Asturian_regional_election",
+        "label": "2023 Asturian regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Cantabrian_regional_election",
+        "label": "2023 Cantabrian regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election",
+        "label": "2026 Castilian-Leonese regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "nativeName": "Partido Comunista de los Trabajadores de España",
@@ -273137,9 +273196,42 @@
     "sourceNotes": [
       "European Christian Political Party (ECPP) membership directory and APPF register"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · November 2019 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "governmentRole": "extraparliamentary",
-    "qid": "Q133797386"
+    "qid": "Q133797386",
+    "results": [
+      {
+        "date": "2019-11-10",
+        "election": "November 2019 Spanish general election",
+        "votes": 2015,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Spain",
+        "votes": 12430,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "es-valores",
@@ -273166,9 +273258,28 @@
     "sourceNotes": [
       "European Christian Political Party (ECPP) membership directory and APPF register"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Murcian_regional_election",
+        "label": "2023 Murcian regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "governmentRole": "extraparliamentary",
-    "qid": "Q133797401"
+    "qid": "Q133797401",
+    "results": [
+      {
+        "election": "2023 Murcian regional election",
+        "date": "2023-05-28",
+        "scope": "regional",
+        "votes": 1336,
+        "voteShare": 0.19,
+        "seats": 0,
+        "totalSeats": 45,
+        "source": "https://en.wikipedia.org/wiki/2023_Murcian_regional_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "fr-ede",
@@ -273988,11 +274099,29 @@
         "label": "Wikipedia (en) · Més per Menorca",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389024462",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Balearic_regional_election",
+        "label": "2023 Balearic regional election · Wikipedia contributors (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Manel Martí (leader)",
     "leaderAsOf": "2026-12-01",
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "results": [
+      {
+        "election": "2023 Balearic regional election",
+        "date": "2023-05-28",
+        "scope": "regional",
+        "votes": 6486,
+        "voteShare": 1.44,
+        "seats": 2,
+        "totalSeats": 59,
+        "source": "https://en.wikipedia.org/wiki/2023_Balearic_regional_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "es-psm",
@@ -274050,6 +274179,16 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, successors",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388987482",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 1996 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2000 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -274059,6 +274198,28 @@
     ],
     "successors": [
       "Socialist Party of Majorca"
+    ],
+    "results": [
+      {
+        "date": "2000-03-12",
+        "election": "2000 Spanish general election",
+        "votes": 23482,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1996-03-03",
+        "election": "1996 Spanish general election",
+        "votes": 24644,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -278197,6 +278358,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Spain",
+        "votes": 9950,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2008 Spanish general election",
         "date": "2008-03-09",
         "votes": 12836,
@@ -278207,6 +278378,16 @@
         "voteShare": 0.05
       },
       {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Spain",
+        "votes": 6314,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2004 Spanish general election",
         "date": "2004-03-14",
         "votes": 15180,
@@ -278215,6 +278396,16 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393053774",
         "checkedAt": "2026-12-25",
         "voteShare": 0.06
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Spain",
+        "votes": 8053,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 64,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -278239,6 +278430,21 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176786190",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 1999 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2004 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2009 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Luis Mateos",
@@ -287621,6 +287827,26 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, successors, predecessors, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388970415",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 1987 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1989 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1994 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1999 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "1978-09-19",
@@ -287703,6 +287929,16 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Spain",
+        "votes": 937687,
+        "voteShare": 4.43,
+        "seats": 3,
+        "totalSeats": 64,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1996 Spanish general election",
         "date": "1996-03-03",
         "voteShare": 4.6,
@@ -287711,6 +287947,16 @@
         "totalSeats": 350,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388970415",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Spain",
+        "votes": 865913,
+        "voteShare": 4.66,
+        "seats": 3,
+        "totalSeats": 64,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1993 Spanish general election",
@@ -287731,6 +287977,26 @@
         "totalSeats": 350,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388970415",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "1989-06-15",
+        "election": "1989 European Parliament election in Spain",
+        "votes": 666602,
+        "voteShare": 4.2,
+        "seats": 2,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1987-06-10",
+        "election": "1987 European Parliament election in Spain",
+        "votes": 853603,
+        "voteShare": 4.43,
+        "seats": 3,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1986 Spanish general election",
@@ -290655,6 +290921,16 @@
         "label": "Wikipedia (eu, CC BY-SA 4.0) · website",
         "url": "https://eu.wikipedia.org/w/index.php?oldid=9957690",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 2009 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2014 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2007-09-26",
@@ -290704,12 +290980,14 @@
         "checkedAt": "2026-12-24"
       },
       {
-        "election": "2014 European Parliament",
+        "election": "2014 European Parliament election in Spain",
         "date": "2014-05-25",
         "votes": 1022232,
-        "voteShare": 6.5,
+        "voteShare": 6.51,
         "seats": 4,
-        "source": "https://en.wikipedia.org/wiki/Union,_Progress_and_Democracy"
+        "source": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Spain",
+        "totalSeats": 54,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2011 Spanish general election",
@@ -290720,6 +290998,16 @@
         "totalSeats": 350,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389000433",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Spain",
+        "votes": 451866,
+        "voteShare": 2.85,
+        "seats": 1,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2008 Spanish general election",
@@ -303230,7 +303518,7 @@
     ],
     "results": [
       {
-        "election": "2023 Balearic regional election",
+        "election": "2023 Balearic regional election (Unides Podem member seats)",
         "date": "2023-05-28",
         "scope": "regional",
         "seats": 1,
@@ -316829,15 +317117,68 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1278980?oldid=2549839695",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 1979 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1979_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1982 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1982_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1986 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1986_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2000 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2011 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1987 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1989 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2014 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Spain",
+        "votes": 49523,
+        "voteShare": 0.32,
+        "seats": 0,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
       {
         "election": "2011 Spanish general election",
         "date": "2011-11-20",
         "votes": 76999,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393052494",
-        "checkedAt": "2026-12-25"
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 350,
+        "voteShare": 0.32
       },
       {
         "election": "2004 Spanish general election",
@@ -316853,7 +317194,10 @@
         "date": "2000-03-12",
         "votes": 206255,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393120832",
-        "checkedAt": "2026-12-25"
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 350,
+        "voteShare": 0.89
       },
       {
         "election": "1996 Spanish general election",
@@ -316883,11 +317227,54 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "date": "1989-06-15",
+        "election": "1989 European Parliament election in Spain",
+        "votes": 295047,
+        "voteShare": 1.86,
+        "seats": 1,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1987-06-10",
+        "election": "1987 European Parliament election in Spain",
+        "votes": 185550,
+        "voteShare": 0.96,
+        "seats": 0,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1986 Spanish general election",
         "date": "1986-06-22",
         "votes": 94008,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393053847",
-        "checkedAt": "2026-12-25"
+        "checkedAt": "2026-12-26",
+        "seats": 0,
+        "totalSeats": 350,
+        "voteShare": 0.47
+      },
+      {
+        "date": "1982-10-28",
+        "election": "1982 Spanish general election",
+        "votes": 84474,
+        "voteShare": 0.4,
+        "seats": 0,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1982_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1979-03-01",
+        "election": "1979 Spanish general election",
+        "votes": 325842,
+        "voteShare": 1.81,
+        "seats": 5,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1979_Spanish_general_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -317390,6 +317777,11 @@
         "label": "Wikipedia (ca, CC BY-SA 4.0) · founders",
         "url": "https://ca.wikipedia.org/w/index.php?oldid=39289186",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 2004 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -317407,6 +317799,16 @@
         "totalSeats": 350,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393121694",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Spain",
+        "votes": 19993,
+        "voteShare": 0.13,
+        "seats": 0,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -321048,6 +321450,16 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "date": "1987-06-10",
+        "election": "1987 European Parliament election in Spain",
+        "votes": 96895,
+        "voteShare": 0.5,
+        "seats": 0,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1986 Spanish general election",
         "date": "1986-06-22",
         "voteShare": 0.3,
@@ -321068,6 +321480,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q541794?oldid=2518354155",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 1987 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -334132,6 +334549,16 @@
     ],
     "results": [
       {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Spain",
+        "votes": 10144,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 50,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2008 Spanish general election",
         "date": "2008-03-09",
         "votes": 1362,
@@ -334139,6 +334566,16 @@
         "totalSeats": 350,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392415607",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Spain",
+        "votes": 11820,
+        "voteShare": 0.08,
+        "seats": 0,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2004 Spanish general election",
@@ -334191,6 +334628,26 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "date": "1989-06-15",
+        "election": "1989 European Parliament election in Spain",
+        "votes": 1133429,
+        "voteShare": 7.15,
+        "seats": 5,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1987-06-10",
+        "election": "1987 European Parliament election in Spain",
+        "votes": 1976093,
+        "voteShare": 10.26,
+        "seats": 7,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1986 Spanish general election",
         "date": "1986-06-22",
         "voteShare": 9.2,
@@ -334231,6 +334688,26 @@
         "label": "Wikidata (CC0) · abbreviation",
         "url": "https://www.wikidata.org/wiki/Q788345",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 1987 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1989 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2004 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2009 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -336022,6 +336499,16 @@
         "label": "Wikidata (CC0) · abbreviation",
         "url": "https://www.wikidata.org/wiki/Q2531228",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 1982 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1982_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1986 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1986_Spanish_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -336044,7 +336531,20 @@
         "date": "1986-06-22",
         "votes": 107053,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393053847",
-        "checkedAt": "2026-12-25"
+        "checkedAt": "2026-12-26",
+        "seats": 2,
+        "totalSeats": 350,
+        "voteShare": 0.53
+      },
+      {
+        "date": "1982-10-28",
+        "election": "1982 Spanish general election",
+        "votes": 100326,
+        "voteShare": 0.48,
+        "seats": 1,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1982_Spanish_general_election",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1979 Spanish general election",
@@ -340245,6 +340745,11 @@
         "label": "Wikipedia (ca, CC BY-SA 4.0) · website",
         "url": "https://ca.wikipedia.org/w/index.php?oldid=39149108",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 1986 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1986_Spanish_general_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://coaliciongalega.blogspot.com",
@@ -340279,7 +340784,10 @@
         "date": "1986-06-22",
         "votes": 79972,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393053847",
-        "checkedAt": "2026-12-25"
+        "checkedAt": "2026-12-26",
+        "seats": 1,
+        "totalSeats": 350,
+        "voteShare": 0.4
       }
     ]
   },
@@ -341535,12 +342043,149 @@
         "label": "Herri Batasuna · Wikipedia infobox",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=35839479",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 1979 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1979_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1982 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1982_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1986 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1986_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1989 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1989_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1996 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Spanish Wikipedia contributors · 1993 Spanish general election · Congress, national vote share and seats (CC BY-SA 4.0)",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1993",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1987 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1989 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1994 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
       "Merged into Euskal Herritarrok in 2001."
     ],
-    "abbreviation": "HB"
+    "abbreviation": "HB",
+    "results": [
+      {
+        "date": "1996-03-03",
+        "election": "1996 Spanish general election",
+        "votes": 181304,
+        "voteShare": 0.72,
+        "seats": 2,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Spain",
+        "votes": 180324,
+        "voteShare": 0.97,
+        "seats": 0,
+        "totalSeats": 64,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1993-06-06",
+        "election": "1993 Spanish general election",
+        "votes": 206876,
+        "voteShare": 0.88,
+        "seats": 2,
+        "totalSeats": 350,
+        "source": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1993",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1989-10-29",
+        "election": "1989 Spanish general election",
+        "votes": 217278,
+        "voteShare": 1.06,
+        "seats": 4,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1989_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1989-06-15",
+        "election": "1989 European Parliament election in Spain",
+        "votes": 269094,
+        "voteShare": 1.7,
+        "seats": 1,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1989_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1987-06-10",
+        "election": "1987 European Parliament election in Spain",
+        "votes": 360952,
+        "voteShare": 1.87,
+        "seats": 1,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1986-06-22",
+        "election": "1986 Spanish general election",
+        "votes": 231722,
+        "voteShare": 1.15,
+        "seats": 5,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1986_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1982-10-28",
+        "election": "1982 Spanish general election",
+        "votes": 210601,
+        "voteShare": 1,
+        "seats": 2,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1982_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1979-03-01",
+        "election": "1979 Spanish general election",
+        "votes": 172110,
+        "voteShare": 0.96,
+        "seats": 3,
+        "totalSeats": 350,
+        "source": "https://en.wikipedia.org/wiki/1979_Spanish_general_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "il-herut-the-national-movement",
@@ -387482,6 +388127,16 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Spain",
+        "votes": 2258857,
+        "voteShare": 10.07,
+        "seats": 6,
+        "totalSeats": 54,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "April 2019 Spanish general election",
         "date": "2019-04-28",
         "voteShare": 14.3,
@@ -387512,6 +388167,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q24039754?oldid=2527493436",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -391758,6 +392418,16 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "date": "1987-06-10",
+        "election": "1987 European Parliament election in Spain",
+        "votes": 162128,
+        "voteShare": 0.84,
+        "seats": 0,
+        "totalSeats": 60,
+        "source": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1986 Spanish general election",
         "date": "1986-06-22",
         "voteShare": 0.32,
@@ -391783,6 +392453,11 @@
         "label": "Wikidata (CC0) · abbreviation",
         "url": "https://www.wikidata.org/wiki/Q3087523",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 1987 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1987_European_Parliament_election_in_Spain",
+        "checkedAt": "2026-12-26"
       }
     ],
     "abbreviation": "UV"

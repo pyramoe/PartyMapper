@@ -279,6 +279,12 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   await click('[data-party-choice="es-pnv"]');
   await persisted(saved => current(saved).selections['FR-64'] === 'fr-pnv' && current(saved).selections['ES-PV'] === 'es-pnv');
   assert.ok(await query('#map-canvas [data-geometry-id="FR-64"][data-party="fr-pnv"]'));
+  // Navarre is the largest of the three joined regions and can anchor the shared label.
+  await persisted(saved => current(saved).selections['ES-NC'] === 'es-pnv');
+  assert.ok(await query('#map-canvas [data-geometry-id="ES-NC"][data-party="es-pnv"]'));
+  assert.equal(await run(() => document.querySelectorAll('#map-canvas [data-map-label="FR-64"], #map-canvas [data-map-label="ES-PV"], #map-canvas [data-map-label="ES-NC"]').length), 1);
+  await click('#map-canvas [data-territory="ES-PV"]');
+  assert.ok(!await query('#map-canvas [data-map-label="ES-NC"]'));
   assert.equal(await run(() => document.querySelectorAll('#map-canvas [data-map-label="FR-64"], #map-canvas [data-map-label="ES-PV"]').length), 1);
   await click('#undo');
   await click('#undo');

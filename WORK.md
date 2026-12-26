@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Spain, 26 December 2026
+
+Expanded Spanish Congress, European Parliament and regional results. Separated the 1980 Esquerda Galega from the later Esquerda de Galicia and distinguished the historical and modern Front Nacional de Catalunya. Corrected regional eligibility, electoral names and source-backed profile details. Retained the original record IDs and checked the assembled catalog for results lost across overlapping supplements.
+
+Added [Spain tests](tests/spain.test.mjs) for list votes, original European seat allocations, regional seat totals, chamber links, historical identities and eligibility. When several eligible hosts compete, the picker now prefers a direct party or joint list over a broad alliance. This keeps Esquerra Unida Catalunya under Comuns even when IU ranks higher. Fixed a missing marker when the cross-border label anchor was hidden by a national grouping. Extended the editor check to include Navarre in the cross-border PNV label and retain the Basque Country selection check. See [coverage](COVERAGE.md) for definitions and outstanding gaps.
+
+The importer preview reported zero proposed changes to parties.json. Regenerated catalog coverage and reviewed the Spain ideology queue. The first browser checks found a Chromium startup timeout, the missing PNV label and incorrect nesting under IU. A standalone desktop reload also timed out during concurrent tests. After fixes, all nine offline browser suites passed in a full run. The updated main branch passed 330 unit tests, a second complete nine-suite browser run with the default two workers, and the Pages build.
+
 ## Danish directory cleanup, 26 December 2026
 
 Removed 132 directory-only Danish entries from the picker and their generic European profile extensions. Checked all retained records against the previous catalog and regenerated coverage. Election tables, other countries and personal workspaces were left unchanged.
