@@ -3281,10 +3281,11 @@
     "results": [
       {
         "date": "2023-10-15",
-        "election": "2023 Polish parliamentary election",
-        "voteShare": 2.18,
+        "election": "2023 Polish parliamentary election (Sejm, party candidates within list)",
+        "voteShare": 2.1,
         "seats": 7,
-        "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election",
+        "votes": 453730
       },
       {
         "election": "2015 Polish parliamentary election",
@@ -9859,7 +9860,8 @@
         "election": "Saeima",
         "voteShare": 7.879,
         "seats": 10,
-        "source": "https://www.cvk.lv/saeima-2026-rezultati"
+        "source": "https://www.cvk.lv/saeima-2026-rezultati",
+        "votes": 63382
       }
     ],
     "sources": [
@@ -10265,21 +10267,24 @@
         "election": "2021 Liechtenstein general election",
         "voteShare": 12.87,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2021_Liechtenstein_general_election"
+        "source": "https://en.wikipedia.org/wiki/2021_Liechtenstein_general_election",
+        "votes": 25943
       },
       {
         "date": "2025-02-09",
         "election": "Parliamentary election",
         "voteShare": 10.87,
         "seats": 2,
-        "source": "https://www.atlaselections.com/explore/countries/liechtenstein/elections"
+        "source": "https://www.atlaselections.com/explore/countries/liechtenstein/elections",
+        "votes": 22549
       },
       {
         "date": "2025-02-09",
         "election": "2025 Liechtenstein general election",
         "voteShare": 10.87,
         "seats": 2,
-        "source": "https://en.wikipedia.org/wiki/2025_Liechtenstein_general_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Liechtenstein_general_election",
+        "votes": 22549
       }
     ],
     "sources": [

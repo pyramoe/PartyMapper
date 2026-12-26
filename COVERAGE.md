@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary vote totals and profile evidence, 26 December 2026
+
+Updated 728 catalog records in 109 countries and territories. Added 721 vote totals to existing results, including 684 that record elected seats. These represent 686 distinct combinations of canonical party, election date and vote count. Multiple catalog sources can describe the same ballot. Filled 663 missing shares and revised 112. Added six August 2026 Zambian National Assembly results and the New Zealand Women's Rights Party's 2026 result. The changes also cover 15 founding dates, 15 leaders, one founder and Wikipedia links on 11 profiles.
+
+Among active profiles directly linked to positive seats in nonregional chambers, 516 positive-seat result rows on 365 profiles still lack vote totals. This check searches election names for parliament, assembly, legislat or house, including earlier results and repeated observations. Some ballots report only a joint list, constituency winners or seat allocations. The count includes rows where a party total may be unavailable.
+
 ## International membership categories and parliamentary profiles, 26 December 2026
 
 Updated 248 profiles across 114 territories. Of these, 215 have recorded seats and 201 link directly to nonregional chambers. Added 229 dated directory roles for 223 parties across LI (62), EPP (50), COPPPAL (34), SI (27), ECR Party (21), APGF (17), CALD (9) and IDU (9). The 23 observer listings no longer imply full membership for ideology inheritance.

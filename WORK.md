@@ -1,5 +1,19 @@
 # PartyMapper work log
 
+## Parliamentary vote totals and profile evidence, 26 December 2026
+
+Verified 1,276 changed election rows in the loaded catalog. All 294 unit tests and all nine offline browser suites passed. The Pages build included 19 data files and 16,177 referenced logos.
+
+Matched results by party ID and original observation. Reconciled repeated entries including the curated Free List and Progressives profiles. Latvia’s electoral commission and the valid-vote table give the same 63,382 votes with different denominators. Preserved each share.
+
+Corrected two 2013 Italian Chamber results. MAIE and USEI won two and one overseas seats respectively. Their percentages refer to the overseas vote. Updated six New Zealand parties using the [Electoral Commission’s December recount](https://electionresults.govt.nz/electionresults_2026/index.html). Retained earlier source URLs. Other existing seat and vote counts are unchanged.
+
+Historical shares use published percentages or party votes divided by valid votes. UK figures are national, Ireland uses valid first preferences and Spain includes blank ballots. See the [Spanish Interior Ministry tables](https://www.interior.gob.es/opencms/pdf/archivos-y-documentacion/documentacion-y-publicaciones/publicaciones-descargables/elecciones-y-partidos-politicos/Las_elecciones_generales_en_Espana_1977-2016_126170281.pdf#page=43), [June 1927 Irish returns](https://www.tcd.ie/Political_Science/about/people/michael_gallagher/IrishElections1922to1944WithCovers.pdf#page=97) and [1951 Irish totals](https://www.poliwave.com/ie/gen/elections/1951). Left Príncipe’s 2026 percentages blank because turnout alone does not establish valid votes.
+
+Polish Sejm candidate totals within lists are separate from coalition totals. Mauritania uses mixed national list votes and overall seats. Gabon and France use first-round votes. Bulgaria uses the Central Election Commission’s party and coalition percentages. Taiwan, New Zealand and Japan use list votes. Swiss totals are equivalent voters. Liechtenstein, Monaco, Guam and Honduras can count multiple marks per voter. Dutch Senate votes are weighted. Zambia’s August snapshot covers 224 constituency seats and 40 proportional seats. It excludes later returns and unelected members.
+
+Left ambiguous joint lists and conflicting identities for review, including the Free Georgia and Gakharia for Georgia names. Did not infer party votes from seat shares, presidential votes or rounded percentages.
+
 ## International membership categories and parliamentary profiles, 26 December 2026
 
 Checked 229 direct directory entries against existing labels and confirmed each source and role on the loaded profile. The initial unit run caught that rosterLinks requires workbook reference IDs. Stored the directory observations in sourced relationships instead, preserving all workbook records. A current directory role qualifies the generic membership implied by a label. Added a regression test for observers and members. The final unit run passed all 290 tests and the Pages build succeeded.
