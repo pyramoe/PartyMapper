@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Nordic election and profile coverage, 26 December 2026
+
+The merged catalog accounts for every European Parliament seat in Denmark proper since 1979, Finland since 1996 and Sweden since 1995 through 2024. The 1979 and 1984 Danish figures exclude Greenland’s separate seat. The 2019 totals include seats assigned when the UK left the EU. Some unsuccessful lists remain missing.
+
+Åland’s 30 seats reconcile at each election from 1979 through 2023. [ÅSUB’s historical table](https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=36) groups Ålandic Left votes with write-ins. The party figures exclude seven write-ins in 1979 and three in 1983. Its end date is unresolved. The 2015 sustainability list is not attributed to the organization founded in 2019.
+
+The Faroese and Greenlandic histories include the latest local elections and separate 2022 and 2026 Folketing constituency results. Early Faroese partial elections and the 1946 joint list remain gaps. Greenland’s two 2025 observations use all ballots and valid votes respectively. Count the seats once. [Statistics Iceland](https://hagstofas3bucket.hagstofa.is/hagstofan/media/public/2022/39bf591f-a2ac-4c74-a230-d8c805722cae.pdf) confirms the 2021 winners’ votes.
+
+Coverage remains partial for municipal lists, minor Danish initiatives, historical organizations and leadership changes. Two Norwegian 2025 lists (Partiet DNI and Redd Ullevål sykehus) and the later Sámi group Samisk Arbeiderfellesskap still need separate profiles. The Swedish FKF and Revolutionary Workers’ League founding dates have conflicting evidence. Missing fields are not evidence of inactivity.
+
 ## International directory audit, 26 December 2026
 
 Added 94 [Socialist International](https://www.socialistinternational.org/about-us/members/) directory records, a separate [CHP suspension](https://ankahaber.net/haber/sosyalist-enternasyonal-yeni-parti-nin-uyelik-basvurusunu-kabul-etti-efd7a29e), 26 [Liberal International](https://liberal-international.org/our-members/regions/) and 68 [International Democracy Union](https://idu.org/members/) records. The Libyan Future Movement still needs identity verification. Ten LI listings, including international federations and support groups, lack matching party records. Directory listings for ended parties do not establish continued activity. Absence from a list alone does not establish a departure.

@@ -27651,7 +27651,6 @@
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1970",
-    "dissolved": "1980",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "ideologies": [],
@@ -27671,6 +27670,41 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2356860?oldid=2338623350",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "1979 Ålandic legislative election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/%C3%85landic_Left",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "ÅSUB · Lagtings- och kommunalvalet 2015, historical results 1979–2015",
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=36",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sourceNotes": [
+      "The earlier 1980 end date conflicts with the 1983 election. ÅSUB groups this list with seven write-ins in 1979 and three in 1983. The list totals below exclude those votes."
+    ],
+    "results": [
+      {
+        "election": "1979 Ålandic legislative election",
+        "date": "1979-10-20",
+        "votes": 195,
+        "voteShare": 2.09,
+        "seats": 0,
+        "totalSeats": 30,
+        "source": "https://en.wikipedia.org/wiki/%C3%85landic_Left",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1983 Ålandic legislative election",
+        "date": "1983-10-16",
+        "votes": 244,
+        "voteShare": 2.35,
+        "seats": 0,
+        "totalSeats": 30,
+        "source": "https://en.wikipedia.org/wiki/%C3%85landic_Left",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -27700,15 +27734,19 @@
     "id": "ax-hut-group",
     "country": "AX",
     "regions": [],
-    "nativeName": "Hut Group",
+    "nativeName": "HUT-gruppen",
     "englishName": "Hut Group",
-    "aliases": [],
+    "aliases": [
+      "Hut Group"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Environmentalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -27716,8 +27754,36 @@
         "label": "English Wikipedia contributors · List of political parties in Åland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1346231355",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "2007 Ålandic legislative election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2007_%C3%85landic_legislative_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.nyan.ax/nyheter/lokalt/miljogrupp-staller-upp-i-lagtingsvalet/",
+        "label": "Nya Åland · Miljögrupp ställer upp i lagtingsvalet",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "ÅSUB · Lagtings- och kommunalvalet 2015, historical results 1979–2015",
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=36",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "results": [
+      {
+        "election": "2007 Ålandic legislative election",
+        "date": "2007-10-21",
+        "votes": 153,
+        "voteShare": 1.19,
+        "seats": 0,
+        "totalSeats": 30,
+        "source": "https://en.wikipedia.org/wiki/2007_%C3%85landic_legislative_election",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "founded": "2007"
   },
   {
     "id": "az-aip",
@@ -104499,6 +104565,26 @@
         "label": "Wikipedia (da, CC BY-SA 4.0) · founded, dissolved",
         "url": "https://da.wikipedia.org/w/index.php?oldid=12206114",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "1994 European Parliament election in Denmark · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "1999 European Parliament election in Denmark · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2004 European Parliament election in Denmark · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2009 European Parliament election in Denmark · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -104506,6 +104592,48 @@
     ],
     "historicalEvents": [
       "International affiliation: Europeans United for Democracy."
+    ],
+    "results": [
+      {
+        "election": "1994 European Parliament election in Denmark",
+        "date": "1994-06-09",
+        "votes": 316687,
+        "voteShare": 15.23,
+        "seats": 2,
+        "totalSeats": 16,
+        "source": "https://en.wikipedia.org/wiki/1994_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in Denmark",
+        "date": "1999-06-10",
+        "votes": 317508,
+        "voteShare": 16.11,
+        "seats": 3,
+        "totalSeats": 16,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2004 European Parliament election in Denmark",
+        "date": "2004-06-13",
+        "votes": 171927,
+        "voteShare": 9.08,
+        "seats": 1,
+        "totalSeats": 14,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 European Parliament election in Denmark",
+        "date": "2009-06-07",
+        "votes": 55459,
+        "voteShare": 2.37,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Denmark",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -105509,7 +105637,9 @@
     "headquarters": [
       "Hvidovre"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Centrism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q19562415",
@@ -105532,6 +105662,11 @@
         "label": "Wikipedia (da, CC BY-SA 4.0) · leader, position",
         "url": "https://da.wikipedia.org/w/index.php?oldid=11842475",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "National Party (Denmark) · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1255194533",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -105834,7 +105969,14 @@
     "verifiedAt": "2026-12-25",
     "leader": "Klas Lund",
     "leaderAsOf": "2026-10-20",
-    "ideologies": [],
+    "ideologies": [
+      "Neo-Nazism",
+      "Neo-fascism",
+      "Nazism",
+      "Fascism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
     "position": "far-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -132759,6 +132901,11 @@
         "label": "Wikipedia (fi, CC BY-SA 4.0) · founded, dissolved",
         "url": "https://fi.wikipedia.org/w/index.php?oldid=23922041",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "label": "2019 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -132770,6 +132917,16 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389024810",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2019 European Parliament election in Finland",
+        "date": "2019-05-26",
+        "votes": 2043,
+        "voteShare": 0.11,
+        "seats": 0,
+        "totalSeats": 14,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -132793,7 +132950,10 @@
     "dissolved": "1929",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Agrarianism",
+      "Populism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -132801,11 +132961,19 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=21946784",
+        "label": "Maanviljelijäin puolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q11880396",
     "wikipedia": [
       "https://fi.wikipedia.org/wiki/Maanviljelij%C3%A4in_puolue"
+    ],
+    "founders": [
+      "Juho Roiha"
     ]
   },
   {
@@ -132817,7 +132985,11 @@
     "aliases": [
       "Suomi Nousee – Kansa Yhdistyy"
     ],
-    "formerNames": [],
+    "formerNames": [
+      "Arjalainen Germaaniveljeskunta",
+      "Isänmaallinen Oikeisto",
+      "Suomi Nousee – Kansa Yhdistyy"
+    ],
     "color": "#ADD8E6",
     "status": "defunct",
     "manualSelectable": true,
@@ -132831,7 +133003,14 @@
     "headquarters": [
       "Lahti"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Neo-Nazism",
+      "Neo-fascism",
+      "Nazism",
+      "Fascism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
     "position": "far-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -132857,7 +133036,8 @@
     ],
     "historicalEvents": [
       "National affiliation: National Union Council."
-    ]
+    ],
+    "leader": "Väinö Kuisma"
   },
   {
     "id": "fi-finnish-active-resistance-party",
@@ -132869,7 +133049,7 @@
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1904",
+    "founded": "1904-11-17",
     "dissolved": "1908",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
@@ -132881,7 +133061,19 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=21946807",
+        "label": "Suomen aktiivinen vastustuspuolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "founders": [
+      "Konni Zilliacus"
+    ],
+    "leader": "Johannes Gummerus (founding chair)",
+    "wikipedia": [
+      "https://fi.wikipedia.org/wiki/Suomen_aktiivinen_vastustuspuolue"
     ]
   },
   {
@@ -132935,6 +133127,11 @@
         "label": "Wikidata (CC0) · founded, dissolved",
         "url": "https://www.wikidata.org/wiki/Q59629628",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "label": "2019 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -132953,6 +133150,16 @@
         "voteShare": 0.08,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389027717",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2019 European Parliament election in Finland",
+        "date": "2019-05-26",
+        "votes": 2495,
+        "voteShare": 0.14,
+        "seats": 0,
+        "totalSeats": 14,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -133007,6 +133214,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5450805?oldid=2233976054",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "2004 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -133035,6 +133247,16 @@
         "totalSeats": 200,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388267735",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2004 European Parliament election in Finland",
+        "date": "2004-06-13",
+        "votes": 3248,
+        "voteShare": 0.2,
+        "seats": 0,
+        "totalSeats": 14,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -133290,11 +133512,16 @@
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1932",
+    "founded": "1932-03-16",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Ernest Hedborg",
-    "ideologies": [],
+    "ideologies": [
+      "Nazism",
+      "Fascism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
     "position": "far-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -133347,12 +133574,22 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=21946767",
+        "label": "Itsenäinen Keskiluokka · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q11865321",
     "wikipedia": [
       "https://fi.wikipedia.org/wiki/Itsen%C3%A4inen_Keskiluokka"
-    ]
+    ],
+    "leader": "Esa Kaitila",
+    "founders": [
+      "Esa Kaitila"
+    ],
+    "abbreviation": "IK"
   },
   {
     "id": "fi-joint-responsibility-party",
@@ -133361,7 +133598,9 @@
     "nativeName": "Yhteisvastuu puolue",
     "englishName": "Joint Responsibility Party",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Eläkkeensaajien ja Vihreä Yhteisvastuupuolue"
+    ],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1987",
@@ -133376,12 +133615,19 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=21946835",
+        "label": "Yhteisvastuu puolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q18675426",
     "wikipedia": [
       "https://fi.wikipedia.org/wiki/Yhteisvastuu_puolue"
-    ]
+    ],
+    "leader": "Taisto Vaetoja",
+    "abbreviation": "YVP"
   },
   {
     "id": "fi-ka",
@@ -133426,6 +133672,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5467126?oldid=2580476270",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "2004 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2009 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2014 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -133471,6 +133732,36 @@
         "totalSeats": 200,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388267735",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2004 European Parliament election in Finland",
+        "date": "2004-06-13",
+        "votes": 5687,
+        "voteShare": 0.34,
+        "seats": 0,
+        "totalSeats": 14,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 European Parliament election in Finland",
+        "date": "2009-06-07",
+        "votes": 4338,
+        "voteShare": 0.26,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2014 European Parliament election in Finland",
+        "date": "2014-05-25",
+        "votes": 2667,
+        "voteShare": 0.15,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -133811,7 +134102,9 @@
     "founded": "1929",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Socialism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q6516864",
@@ -133829,11 +134122,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6516864?oldid=2492033977",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1256223886",
+        "label": "Left Group of Finnish Workers · Wikipedia (en, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-c3c33dd99cd4079644095c95"
-    ]
+    ],
+    "position": "left",
+    "leader": "Niilo Wälläri, Eino Pekkala, Erkki Härmä, Kusti Kulo"
   },
   {
     "id": "fi-liberal-party",
@@ -133849,7 +134149,10 @@
     "dissolved": "1885",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Classical liberalism",
+      "Liberalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -133857,7 +134160,15 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=23531779",
+        "label": "Liberaalinen puolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "wikipedia": [
+      "https://fi.wikipedia.org/wiki/Liberaalinen_puolue"
     ]
   },
   {
@@ -134191,11 +134502,13 @@
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1972",
+    "founded": "1972-01",
     "dissolved": "1979",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Economic liberalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -134203,12 +134516,19 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=23531775",
+        "label": "Suomen Yksityisyrittäjäin Puolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q11894959",
     "wikipedia": [
       "https://fi.wikipedia.org/wiki/Suomen_Yksityisyritt%C3%A4j%C3%A4in_Puolue"
-    ]
+    ],
+    "abbreviation": "SYP",
+    "leader": "Ilmari Holmlund"
   },
   {
     "id": "fi-peasant-people-s-party",
@@ -134224,7 +134544,10 @@
     "dissolved": "1933",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Agrarianism",
+      "Populism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -134232,7 +134555,16 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=22927687",
+        "label": "Talonpoikaiskansan puolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "leader": "Matti Läheniemi",
+    "wikipedia": [
+      "https://fi.wikipedia.org/wiki/Talonpoikaiskansan_puolue"
     ]
   },
   {
@@ -134249,7 +134581,9 @@
     "dissolved": "1999-04-12",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Pensioners' interests"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -134262,11 +134596,29 @@
         "label": "Wikipedia (fi, CC BY-SA 4.0) · founded, dissolved",
         "url": "https://fi.wikipedia.org/w/index.php?oldid=23542949",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "1996 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1996_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q5438896",
     "wikipedia": [
       "https://fi.wikipedia.org/wiki/Suomen_El%C3%A4kel%C3%A4isten_Puolue"
+    ],
+    "abbreviation": "SEP",
+    "results": [
+      {
+        "election": "1996 European Parliament election in Finland",
+        "date": "1996-10-20",
+        "votes": 6357,
+        "voteShare": 0.28,
+        "seats": 0,
+        "totalSeats": 16,
+        "source": "https://en.wikipedia.org/wiki/1996_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -134330,7 +134682,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1387903497",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Yrjö Hautala"
   },
   {
     "id": "fi-pf",
@@ -134611,15 +134964,20 @@
     "englishName": "Small Farmers Party",
     "abbreviation": "PMP",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Pienviljelijäin ja maalaiskansan puolue"
+    ],
     "color": "#228B22",
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1936",
+    "founded": "1936-12-20",
     "dissolved": "1954",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Agrarianism",
+      "Populism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "predecessors": [
@@ -134702,7 +135060,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1387912404",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Eino Yliruusi (founding chair)"
   },
   {
     "id": "fi-radical-people-s-party",
@@ -134777,14 +135136,19 @@
     "nativeName": "Suomen Senioripuolue",
     "englishName": "Senior Citizens' Party of Finland",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Riippumattomat Sitoutumattomat Eläkeläiset Suomessa",
+      "Eläkeläiset Kansan Asialla"
+    ],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1990",
     "dissolved": "2014",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Pensioners' interests"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -134797,6 +135161,16 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · leader, headquarters, color",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=57254332",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=23542947",
+        "label": "Suomen Senioripuolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2009 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Esko A. Repo",
@@ -134807,6 +135181,19 @@
     "qid": "Q840290",
     "wikipedia": [
       "https://fi.wikipedia.org/wiki/Suomen_Senioripuolue"
+    ],
+    "abbreviation": "SSP",
+    "results": [
+      {
+        "election": "2009 European Parliament election in Finland",
+        "date": "2009-06-07",
+        "votes": 2974,
+        "voteShare": 0.18,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -134821,7 +135208,7 @@
     "color": "#000000",
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1933",
+    "founded": "1933-03",
     "dissolved": "1936",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
@@ -134829,7 +135216,12 @@
     "headquarters": [
       "Helsinki"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Nazism",
+      "Fascism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
     "position": "far-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -134862,6 +135254,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389031183",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "founders": [
+      "Arvi Kalsta"
     ]
   },
   {
@@ -135117,14 +135512,21 @@
     "nativeName": "Sosialistinen Työpuolue",
     "englishName": "Socialist Party of Work",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Suomen Sosialidemokraattinen Uudistuspuolue"
+    ],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1917",
     "dissolved": "1919",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Revisionist Marxism",
+      "Socialism",
+      "Marxism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -135132,7 +135534,19 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=22811401",
+        "label": "Sosialistinen Työpuolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "leader": "Vihtori Kosonen",
+    "headquarters": [
+      "Helsinki"
+    ],
+    "wikipedia": [
+      "https://fi.wikipedia.org/wiki/Sosialistinen_Ty%C3%B6puolue"
     ]
   },
   {
@@ -135277,11 +135691,13 @@
     "color": "#228B22",
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1929",
+    "founded": "1929-05-12",
     "dissolved": "1936",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Agrarianism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "successors": [
@@ -135372,7 +135788,12 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Ensio Uoti",
-    "ideologies": [],
+    "ideologies": [
+      "Nazism",
+      "Fascism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
     "position": "far-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -135413,7 +135834,12 @@
     "headquarters": [
       "Helsinki"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Nazism",
+      "Fascism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
     "position": "far-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -135438,6 +135864,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18675394?oldid=2499600124",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1303031705",
+        "label": "Finnish Labor Front · Wikipedia (en, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -135670,6 +136101,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q106768350?oldid=2312309062",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland",
+        "label": "2024 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -135682,6 +136118,16 @@
         "totalSeats": 200,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389031890",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2024 European Parliament election in Finland",
+        "date": "2024-06-09",
+        "votes": 1273,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 15,
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://avoinpuolue.fi/",
@@ -135748,6 +136194,11 @@
         "label": "Wikipedia (fi, CC BY-SA 4.0) · dissolved",
         "url": "https://fi.wikipedia.org/w/index.php?oldid=24399656",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "label": "2019 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -135759,6 +136210,16 @@
         "seats": 0,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389027617",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2019 European Parliament election in Finland",
+        "date": "2019-05-26",
+        "votes": 16065,
+        "voteShare": 0.88,
+        "seats": 0,
+        "totalSeats": 14,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -136115,14 +136576,18 @@
     "nativeName": "Naisten puolue",
     "englishName": "Women's Party",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Naisliike"
+    ],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1990",
     "dissolved": "1995",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Women's rights"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -136130,12 +136595,19 @@
         "label": "English Wikipedia contributors · List of political parties in Finland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392146490",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://fi.wikipedia.org/w/index.php?oldid=23529158",
+        "label": "Naisten puolue · Wikipedia (fi, CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q18675478",
     "wikipedia": [
       "https://fi.wikipedia.org/wiki/Naisten_puolue"
-    ]
+    ],
+    "abbreviation": "Naisp.",
+    "leader": "Liisa Voima"
   },
   {
     "id": "fi-workers-party-of-finland",
@@ -136178,6 +136650,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4386806?oldid=2580475907",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "2009 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -136213,6 +136690,16 @@
         "totalSeats": 200,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388267859",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2009 European Parliament election in Finland",
+        "date": "2009-06-07",
+        "votes": 3169,
+        "voteShare": 0.19,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -137044,9 +137531,26 @@
         "label": "Wikidata · statements (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7932674",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "1936 Faroese general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1354291810",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "position": "right"
+    "position": "right",
+    "results": [
+      {
+        "date": "1936-01-28",
+        "election": "1936 Faroese general election",
+        "votes": 641,
+        "voteShare": 8.13,
+        "seats": 2,
+        "totalSeats": 24,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354291810",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "fo-faroese-communist-party",
@@ -137120,6 +137624,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q19374348",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "1994 Faroese general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1273415406",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q19374348",
@@ -137128,7 +137637,19 @@
       "https://no.wikipedia.org/wiki/Hin_F%C3%B8royski_Flokkurin"
     ],
     "founded": "1992-02-13",
-    "leader": "Ólavur Christiansen"
+    "leader": "Ólavur Christiansen",
+    "results": [
+      {
+        "date": "1994-07-07",
+        "election": "1994 Faroese general election",
+        "votes": 616,
+        "voteShare": 2.41,
+        "seats": 0,
+        "totalSeats": 32,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1273415406",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "fo-faroese-socialists",
@@ -137202,6 +137723,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q17775371",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "1994 Faroese general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1273415406",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q17775371",
@@ -137209,7 +137735,19 @@
       "https://da.wikipedia.org/wiki/Fr%C3%A6lsisfylkingin",
       "https://no.wikipedia.org/wiki/Fr%C3%A6lsisfylkingin"
     ],
-    "founded": "1994-05-23"
+    "founded": "1994-05-23",
+    "results": [
+      {
+        "date": "1994-07-07",
+        "election": "1994 Faroese general election",
+        "votes": 487,
+        "voteShare": 1.91,
+        "seats": 0,
+        "totalSeats": 32,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1273415406",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "fo-oyggjaframi",
@@ -137277,6 +137815,38 @@
         "label": "English Wikipedia contributors · List of political parties in the Faroe Islands (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1367358325",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "1932 Faroese general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1354291794",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "1940 Faroese general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1273406989",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "1932-01-19",
+        "election": "1932 Faroese general election",
+        "votes": 14,
+        "voteShare": 0.18,
+        "seats": 0,
+        "totalSeats": 21,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354291794",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1940-01-30",
+        "election": "1940 Faroese general election",
+        "votes": 139,
+        "voteShare": 1.65,
+        "seats": 0,
+        "totalSeats": 24,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1273406989",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -137305,6 +137875,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q12002103",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "1990 Faroese general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1273426577",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q12002103",
@@ -137315,6 +137890,18 @@
     "founded": "1990-10-06",
     "headquarters": [
       "Tórshavn"
+    ],
+    "results": [
+      {
+        "date": "1990-11-17",
+        "election": "1990 Faroese general election",
+        "votes": 666,
+        "voteShare": 2.34,
+        "seats": 0,
+        "totalSeats": 32,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1273426577",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -164985,26 +165572,49 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q6467445?oldid=2437099924",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "1979 Greenlandic general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1280453764",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
       "Merged into Inuit Ataqatigiit in 1983."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "date": "1979-04-04",
+        "election": "1979 Greenlandic general election",
+        "votes": 1041,
+        "voteShare": 5.64,
+        "seats": 0,
+        "totalSeats": 21,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1280453764",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "gl-roots-party",
     "country": "GL",
     "regions": [],
-    "nativeName": "Roots Party",
+    "nativeName": "Sorlaat Partiiat",
     "englishName": "Roots Party",
-    "aliases": [],
+    "aliases": [
+      "Roots Party"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Liberal socialism",
+      "Liberalism",
+      "Socialism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -165012,6 +165622,37 @@
         "label": "English Wikipedia contributors · List of political parties in Greenland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1362058895",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://da.wikipedia.org/w/index.php?oldid=9442296",
+        "label": "Sorlaat Partiiat · Danish Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2009_Greenlandic_general_election",
+        "label": "2009 Greenlandic general election · Wikipedia (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Nikoline Ziemer",
+    "founders": [
+      "Nikoline Ziemer"
+    ],
+    "founded": "2008-03",
+    "position": "centre",
+    "wikipedia": [
+      "https://da.wikipedia.org/wiki/Sorlaat_Partiiat"
+    ],
+    "results": [
+      {
+        "date": "2009-06-02",
+        "election": "2009 Greenlandic general election",
+        "votes": 383,
+        "voteShare": 1.35,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://en.wikipedia.org/wiki/2009_Greenlandic_general_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -165095,10 +165736,27 @@
         "label": "Czech Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://cs.wikipedia.org/w/index.php?oldid=24300417",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "2002 Greenlandic general election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1274630643",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "left",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "date": "2002-12-03",
+        "election": "2002 Greenlandic general election",
+        "votes": 686,
+        "voteShare": 2.42,
+        "seats": 0,
+        "totalSeats": 31,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1274630643",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "gm-add",
@@ -212915,6 +213573,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q806257?oldid=2389344103",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Alþingi · Guðmundur Einarsson",
+        "url": "https://www.althingi.is/altext/cv/is/?nfaerslunr=186",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -212939,7 +213602,8 @@
     ],
     "aliasIds": [
       "candidate-04b08cd1dbc14be4a66c035a"
-    ]
+    ],
+    "leader": "Guðmundur Einarsson (parliamentary chair, 1983–1986)"
   },
   {
     "id": "is-best-party",
@@ -213146,7 +213810,9 @@
     "regions": [],
     "nativeName": "Dögun",
     "englishName": "Dawn",
-    "aliases": [],
+    "aliases": [
+      "Dögun – stjórnmálasamtök um réttlæti, sanngirni og lýðræði"
+    ],
     "formerNames": [],
     "color": "#EAB943",
     "status": "defunct",
@@ -213193,6 +213859,16 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · position",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=217636202",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Heimildin · profile of Helga Þórðardóttir",
+        "url": "https://heimildin.is/frett/kastadi-vatni-althingishusid/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors (en, CC BY-SA 4.0) · Dawn (Iceland)",
+        "url": "https://en.wikipedia.org/wiki/Dawn_(Iceland)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -213223,7 +213899,14 @@
     "aliasIds": [
       "candidate-afcc40c15fad63524d1b4a5f"
     ],
-    "position": "centre"
+    "position": "centre",
+    "leader": "Helga Þórðardóttir (2016)",
+    "founders": [
+      "Margrét Tryggvadóttir",
+      "Þór Saari",
+      "Gísli Tryggvason",
+      "Lýður Árnason"
+    ]
   },
   {
     "id": "is-freedom-party",
@@ -213362,9 +214045,11 @@
     "id": "is-households-party",
     "country": "IS",
     "regions": [],
-    "nativeName": "Households Party",
+    "nativeName": "Flokkur heimilanna",
     "englishName": "Households Party",
-    "aliases": [],
+    "aliases": [
+      "Households Party"
+    ],
     "formerNames": [],
     "color": "#E53333",
     "status": "inactive",
@@ -213399,6 +214084,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · leader, founded",
         "url": "https://de.wikipedia.org/w/index.php?oldid=270624182",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia contributors (en, CC BY-SA 4.0) · Households Party",
+        "url": "https://en.wikipedia.org/wiki/Households_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -213416,15 +214106,19 @@
     "aliasIds": [
       "candidate-d6159d89df06968e2a260df2"
     ],
-    "leader": "Kristján Snorri Ingólfsson"
+    "leader": "Kristján Snorri Ingólfsson",
+    "position": "right",
+    "notes": "Eight groups formed a joint electoral list for the 2013 parliamentary election."
   },
   {
     "id": "is-iceland-democratic-party",
     "country": "IS",
     "regions": [],
-    "nativeName": "Iceland Democratic Party",
+    "nativeName": "Lýðræðisvaktin",
     "englishName": "Iceland Democratic Party",
-    "aliases": [],
+    "aliases": [
+      "Iceland Democratic Party"
+    ],
     "formerNames": [],
     "color": "#0000CC",
     "status": "defunct",
@@ -213435,7 +214129,10 @@
     "headquarters": [
       "Reykjavík"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Constitutional reform",
+      "Direct democracy"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q12543188",
@@ -213457,6 +214154,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · leader, founded, dissolved",
         "url": "https://de.wikipedia.org/w/index.php?oldid=267203166",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia contributors (en, CC BY-SA 4.0) · Iceland Democratic Party",
+        "url": "https://en.wikipedia.org/wiki/Iceland_Democratic_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -213475,7 +214177,8 @@
       "candidate-99529017389547be977d67d5"
     ],
     "leader": "Lýður Árnason",
-    "dissolved": "2020-07-20"
+    "dissolved": "2020-07-20",
+    "notes": "The party called for adoption of the 2011 constitutional draft and a binding referendum on European Union membership."
   },
   {
     "id": "is-icelandic-movement-living-country",
@@ -213664,6 +214367,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6016153?oldid=2423429327",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia contributors (en, CC BY-SA 4.0) · Independence Party (Iceland, historical)",
+        "url": "https://en.wikipedia.org/wiki/Independence_Party_(Iceland%2C_historical)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
@@ -213697,7 +214405,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1378244540",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "notes": "The 1907 alliance formally became a party in 1909. Its remaining members founded the Liberal Party in 1927. The modern Independence Party dates from a separate merger in 1929."
   },
   {
     "id": "is-kfi",
@@ -213891,7 +214600,9 @@
     "regions": [],
     "nativeName": "Þjóðvarnarflokkurinn",
     "englishName": "National Preservation Party",
-    "aliases": [],
+    "aliases": [
+      "Þjóðvarnarflokkur Íslands"
+    ],
     "formerNames": [],
     "color": "#36895D",
     "status": "defunct",
@@ -213908,7 +214619,9 @@
       "Social democracy",
       "Social liberalism",
       "Socialism",
-      "Liberalism"
+      "Liberalism",
+      "Nationalism",
+      "Anti-NATO"
     ],
     "position": "centre-left",
     "internationalAffiliations": [],
@@ -213931,6 +214644,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q674581?oldid=2401721668",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia contributors (is, CC BY-SA 4.0) · Þjóðvarnarflokkur Íslands",
+        "url": "https://is.wikipedia.org/wiki/%C3%9Ej%C3%B3%C3%B0varnarflokkur_%C3%8Dslands",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -213976,7 +214694,8 @@
     ],
     "historicalEvents": [
       "National affiliation: People's Alliance (since 1963)."
-    ]
+    ],
+    "notes": "The party campaigned to leave NATO and end the American military presence in Iceland."
   },
   {
     "id": "is-new-force",
@@ -213998,6 +214717,44 @@
         "label": "English Wikipedia contributors · List of political parties in Iceland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392311528",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia contributors (is, CC BY-SA 4.0) · Nýtt afl",
+        "url": "https://is.wikipedia.org/wiki/N%C3%BDtt_afl",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Björn Bjarnason · 5 April 2003 campaign commentary",
+        "url": "https://www.bjorn.is/pistlar/samfylking-floktir-a-vorthingi-ohlutdraegni-i-vidsja-5-4-2003",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Alþingi · 2003 parliamentary election",
+        "url": "https://www.althingi.is/thingmenn/althingiskosningar/kosningar-og-kosningaurslit/kosningar-fra-1919/althingiskosningar-2003/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2003 Icelandic parliamentary election · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2003_Icelandic_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Guðmundur G. Þórarinsson (2003 campaign)",
+    "founded": "2002",
+    "wikipedia": [
+      "https://is.wikipedia.org/wiki/N%C3%BDtt_afl"
+    ],
+    "notes": "The movement contested every constituency in 2003. It began working with the Liberal Party in 2006.",
+    "results": [
+      {
+        "date": "2003-05-10",
+        "election": "2003 Icelandic parliamentary election",
+        "votes": 1791,
+        "voteShare": 0.98,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2003_Icelandic_parliamentary_election",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -214302,9 +215059,11 @@
     "id": "is-rural-party",
     "country": "IS",
     "regions": [],
-    "nativeName": "Rural Party",
+    "nativeName": "Landsbyggðarflokkurinn",
     "englishName": "Rural Party",
-    "aliases": [],
+    "aliases": [
+      "Rural Party"
+    ],
     "formerNames": [],
     "color": "#800080",
     "status": "defunct",
@@ -214315,7 +215074,10 @@
     "headquarters": [
       "Reykjavík"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Agrarianism",
+      "Ruralism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q12856981",
@@ -214337,6 +215099,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · leader, founded, dissolved",
         "url": "https://de.wikipedia.org/w/index.php?oldid=261497054",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia contributors (en, CC BY-SA 4.0) · Rural Party (Iceland)",
+        "url": "https://en.wikipedia.org/wiki/Rural_Party_(Iceland)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -214372,7 +215139,9 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Lilja Mósesdóttir",
-    "ideologies": [],
+    "ideologies": [
+      "Egalitarianism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q14475929",
@@ -214390,11 +215159,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q14475929?oldid=2350773168",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia contributors (en, CC BY-SA 4.0) · Solidarity (Iceland)",
+        "url": "https://en.wikipedia.org/wiki/Solidarity_(Iceland)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-6162d1670efddd291e479eaf"
-    ]
+    ],
+    "founders": [
+      "Lilja Mósesdóttir",
+      "Sigurður Þ. Ragnarsson"
+    ],
+    "notes": "The party sought equality through legislation and declined to place itself on the left–right spectrum."
   },
   {
     "id": "is-sovereign-union",
@@ -214437,11 +215216,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q14475956?oldid=2172785546",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia contributors (en, CC BY-SA 4.0) · Sovereign Union (Iceland)",
+        "url": "https://en.wikipedia.org/wiki/Sovereign_Union_(Iceland)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-568cfec08e2d0f5d5d03f7b5"
-    ]
+    ],
+    "leader": "Axel Þór Kolbeinsson, Guðmundur Ásgeirsson and Sigurbjörn Svavarsson (equal board members)"
   },
   {
     "id": "is-union-of-liberals-and-leftists",
@@ -214490,6 +215275,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3319471?oldid=2291016297",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Wikipedia contributors (is, CC BY-SA 4.0) · Samtök frjálslyndra og vinstrimanna",
+        "url": "https://is.wikipedia.org/wiki/Samt%C3%B6k_frj%C3%A1lslyndra_og_vinstrimanna",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -214520,7 +215310,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1323334640",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Hannibal Valdimarsson (founding chair), Magnús Torfi Ólafsson (1974)"
   },
   {
     "id": "it-a-manca-pro-s-indipendentzia",
@@ -291354,7 +292145,10 @@
     "headquarters": [
       "Fredrikstad"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Single-issue politics",
+      "Anti-abortion"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q1771841",
@@ -291377,6 +292171,11 @@
         "label": "Wikidata (CC0) · website",
         "url": "https://www.wikidata.org/wiki/Q1771841",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Stavanger Aftenblad · Abortmotstandere starter nytt parti",
+        "url": "https://www.aftenbladet.no/innenriks/i/Ol95E/abortmotstandere-starter-nytt-parti",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -291403,12 +292202,19 @@
     "aliasIds": [
       "candidate-cc72f8391b13aa58c3b630e6"
     ],
-    "website": "https://www.abort.no/"
+    "website": "https://www.abort.no/",
+    "founded": "2008",
+    "founders": [
+      "Ludvig Nessa",
+      "Per Kørner"
+    ]
   },
   {
     "id": "no-arja",
     "country": "NO",
-    "regions": [],
+    "regions": [
+      "NO-SAMI"
+    ],
     "nativeName": "Árja",
     "englishName": "Árja",
     "aliases": [
@@ -291425,7 +292231,8 @@
     "leaderAsOf": "2026-12-01",
     "ideologies": [
       "Indigenous rights",
-      "Traditionalism"
+      "Traditionalism",
+      "Sámi interests"
     ],
     "position": "centre",
     "internationalAffiliations": [],
@@ -291445,44 +292252,61 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3367205?oldid=2205199986",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Árja · Sámi Parliament election platform, 2009",
+        "url": "https://fido.nrk.no/7e9553f46da0d691b0dabc8f57fe695b860e5308a1eb3062c91095485ec355a3/Arja.pdf#page=20",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
         "election": "2021 Norwegian Sámi parliamentary election",
-        "date": "2021",
+        "date": "2021-09-13",
         "votes": 738,
         "voteShare": 5.3,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24"
+        "checkedAt": "2026-12-24",
+        "assembly": "NO-SAMI",
+        "seats": 0,
+        "totalSeats": 39
       },
       {
         "election": "2017 Norwegian Sámi parliamentary election",
-        "date": "2017",
+        "date": "2017-09-11",
         "votes": 911,
         "voteShare": 7.8,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24"
+        "checkedAt": "2026-12-24",
+        "assembly": "NO-SAMI",
+        "seats": 1,
+        "totalSeats": 39
       },
       {
         "election": "2013 Norwegian Sámi parliamentary election",
-        "date": "2013",
+        "date": "2013-09-09",
         "votes": 1145,
         "voteShare": 11.5,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24"
+        "checkedAt": "2026-12-24",
+        "assembly": "NO-SAMI",
+        "seats": 4,
+        "totalSeats": 39
       },
       {
         "election": "2009 Norwegian Sámi parliamentary election",
-        "date": "2009",
+        "date": "2009-09-14",
         "votes": 949,
         "voteShare": 10,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24"
+        "checkedAt": "2026-12-24",
+        "assembly": "NO-SAMI",
+        "seats": 3,
+        "totalSeats": 39
       }
     ],
     "aliasIds": [
@@ -291596,6 +292420,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1771380?oldid=2257279961",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Store norske leksikon · Samlingspartiet - norsk politisk sammenslutning",
+        "url": "https://snl.no/Samlingspartiet_-_norsk_politisk_sammenslutning",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -291623,7 +292452,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1345311839",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Christian Michelsen, Wollert Konow (SB), Bjørnstjerne Bjørnson and Ola Thommessen (among others)"
   },
   {
     "id": "no-democratic-socialists",
@@ -292574,8 +293404,12 @@
     "nativeName": "Det Liberale Folkepartiet",
     "englishName": "Liberal People's Party",
     "abbreviation": "DLF",
-    "aliases": [],
-    "formerNames": [],
+    "aliases": [
+      "DNF"
+    ],
+    "formerNames": [
+      "Det Nye Folkepartiet"
+    ],
     "color": "#FF0000",
     "status": "merged",
     "manualSelectable": true,
@@ -292612,6 +293446,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3773198?oldid=2116655152",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Store norske leksikon · Det Liberale Folkepartiet",
+        "url": "https://snl.no/Det_Liberale_Folkepartiet",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · Helge Seip",
+        "url": "https://snl.no/Helge_Seip",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
@@ -292662,7 +293506,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1383248507",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Helge Seip (1972–1973)"
   },
   {
     "id": "no-loneliness-party",
@@ -292677,7 +293522,10 @@
     "founded": "2024-11-22",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Single-issue politics",
+      "Social inclusion"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -292690,6 +293538,16 @@
         "label": "Wikidata (CC0) · leader, founded, headquarters, color",
         "url": "https://www.wikidata.org/wiki/Q131759636",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 2025 Norwegian parliamentary election (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Journalen · Ensomhetspartiet er offisielt et parti",
+        "url": "https://journalen.oslomet.no/nb/innenriks/2025/01/ensomhetspartiet-er-offisielt-et-parti",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Else Kåss Furuseth",
@@ -292701,7 +293559,20 @@
     "wikipedia": [
       "https://no.wikipedia.org/wiki/Ensomhetspartiet"
     ],
-    "dissolved": "2025-10-09"
+    "dissolved": "2025-10-09",
+    "abbreviation": "ENS",
+    "results": [
+      {
+        "election": "2025 Norwegian parliamentary election",
+        "date": "2025-09-08",
+        "votes": 712,
+        "voteShare": 0.02,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "no-moderate-liberal-party",
@@ -293046,7 +293917,9 @@
     "founded": "2014",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Regionalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -293059,6 +293932,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q97202157",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Nordting · Om Nordting",
+        "url": "https://www.nordting.no/about",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founders": [
@@ -293067,7 +293945,9 @@
     "qid": "Q97202157",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Northern_Parliament"
-    ]
+    ],
+    "website": "https://www.nordting.no/",
+    "notes": "An arts and activism project that convenes travelling assemblies to debate power, resources and identity in the North."
   },
   {
     "id": "no-norway-party",
@@ -293082,7 +293962,9 @@
     "founded": "2007-10-10",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Direct democracy"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -293095,11 +293977,17 @@
         "label": "Brønnøysund Register Centre · party register",
         "url": "https://data.brreg.no/enhetsregisteret/api/enheter/991832343",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Norgespartiet · 2019 statutes, sections 1–2",
+        "url": "https://norgespartiet.no/wp-content/uploads/2021/02/Norgespartiet-Vedtekter-2019.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Frank Henning Skoland",
     "leaderAsOf": "2026-12-25",
-    "website": "https://norgespartiet.no"
+    "website": "https://norgespartiet.no",
+    "abbreviation": "NP"
   },
   {
     "id": "no-np",
@@ -293264,7 +294152,11 @@
     "founders": [
       "Tore W. Tvedt"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "White supremacism",
+      "Antisemitism",
+      "Holocaust denial"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q3368548",
@@ -293292,6 +294184,11 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · website",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=42720590",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Store norske leksikon · Vigrid - norsk politisk organisasjon",
+        "url": "https://snl.no/Vigrid_-_norsk_politisk_organisasjon",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -293310,7 +294207,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390509815",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "position": "far-right"
   },
   {
     "id": "no-radical-people-s-party",
@@ -293533,10 +294431,13 @@
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "2004",
+    "founded": "2004-10-12",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Single-issue politics",
+      "Opposition to road tolls"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q6515034",
@@ -293554,6 +294455,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6515034?oldid=2415415488",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · Reform Party (Norway) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Reform_Party_(Norway)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
@@ -293571,7 +294477,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1386020068",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "dissolved": "2009-07-13"
   },
   {
     "id": "no-save-nature",
@@ -293586,7 +294493,11 @@
     "founded": "2020-06-12",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Social democracy",
+      "Environmentalism",
+      "Socialism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -293599,12 +294510,34 @@
         "label": "Brønnøysund Register Centre · party register",
         "url": "https://data.brreg.no/enhetsregisteret/api/enheter/825189432",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Statistics Norway · Stortingsvalgundersøkelsen 2021, table 1.2",
+        "url": "https://www.ssb.no/en/valg/stortingsvalg/artikler/general-election-survey--tables/_/attachment/inline/8028534f-92dc-4a47-8292-e4d4e169a31e%3A1e156fd345cd1ce21b6dbf6cf5b6916a3b3f4f7c/RAPP2024-34.pdf#page=8",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikisida · Redd Naturen, account of the 2021 programme",
+        "url": "https://www.wikisida.no/index.php?title=Redd_Naturen",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Petter Johan Holth",
     "leaderAsOf": "2026-12-25",
     "headquarters": [
       "Hosle"
+    ],
+    "results": [
+      {
+        "election": "2021 Norwegian parliamentary election",
+        "date": "2021-09-13",
+        "votes": 97,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://www.ssb.no/en/valg/stortingsvalg/artikler/general-election-survey--tables/_/attachment/inline/8028534f-92dc-4a47-8292-e4d4e169a31e%3A1e156fd345cd1ce21b6dbf6cf5b6916a3b3f4f7c/RAPP2024-34.pdf#page=8",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -293812,6 +294745,11 @@
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q6515662",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Store norske leksikon · Norges socialdemokratiske arbeiderparti",
+        "url": "https://snl.no/Norges_socialdemokratiske_arbeiderparti",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -293838,7 +294776,8 @@
     "historicalEvents": [
       "Merged into Labour Party in 1927.",
       "International affiliation: Labour and Socialist International."
-    ]
+    ],
+    "leader": "Magnus Nilssen (first chair)"
   },
   {
     "id": "no-society-party",
@@ -294063,14 +295002,22 @@
     "englishName": "Non-Partisan Deputies",
     "abbreviation": "TVF",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Kvinnenes Frie folkevalgte",
+      "Frihetspartiet mot EF-unionen",
+      "Frihetspartiet",
+      "Tverrpolitisk kyst- og distriktsparti"
+    ],
     "color": "#AAAAAA",
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1973",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Euroscepticism",
+      "Conservatism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q1781060",
@@ -294088,6 +295035,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1781060?oldid=2492158327",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Leiv Nordstrand · Da Kystpartiet ble til",
+        "url": "https://kystpartiet.no/wp-content/uploads/2024/10/kystpartiethistorie.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -294144,7 +295096,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1383248507",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "leader": "Harald Bernt Einar Haram (from 2002)"
   },
   {
     "id": "no-value-party",
@@ -294159,7 +295112,10 @@
     "founded": "2016-11-26",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Christian politics",
+      "Sovereigntism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -294177,6 +295133,11 @@
         "label": "Brønnøysund Register Centre · party register",
         "url": "https://data.brreg.no/enhetsregisteret/api/enheter/918142630",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Verdipartiet · party aims",
+        "url": "https://www.verdipartiet.no/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
@@ -294187,7 +295148,8 @@
       "https://no.wikipedia.org/wiki/Verdipartiet"
     ],
     "leader": "Geir Kjartan Mogen",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "website": "https://www.verdipartiet.no/"
   },
   {
     "id": "no-welfare-and-innovation-party",
@@ -294202,7 +295164,10 @@
     "founded": "2016",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Welfarism",
+      "Environmentalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -294215,6 +295180,16 @@
         "label": "Brønnøysund Register Centre · party register",
         "url": "https://data.brreg.no/enhetsregisteret/api/enheter/917910235",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 2025 Norwegian parliamentary election (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Velferd og Innovasjonspartiet · 2025 statutes",
+        "url": "https://vipartiet.no/regelverk-og-vilkaar/vedtekter/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Irene Østerbø",
@@ -294222,7 +295197,20 @@
     "headquarters": [
       "Lindås"
     ],
-    "website": "https://vipartiet.no"
+    "website": "https://vipartiet.no",
+    "abbreviation": "VIP",
+    "results": [
+      {
+        "election": "2025 Norwegian parliamentary election",
+        "date": "2025-09-08",
+        "votes": 4932,
+        "voteShare": 0.15,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "no-white-electoral-alliance",
@@ -345035,9 +346023,12 @@
     "nativeName": "Alliansen",
     "englishName": "Alliance",
     "aliases": [
-      "The Alliance"
+      "The Alliance",
+      "Alliance for Sweden"
     ],
-    "formerNames": [],
+    "formerNames": [
+      "Allians för Sverige"
+    ],
     "color": "#EF8105",
     "status": "defunct",
     "manualSelectable": true,
@@ -345046,7 +346037,11 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Ulf Kristersson",
-    "ideologies": [],
+    "ideologies": [
+      "Liberal conservatism",
+      "Liberalism",
+      "Conservatism"
+    ],
     "position": "centre-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -345070,6 +346065,11 @@
         "label": "Wikipedia (uk, CC BY-SA 4.0) · headquarters",
         "url": "https://uk.wikipedia.org/w/index.php?oldid=47368958",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Alliance_(Sweden)",
+        "label": "English Wikipedia contributors · Alliance (Sweden) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -345095,7 +346095,10 @@
     "dissolved": "2014",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Right-wing populism",
+      "Populism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q4732326",
@@ -345113,6 +346116,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4732326?oldid=2555631599",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 1999 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sv.wikipedia.org/wiki/Allianspartiet",
+        "label": "Swedish Wikipedia contributors · Allianspartiet (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -345149,7 +346162,22 @@
         "totalSeats": 349,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1386239153",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1999 European Parliament election in Sweden",
+        "date": "1999-06-13",
+        "votes": 75,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 22,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "position": "right",
+    "abbreviation": "ALP",
+    "splitFrom": [
+      "Ny demokrati"
     ]
   },
   {
@@ -345158,7 +346186,10 @@
     "regions": [],
     "nativeName": "mössorna",
     "englishName": "Caps",
-    "aliases": [],
+    "aliases": [
+      "Mösspartiet",
+      "Night-caps"
+    ],
     "formerNames": [],
     "color": "#008000",
     "status": "defunct",
@@ -345194,12 +346225,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1345901?oldid=2555631096",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Caps_(party)",
+        "label": "English Wikipedia contributors · Caps (party) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-96c488b14405de258f91cf03",
       "ppdb-seCaps"
-    ]
+    ],
+    "leader": "Arvid Horn, Magnus Beronius, Clas Frietzcky"
   },
   {
     "id": "se-cd",
@@ -345269,7 +346306,12 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Ivar Rhedin",
-    "ideologies": [],
+    "ideologies": [
+      "Monarchism",
+      "Anti-parliamentarism",
+      "Social conservatism",
+      "Conservatism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q5131844",
@@ -345287,11 +346329,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5131844?oldid=2555631241",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://sv.wikipedia.org/wiki/Kyrkliga_folkpartiet",
+        "label": "Swedish Wikipedia contributors · Kyrkliga folkpartiet (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-fcc3eb32fd186b9abdc6f64b",
       "ppdb-seKFP"
+    ],
+    "abbreviation": "KFP",
+    "position": "right",
+    "founders": [
+      "Ivar Rhedin"
     ]
   },
   {
@@ -345360,12 +346412,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1788309?oldid=2555631455",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_in_Sweden",
+        "label": "English Wikipedia contributors · Communist Party in Sweden (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-74137916f5cda1c35aa5576a",
       "ppdb-seKPS"
-    ]
+    ],
+    "abbreviation": "KPS",
+    "position": "far-left"
   },
   {
     "id": "se-communist-party-of-sweden",
@@ -345462,12 +346521,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5154503?oldid=2555631423",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Unity_Groups_(Sweden)",
+        "label": "English Wikipedia contributors · Communist Unity Groups (Sweden) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-8a85343f027107b15ef06e68",
       "ppdb-seKEG"
-    ]
+    ],
+    "abbreviation": "KEG",
+    "position": "far-left",
+    "notes": "Broke with KPML(r) over trade union policy. The Stockholm group remained active until 1979, two years after the national organization dissolved."
   },
   {
     "id": "se-communist-workers-party-of-sweden",
@@ -345479,7 +346546,9 @@
     "aliases": [
       "Sveriges Kommunistiska Parti (marxist-leninisterna)"
     ],
-    "formerNames": [],
+    "formerNames": [
+      "SKP (ml)"
+    ],
     "color": "#C72B42",
     "status": "defunct",
     "manualSelectable": true,
@@ -345512,11 +346581,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5154521?oldid=2555631447",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Workers%27_Party_of_Sweden",
+        "label": "English Wikipedia contributors · Communist Workers' Party of Sweden (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-e9ff0c943cbe678bf125a431",
       "ppdb-seSKA1982"
+    ],
+    "position": "far-left",
+    "splitFrom": [
+      "Sveriges Kommunistiska Parti"
     ]
   },
   {
@@ -345525,7 +346603,9 @@
     "regions": [],
     "nativeName": "Kalle Anka-partiet",
     "englishName": "Donald Duck Party",
-    "aliases": [],
+    "aliases": [
+      "Kalle ankapartiet"
+    ],
     "formerNames": [],
     "color": "#F6E84A",
     "status": "uncertain",
@@ -345534,7 +346614,10 @@
     "verifiedAt": "2026-12-25",
     "leader": "Bosse Persson",
     "leaderAsOf": "2026-12-13",
-    "ideologies": [],
+    "ideologies": [
+      "Political satire",
+      "Anti-establishment"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q765581",
@@ -345552,6 +346635,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q765581?oldid=2555632492",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://sv.wikipedia.org/wiki/Kalle_Anka-partiet",
+        "label": "Swedish Wikipedia contributors · Kalle Anka-partiet (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -345569,7 +346657,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1386239153",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "notes": "Began as a protest write-in. Votes under this name were reported as early as 1979. Bosse Persson printed ballots in 2002."
   },
   {
     "id": "se-folk",
@@ -345616,11 +346705,33 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q125392733?oldid=2555632453",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 2024 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valmyndigheten · 2024 European Parliament election, final tally",
+        "url": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf#page=8",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-59932a31ab36e341040693b3",
       "ppdb-seFLi"
+    ],
+    "results": [
+      {
+        "election": "2024 European Parliament election in Sweden",
+        "date": "2024-06-09",
+        "votes": 25901,
+        "voteShare": 0.616983,
+        "seats": 0,
+        "totalSeats": 21,
+        "source": "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf#page=8",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -345639,7 +346750,11 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Tony Wiklander",
-    "ideologies": [],
+    "ideologies": [
+      "Right-wing populism",
+      "Anti-immigration",
+      "Populism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q7248574",
@@ -345662,13 +346777,22 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · dissolved",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=59740388",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Progress_Party_(Sweden)",
+        "label": "English Wikipedia contributors · Progress Party (Sweden) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-418812c52f1d751680136638",
       "ppdb-seFsP"
     ],
-    "dissolved": "2000"
+    "dissolved": "2000",
+    "position": "right",
+    "sourceNotes": [
+      "The profile follows Tony Wiklander’s branch of the Progress Party after the split in 1990. The earlier organization dates to 1968."
+    ]
   },
   {
     "id": "se-gottland-party-gotland-s-future",
@@ -345684,7 +346808,9 @@
     "dissolved": "2006",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Localism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -345697,6 +346823,11 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · leader, abbreviation",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=59596681",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://sv.wikipedia.org/wiki/Gottlandspartiet_Gotlands_framtid",
+        "label": "Swedish Wikipedia contributors · Gottlandspartiet Gotlands framtid (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Jan Wiklund",
@@ -345704,7 +346835,8 @@
     "qid": "Q10507727",
     "wikipedia": [
       "https://sv.wikipedia.org/wiki/Gottlandspartiet_Gotlands_framtid"
-    ]
+    ],
+    "notes": "A local list in Gotland. It held four council seats in 1994 and three in 1998, lost its representation in 2002 and dissolved after the 2006 election."
   },
   {
     "id": "se-hats",
@@ -345712,7 +346844,9 @@
     "regions": [],
     "nativeName": "hattarna",
     "englishName": "Hats",
-    "aliases": [],
+    "aliases": [
+      "Hattpartiet"
+    ],
     "formerNames": [],
     "color": "#000080",
     "status": "defunct",
@@ -345724,7 +346858,12 @@
     "headquarters": [
       "Stockholm"
     ],
-    "ideologies": [],
+    "ideologies": [
+      "Swedish nationalism",
+      "Conservatism",
+      "Francophilia",
+      "Nationalism"
+    ],
     "position": "centre-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -345751,12 +346890,18 @@
         "label": "Wikidata (CC0) · dissolved",
         "url": "https://www.wikidata.org/wiki/Q1588993",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hats_(party)",
+        "label": "English Wikipedia contributors · Hats (party) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-339176035b18f1e207ce31e3",
       "ppdb-seHats"
-    ]
+    ],
+    "leader": "Carl Gyllenborg, Carl Gustaf Tessin, Charles Emil Lewenhaupt, Anders Johan von Höpken, Axel von Fersen the Elder"
   },
   {
     "id": "se-junker-party",
@@ -345771,7 +346916,10 @@
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Conservatism",
+      "Free trade"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q10541441",
@@ -345789,11 +346937,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q10541441?oldid=2555624512",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Junker_Party",
+        "label": "English Wikipedia contributors · Junker Party (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-86a5bfd6d79c9deea0ccf8dd"
-    ]
+    ],
+    "leader": "Otto Palmstierna, then Henning Hamilton",
+    "position": "right",
+    "notes": "An informal faction of Swedish nobles in the 1850s. It defended the Riksdag of the Estates and supported freer trade."
   },
   {
     "id": "se-kfml",
@@ -345871,7 +347027,9 @@
     "ideologies": [
       "Syndicalism",
       "Regionalism",
-      "Localism"
+      "Localism",
+      "Libertarian socialism",
+      "Socialism"
     ],
     "position": "far-left",
     "internationalAffiliations": [],
@@ -345891,10 +347049,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6541334?oldid=2555632512",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Libertarian_Municipal_People",
+        "label": "English Wikipedia contributors · Libertarian Municipal People (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-06167390de07f21bde201572"
+    ],
+    "abbreviation": "FKF",
+    "sourceNotes": [
+      "The national organization was formed in June 1950 and the list won seats that year. The source also gives 1954 in its summary."
     ]
   },
   {
@@ -345997,6 +347164,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1967913?oldid=2556683638",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · 2004 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2009 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -346029,6 +347206,26 @@
         "totalSeats": 349,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008001",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2004 European Parliament election in Sweden",
+        "date": "2004-06-13",
+        "votes": 7209,
+        "voteShare": 0.29,
+        "seats": 0,
+        "totalSeats": 19,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 European Parliament election in Sweden",
+        "date": "2009-06-07",
+        "votes": 1329,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 18,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -346053,7 +347250,10 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "leader": "Sune Lyxell",
-    "ideologies": [],
+    "ideologies": [
+      "Hard Euroscepticism",
+      "Euroscepticism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q4354954",
@@ -346071,6 +347271,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4354954?oldid=2555632538",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://sv.wikipedia.org/wiki/Ny_framtid_(politiskt_parti)",
+        "label": "Swedish Wikipedia contributors · Ny framtid (politiskt parti) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -346108,7 +347313,13 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1356047143",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "abbreviation": "NYF",
+    "founded": "1993",
+    "headquarters": [
+      "Hultsfred"
+    ],
+    "notes": "After Sweden joined the European Union, the party campaigned for withdrawal and closer cooperation with Finland and Norway."
   },
   {
     "id": "se-nsap",
@@ -346271,7 +347482,9 @@
     "nativeName": "Sveriges Revolutionära Arbetarförbund",
     "englishName": "Revolutionary Workers' League of Sweden",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Revolutionära Arbetares Förbund"
+    ],
     "color": "#B22222",
     "status": "defunct",
     "manualSelectable": true,
@@ -346302,11 +347515,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7318887?oldid=2555631427",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Workers%27_League_of_Sweden",
+        "label": "English Wikipedia contributors · Revolutionary Workers' League of Sweden (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-c20edd02c8083145b8212424",
       "ppdb-seSRAF"
+    ],
+    "position": "far-left",
+    "sourceNotes": [
+      "The article gives conflicting founding years of 1921 in its summary and 1975 in its text. The founding date needs independent confirmation."
     ]
   },
   {
@@ -346317,7 +347539,10 @@
     "englishName": "Revolutionary Socialist Party",
     "abbreviation": "RSP",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Oberoende Arbetarpartiet",
+      "Revolutionära Socialister"
+    ],
     "color": "#FF0000",
     "status": "defunct",
     "manualSelectable": true,
@@ -346359,16 +347584,22 @@
         "label": "Революційна соціалістична партія Швеції · Wikipedia infobox",
         "url": "https://uk.wikipedia.org/w/index.php?oldid=48918239",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Socialist_Party_(Sweden)",
+        "label": "English Wikipedia contributors · Revolutionary Socialist Party (Sweden) (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-b5d9ca6a23a800dd05353a44",
       "ppdb-seRSP"
     ],
-    "leader": "Evald Höglund",
+    "leader": "Evald Höglund, Gottfrid Nyberg",
     "headquarters": [
       "Stockholm"
-    ]
+    ],
+    "position": "far-left"
   },
   {
     "id": "se-ska",
@@ -346412,11 +347643,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4574771?oldid=2555631279",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Labour_League_of_Sweden",
+        "label": "English Wikipedia contributors · Communist Labour League of Sweden (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "candidate-c6e6eb35d71e7d14501e197c",
       "ppdb-seSKA"
+    ],
+    "position": "far-left",
+    "splitFrom": [
+      "Sveriges kommunistiska parti"
     ]
   },
   {
@@ -346522,7 +347762,14 @@
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Neo-Nazism",
+      "Neo-fascism",
+      "Nazism",
+      "Fascism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -346539,6 +347786,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q7551804?oldid=2573874629",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://sv.wikipedia.org/wiki/Sveriges_socialistiska_arbetarparti",
+        "label": "Swedish Wikipedia contributors · Sveriges socialistiska arbetarparti (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "1985",
@@ -346546,7 +347798,11 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Socialist_Workers%27_Party_of_Sweden",
       "https://sv.wikipedia.org/wiki/Sveriges_socialistiska_arbetarparti"
-    ]
+    ],
+    "leader": "Percy Brunström",
+    "dissolved": "1991",
+    "position": "far-right",
+    "notes": "In 1991 it contested the election with Sverigepartiet on the Svensk Samling list."
   },
   {
     "id": "se-spi",
@@ -346846,7 +348102,12 @@
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "ideologies": [],
+    "ideologies": [
+      "Social conservatism",
+      "Economic liberalism",
+      "Anti-immigration",
+      "Conservatism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -346859,6 +348120,16 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · leader, founded",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=52888242",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://sv.wikipedia.org/wiki/Det_nya_partiet",
+        "label": "Swedish Wikipedia contributors · Det nya partiet (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 1998 Swedish general election (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1356047143",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Ian Wachtmeister",
@@ -346866,6 +348137,24 @@
     "qid": "Q10470029",
     "wikipedia": [
       "https://sv.wikipedia.org/wiki/Det_nya_partiet"
+    ],
+    "abbreviation": "d",
+    "founders": [
+      "Ian Wachtmeister"
+    ],
+    "position": "right",
+    "notes": "The party promoted tax cuts, privatization, tighter immigration rules and a conservative family policy. It disbanded after the 1998 election.",
+    "results": [
+      {
+        "date": "1998-09-20",
+        "election": "1998 Swedish general election",
+        "votes": 25276,
+        "voteShare": 0.48,
+        "seats": 0,
+        "totalSeats": 349,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1356047143",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -346880,7 +348169,9 @@
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Social inclusion"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -346888,8 +348179,16 @@
         "label": "English Wikipedia contributors · List of political parties in Sweden (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392411695",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.aftonbladet.se/nyheter/a/P3p7Qb/partiledare-rosing-motte-pressen",
+        "label": "Aftonbladet · Partiledare Rosing mötte pressen (3 August 2006)",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "leader": "Linda Rosing",
+    "founded": "2006",
+    "notes": "At its August 2006 launch the party sought to represent people facing exclusion, including unemployed people, immigrants, children, pensioners and people with disabilities."
   },
   {
     "id": "se-vafp",

@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Nordic party and election records, 26 December 2026
+
+Updated 214 source records across the five Nordic states, Åland, the Faroe Islands and Greenland. Added European Parliament and island election histories, completed vote counts, clarified leadership and historical names, and restricted Árja to Norway’s Sámi Parliament. The net increase is 458 result rows and 604 rows with vote counts, including observations shared across catalogs.
+
+The Nordic regression tests use the merged catalog to check seats, source links and votes. They separate Danish constituency results from island legislatures. Historical minor lists, municipal elections and unresolved profile fields are tracked in COVERAGE.md.
+
 ## International directory audit, 26 December 2026
 
 Reviewed all 201 registry profiles and added 38 sourced fields to 31 organizations. Added 237 relationship records across 230 parties, covering seven international and Nordic groups. Preserved domestic status and distinguished observer, consultative, associate, suspended and historical ties. Added regression checks for these distinctions and the four Nordic lists.

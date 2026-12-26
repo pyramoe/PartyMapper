@@ -657,21 +657,70 @@
         "election": "2019 European Parliament election in Finland",
         "voteShare": 0.19,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "votes": 3532,
+        "totalSeats": 14,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2023-04-02",
         "election": "2023 Finnish parliamentary election",
         "voteShare": 0.1,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election",
+        "votes": 3044,
+        "totalSeats": 200,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in Finland",
         "voteShare": 0.15,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland"
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland",
+        "votes": 2815,
+        "totalSeats": 15,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in Finland",
+        "date": "1999-06-13",
+        "votes": 7556,
+        "voteShare": 0.61,
+        "seats": 0,
+        "totalSeats": 16,
+        "source": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2004 European Parliament election in Finland",
+        "date": "2004-06-13",
+        "votes": 10134,
+        "voteShare": 0.61,
+        "seats": 0,
+        "totalSeats": 14,
+        "source": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 European Parliament election in Finland",
+        "date": "2009-06-07",
+        "votes": 8089,
+        "voteShare": 0.49,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2014 European Parliament election in Finland",
+        "date": "2014-05-25",
+        "votes": 5932,
+        "voteShare": 0.34,
+        "seats": 0,
+        "totalSeats": 13,
+        "source": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -700,6 +749,26 @@
         "label": "Communist Party of Finland (1994) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392532218",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "1999 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1999_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2004 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2009 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "2014 European Parliament election in Finland · Wikipedia (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Finland",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -2820,18 +2889,24 @@
     },
     "results": [
       {
-        "date": "2019",
+        "date": "2019-06-05",
         "election": "2019 Danish general election",
         "voteShare": 6.94,
         "seats": 13,
-        "source": "https://en.wikipedia.org/wiki/2019_Danish_general_election"
+        "source": "https://en.wikipedia.org/wiki/2019_Danish_general_election",
+        "votes": 245100,
+        "totalSeats": 175,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2019-05-26",
         "election": "2019 European Parliament election in Denmark",
         "voteShare": 5.51,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Denmark"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Denmark",
+        "votes": 151903,
+        "totalSeats": 14,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2022-11-01",
@@ -2846,7 +2921,10 @@
         "election": "2024 European Parliament election in Denmark",
         "voteShare": 7.04,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Denmark"
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Denmark",
+        "votes": 172287,
+        "totalSeats": 15,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2026-03-24",
@@ -3521,7 +3599,9 @@
         "election": "2019 European Parliament election in Sweden",
         "voteShare": 6.8,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "votes": 282300,
+        "totalSeats": 21
       },
       {
         "date": "2022-09-11",
@@ -3590,6 +3670,11 @@
         "label": "Valmyndigheten · 2026 council mandates",
         "url": "https://www.val.se/download/18.7faaad3f1a0b0c300e41900/1791381756787/mandatfordelning-jamforelser-mellan-2022-och-2026.xlsx",
         "checkedAt": "2026-12-20"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -3668,7 +3753,10 @@
         "election": "2019 European Parliament election in Finland",
         "voteShare": 6.89,
         "seats": 1,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Finland",
+        "votes": 126063,
+        "totalSeats": 14,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2023-04-02",
@@ -3691,7 +3779,10 @@
         "election": "2024 European Parliament election in Finland",
         "voteShare": 17.32,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland"
+        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Finland",
+        "votes": 316859,
+        "totalSeats": 15,
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -4902,7 +4993,9 @@
         "election": "2019 European Parliament election in Sweden",
         "voteShare": 0.02,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "votes": 974,
+        "totalSeats": 21
       },
       {
         "date": "2022-09-11",
@@ -4969,6 +5062,11 @@
         "label": "Communist Party of Sweden (1995) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388976440",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -7482,11 +7580,34 @@
     "affiliations": [],
     "results": [
       {
-        "date": "2025-09-08",
         "election": "2025 Norwegian parliamentary election",
+        "date": "2025-09-08",
+        "votes": 50,
         "voteShare": 0,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2021 Norwegian parliamentary election",
+        "date": "2021-09-13",
+        "votes": 301,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://www.ssb.no/en/valg/stortingsvalg/artikler/general-election-survey--tables/_/attachment/inline/8028534f-92dc-4a47-8292-e4d4e169a31e%3A1e156fd345cd1ce21b6dbf6cf5b6916a3b3f4f7c/RAPP2024-34.pdf#page=8",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2017 Norwegian parliamentary election",
+        "date": "2017-09-11",
+        "votes": 309,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://www.ssb.no/en/valg/stortingsvalg/artikler/general-election-survey--tables/_/attachment/inline/8028534f-92dc-4a47-8292-e4d4e169a31e%3A1e156fd345cd1ce21b6dbf6cf5b6916a3b3f4f7c/RAPP2024-34.pdf#page=8",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -7506,6 +7627,16 @@
         "label": "Communist Party of Norway · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391452583",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors · 2025 Norwegian parliamentary election (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Stortingsvalgundersøkelsen 2021, table 1.2",
+        "url": "https://www.ssb.no/en/valg/stortingsvalg/artikler/general-election-survey--tables/_/attachment/inline/8028534f-92dc-4a47-8292-e4d4e169a31e%3A1e156fd345cd1ce21b6dbf6cf5b6916a3b3f4f7c/RAPP2024-34.pdf#page=8",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -7551,11 +7682,14 @@
     "affiliations": [],
     "results": [
       {
-        "date": "2025-09-08",
         "election": "2025 Norwegian parliamentary election",
+        "date": "2025-09-08",
+        "votes": 9430,
         "voteShare": 0.29,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -7579,6 +7713,11 @@
         "label": "Peace and Justice (Norway) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391951641",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors · 2025 Norwegian parliamentary election (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -7726,11 +7865,14 @@
     "affiliations": [],
     "results": [
       {
-        "date": "2021",
+        "date": "2021-09-25",
         "election": "2021 Icelandic parliamentary election",
         "voteShare": 4.1,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2021_Icelandic_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2021_Icelandic_parliamentary_election",
+        "votes": 8181,
+        "totalSeats": 63,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2024-11-30",
@@ -7765,6 +7907,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election",
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 parliamentary vote totals"
+      },
+      {
+        "label": "Statistics Iceland · Alþingiskosningar 2021",
+        "url": "https://hagstofas3bucket.hagstofa.is/hagstofan/media/public/2022/39bf591f-a2ac-4c74-a230-d8c805722cae.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -10571,6 +10718,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=164412161",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "wikipedia": [
@@ -10583,7 +10735,9 @@
         "election": "2019 European Parliament election in Sweden",
         "voteShare": 0.03,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "votes": 1276,
+        "totalSeats": 21
       },
       {
         "date": "2022-09-11",
@@ -12059,6 +12213,16 @@
         "label": "Classical Liberal Party (Sweden) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391127547",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors · 2014 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "wikipedia": [
@@ -12071,7 +12235,9 @@
         "election": "2019 European Parliament election in Sweden",
         "voteShare": 0.02,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "votes": 702,
+        "totalSeats": 21
       },
       {
         "date": "2022-09-11",
@@ -12136,6 +12302,16 @@
         "totalSeats": 349,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1387865177",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2014 European Parliament election in Sweden",
+        "date": "2014-05-25",
+        "votes": 492,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 20,
+        "source": "https://en.wikipedia.org/wiki/2014_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -12782,6 +12958,11 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · leader",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=58836738",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -12790,7 +12971,9 @@
         "election": "2019 European Parliament election in Sweden",
         "voteShare": 0.12,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "votes": 5171,
+        "totalSeats": 21
       },
       {
         "date": "2022-09-11",
@@ -13486,6 +13669,11 @@
         "label": "Independent Rural Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389028220",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors · 2019 European Parliament election in Sweden (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "checkedAt": "2026-12-26"
       }
     ],
     "wikipedia": [
@@ -13506,7 +13694,9 @@
         "election": "2019 European Parliament election in Sweden",
         "voteShare": 0.05,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden"
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Sweden",
+        "votes": 2059,
+        "totalSeats": 21
       },
       {
         "date": "2022-09-11",
@@ -53202,8 +53392,8 @@
     "nativeName": "Arbeidernes Kommunistparti",
     "englishName": "Workers' Communist Party (Norway)",
     "abbreviation": "AKP",
-    "founded": "1973",
-    "dissolved": "2007",
+    "founded": "1973-02-18",
+    "dissolved": "2007-04-21",
     "status": "defunct",
     "mapSelectable": true,
     "quality": "needs-review",
@@ -53266,6 +53456,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · color",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392121905",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Store norske leksikon · Arbeidernes Kommunistparti",
+        "url": "https://snl.no/Arbeidernes_Kommunistparti",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://akp.no/",
@@ -53282,7 +53477,8 @@
     "qid": "Q626980",
     "notes": "Reported publication: Klassekampen (1973-1991)",
     "color": "#FF0000",
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "leader": "Ingrid Baltzersen (2006–2007)"
   },
   {
     "id": "pk-org-2976",
