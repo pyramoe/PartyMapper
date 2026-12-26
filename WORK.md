@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## National election order, 26 December 2026
+
+The picker now checks the ballot's scope both when dating the election cycle and when ranking parties. Local vote shares and seat counts no longer affect national rows, estimates for parties with seats alone, or vote comparisons in auto-fill. Browser coverage checks Ukraine alongside the existing assembly checks. The default list in a fresh profile showed Batkivshchyna second (8.19%) and KMKSZ 43rd.
+
 ## Italy, 26 December 2026
 
 Reviewed national profiles, historical identities and regional eligibility. Corrected the two La Civica records, distinguished the original and revived Forza Italia, and separated Lega from Lega Nord in election histories. Added 132 European Parliament list results across ten elections and 18 profiles for previously missing tickets.

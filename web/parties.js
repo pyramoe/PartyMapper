@@ -94,7 +94,24 @@ const parliamentRule = (territory) => {
   const rule = REGIONAL_PARLIAMENT_RULES[id];
   return rule ? { election: (entry) => rule.election.test(String(entry.election ?? "")), chamber: (entry) => rule.chamber.test(String(entry.chamber ?? "")) } : null;
 };
-const isRegionalParliamentElection = (entry) => Boolean(entry?.assembly) || Object.values(REGIONAL_PARLIAMENT_RULES).some((rule) => rule.election.test(String(entry?.election ?? "")));
+// These legislatures are regional within a sovereign state but cover the
+// whole catalog territory. Match the ballot as well as the country code.
+const territoryBallots = {
+  HK: /Hong Kong legislative election/i, PF: /French Polynesian legislative election/i,
+  NCL: /New Caledonian legislative election/i, PMR: /Transnistrian Supreme Council election/i,
+};
+const regionalBallot = entry => entry.scope === "regional" || /^(?:\d{4} )?territorial parliamentary election$/i.test(entry.election);
+function isCountryResult(entry, country) {
+  if (!entry || assemblyOf(entry)) return false;
+  const name = entry.election ?? "";
+  if (Object.values(REGIONAL_PARLIAMENT_RULES).some(rule => rule.election.test(name))) return false;
+  if (regionalBallot(entry)) return territoryBallots[country]?.test(name) ?? false;
+  // Older imports may have no scope at all.
+  return !/\b(?:local councils?|local elections?|municipal elections?|provincial elections?|Donetsk de facto legislature)\b/i.test(name);
+}
+const parliamentary = entry => !isEpElection(entry) && !isPresidentialElection(entry) && !/\bSenate\b/i.test(entry.election);
+const inScope = (entry, party, territory) => isCountryResult(entry, party.country)
+  || (regionalBallot(entry) && !assemblyOf(entry) && party.regions?.length === 1 && party.regions[0] === territory?.id);
 const parseDateMs = (dateStr) => {
   const s = String(dateStr ?? "").trim();
   if (!s) return NaN;
@@ -114,11 +131,7 @@ const latestTerritoryCycleMs = (parties, territory = null) => {
   for (const party of parties) {
     for (const entry of array(party.results)) {
       if (!entry) continue;
-      if (rule) {
-        if (!rule.election(entry)) continue;
-      } else {
-        if (entry.scope === "regional" || isEpElection(entry) || isRegionalParliamentElection(entry) || isPresidentialElection(entry)) continue;
-      }
+      if (rule ? !rule.election(entry) : !inScope(entry, party, territory) || !parliamentary(entry)) continue;
       const ms = parseDateMs(entry.date);
       if (Number.isFinite(ms) && (!Number.isFinite(maxMs) || ms > maxMs)) maxMs = ms;
     }
@@ -132,14 +145,10 @@ export const latestResult = (party, territory = null, latestCycleMs = NaN) => {
     const hit = all.find((entry) => rule.election(entry));
     return hit && withinLatestCycle(hit, latestCycleMs) ? hit : null;
   }
-  const natParl = all.find((entry) => !isEpElection(entry) && !isRegionalParliamentElection(entry) && !isPresidentialElection(entry));
-  if (Number.isFinite(latestCycleMs)) {
-    return natParl && withinLatestCycle(natParl, latestCycleMs) ? natParl : null;
-  }
-  return natParl
-    ?? all.find((entry) => !isEpElection(entry) && !isRegionalParliamentElection(entry))
-    ?? all.find((entry) => !isEpElection(entry))
-    ?? all[0];
+  const scoped = all.filter(entry => inScope(entry, party, territory));
+  const result = scoped.find(parliamentary);
+  if (Number.isFinite(latestCycleMs)) return result && withinLatestCycle(result, latestCycleMs) ? result : null;
+  return result ?? scoped.find(entry => isPresidentialElection(entry)) ?? scoped.find(isEpElection);
 };
 const valueAsJSON = (value) => value == null || (Array.isArray(value) && !value.length) ? "" : JSON.stringify(value, null, 2);
 

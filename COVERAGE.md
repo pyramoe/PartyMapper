@@ -1,5 +1,9 @@
 # Party data coverage
 
+## National election order, 26 December 2026
+
+KMKSZ's 11.6% and eight seats refer to Zakarpattia Oblast Council in 2020. They remain in election history. National comparisons exclude regional returns, older local council records without scope and additional subnational chambers. Explicit parliamentary layers retain their own returns. For ordinary subdivisions, a regional result can match a party's sole region. This remains an approximation where results lack geographic IDs. Untagged ballots and chambers with unfamiliar names still need review.
+
 ## Italy, 26 December 2026
 
 The two national chambers and all 21 mapped regional areas have charts. Trento uses the [October 2023 election allocation](https://en.wikipedia.org/wiki/2023_Trentino-Alto_Adige/S%C3%BCdtirol_provincial_elections), including three individual seats. Other charts retain their own observation dates. Mixed groups, vacancies and individual mandates do not imply party membership. Historical local movements use the containing map area where finer boundaries are unavailable.

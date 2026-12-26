@@ -5,13 +5,13 @@ import {
 } from './autofill.js';
 import { colourCategories, colourCategory, foundedYear, foundingPeriods, positionKey, partyEpGroups, partyFill } from './party-colors.js';
 import { compareMaps } from './compare.js';
-import { assemblyOf, isAssembly, roleIn } from './assemblies.js';
+import { isAssembly, roleIn } from './assemblies.js';
 import { nameScore, partyIndex, searchIndex } from './party-search.js';
 import { BACKUP_KIND, createBackup, restoreBackup } from './backup.js';
 import { preferredLogo, presentCatalogLogo } from './logo-style.js';
 import { defaults, displayColor, newMap, normalizeMap, migrateRegionSelections, subdivided, scopedSplit, inheritedParty, effectiveParty, regionalOverride, assignNationalParty, assignRegionalParty, removeRegionalOverride, isSeparateTerritory, countriesInView, colourModeAvailable, mergeCatalog, openWorkspace } from './state.js';
 import { createMap, loadGeography, localLogo, visibleTerritories } from './map.js';
-import { createPartyPanel, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
+import { createPartyPanel, latestResult, normalizeSearch, partyCanBeAutofilled, partyCanBeSelected, partyIsAvailable, sanitizeLogo } from './parties.js';
 import { exportMap, buildMapExport, exportJson, importJson, exportSelectedParties, exportTerritories } from './export.js';
 import { flagIcon } from './flags.js';
 import { coalitionCatalog } from './coalitions.js';
@@ -662,11 +662,8 @@ const REGIONAL_EP_FALLBACK = {
 
 function partyVoteShare(party) {
   const results = Array.isArray(party?.results) ? party.results : [];
-  const valid = [...results].filter(r => r && !assemblyOf(r) && Number.isFinite(Number(r.voteShare))).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
-  const natParl = valid.find(r => !/european parliament|\bpresidential\b/i.test(String(r.election || '')));
-  const nat = valid.find(r => !/european parliament/i.test(String(r.election || '')));
-  const pick = natParl ?? nat ?? valid[0];
-  return pick ? Number(pick.voteShare) : 0;
+  const votes = results.filter(r => r?.voteShare != null && Number.isFinite(Number(r.voteShare)));
+  return Number(latestResult({ country: party.country, results: votes })?.voteShare ?? 0);
 }
 
 function partyAnySeats(party) {
@@ -679,7 +676,6 @@ function comparePartySize(a, b) {
   return partySeats(b) - partySeats(a)
     || partyEpSeats(b) - partyEpSeats(a)
     || partyVoteShare(b) - partyVoteShare(a)
-    || partyAnySeats(b) - partyAnySeats(a)
     || (partyEpGroups(b).length ? 1 : 0) - (partyEpGroups(a).length ? 1 : 0);
 }
 

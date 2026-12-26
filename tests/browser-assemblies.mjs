@@ -102,6 +102,18 @@ await withPage(async ({ call, run, query, click, change, errors }) => {
   }
   await shot('shared');
   await click('[data-region-choice="world"]');
+  await click('[data-territory="UA"]');
+  const ukraine = await run(() => {
+    window.drawWholeList();
+    return [...document.querySelectorAll('[data-party-choice]')].map(row =>
+      [row.dataset.partyChoice, row.querySelector('.is-result')?.textContent ?? null]);
+  });
+  const kmksz = ukraine.findIndex(([id]) => id === 'ua-party-of-hungarians-of-ukraine-kmksz');
+  assert.ok(kmksz >= 0);
+  assert.equal(ukraine[kmksz][1], null, 'Zakarpattia votes and seats are local.');
+  for (const id of ['ua-sn', 'ua-batkivshchyna', 'ua-yes', 'ua-holos']) {
+    assert.ok(ukraine.slice(0, kmksz).some(([party]) => party === id), id);
+  }
   await click('[data-territory="IN"]');
   const badge = () => run(() => document.querySelector('[data-party-choice="in-bjp"] .is-result').textContent);
   assert.equal(await badge(), '36.56%', 'A council result never replaces the national one.');
