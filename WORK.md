@@ -1,5 +1,17 @@
 # PartyMapper work log
 
+## Parliamentary platforms and membership, 26 December 2026
+
+Compared all altered records with the prior revision. Kept existing tags, aliases and founders and checked the additions in the loaded catalog. Platform tags describe stated principles or policy priorities from party statutes, reports and election programs. No left–right placement was inferred. The founding organizations of coalitions are distinct from their current membership.
+
+The Swiss FDP estimate is the party’s own approximate figure. Republik questioned earlier membership reporting. The Romanian PSD and Macedonian Levica counts are lower bounds from party statements. Levica cites membership forms on file. The four Papua New Guinea figures come from the 2021 party seminar and have different definitions, including members in arrears for Our Development Party.
+
+Next checks
+
+- Review article links for [Romanian UPR](https://fr.wikipedia.org/wiki/Unis_pour_la_Roumanie), [MVDP](https://fr.wikipedia.org/wiki/Mouvement_vert_pour_le_d%C3%A9veloppement_de_Principe) and [UMPP](https://fr.wikipedia.org/wiki/Union_pour_le_progr%C3%A8s_et_le_changement_de_Principe). Retain the Romanian Chamber’s documented name-change date over the conflicting article.
+- Check finer founding dates in [Grenada](https://ndcgrenada.org/documents/NDC_Original_Constitution.pdf#page=4), [Jamaica](https://nlj.gov.jm/project/rt-hon-norman-washington-manley-1893-1969/), [Suriname’s VHP](https://vhp.sr/over-vhp) and [NPS](https://rechtspraak.sr/sru-k1-2020-36/), [Trinidad and Tobago](https://newsday.co.tt/2026/01/25/pnm-to-honour-stalwarts-at-70th-anniversary-celebration/) and [Saint Lucia](https://voteslp.lc/index.php/about-slp/about).
+- Review the [Papua New Guinea seminar](https://pngnri.org/images/Publications/PPPSS_Proceedings_Report.pdf) for pg-pangu, pg-pp, pg-ulp and pg-ppp. Resolve the 1969 and 1970 accounts for pg-ppp. Check [PHILRECA’s organizational origin](https://www.ikot.ph/nea-consultant-appointed-new-gm-philreca/) separately from electoral participation and review [the New Dimension Party’s 2021 approval](https://www.matichon.co.th/weekly/hot-news/article_414226).
+
 ## Parliamentary vote records and founding histories, 26 December 2026
 
 Compared all 13,369 existing results in the four edited catalogs against the prior revision. Dates, seat counts and election identities are unchanged. Checked all 165 vote totals and all 27 founding fields in the loaded catalog. Japan uses the nationwide proportional column in the 2025 House of Councillors report. Bhutan’s primary and general rounds are separate. Rodrigues uses island-wide list votes alongside combined seats.

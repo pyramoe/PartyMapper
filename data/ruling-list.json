@@ -7787,7 +7787,14 @@
       "website": "https://uniteddemocraticparty.co.ke/",
       "leader": "Mukasa Mwambu Muliro",
       "leaderAsOf": "2026-08-07",
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "ideologies": [
+        "Democracy",
+        "Rule of law",
+        "Good governance",
+        "National unity",
+        "Cultural pluralism"
+      ]
     },
     "ki-tkp": {
       "listed": [
@@ -12692,6 +12699,10 @@
         {
           "url": "https://www.vie-publique.sn/documents/8138/decision-20-e-2024-resultats-definitifs-legislatives-anticipees-senegal-2024",
           "label": "Conseil constitutionnel · Decision 20/E/2024, national totals and valid votes"
+        },
+        {
+          "url": "https://www.vie-publique.sn/assemblee-nationale/groupes/2/takku-wallu",
+          "label": "Vie-Publique Sénégal — principal founding parties of Takku Wallu Sénégal"
         }
       ],
       "websiteEvidence": "Social page listed by Wikipedia",
@@ -12717,7 +12728,11 @@
       ],
       "verifiedAt": "2026-12-23",
       "leader": "Macky Sall",
-      "leaderAsOf": "2026-12-01"
+      "leaderAsOf": "2026-12-01",
+      "founders": [
+        "Alliance pour la République",
+        "Parti démocratique sénégalais"
+      ]
     },
     "sn-apr": {
       "listed": [
@@ -12900,6 +12915,10 @@
         {
           "url": "https://dge.sn/declarations-de-candidatures-recues-en-vue-des-elections-legislatives-anticipees-du-17-novembre-2024/",
           "label": "Direction générale des Élections · 2024 list names and coalition designations"
+        },
+        {
+          "url": "https://www.rts.sn/actualite/detail/politique/legislatives-2024-une-nouvelle-coalition-politique-emerge-pour-sauver-le-senegal",
+          "label": "RTS Sénégal — parties and movements at the launch of Sàmm Sa Kàddu"
         }
       ],
       "websiteEvidence": "Social page listed by Wikipedia",
@@ -12930,6 +12949,15 @@
       "organizationType": "electoral coalition",
       "aliases": [
         "Coalition Samm Sa Kaadu"
+      ],
+      "founders": [
+        "PUR",
+        "ARC",
+        "Taxawu Sénégal",
+        "Les Serviteurs",
+        "PRP",
+        "Agir",
+        "Gueum Sa Bopp"
       ]
     },
     "sn-manko-taxawu-senegal": {

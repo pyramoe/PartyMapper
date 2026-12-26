@@ -8402,6 +8402,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2024_North_Macedonian_parliamentary_election",
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 parliamentary vote totals"
+      },
+      {
+        "url": "https://levica.mk/wp-content/uploads/2025/12/9.-Tuzba-vs-AVMU-Actio-popularis-2025.pdf#page=2",
+        "label": "Levica court filing · party reports applications on file from over 12,000 members, footnote 2"
       }
     ],
     "quality": "verified",
@@ -8427,7 +8431,12 @@
         "url": "https://en.wikipedia.org/wiki/The_Left_(North_Macedonia)"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "membership": {
+      "count": 12000,
+      "date": "2025",
+      "qualifier": "minimum"
+    }
   },
   {
     "id": "de-dkp",

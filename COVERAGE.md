@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary platforms and membership, 26 December 2026
+
+Enriched 70 profiles across 27 countries, including 63 linked directly to national seats and 69 with seats at any level. Expanded 35 ideology and issue lists, 26 founder lists, eight dated membership records, five official websites, three office locations, three founding locations, two alias lists and one predecessor list. Some founder lists are partial.
+
+Four active base profiles gained their first ideology tags and five gained their first website. Of 8,472 active base profiles, 1,568 still lack ideologies and 3,656 lack websites. The former Bharat Adivasi Party domain redirected to gambling content. Historical or unreachable sites for PNA and Rezistans ek Alternativ were excluded.
+
 ## Parliamentary vote records and founding histories, 26 December 2026
 
 Updated 184 profiles across 38 countries and territories, including 112 linked directly to national seats and 115 with seats at any level. Added 165 parliamentary vote totals across 157 organizations in 29 countries and territories. Of those results, 109 include elected seats. Filled 147 existing vote counts and added 18 zero-seat results in Nepal and Thailand. Filled 38 missing shares including the new rows and corrected nine shares in Bhutan, the Dominican Republic and Japan.
