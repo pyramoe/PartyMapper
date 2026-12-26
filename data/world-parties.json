@@ -263366,6 +263366,31 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/German_Communist_Party"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2024 European Parliament election in Germany · final votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · constituency votes only (1,699)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "nativeName": "Deutsche Kommunistische Partei",
@@ -263388,6 +263413,56 @@
     "sourceNotes": [
       "IMCWP",
       "Wikipedia"
+    ],
+    "results": [
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 14957,
+        "voteShare": 0.032,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Germany",
+        "votes": 14951,
+        "voteShare": 0.038,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 1894,
+        "voteShare": 0.004,
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "votes": 11558,
+        "voteShare": 0.025,
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -273432,7 +273507,19 @@
         "url": "https://en.wikipedia.org/wiki/Europe%E2%80%93Democracy%E2%80%93Esperanto"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (EDE)",
+        "votes": 11772,
+        "voteShare": 0.045,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "hu-ede",
@@ -348711,18 +348798,7 @@
       "https://en.wikipedia.org/wiki/Labour_and_Social_Justice_%E2%80%93_The_Electoral_Alternative",
       "https://de.wikipedia.org/wiki/Arbeit_%26_soziale_Gerechtigkeit_%E2%80%93_Die_Wahlalternative"
     ],
-    "results": [
-      {
-        "election": "2005 German federal election",
-        "date": "2005-09-18",
-        "voteShare": 8.7,
-        "votes": 3764168,
-        "seats": 54,
-        "totalSeats": 614,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389940073",
-        "checkedAt": "2026-12-24"
-      }
-    ],
+    "results": [],
     "sources": [
       {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
@@ -348743,6 +348819,11 @@
         "label": "Wikidata (CC0) · abbreviation",
         "url": "https://www.wikidata.org/wiki/Q166027",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · WASG register entry 37, no separate Bundestag list",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [

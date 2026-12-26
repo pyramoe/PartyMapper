@@ -88969,7 +88969,9 @@
     "nativeName": "50Plus Das Generationen-Bündnis",
     "englishName": "50Plus The Generation-Alliance",
     "abbreviation": "50Plus",
-    "aliases": [],
+    "aliases": [
+      "50Plus – Bürger- und Wählerinitiative für Brandenburg"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -88999,6 +89001,16 @@
         "label": "Wikidata (CC0) · website",
         "url": "https://www.wikidata.org/wiki/Q241346",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "German Wikipedia contributors · 2005 ballot name (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/50Plus_Das_Generationen-B%C3%BCndnis",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "right",
@@ -89006,6 +89018,28 @@
     "qid": "Q241346",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/50Plus_Das_Generationen-B%C3%BCndnis"
+    ],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (50Plus)",
+        "votes": 68578,
+        "voteShare": 0.26,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2005-09-18",
+        "election": "2005 German federal election",
+        "votes": 10536,
+        "voteShare": 0.022,
+        "seats": 0,
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -89198,6 +89232,11 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q2649134",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
@@ -89206,6 +89245,18 @@
     "qid": "Q2649134",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Allianz_der_Mitte"
+    ],
+    "results": [
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 2889,
+        "voteShare": 0.007,
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -89266,7 +89317,9 @@
   {
     "id": "de-afb",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-HB"
+    ],
     "nativeName": "Arbeit für Bremen und Bremerhaven",
     "englishName": "Work for Bremen and Bremerhaven",
     "abbreviation": "AFB",
@@ -89277,7 +89330,7 @@
     "founded": "1995",
     "dissolved": "2004",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "ideologies": [],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -89317,11 +89370,28 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q2649141",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Allianz_f%C3%BCr_Gesundheit,_Frieden_und_soziale_Gerechtigkeit"
+    ],
+    "results": [
+      {
+        "date": "2005-09-18",
+        "election": "2005 German federal election",
+        "votes": 21350,
+        "voteShare": 0.045,
+        "seats": 0,
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -89479,6 +89549,28 @@
     "qid": "Q786692",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Autofahrer-_und_B%C3%BCrgerinteressenpartei_Deutschlands"
+    ],
+    "results": [
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (APD)",
+        "votes": 231265,
+        "voteShare": 0.653,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (APD)",
+        "votes": 97984,
+        "voteShare": 0.362,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -89514,6 +89606,18 @@
     "qid": "Q787513",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Automobile_Steuerzahler-Partei"
+    ],
+    "results": [
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (ASP)",
+        "votes": 34029,
+        "voteShare": 0.126,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -89690,6 +89794,28 @@
         "url": "https://es.wikipedia.org/w/index.php?oldid=174116561",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (AUF)",
+        "votes": 37894,
+        "voteShare": 0.144,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Germany (AUF)",
+        "votes": 50953,
+        "voteShare": 0.174,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2014/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -89730,6 +89856,28 @@
     "qid": "Q759555",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Aufbruch_f%C3%BCr_B%C3%BCrgerrechte,_Freiheit_und_Gesundheit"
+    ],
+    "results": [
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (AUFBRUCH)",
+        "votes": 43128,
+        "voteShare": 0.167,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (AUFBRUCH)",
+        "votes": 31013,
+        "voteShare": 0.118,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -89816,10 +89964,10 @@
     "englishName": "Awakening Peace-Sovereignty-Justice",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "inactive",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Markus Beisicht",
     "ideologies": [
       "Russophilia",
@@ -89839,6 +89987,11 @@
         "label": "Federal Returning Officer (Germany) · party register, founding dates",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · voluntarily relinquished party status on 13 December 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=226",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2023-08-31"
@@ -90079,6 +90232,18 @@
     "qid": "Q1005270",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Bund_freier_B%C3%BCrger"
+    ],
+    "results": [
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (BfB)",
+        "votes": 385676,
+        "voteShare": 1.089,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -90090,10 +90255,10 @@
     "abbreviation": "BfD",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Direct democracy"
     ],
@@ -90104,8 +90269,15 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Federal Returning Officer · foundation and reported dissolution",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=230",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2020-11-13",
+    "dissolved": "2025-02-03"
   },
   {
     "id": "de-bfth",
@@ -90168,15 +90340,22 @@
     "id": "de-bfw",
     "country": "DE",
     "regions": [],
-    "nativeName": "Bürger für Fortschritt und Wandel",
-    "englishName": "Citizens for Progress and Change",
-    "abbreviation": "BFW",
-    "aliases": [],
-    "formerNames": [],
-    "status": "active",
+    "nativeName": "Bewegung für Wandel und Fortschritt",
+    "englishName": "Movement for Change and Progress",
+    "abbreviation": "BWF",
+    "aliases": [
+      "BFW",
+      "BÜRGERBEWEGUNG",
+      "Citizens for Progress and Change"
+    ],
+    "formerNames": [
+      "Bürger für Fortschritt und Wandel",
+      "Bürgerbewegung für Fortschritt und Wandel"
+    ],
+    "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Uwe Hück",
     "ideologies": [
       "Progressivism"
@@ -90189,6 +90368,45 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Federal Returning Officer · 2023 name change and dissolution reported in March 2026",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=228",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=76",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "dpa via Süddeutsche Zeitung · Uwe Hück founding congress, 20 February 2021",
+        "url": "https://www.sueddeutsche.de/politik/pforzheim-neue-partei-von-uwe-hueck-setzt-auf-bisherige-nichtwaehler-dpa.urn-newsml-dpa-com-20090101-210220-99-521838",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "founded": "2021-02-20",
+    "dissolved": "2025-12-06",
+    "membership": {
+      "count": 170,
+      "date": "2021-07",
+      "qualifier": "more than, party claim"
+    },
+    "results": [
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 7491,
+        "voteShare": 0.016,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -90223,6 +90441,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded, dissolved, headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=255750920",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · constituency votes only (1,431)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
@@ -90231,6 +90454,16 @@
     "qid": "Q1005283",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Bund_f%C3%BCr_Gesamtdeutschland"
+    ],
+    "results": [
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -90249,7 +90482,7 @@
     "manualSelectable": true,
     "founded": "2016-09-25",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Martin Sonnabend",
     "leaderAsOf": "2026-12-01",
     "headquarters": [
@@ -90280,6 +90513,16 @@
         "label": "Membership · Bündnis Grundeinkommen · Wikipedia (CC BY-SA)",
         "url": "https://de.wikipedia.org/w/index.php?oldid=269579770",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · removed under § 2(2), first sentence, PartG · no dissolution established",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=229",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -90324,13 +90567,14 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "date": "2017-09-24",
         "election": "2017 German federal election",
-        "date": "2017",
         "votes": 97539,
-        "voteShare": 0.2,
+        "voteShare": 0.21,
         "seats": 0,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389026133",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Lower Saxony state election",
@@ -90341,6 +90585,16 @@
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389026133",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (BGE)",
+        "votes": 40818,
+        "voteShare": 0.109,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.buendnis-grundeinkommen.de",
@@ -90353,7 +90607,9 @@
   {
     "id": "de-biw",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-HB"
+    ],
     "nativeName": "Bürger in Wut",
     "englishName": "Citizens in Rage",
     "abbreviation": "BIW",
@@ -90365,7 +90621,7 @@
     "founded": "2004-03",
     "dissolved": "2023-09",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Jan Timke",
     "headquarters": [
       "Berlin"
@@ -90409,11 +90665,15 @@
     "results": [
       {
         "election": "2023 Bremen state election",
-        "date": "2023",
-        "votes": 118527,
+        "date": "2023-05-14",
         "scope": "regional",
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389012083",
-        "checkedAt": "2026-12-24"
+        "region": "DE-HB",
+        "votes": 118695,
+        "voteShare": 9.4,
+        "seats": 10,
+        "totalSeats": 87,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-4.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2019 Bremen state election",
@@ -90771,6 +91031,28 @@
     "qid": "Q1084052",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Christliche_Liga_%E2%80%93_Die_Partei_f%C3%BCr_das_Leben"
+    ],
+    "results": [
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (LIGA)",
+        "votes": 30879,
+        "voteShare": 0.109,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (LIGA)",
+        "votes": 40115,
+        "voteShare": 0.113,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -90824,24 +91106,36 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=268200052",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · constituency votes only (1,011)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
+        "date": "2009-09-27",
         "election": "2009 German federal election",
-        "date": "2009",
+        "votes": 6826,
+        "voteShare": 0.016,
         "seats": 0,
-        "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392135785",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
       },
       {
+        "date": "2005-09-18",
         "election": "2005 German federal election",
-        "date": "2005",
         "seats": 0,
-        "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392135785",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 German federal election",
@@ -90874,6 +91168,66 @@
         "totalSeats": 631,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392135785",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (CM)",
+        "votes": 43580,
+        "voteShare": 0.155,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (CM)",
+        "votes": 66766,
+        "voteShare": 0.189,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (CM)",
+        "votes": 30746,
+        "voteShare": 0.114,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (CM)",
+        "votes": 46037,
+        "voteShare": 0.179,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (CM)",
+        "votes": 39953,
+        "voteShare": 0.152,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Germany (CM)",
+        "votes": 30136,
+        "voteShare": 0.103,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2014/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://christliche-mitte.de/"
@@ -91122,7 +91476,9 @@
   {
     "id": "de-communist-party-of-saarland",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-SL"
+    ],
     "nativeName": "Kommunistische Partei Saar",
     "englishName": "Communist Party of Saarland",
     "abbreviation": "KP",
@@ -91133,7 +91489,7 @@
     "founded": "1945",
     "dissolved": "1957",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Communism",
       "Marxism–Leninism",
@@ -91385,7 +91741,9 @@
   {
     "id": "de-cvp",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-SL"
+    ],
     "nativeName": "Christliche Volkspartei des Saarlandes",
     "englishName": "Christian People's Party of Saarland",
     "abbreviation": "CVP",
@@ -91396,7 +91754,7 @@
     "founded": "1946",
     "dissolved": "1959",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Christian democracy",
       "Conservatism"
@@ -91668,18 +92026,20 @@
   {
     "id": "de-ddu",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-SL"
+    ],
     "nativeName": "Deutsche Demokratische Union",
     "englishName": "German Democratic Union",
     "abbreviation": "DDU",
     "aliases": [],
     "formerNames": [],
-    "status": "defunct",
+    "status": "merged",
     "manualSelectable": true,
     "founded": "1955",
-    "dissolved": "1961",
+    "dissolved": "1968",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -91698,8 +92058,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1202302?oldid=2569291860",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "German Wikipedia contributors · regional history (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Deutsche_Demokratische_Union",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "successors": [
+      "Deutsche Friedens-Union"
+    ],
+    "position": "left",
+    "notes": "The Saarland party continued to contest elections through 1968, when it merged into the German Peace Union."
   },
   {
     "id": "de-democracy-direct",
@@ -91709,10 +92079,10 @@
     "englishName": "Democracy DIRECT!",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Christian Rombeck",
     "ideologies": [
       "Direct democracy"
@@ -91729,6 +92099,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded, headquarters, website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=261233596",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · removed under § 2(2), first sentence, PartG · no dissolution established",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=231",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2018-12-08",
@@ -91739,6 +92114,18 @@
     "qid": "Q62071030",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Demokratie_Direkt"
+    ],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (DIE DIREKTE!)",
+        "votes": 25449,
+        "voteShare": 0.068,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -91977,9 +92364,9 @@
     "status": "defunct",
     "manualSelectable": true,
     "founded": "2017-04-29",
-    "dissolved": "2025-03",
+    "dissolved": "2025-03-31",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Julia Beerhold",
     "headquarters": [
       "Berlin"
@@ -92019,24 +92406,43 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=261671460",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · dissolution",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=234",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
+        "date": "2021-09-26",
         "election": "2021 German federal election",
-        "date": "2021",
+        "votes": 7184,
+        "voteShare": 0.016,
         "seats": 0,
-        "totalSeats": 736,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389026872",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       },
       {
+        "date": "2017-09-24",
         "election": "2017 German federal election",
-        "date": "2017",
+        "votes": 60914,
+        "voteShare": 0.131,
         "seats": 0,
         "totalSeats": 709,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389026872",
-        "checkedAt": "2026-12-24"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -92126,6 +92532,26 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3027329?oldid=2538944799",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386375160",
+        "label": "Earlier result reference · 2013 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386057083",
+        "label": "Earlier result reference · 2017 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -92133,24 +92559,34 @@
     ],
     "results": [
       {
+        "date": "2017-09-24",
         "election": "2017 German federal election",
-        "date": "2017",
         "votes": 2054,
-        "voteShare": 0,
+        "voteShare": 0.004,
         "seats": 0,
         "totalSeats": 709,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1386057083",
-        "checkedAt": "2026-12-25"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       },
       {
+        "date": "2013-09-22",
         "election": "2013 German federal election",
-        "date": "2013",
         "votes": 2245,
-        "voteShare": 0.01,
+        "voteShare": 0.005,
         "seats": 0,
         "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1386375160",
-        "checkedAt": "2026-12-25"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (DIE RECHTE)",
+        "votes": 24598,
+        "voteShare": 0.066,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -92194,6 +92630,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1217021?oldid=2571937592",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (Autonome)",
+        "votes": 37672,
+        "voteShare": 0.106,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -92393,6 +92841,11 @@
         "label": "Membership · Deutsche Mitte · Wikipedia (CC BY-SA)",
         "url": "https://de.wikipedia.org/w/index.php?oldid=271555146",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2013-10-03",
@@ -92407,7 +92860,19 @@
     "membership": {
       "count": 500,
       "date": "2021-07-09"
-    }
+    },
+    "results": [
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "votes": 63203,
+        "voteShare": 0.136,
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-dnvp",
@@ -92602,7 +93067,19 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "website": "http://deutsche-partei-dp.de/"
+    "website": "http://deutsche-partei-dp.de/",
+    "results": [
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (DP)",
+        "votes": 62005,
+        "voteShare": 0.24,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-dpd",
@@ -92648,7 +93125,9 @@
   {
     "id": "de-dps",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-SL"
+    ],
     "nativeName": "Demokratische Partei des Saarlandes",
     "englishName": "Democratic Party of Saarland",
     "abbreviation": "DPS",
@@ -92659,7 +93138,7 @@
     "founded": "1946",
     "dissolved": "1957",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Conservative liberalism",
       "National conservatism",
@@ -93059,7 +93538,7 @@
     "manualSelectable": true,
     "founded": "1990-01-20",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Roberto Rink",
     "headquarters": [
       "Treuen"
@@ -93097,17 +93576,32 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=270074956",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · removed under § 2(2), first sentence, PartG · no dissolution established",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=233",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387010577",
+        "label": "Earlier result reference · 2005 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · constituency votes only (1,655)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.dsu-deutschland.de/",
     "results": [
       {
+        "date": "2005-09-18",
         "election": "2005 German federal election",
-        "date": "2005",
         "seats": 0,
         "totalSeats": 614,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387010577",
-        "checkedAt": "2026-12-25"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 German federal election",
@@ -93142,6 +93636,16 @@
         "totalSeats": 662,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391982709",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (DSU)",
+        "votes": 80618,
+        "voteShare": 0.228,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -93435,24 +93939,62 @@
         "label": "Membership · Die Urbane. Eine HipHop Partei · Wikipedia (CC BY-SA)",
         "url": "https://de.wikipedia.org/w/index.php?oldid=271506802",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
-        "election": "2021 German federal election",
-        "date": "2021",
+        "election": "2026 Berlin state election",
+        "date": "2026-09-20",
+        "scope": "regional",
+        "region": "DE-BE",
+        "votes": 1518,
+        "voteShare": 0.1,
         "seats": 0,
-        "totalSeats": 736,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389026121",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 153,
+        "source": "https://www.wahlen-berlin.de/wahlen/BE2026/Afspraes/agh/ergebnisse.html",
+        "checkedAt": "2026-12-26"
       },
       {
+        "election": "2022 North Rhine-Westphalia state election",
+        "date": "2022-05-15",
+        "scope": "regional",
+        "region": "DE-NW",
+        "votes": 5201,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 195,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 17738,
+        "voteShare": 0.038,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
         "election": "2017 German federal election",
-        "date": "2017",
+        "votes": 3032,
+        "voteShare": 0.007,
         "seats": 0,
         "totalSeats": 709,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389026121",
-        "checkedAt": "2026-12-24"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.die-urbane.de",
@@ -93742,16 +94284,23 @@
         "label": "Wikipedia (sv, CC BY-SA 4.0) · founded",
         "url": "https://sv.wikipedia.org/w/index.php?oldid=59134997",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
+        "date": "2009-09-27",
         "election": "2009 German federal election",
-        "date": "2009",
+        "votes": 45752,
+        "voteShare": 0.105,
         "seats": 0,
-        "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392526248",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1998 German federal election",
@@ -93760,6 +94309,26 @@
         "totalSeats": 631,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392526248",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (DVU)",
+        "votes": 444921,
+        "voteShare": 1.577,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (DVU)",
+        "votes": 111695,
+        "voteShare": 0.424,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -93798,6 +94367,28 @@
     "qid": "Q1377201",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Arbeiter-Partei"
+    ],
+    "results": [
+      {
+        "date": "1979-06-10",
+        "election": "1979 European Parliament election in Germany (EAP)",
+        "votes": 31822,
+        "voteShare": 0.114,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1979.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1984-06-17",
+        "election": "1984 European Parliament election in Germany (EAP)",
+        "votes": 30874,
+        "voteShare": 0.124,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1984.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -93861,7 +94452,19 @@
     "membership": {
       "count": 341,
       "date": "2023-12-31"
-    }
+    },
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (ÖkoLinX)",
+        "votes": 35796,
+        "voteShare": 0.096,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-efp",
@@ -93890,6 +94493,18 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "results": [
+      {
+        "date": "1984-06-17",
+        "election": "1984 European Parliament election in Germany (EFP)",
+        "votes": 34500,
+        "voteShare": 0.139,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1984.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -93924,7 +94539,9 @@
     "regions": [],
     "nativeName": "Aussiedler und Migranten Partei Deutschland – EINHEIT",
     "englishName": "Expellee and Migrants Party of Germany – Unity",
-    "aliases": [],
+    "aliases": [
+      "DIE EINHEIT"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -93943,6 +94560,26 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "German Wikipedia contributors · founding and later name (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Die_Einheit",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · constituency votes only (371)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -93996,6 +94633,16 @@
         "totalSeats": 631,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392525540",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (FAP)",
+        "votes": 19151,
+        "voteShare": 0.068,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -94032,12 +94679,26 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (FBI)",
+        "votes": 30885,
+        "voteShare": 0.117,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
     "id": "de-fbm",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-ST"
+    ],
     "nativeName": "Freie Bürger Mitteldeutschland",
     "englishName": "Free Citizens Central Germany",
     "abbreviation": "FBM",
@@ -94048,7 +94709,7 @@
     "founded": "2011",
     "dissolved": "2025",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Andreas Koch",
     "ideologies": [
       "Regionalism"
@@ -94425,6 +95086,18 @@
     "qid": "Q1212769",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Die_Friedensliste"
+    ],
+    "results": [
+      {
+        "date": "1984-06-17",
+        "election": "1984 European Parliament election in Germany (FRIEDEN)",
+        "votes": 313108,
+        "voteShare": 1.26,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1984.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -94438,7 +95111,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Helmut Fleck",
     "ideologies": [
       "Direct democracy",
@@ -94462,11 +95135,148 @@
         "label": "Federal Returning Officer (Germany) · party register, addresses",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=36",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · constituency votes only (1,086) after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "1997-06-29",
     "headquarters": [
       "Siegburg"
+    ],
+    "membership": {
+      "count": 300,
+      "date": "2025-01",
+      "qualifier": "approximate"
+    },
+    "results": [
+      {
+        "election": "2022 North Rhine-Westphalia state election",
+        "date": "2022-05-15",
+        "scope": "regional",
+        "region": "DE-NW",
+        "votes": 5606,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 195,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (Volksabstimmung)",
+        "votes": 58400,
+        "voteShare": 0.156,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Germany (Volksabstimmung)",
+        "votes": 88535,
+        "voteShare": 0.302,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2014/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (Volksabstimmung)",
+        "votes": 69656,
+        "voteShare": 0.265,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (Deutschland)",
+        "votes": 135015,
+        "voteShare": 0.524,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2005-09-18",
+        "election": "2005 German federal election",
+        "votes": 9643,
+        "voteShare": 0.02,
+        "seats": 0,
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 23015,
+        "voteShare": 0.053,
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "votes": 28654,
+        "voteShare": 0.066,
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "votes": 9631,
+        "voteShare": 0.021,
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -94531,11 +95341,15 @@
     "results": [
       {
         "election": "2024 Saxony state election",
-        "date": "2024",
-        "votes": 52195,
+        "date": "2024-09-01",
         "scope": "regional",
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389034537",
-        "checkedAt": "2026-12-24"
+        "region": "DE-SN",
+        "votes": 52100,
+        "voteShare": 2.2,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-14.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://freie-sachsen.info/",
@@ -94583,6 +95397,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded, headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=270779610",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · constituency votes only (6,121)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founders": [
@@ -94594,6 +95413,16 @@
     "qid": "Q1349989",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Freie_Union"
+    ],
+    "results": [
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -94635,7 +95464,7 @@
     "id": "de-future",
     "country": "DE",
     "regions": [],
-    "nativeName": "Future.",
+    "nativeName": "Zukunft.",
     "englishName": "Future.",
     "abbreviation": "Z.",
     "aliases": [],
@@ -94643,10 +95472,11 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Lasse Lorenzen",
     "ideologies": [
-      "Regionalism"
+      "Ruralism",
+      "Health care reform"
     ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -94655,6 +95485,35 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/schleswig-holstein-2022/506537/zukunft/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · filed party statutes",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/fdf57279-f5e5-46a2-8803-7c40e83f13e7/z..pdf",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "founded": "2017",
+    "headquarters": [
+      "Sylt"
+    ],
+    "notes": "Founded in North Frisia. Section 1 of the statutes specifies a nationwide remit.",
+    "results": [
+      {
+        "election": "2022 Schleswig-Holstein state election",
+        "date": "2022-05-08",
+        "scope": "regional",
+        "region": "DE-SH",
+        "votes": 1692,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 69,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-1.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -96280,6 +97139,18 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (ÖKO-UNION)",
+        "votes": 55463,
+        "voteShare": 0.197,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -96330,7 +97201,21 @@
     "membership": {
       "count": 18,
       "date": "2021-12-31"
-    }
+    },
+    "results": [
+      {
+        "election": "2022 North Rhine-Westphalia state election",
+        "date": "2022-05-15",
+        "scope": "regional",
+        "region": "DE-NW",
+        "votes": 3839,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 195,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-german-union",
@@ -96401,6 +97286,11 @@
         "label": "Federal Returning Officer (Germany) · party register, founding dates",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · membership evidence, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=85",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2021-02-01",
@@ -96411,6 +97301,25 @@
     ],
     "headquarters": [
       "Bremen"
+    ],
+    "membership": {
+      "count": 22,
+      "date": "2021-07",
+      "qualifier": "party claim"
+    },
+    "results": [
+      {
+        "election": "2023 Bremen state election",
+        "date": "2023-05-14",
+        "scope": "regional",
+        "region": "DE-HB",
+        "votes": 5351,
+        "voteShare": 0.4,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-4.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -96519,7 +97428,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Jan Heie Erchinger",
     "ideologies": [],
     "position": "centre",
@@ -96540,12 +97449,21 @@
         "label": "Federal Returning Officer (Germany) · party register, addresses",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · annual accounts, membership at year-end 2022",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=110",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2018-12-08",
     "headquarters": [
       "Cremlingen"
-    ]
+    ],
+    "membership": {
+      "count": 14,
+      "date": "2022-12-31"
+    }
   },
   {
     "id": "de-hp",
@@ -96575,6 +97493,41 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · constituency votes only (2,029)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (HP)",
+        "votes": 10885,
+        "voteShare": 0.039,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (HP)",
+        "votes": 11505,
+        "voteShare": 0.043,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2005-09-18",
+        "election": "2005 German federal election",
+        "seats": 0,
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -96609,6 +97562,11 @@
         "label": "Wikidata (CC0) · headquarters, abbreviation",
         "url": "https://www.wikidata.org/wiki/Q1636736",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · constituency votes only (639)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "1950-09-09",
@@ -96620,6 +97578,16 @@
     "qid": "Q1636736",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Humanwirtschaftspartei"
+    ],
+    "results": [
+      {
+        "date": "2005-09-18",
+        "election": "2005 German federal election",
+        "seats": 0,
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -96878,6 +97846,21 @@
         "label": "Membership · Wikidata P2124 (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2492228?oldid=2548550967",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · constituency votes only (11,703)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · constituency votes only (2,458)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2002-09-09",
@@ -96892,7 +97875,35 @@
     "membership": {
       "count": 132,
       "date": "2024-12-31"
-    }
+    },
+    "results": [
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 22736,
+        "voteShare": 0.049,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2005-09-18",
+        "election": "2005 German federal election",
+        "seats": 0,
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-jed",
@@ -97100,6 +98111,21 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · leader",
         "url": "https://de.wikipedia.org/w/index.php?oldid=273082663",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Agency for Civic Education · KlimalisteBW and its successor",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/baden-wuerttemberg-2026/575062/klimaliste-baden-wuerttemberg/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392904216",
+        "label": "Earlier result reference · 2021 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2024 European Parliament election in Germany · final votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://klimaliste.org/",
@@ -97107,12 +98133,26 @@
     "leaderAsOf": "2026-12-25",
     "results": [
       {
-        "election": "2021 German federal election",
-        "date": "2021",
+        "election": "2026 Baden-Württemberg state election",
+        "date": "2026-03-08",
+        "scope": "regional",
+        "region": "DE-BW",
+        "votes": 2764,
+        "voteShare": 0.1,
         "seats": 0,
-        "totalSeats": 735,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392904216",
-        "checkedAt": "2026-12-25"
+        "totalSeats": 157,
+        "source": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/endgueltiges-ergebnis-der-landtagswahl-2026",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2024-06-09",
+        "election": "2024 European Parliament election in Germany",
+        "votes": 31409,
+        "voteShare": 0.079,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -97172,7 +98212,9 @@
   {
     "id": "de-kreuzberg-patriotic-democrats-realistic",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-BE"
+    ],
     "nativeName": "Kreuzberger Patriotische Demokraten/Realistisches Zentrum",
     "englishName": "Kreuzberg Patriotic Democrats/Realistic Center",
     "abbreviation": "KPD",
@@ -97183,7 +98225,7 @@
     "founded": "1988-09-18",
     "dissolved": "2016",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Hans Joachim Grimm",
     "ideologies": [
       "Satire",
@@ -97484,6 +98526,11 @@
         "label": "Membership · Europäische Partei Liebe · Wikipedia (CC BY-SA)",
         "url": "https://de.wikipedia.org/w/index.php?oldid=264496132",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Anatolij Niederhaus",
@@ -97499,7 +98546,41 @@
     "membership": {
       "count": 81,
       "date": "2024-12"
-    }
+    },
+    "results": [
+      {
+        "election": "2022 North Rhine-Westphalia state election",
+        "date": "2022-05-15",
+        "scope": "regional",
+        "region": "DE-NW",
+        "votes": 8235,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 195,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (LIEBE)",
+        "votes": 33160,
+        "voteShare": 0.089,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 12967,
+        "voteShare": 0.028,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-liga",
@@ -97592,6 +98673,28 @@
     "qid": "Q1214998",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Die_M%C3%BCndigen_B%C3%BCrger"
+    ],
+    "results": [
+      {
+        "date": "1984-06-17",
+        "election": "1984 European Parliament election in Germany (Mündige Bürger)",
+        "votes": 52753,
+        "voteShare": 0.212,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1984.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (Mündige Bürger)",
+        "votes": 32246,
+        "voteShare": 0.114,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -97726,7 +98829,9 @@
   {
     "id": "de-mut",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-BY"
+    ],
     "nativeName": "Mut",
     "englishName": "Mut",
     "aliases": [
@@ -97740,7 +98845,7 @@
     "founded": "2017-06-01",
     "dissolved": "2026-04-09",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Claudia Stamm",
     "founders": [
       "Claudia Stamm",
@@ -98141,6 +99246,28 @@
     "qid": "Q137687443",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Naturgesetz_Partei"
+    ],
+    "results": [
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (NATURGESETZ)",
+        "votes": 92031,
+        "voteShare": 0.26,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (NATURGESETZ)",
+        "votes": 38139,
+        "voteShare": 0.141,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -98228,6 +99355,18 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (Bewußtsein)",
+        "votes": 20868,
+        "voteShare": 0.074,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -98280,6 +99419,16 @@
         "totalSeats": 669,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389920946",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (FORUM)",
+        "votes": 107615,
+        "voteShare": 0.304,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "qid": "Q646129",
@@ -98345,18 +99494,38 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · position",
         "url": "https://es.wikipedia.org/w/index.php?oldid=173771375",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386057083",
+        "label": "Earlier result reference · 2017 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · constituency votes only (884)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Christian Bethke",
     "position": "centre to centre-left",
     "results": [
       {
+        "date": "2017-09-24",
         "election": "2017 German federal election",
-        "date": "2017",
         "seats": 0,
         "totalSeats": 709,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1386057083",
-        "checkedAt": "2026-12-25"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (NL)",
+        "votes": 15909,
+        "voteShare": 0.043,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -98398,7 +99567,9 @@
   {
     "id": "de-nlp",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-NI"
+    ],
     "nativeName": "Niedersächsische Landespartei",
     "englishName": "Lower Saxony State Party",
     "abbreviation": "NLP",
@@ -98411,7 +99582,7 @@
     "founded": "1945",
     "dissolved": "1947",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Heinrich Hellwege",
     "founders": [
       "Heinrich Hellwege"
@@ -98463,7 +99634,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Christoph Hörstel",
     "ideologies": [
       "Sovereigntism",
@@ -98489,11 +99660,35 @@
         "label": "Federal Returning Officer (Germany) · party register, addresses",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=61",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2017-11-12",
     "headquarters": [
       "Berlin"
+    ],
+    "membership": {
+      "count": 73,
+      "date": "2025-01",
+      "qualifier": "party claim"
+    },
+    "results": [
+      {
+        "election": "2023 Hesse state election",
+        "date": "2023-10-08",
+        "scope": "regional",
+        "region": "DE-HE",
+        "votes": 1369,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 133,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-6.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -98596,11 +99791,15 @@
     "results": [
       {
         "election": "2025 Hamburg state election",
-        "date": "2025",
-        "votes": 1680,
+        "date": "2025-03-02",
         "scope": "regional",
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392301682",
-        "checkedAt": "2026-12-24"
+        "region": "DE-HH",
+        "votes": 1680,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 121,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-2.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://npd-voran.de/"
@@ -98733,9 +99932,7 @@
   {
     "id": "de-offensive-d",
     "country": "DE",
-    "regions": [
-      "DE-HH"
-    ],
+    "regions": [],
     "nativeName": "Partei Rechtsstaatlicher Offensive",
     "englishName": "Party for a Rule of Law Offensive",
     "abbreviation": "Offensive D",
@@ -98747,7 +99944,7 @@
     "founded": "2000-07-13",
     "dissolved": "2007-10-29",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Wolfgang Jabbusch",
     "founders": [
       "Ronald Schill"
@@ -98779,6 +99976,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q457217?oldid=2376409581",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "German Wikipedia contributors · regional history (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Partei_Rechtsstaatlicher_Offensive",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387010577",
+        "label": "Earlier result reference · 2005 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -98799,14 +100011,14 @@
         "checkedAt": "2026-12-24"
       },
       {
+        "date": "2005-09-18",
         "election": "2005 German federal election",
-        "date": "2005",
         "votes": 3338,
-        "voteShare": 0.01,
+        "voteShare": 0.007,
         "seats": 0,
         "totalSeats": 614,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387010577",
-        "checkedAt": "2026-12-25"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 German federal election",
@@ -98818,7 +100030,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1378809500",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "notes": "Founded in Hamburg, the party later contested elections outside the state, including the 2002 Bundestag election."
   },
   {
     "id": "de-old-social-democratic-party-of-germany",
@@ -98959,12 +100172,29 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=261821573",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "http://www.parteidernichtwaehler.de/",
     "qid": "Q2054247",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Partei_der_Nichtw%C3%A4hler"
+    ],
+    "results": [
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "votes": 11349,
+        "voteShare": 0.026,
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -99005,6 +100235,28 @@
     "qid": "Q2054243",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Partei_der_Arbeitswilligen_und_Sozial_Schwachen"
+    ],
+    "results": [
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (PASS)",
+        "votes": 127104,
+        "voteShare": 0.359,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (PASS)",
+        "votes": 71430,
+        "voteShare": 0.264,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -99046,6 +100298,18 @@
     "qid": "Q2058149",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Patrioten_f%C3%BCr_Deutschland"
+    ],
+    "results": [
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (Patrioten)",
+        "votes": 12907,
+        "voteShare": 0.046,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -99105,32 +100369,53 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · dissolved",
         "url": "https://es.wikipedia.org/w/index.php?oldid=174116554",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
+        "date": "2013-09-22",
         "election": "2013 German federal election",
-        "date": "2013",
+        "votes": 18542,
+        "voteShare": 0.042,
         "seats": 0,
         "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388976569",
-        "checkedAt": "2026-12-24"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       },
       {
+        "date": "2009-09-27",
         "election": "2009 German federal election",
-        "date": "2009",
+        "votes": 40370,
+        "voteShare": 0.093,
         "seats": 0,
-        "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388976569",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
       },
       {
+        "date": "2005-09-18",
         "election": "2005 German federal election",
-        "date": "2005",
+        "votes": 108605,
+        "voteShare": 0.23,
         "seats": 0,
-        "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1388976569",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 German federal election",
@@ -99155,6 +100440,56 @@
         "totalSeats": 631,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388976569",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (PBC)",
+        "votes": 93210,
+        "voteShare": 0.263,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (PBC)",
+        "votes": 68732,
+        "voteShare": 0.254,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (PBC)",
+        "votes": 98651,
+        "voteShare": 0.383,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (PBC)",
+        "votes": 80688,
+        "voteShare": 0.306,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Germany (PBC)",
+        "votes": 55336,
+        "voteShare": 0.189,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2014/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -99228,10 +100563,10 @@
     "abbreviation": "PDS",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Lars Krause",
     "ideologies": [
       "Political satire",
@@ -99259,6 +100594,11 @@
         "label": "Membership · Wikidata P2124 (CC0)",
         "url": "https://www.wikidata.org/wiki/Q131574154?oldid=2548523351",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · removed under § 2(2), first sentence, PartG · no dissolution established",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=236",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2018-06-10",
@@ -99385,26 +100725,38 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · website",
         "url": "https://de.wikipedia.org/w/index.php?oldid=263248026",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386375160",
+        "label": "Earlier result reference · 2013 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.pro-deutschland.de/",
     "results": [
       {
+        "date": "2013-09-22",
         "election": "2013 German federal election",
-        "date": "2013",
         "votes": 73854,
-        "voteShare": 0.17,
+        "voteShare": 0.169,
         "seats": 0,
         "totalSeats": 631,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1386375160",
-        "checkedAt": "2026-12-25"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
   {
     "id": "de-pro-nrw",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-NW"
+    ],
     "nativeName": "Bürgerbewegung pro NRW",
     "englishName": "Pro NRW",
     "abbreviation": "pro NRW",
@@ -99416,7 +100768,7 @@
     "founded": "2007-02-06",
     "dissolved": "2019-03-24",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Markus Beisicht",
     "headquarters": [
       "Düsseldorf"
@@ -99455,7 +100807,19 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "website": "https://pro-nrw.net/"
+    "website": "https://pro-nrw.net/",
+    "results": [
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Germany (PRO NRW)",
+        "votes": 52649,
+        "voteShare": 0.179,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2014/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-progressive-people-s-party",
@@ -99600,6 +100964,16 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=269660898",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
@@ -99608,6 +100982,38 @@
     "qid": "Q2144386",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Rentner_Partei_Deutschland"
+    ],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (RENTNER)",
+        "votes": 212501,
+        "voteShare": 0.807,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 56399,
+        "voteShare": 0.13,
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "votes": 25134,
+        "voteShare": 0.057,
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -99673,6 +101079,16 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · headquarters",
         "url": "https://de.wikipedia.org/w/index.php?oldid=269660898",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
@@ -99680,6 +101096,38 @@
     ],
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Rentner_Partei_Deutschland"
+    ],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (RRP)",
+        "votes": 102174,
+        "voteShare": 0.388,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 100605,
+        "voteShare": 0.232,
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "votes": 8578,
+        "voteShare": 0.02,
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -99794,7 +101242,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Mirko Schmidt",
     "ideologies": [
       "Nationalism"
@@ -99817,12 +101265,28 @@
         "label": "Federal Returning Officer (Germany) · party register, addresses",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · membership evidence, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=57",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · filed party statutes",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/4faa09f2-cf15-4d68-b3f1-920440e452c2/svp.pdf",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2021-01-30",
     "headquarters": [
       "Lommatzsch"
-    ]
+    ],
+    "membership": {
+      "count": 38,
+      "date": "2021-07",
+      "qualifier": "party claim"
+    },
+    "notes": "Section 1.2 of the statutes gives the party a nationwide remit despite its Saxon name."
   },
   {
     "id": "de-schleswig-holstein-farmers-and-farmworkers",
@@ -100028,9 +101492,33 @@
         "label": "Federal Returning Officer (Germany) · party register, founding dates",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · membership evidence, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=62",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "founded": "2021-01-21"
+    "founded": "2021-01-21",
+    "membership": {
+      "count": 70,
+      "date": "2021-07",
+      "qualifier": "party claim"
+    },
+    "results": [
+      {
+        "election": "2022 Saarland state election",
+        "date": "2022-03-27",
+        "scope": "regional",
+        "region": "DE-SL",
+        "votes": 412,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 51,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-10.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-spartacus-league",
@@ -100095,7 +101583,9 @@
   {
     "id": "de-sps",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-SL"
+    ],
     "nativeName": "Sozialdemokratische Partei des Saarlandes",
     "englishName": "Social Democratic Party of Saarland",
     "abbreviation": "SPS",
@@ -100106,7 +101596,7 @@
     "founded": "1946",
     "dissolved": "1956",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Social democracy",
       "Democratic socialism",
@@ -100260,10 +101750,10 @@
     "englishName": "Standing up socially just intelligent party",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Paul Weiler",
     "ideologies": [
       "Left-wing populism",
@@ -100281,14 +101771,30 @@
         "label": "Federal Returning Officer (Germany) · party register, founding dates",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · annual accounts, membership at year-end 2022",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=227",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · removed under § 2(2), first sentence, PartG · no dissolution established",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=227",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "founded": "2018-11-10"
+    "founded": "2018-11-10",
+    "membership": {
+      "count": 8,
+      "date": "2022-12-31"
+    }
   },
   {
     "id": "de-supranational-european-people-s-party-saar",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-SL"
+    ],
     "nativeName": "Übernationale Europäische Volkspartei saar",
     "englishName": "Supranational European People's Party Saar",
     "abbreviation": "ÜEVPS",
@@ -100298,7 +101804,7 @@
     "manualSelectable": true,
     "founded": "1955",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -100628,6 +102134,21 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q34065989",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · membership evidence, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=67",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2017-05-13",
@@ -100638,7 +102159,44 @@
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Die_Grauen_%E2%80%93_F%C3%BCr_alle_Generationen"
     ],
-    "position": "centre-left"
+    "position": "centre-left",
+    "membership": {
+      "count": 135,
+      "date": "2021-07",
+      "qualifier": "approximate"
+    },
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (Die Grauen)",
+        "votes": 71295,
+        "voteShare": 0.191,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 17304,
+        "voteShare": 0.037,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "votes": 10009,
+        "voteShare": 0.022,
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "de-the-grays-gray-panthers",
@@ -100691,6 +102249,16 @@
         "label": "Wikipedia (pl, CC BY-SA 4.0) · headquarters",
         "url": "https://pl.wikipedia.org/w/index.php?oldid=72869029",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387010577",
+        "label": "Earlier result reference · 2005 German federal election",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Trude Unruh",
@@ -100699,14 +102267,14 @@
     ],
     "results": [
       {
+        "date": "2005-09-18",
         "election": "2005 German federal election",
-        "date": "2005",
         "votes": 198601,
         "voteShare": 0.42,
         "seats": 0,
         "totalSeats": 614,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1387010577",
-        "checkedAt": "2026-12-25"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 German federal election",
@@ -100747,6 +102315,36 @@
         "totalSeats": 662,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391982709",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (GRAUE)",
+        "votes": 275866,
+        "voteShare": 0.779,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (GRAUE)",
+        "votes": 112142,
+        "voteShare": 0.414,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (GRAUE)",
+        "votes": 314402,
+        "voteShare": 1.219,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -100761,7 +102359,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Mathias Hummel",
     "ideologies": [
       "Libertarianism",
@@ -100785,12 +102383,21 @@
         "label": "Federal Returning Officer (Germany) · party register, addresses",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · annual accounts, membership at year-end 2022",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=115",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2022-03-18",
     "headquarters": [
       "Feldkirchen-Westerham"
-    ]
+    ],
+    "membership": {
+      "count": 29,
+      "date": "2022-12-31"
+    }
   },
   {
     "id": "de-the-modernity",
@@ -100905,17 +102512,46 @@
         "label": "Federal Returning Officer (Germany) · party register, addresses",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · membership evidence, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=55",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2021-01-23",
     "headquarters": [
       "Berlin"
+    ],
+    "membership": {
+      "count": 450,
+      "date": "2021-07",
+      "qualifier": "more than, party claim"
+    },
+    "results": [
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 3488,
+        "voteShare": 0.008,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
     "id": "de-thp",
     "country": "DE",
-    "regions": [],
+    "regions": [
+      "DE-TH"
+    ],
     "nativeName": "Thüringer Heimatpartei",
     "englishName": "Thuringian Homeland Party",
     "abbreviation": "THP",
@@ -100924,7 +102560,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Timo Pradel",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -100949,6 +102585,21 @@
         "label": "Federal Returning Officer (Germany) · party register, addresses",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Electoral Committee · membership evidence, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=71",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · filed party statutes",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/9ff28122-7700-4215-9417-29cc3bdee67f/thp.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · constituency votes only (549) after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founded": "2020-02-10",
@@ -100956,6 +102607,22 @@
     "qid": "Q135840505",
     "headquarters": [
       "Friedrichroda"
+    ],
+    "membership": {
+      "count": 56,
+      "date": "2021-07",
+      "qualifier": "party claim"
+    },
+    "leaderAsOf": "2025-02-07",
+    "results": [
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -101302,6 +102969,18 @@
     "qid": "Q1451838",
     "wikipedia": [
       "https://de.wikipedia.org/wiki/Frauenpartei"
+    ],
+    "results": [
+      {
+        "date": "1984-06-17",
+        "election": "1984 European Parliament election in Germany (FRAUEN)",
+        "votes": 94463,
+        "voteShare": 0.38,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1984.html",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -411183,6 +412862,1243 @@
         "seats": 0,
         "totalSeats": 45,
         "source": "https://en.wikipedia.org/wiki/2023_Murcian_regional_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-klimaliste-bw",
+    "country": "DE",
+    "regions": [
+      "DE-BW"
+    ],
+    "nativeName": "Klimaliste Baden-Württemberg",
+    "englishName": "Climate List Baden-Württemberg",
+    "abbreviation": "KlimalisteBW",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "2020-09-20",
+    "dissolved": "2022",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Environmentalism"
+    ],
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · KlimalisteBW and its successor",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/baden-wuerttemberg-2026/575062/klimaliste-baden-wuerttemberg/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · political associations, entry 420",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · constituency votes only (3,967) after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-pro-dm",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Pro Deutsche Mitte – Initiative Pro D-Mark",
+    "englishName": "Pro German Centre – Pro Deutschmark Initiative",
+    "abbreviation": "Pro DM",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1998-04-24",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "dissolved": "2007-12-31",
+    "sources": [
+      {
+        "label": "Federal Returning Officer · associations register, entries 347, 469 and 541",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Bundestag · party accounts and dissolution",
+        "url": "https://dserver.bundestag.de/btd/16/084/1608401.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2005-09-18",
+        "election": "2005 German federal election",
+        "votes": 10269,
+        "voteShare": 0.022,
+        "seats": 0,
+        "totalSeats": 614,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-nein-idee",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "NEIN!-Idee",
+    "englishName": "NO! Idea",
+    "abbreviation": "NEIN!",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "2012-04-01",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "dissolved": "2017-04-01",
+    "sources": [
+      {
+        "label": "Federal Returning Officer · associations register, entries 347, 469 and 541",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Hochschule Ludwigsburg · dissolution at Heubach",
+        "url": "https://opus-hslb.bsz-bw.de/frontdoor/deliver/index/docId/680/file/Anlagen.pdf#page=41",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · constituency votes only (290)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-fwd",
+    "country": "DE",
+    "regions": [
+      "DE-BB",
+      "DE-BE"
+    ],
+    "nativeName": "Freie Wähler Deutschland",
+    "englishName": "Free Voters Germany",
+    "abbreviation": "FWD",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "2009-06-07",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "sources": [
+      {
+        "label": "Federal Returning Officer · associations register, entries 347, 469 and 541",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Agency for Civic Education · FWD distinct from FREIE WÄHLER",
+        "url": "https://www.bpb.de/themen/parteien/parteien-in-deutschland/kleinparteien/135181/freie-waehler/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "German Wikipedia contributors · historical organization and two state associations (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Freie_W%C3%A4hler_Deutschland",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 11243,
+        "voteShare": 0.026,
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-graue-panther",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Graue Panther",
+    "englishName": "Grey Panthers",
+    "abbreviation": "Graue Panther",
+    "aliases": [
+      "AGP"
+    ],
+    "formerNames": [
+      "Allianz Graue Panther",
+      "Allianz Graue Panther Deutschland"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Pensioners' interests"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founded": "2008-03-01",
+    "sources": [
+      {
+        "label": "Federal Returning Officer · foundation and name changes in 2013 and 2015",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=154",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, July 2021",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/34df12b4-e16d-4513-b7a3-f0c446b98c06/20210709_Niederschrift_1BWA.pdf#page=70",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · address",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/477203a4-8602-497d-9311-89d9a7c7b78a/anschriftenverzeichnis_parteien.pdf#page=5",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Graue Panther · intergenerational and senior policy",
+        "url": "https://www.grauepanther.info/DIE-PARTEI/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · constituency votes only (961) after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (Graue Panther)",
+        "votes": 76255,
+        "voteShare": 0.204,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-sonstige",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "DIE SONSTIGEN",
+    "englishName": "The Others",
+    "abbreviation": "sonstige",
+    "aliases": [
+      "DIE SONSTIGEN – X"
+    ],
+    "formerNames": [],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "sources": [
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=58",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 constituency nominations",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/wahlbewerber.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · constituency votes only (251) after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-dra",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Dr. Ansay Partei",
+    "englishName": "Dr. Ansay Party",
+    "abbreviation": "DrA",
+    "aliases": [],
+    "formerNames": [],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Direct democracy"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "sources": [
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=60",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Deutsche Apotheker Zeitung · platform, 20 January 2025",
+        "url": "https://www.deutsche-apotheker-zeitung.de/news/artikel/2025/01/20/dr-ansay-kandidiert-fuer-den-bundestag",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-cbd",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Cannabis Bündnis Deutschland",
+    "englishName": "Cannabis Alliance Germany",
+    "abbreviation": "CBD-Partei",
+    "aliases": [
+      "CSC",
+      "CBD",
+      "Cannabis Social Club Partei"
+    ],
+    "formerNames": [
+      "Cannabis Social Club"
+    ],
+    "status": "active",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Cannabis legalization",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "founded": "2024-12",
+    "sources": [
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=37",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "CBD-Partei · national scope, 2025 name change and 2026 campaign",
+        "url": "https://cbd-partei.de/ueber-uns/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Süddeutsche Zeitung · December foundation",
+        "url": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/aschheim-cannabis-social-club-partei-bundestagswahl-lux.DxUibfBZWQCT7NvomBoSBp",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-cbv",
+    "country": "DE",
+    "regions": [
+      "DE-BY"
+    ],
+    "nativeName": "Christliche Bayerische Volkspartei",
+    "englishName": "Christian Bavarian People’s Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "merged",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "1979-06-10",
+        "election": "1979 European Parliament election in Germany (C.B.V.)",
+        "votes": 45311,
+        "voteShare": 0.163,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1979.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      },
+      {
+        "label": "German Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://de.wikipedia.org/wiki/Christliche_Bayerische_Volkspartei"
+      }
+    ],
+    "coverageNote": "Rejoined the Bavaria Party in December 1988.",
+    "abbreviation": "C.B.V.",
+    "founded": "1975",
+    "dissolved": "1988-12"
+  },
+  {
+    "id": "de-greens-1979",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Sonstige Politische Vereinigung DIE GRÜNEN",
+    "englishName": "The Greens (1979 European election list)",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "1979-06-10",
+        "election": "1979 European Parliament election in Germany (DIE GRÜNEN)",
+        "votes": 893683,
+        "voteShare": 3.209,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1979.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "The 1979 electoral association preceded the federal party founded in 1980.",
+    "abbreviation": "DIE GRÜNEN"
+  },
+  {
+    "id": "de-arb-europa",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Für das Europa der Arbeitnehmer/innen und der Demokratie",
+    "englishName": "For a Europe of Workers and Democracy",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (ARB.)",
+        "votes": 10377,
+        "voteShare": 0.037,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "European election participation is documented. Present activity has not been verified.",
+    "abbreviation": "ARB."
+  },
+  {
+    "id": "de-pead",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Plattform Europa der ArbeitnehmerInnen und Demokratie",
+    "englishName": "Platform for a Europe of Workers and Democracy",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (PEAD)",
+        "votes": 12992,
+        "voteShare": 0.037,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "European election participation is documented. Present activity has not been verified.",
+    "abbreviation": "PEAD"
+  },
+  {
+    "id": "de-unabhaengige-kandidaten",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Bürgeraktion zur Aufstellung von unabhängigen Direktkandidaten",
+    "englishName": "Citizens’ Initiative to Nominate Independent Constituency Candidates",
+    "aliases": [
+      "Unabhängige Kandidaten"
+    ],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (Unabhängige Kandidaten)",
+        "votes": 70301,
+        "voteShare": 0.273,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "European election participation is documented. Present activity has not been verified."
+  },
+  {
+    "id": "de-generationspartei",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "DIE GRAUEN – Generationspartei",
+    "englishName": "The Greys – Generations Party",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (DIE GRAUEN)",
+        "votes": 57775,
+        "voteShare": 0.219,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "European election participation is documented. Present activity has not been verified."
+  },
+  {
+    "id": "de-volksentscheide",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "FÜR VOLKSENTSCHEIDE",
+    "englishName": "For Referendums",
+    "aliases": [
+      "Gerechtigkeit braucht Bürgerrechte – Wir danken für Ihr Vertrauen!"
+    ],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (VOLKSENTSCHEIDE)",
+        "votes": 39996,
+        "voteShare": 0.152,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "European election participation is documented. Present activity has not been verified."
+  },
+  {
+    "id": "de-newropeans",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Newropeans",
+    "englishName": "Newropeans",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (Newropeans)",
+        "votes": 14708,
+        "voteShare": 0.056,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "European election participation is documented. Present activity has not been verified."
+  },
+  {
+    "id": "de-partei-fuer-die-tiere",
+    "country": "DE",
+    "regions": [],
+    "nativeName": "Partei für die Tiere Deutschland",
+    "englishName": "Party for the Animals Germany",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#627487",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "ideologies": [],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (PARTEI FÜR DIE TIERE)",
+        "votes": 85809,
+        "voteShare": 0.229,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ],
+    "coverageNote": "European election participation is documented. Present activity has not been verified."
+  },
+  {
+    "id": "de-gartenpartei",
+    "country": "DE",
+    "regions": [
+      "DE-ST"
+    ],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "active",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Gartenpartei",
+    "englishName": "Garden Party",
+    "abbreviation": "Gartenpartei",
+    "formerNames": [
+      "Magdeburger Gartenpartei"
+    ],
+    "founded": "2013-08-07",
+    "leader": "Roland Zander",
+    "leaderAsOf": "2026-12-26",
+    "ideologies": [
+      "Environmentalism",
+      "Localism"
+    ],
+    "notes": "Founded to protect allotment gardens in Magdeburg. The party adopted its current name in 2017.",
+    "sources": [
+      {
+        "label": "Gartenpartei · founding meeting",
+        "url": "https://gartenpartei.eu/gruendung-2013/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Gartenpartei · executive board",
+        "url": "https://gartenpartei.eu/vorstand/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Gartenpartei · statutes §1",
+        "url": "https://gartenpartei.eu/satzung/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · Federal Electoral Committee · recognition and membership",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=20",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/sachsen-anhalt-2026/580162/gartenpartei/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Saxony-Anhalt state election",
+        "date": "2026-09-06",
+        "scope": "regional",
+        "region": "DE-ST",
+        "votes": 7479,
+        "voteShare": 0.6,
+        "seats": 0,
+        "totalSeats": 83,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 7611,
+        "voteShare": 0.016,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "votes": 5617,
+        "voteShare": 0.012,
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-gartenpartei-ffm",
+    "country": "DE",
+    "regions": [
+      "DE-HE"
+    ],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Gartenpartei Frankfurt am Main",
+    "englishName": "Frankfurt am Main Garden Party",
+    "abbreviation": "Gartenpartei Ffm",
+    "founded": "2019-12-14",
+    "leader": "Tilo Schwichtenberg",
+    "leaderAsOf": "2019-12-14",
+    "ideologies": [
+      "Environmentalism",
+      "Localism"
+    ],
+    "notes": "The filed statutes specify Hesse. Current activity is unconfirmed.",
+    "sources": [
+      {
+        "label": "Federal Returning Officer · filed party statutes",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/97541b47-6678-452f-8dc8-a799e82f14da/gartenpartei_ffm.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · party register · founding date",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=152",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-wfg",
+    "country": "DE",
+    "regions": [
+      "DE-HH"
+    ],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "active",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Die Wahl – Für Frieden und soziale Gerechtigkeit",
+    "englishName": "The Choice for Peace and Social Justice",
+    "abbreviation": "DieWahl - WFG",
+    "founded": "2024",
+    "ideologies": [
+      "Peace movement",
+      "Social justice"
+    ],
+    "notes": "Hamburg electoral association founded by former members of Die Linke.",
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/hamburg-2025/558594/die-wahl-fur-frieden-und-soziale-gerechtigkeit/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2025 Hamburg state election",
+        "date": "2025-03-02",
+        "scope": "regional",
+        "region": "DE-HH",
+        "votes": 7259,
+        "voteShare": 0.2,
+        "seats": 0,
+        "totalSeats": 121,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-2.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-wld",
+    "country": "DE",
+    "regions": [],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "active",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Wir Leben Demokratie",
+    "englishName": "We Live Democracy",
+    "abbreviation": "WLD",
+    "founded": "2026-01-15",
+    "ideologies": [
+      "Localism",
+      "Participatory democracy"
+    ],
+    "notes": "The party grew out of a local electoral association in Mecklenburg-Western Pomerania. Its statutes provide for activity throughout Germany.",
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580586/wir-leben-demokratie/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "WLD · founding announcement",
+        "url": "https://wirlebendemokratie.org/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "WLD · statutes",
+        "url": "https://wirlebendemokratie.org/satzung/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Mecklenburg-Western Pomerania state election",
+        "date": "2026-09-20",
+        "scope": "regional",
+        "region": "DE-MV",
+        "votes": 1251,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 71,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-13.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-team-freiheit",
+    "country": "DE",
+    "regions": [],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "active",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Team Freiheit",
+    "englishName": "Team Freedom",
+    "abbreviation": "Team Freiheit",
+    "founded": "2025",
+    "leader": "Thomas Kemmerich",
+    "leaderAsOf": "2026-08-24",
+    "founders": [
+      "Frauke Petry"
+    ],
+    "ideologies": [
+      "Libertarianism"
+    ],
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580584/team-freiheit/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Mecklenburg-Western Pomerania state election",
+        "date": "2026-09-20",
+        "scope": "regional",
+        "region": "DE-MV",
+        "votes": 2551,
+        "voteShare": 0.3,
+        "seats": 0,
+        "totalSeats": 71,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-13.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-handwerker",
+    "country": "DE",
+    "regions": [],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "active",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Handwerker Partei Deutschland",
+    "englishName": "Craftspeople’s Party of Germany",
+    "abbreviation": "Handwerker Partei Deutschland",
+    "founded": "2023",
+    "founders": [
+      "Birger Gröning"
+    ],
+    "leader": "Birger Gröning",
+    "leaderAsOf": "2026-01-17",
+    "ideologies": [
+      "Small business interests"
+    ],
+    "notes": "Founded in Thuringia. The Mecklenburg-Western Pomerania branch formed in February 2025.",
+    "sources": [
+      {
+        "label": "Federal Returning Officer · filed party statutes",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a0f015ad-e5cf-4709-8611-5f7efb48ef89/handwerkerpartei_deutschland.pdf",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580581/handwerker-partei-deutschland/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Mecklenburg-Western Pomerania state election",
+        "date": "2026-09-20",
+        "scope": "regional",
+        "region": "DE-MV",
+        "votes": 4797,
+        "voteShare": 0.5,
+        "seats": 0,
+        "totalSeats": 71,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-13.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-pdr",
+    "country": "DE",
+    "regions": [],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "active",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Partei der Rentner",
+    "englishName": "Pensioners’ Party",
+    "abbreviation": "PDR",
+    "founded": "2023",
+    "ideologies": [
+      "Pensioners' interests",
+      "Direct democracy"
+    ],
+    "notes": "Founded in Tübingen in 2023. Distinct from Rentner Partei Deutschland.",
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/baden-wuerttemberg-2026/575074/partei-der-rentner/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2026 Baden-Württemberg state election",
+        "date": "2026-03-08",
+        "scope": "regional",
+        "region": "DE-BW",
+        "votes": 9017,
+        "voteShare": 0.2,
+        "seats": 0,
+        "totalSeats": 157,
+        "source": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/endgueltiges-ergebnis-der-landtagswahl-2026",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-bunt-saar",
+    "country": "DE",
+    "regions": [
+      "DE-SL"
+    ],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "bunt.saar – sozial-ökologische liste",
+    "englishName": "Colourful Saar – Social Ecological List",
+    "abbreviation": "bunt.saar",
+    "founded": "2021",
+    "ideologies": [
+      "Environmentalism",
+      "Social justice"
+    ],
+    "position": "left",
+    "notes": "Saarland electoral association. Current activity after the 2022 election is unconfirmed.",
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/saarland-2022/505328/bunt-saar-sozial-oekologische-liste/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2022 Saarland state election",
+        "date": "2022-03-27",
+        "scope": "regional",
+        "region": "DE-SL",
+        "votes": 6216,
+        "voteShare": 1.4,
+        "seats": 0,
+        "totalSeats": 51,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-10.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-klimaliste-he",
+    "country": "DE",
+    "regions": [
+      "DE-HE"
+    ],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Wählerliste Klimaliste Hessen",
+    "englishName": "Hesse Climate Electoral List",
+    "abbreviation": "KLIMALISTE WÄHLERLISTE",
+    "ideologies": [
+      "Environmentalism",
+      "Climate justice"
+    ],
+    "notes": "Independent electoral list of the Klimaliste Hessen association in 2023. Current activity as a list is unconfirmed.",
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/hessen-2023/539448/waehlerliste-klimaliste-hessen/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2023 Hesse state election",
+        "date": "2023-10-08",
+        "scope": "regional",
+        "region": "DE-HE",
+        "votes": 6212,
+        "voteShare": 0.2,
+        "seats": 0,
+        "totalSeats": 133,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-6.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-plus-bb",
+    "country": "DE",
+    "regions": [
+      "DE-BB"
+    ],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Plus Brandenburg",
+    "englishName": "Plus Brandenburg",
+    "abbreviation": "Plus",
+    "founded": "2023-11",
+    "ideologies": [
+      "Environmentalism",
+      "Direct democracy"
+    ],
+    "notes": "Joint list of the Brandenburg branches of the Pirates, ÖDP and Volt for the 2024 state election. Continuing activity as a joint list is unconfirmed.",
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/brandenburg-2024/551509/plus-brandenburg/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2024 Brandenburg state election",
+        "date": "2024-09-22",
+        "scope": "regional",
+        "region": "DE-BB",
+        "votes": 13584,
+        "voteShare": 0.9,
+        "seats": 0,
+        "totalSeats": 88,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-12.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "de-neo",
+    "country": "DE",
+    "regions": [],
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "neo. Wohlstand für alle",
+    "englishName": "neo. Prosperity for All",
+    "abbreviation": "neo",
+    "founded": "2020-12",
+    "ideologies": [
+      "Direct democracy",
+      "Universal basic income"
+    ],
+    "notes": "Contested the 2022 North Rhine-Westphalia election. Current activity is unconfirmed.",
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/nordrhein-westfalen-2022/507345/neo-wohlstand-fuer-alle/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "2022 North Rhine-Westphalia state election",
+        "date": "2022-05-15",
+        "scope": "regional",
+        "region": "DE-NW",
+        "votes": 2192,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 195,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
         "checkedAt": "2026-12-26"
       }
     ]

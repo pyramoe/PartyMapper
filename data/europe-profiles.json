@@ -11584,8 +11584,9 @@
       ],
       "organizationType": "political party",
       "membership": {
-        "date": "2024-12-31",
-        "count": 434
+        "count": 576,
+        "date": "2025-01",
+        "qualifier": "party claim"
       }
     }
   },
@@ -11793,8 +11794,9 @@
       ],
       "organizationType": "political party in Germany",
       "membership": {
-        "date": "2024-12-31",
-        "count": 292
+        "count": 294,
+        "date": "2025-01",
+        "qualifier": "party claim"
       },
       "aliases": [
         "Social Equality Party",
@@ -15876,8 +15878,9 @@
       ],
       "organizationType": "political party in Germany",
       "membership": {
-        "date": "2024-12-31",
-        "count": 1001
+        "count": 1000,
+        "date": "2025-01",
+        "qualifier": "more than, party claim"
       }
     }
   },
@@ -15893,8 +15896,8 @@
       ],
       "organizationType": "political party",
       "membership": {
-        "date": "2022-12-31",
-        "count": 78
+        "count": 859,
+        "date": "2023-12-31"
       },
       "aliases": [
         "Germany Alliance"
@@ -16008,8 +16011,9 @@
       ],
       "organizationType": "political party in Germany",
       "membership": {
-        "date": "2024-12-31",
-        "count": 669
+        "count": 600,
+        "date": "2025-01",
+        "qualifier": "more than, party claim"
       },
       "aliases": [
         "Menschliche Welt - für das Wohl und Glücklichsein aller"
@@ -16114,8 +16118,9 @@
       ],
       "organizationType": "political party in Germany",
       "membership": {
-        "date": "2024-12-31",
-        "count": 967
+        "count": 971,
+        "date": "2025-01",
+        "qualifier": "party claim"
       },
       "wikipedia": [
         "https://de.wikipedia.org/wiki/V-Partei%C2%B3"
@@ -68751,5 +68756,387 @@
     "fields": {
       "organizationType": "electoral alliance"
     }
+  },
+  "de-klimaliste-bw": {
+    "fields": {
+      "organizationType": "political party",
+      "successors": [
+        "Klimaliste Deutschland (Baden-Württemberg)"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · KlimalisteBW and its successor",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/baden-wuerttemberg-2026/575062/klimaliste-baden-wuerttemberg/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-pro-dm": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Federal Returning Officer · associations register, entries 347, 469 and 541",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-nein-idee": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Federal Returning Officer · associations register, entries 347, 469 and 541",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-fwd": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Berlin"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Federal Returning Officer · associations register, entries 347, 469 and 541",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-graue-panther": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Berlin"
+      ],
+      "membership": {
+        "count": 350,
+        "date": "2021-07-09",
+        "qualifier": "more than, party claim"
+      },
+      "website": "https://www.grauepanther.info/"
+    },
+    "sources": [
+      {
+        "label": "Federal Returning Officer · foundation and name changes in 2013 and 2015",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf#page=154",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-sonstige": {
+    "fields": {
+      "organizationType": "political party",
+      "membership": {
+        "count": 148,
+        "date": "2025-01",
+        "qualifier": "more than, party claim"
+      }
+    },
+    "sources": [
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=58",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-dra": {
+    "fields": {
+      "organizationType": "political party",
+      "membership": {
+        "count": 700,
+        "date": "2025-01",
+        "qualifier": "more than, party claim"
+      }
+    },
+    "sources": [
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=60",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-cbd": {
+    "fields": {
+      "organizationType": "political party",
+      "membership": {
+        "count": 42,
+        "date": "2025-01",
+        "qualifier": "party claim"
+      },
+      "website": "https://cbd-partei.de/"
+    },
+    "sources": [
+      {
+        "label": "Federal Electoral Committee · recognition and reported membership, January 2025",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf#page=37",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-cbv": {
+    "fields": {
+      "organizationType": "political party",
+      "successors": [
+        "Bayernpartei"
+      ],
+      "splitFrom": [
+        "Bayernpartei"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-greens-1979": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-arb-europa": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-pead": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-unabhaengige-kandidaten": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-generationspartei": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-volksentscheide": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-newropeans": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-partei-fuer-die-tiere": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Die Bundeswahlleiterin · European election list names and participation, pp. 44–46",
+        "url": "https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44"
+      }
+    ]
+  },
+  "de-gartenpartei": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Magdeburg"
+      ],
+      "membership": {
+        "count": 361,
+        "date": "2025-01"
+      },
+      "website": "https://gartenpartei.eu/"
+    },
+    "sources": [
+      {
+        "label": "Gartenpartei · founding meeting",
+        "url": "https://gartenpartei.eu/gruendung-2013/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-gartenpartei-ffm": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Frankfurt am Main"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Federal Returning Officer · filed party statutes",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/97541b47-6678-452f-8dc8-a799e82f14da/gartenpartei_ffm.pdf",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-wfg": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/hamburg-2025/558594/die-wahl-fur-frieden-und-soziale-gerechtigkeit/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-wld": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Plau am See"
+      ],
+      "website": "https://wirlebendemokratie.org/"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580586/wir-leben-demokratie/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-team-freiheit": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580584/team-freiheit/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-handwerker": {
+    "fields": {
+      "organizationType": "political party",
+      "headquarters": [
+        "Gotha"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Federal Returning Officer · filed party statutes",
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a0f015ad-e5cf-4709-8611-5f7efb48ef89/handwerkerpartei_deutschland.pdf",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-pdr": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/baden-wuerttemberg-2026/575074/partei-der-rentner/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-bunt-saar": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/saarland-2022/505328/bunt-saar-sozial-oekologische-liste/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-klimaliste-he": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/hessen-2023/539448/waehlerliste-klimaliste-hessen/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-plus-bb": {
+    "fields": {
+      "organizationType": "electoral list"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/brandenburg-2024/551509/plus-brandenburg/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  "de-neo": {
+    "fields": {
+      "organizationType": "political party"
+    },
+    "sources": [
+      {
+        "label": "Federal Agency for Civic Education · state election profile",
+        "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/nordrhein-westfalen-2022/507345/neo-wohlstand-fuer-alle/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   }
 }

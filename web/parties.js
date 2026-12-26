@@ -93,6 +93,10 @@ const REGIONAL_PARLIAMENT_RULES = {
 // A territory whose list shows the seats and results of its own parliament.
 const parliamentRule = (territory) => {
   const id = String(territory?.id ?? "").toUpperCase();
+  if (/^DE-[A-Z]{2}$/.test(id)) return {
+    election: (entry) => entry.scope === "regional" && entry.region === id,
+    chamber: (entry) => entry.region === id,
+  };
   if (isAssembly(id)) return { election: (entry) => entry.assembly === id, chamber: (entry) => assemblyOf(entry) === id };
   const rule = REGIONAL_PARLIAMENT_RULES[id];
   return rule ? { election: (entry) => rule.election.test(String(entry.election ?? "")), chamber: (entry) => rule.chamber.test(String(entry.chamber ?? "")) } : null;

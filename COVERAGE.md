@@ -1,5 +1,17 @@
 # Party data coverage
 
+## Germany, 26 December 2026
+
+The assembled catalog has 377 German profiles, up from 349, with 1,191 result rows. All 377 have sources. Of those profiles, 333 have founding dates, 334 have ideology labels, 104 have membership figures and 195 have election results. These counts include historical organizations, lists and caucuses. A missing result or membership figure does not mean zero.
+
+The new reconciliation covers 739 result rows in 32 elections.
+
+- All ten [European elections from 1979 through 2024](https://bundeswahlleiterin.de/europawahlen/2024/publikationen.html) account for 251 party and list results. The first three seat totals include the Berlin delegates. The 1979 Green electoral association, the later party, the historical PDS and the similarly named current organizations retain separate identities. The [official name index, pp. 44–46](https://bundeswahlleiterin.de/dam/jcr/0872e1f8-935a-45d6-a0f1-a3352fb4bc69/ew_ergebnisse_gesamt.pdf#page=44) links former labels to the appropriate elections.
+- Six [Bundestag elections from 2005 through 2025](https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html) account for 211 party results, including 26 constituency-only entries without second votes. The [2021 results](https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html) reflect the 2024 partial repeat in Berlin. Election-day seats stay separate from later faction counts. The 2005 Left list is counted once, and Freie Wähler Deutschland in 2009 is distinct from FREIE WÄHLER.
+- The most recent [state elections](https://www.bundeswahlleiterin.de/service/landtagswahlen.html) supply 277 statewide results in all 16 Länder. The final state reports for [Berlin](https://www.wahlen-berlin.de/wahlen/BE2026/Afspraes/agh/ergebnisse.html), [Baden-Württemberg](https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/endgueltiges-ergebnis-der-landtagswahl-2026) and [Rhineland-Palatinate](https://www.wahlen.rlp.de/fileadmin/wahlen.rlp.de/dokumente-wahlen/ltw/PDF/Bekanntmachung_Endergebnis_2026/LW2026_Bekanntmachung_Endergebnis_UEbersicht_1c.pdf) take precedence over conflicting summaries. Multiple votes per elector can contribute to the totals in Bavaria, Bremen and Hamburg.
+
+[Committee minutes](https://www.bundeswahlleiterin.de/dam/jcr/56ccdebe-6026-4259-9606-a72e45764f2a/20250114_niederschrift_1bwa.pdf) and the [federal register](https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf) support dated membership observations, name changes and status decisions. Removal from the register alone does not establish dissolution. Activity remains uncertain for several lists, including Plus Brandenburg and neo. Earlier Bundestag and state cycles, individual constituency returns, municipal lists and profile metadata remain incomplete.
+
 ## Swedish Socialist Party hammer, 26 December 2026
 
 Socialistiska partiet (se-socialist-party) uses the white hammer from the existing PPDB flag on its party red. Artwork attribution and party coverage are unchanged.

@@ -1223,32 +1223,93 @@
     "results": [
       {
         "date": "2019-05-26",
-        "election": "2019 European Parliament election in Germany",
-        "voteShare": 5.5,
+        "election": "2019 European Parliament election in Germany (DIE LINKE)",
+        "voteShare": 5.498,
         "seats": 5,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany"
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "votes": 2056049,
+        "totalSeats": 96,
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in Germany",
-        "voteShare": 2.74,
+        "votes": 1091586,
+        "voteShare": 2.742,
         "seats": 3,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany"
-      },
-      {
-        "date": "2025-02-23",
-        "election": "Parliamentary election",
-        "voteShare": 8.77,
-        "seats": 64,
-        "source": "https://www.atlaselections.com/explore/countries/germany/elections",
-        "votes": 4356532
+        "totalSeats": 96,
+        "source": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2025-02-23",
         "election": "2025 German federal election",
-        "voteShare": 8.77,
-        "seats": 58,
-        "source": "https://en.wikipedia.org/wiki/2025_German_federal_election"
+        "votes": 4356532,
+        "voteShare": 8.775,
+        "seats": 64,
+        "totalSeats": 630,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (DIE LINKE)",
+        "votes": 1969239,
+        "voteShare": 7.478,
+        "seats": 8,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Germany (DIE LINKE)",
+        "votes": 2168455,
+        "voteShare": 7.387,
+        "seats": 7,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2014/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 2255864,
+        "voteShare": 4.872,
+        "seats": 39,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 5155933,
+        "voteShare": 11.888,
+        "seats": 76,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "votes": 3755699,
+        "voteShare": 8.589,
+        "seats": 64,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "votes": 4297270,
+        "voteShare": 9.238,
+        "seats": 69,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -1267,6 +1328,48 @@
       {
         "url": "https://en.wikipedia.org/wiki/2025_German_federal_election",
         "label": "Wikipedia (CC BY-SA 4.0) · 2025 second votes"
+      },
+      {
+        "label": "Previous European election source (2019)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany",
+        "label": "Earlier result reference · 2024 European Parliament election in Germany"
+      },
+      {
+        "label": "Federal Returning Officer · 2024 European Parliament election in Germany · final votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.atlaselections.com/explore/countries/germany/elections",
+        "label": "Earlier result reference · Parliamentary election"
+      },
+      {
+        "label": "Federal Returning Officer · 2025 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "quality": "verified",
@@ -10055,20 +10158,160 @@
     "affiliations": [],
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in Germany",
-        "voteShare": 0.05,
+        "election": "2026 Berlin state election",
+        "date": "2026-09-20",
+        "scope": "regional",
+        "region": "DE-BE",
+        "votes": 2051,
+        "voteShare": 0.1,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany",
-        "votes": 20396
+        "totalSeats": 153,
+        "source": "https://www.wahlen-berlin.de/wahlen/BE2026/Afspraes/agh/ergebnisse.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2024 Brandenburg state election",
+        "date": "2024-09-22",
+        "scope": "regional",
+        "region": "DE-BB",
+        "votes": 1021,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 88,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-12.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in Germany",
-        "voteShare": 0.04,
+        "votes": 14951,
+        "voteShare": 0.038,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany",
-        "votes": 14951
+        "totalSeats": 96,
+        "source": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2023 Hesse state election",
+        "date": "2023-10-08",
+        "scope": "regional",
+        "region": "DE-HE",
+        "votes": 2229,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 133,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-6.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2022 North Rhine-Westphalia state election",
+        "date": "2022-05-15",
+        "scope": "regional",
+        "region": "DE-NW",
+        "votes": 3049,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 195,
+        "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in Germany (DKP)",
+        "voteShare": 0.055,
+        "seats": 0,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2019/ergebnisse/bund-99.html",
+        "votes": 20396,
+        "totalSeats": 96,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2014-05-25",
+        "election": "2014 European Parliament election in Germany (DKP)",
+        "votes": 25147,
+        "voteShare": 0.086,
+        "seats": 0,
+        "totalSeats": 96,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2014/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-06-07",
+        "election": "2009 European Parliament election in Germany (DKP)",
+        "votes": 25615,
+        "voteShare": 0.097,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (DKP)",
+        "votes": 37160,
+        "voteShare": 0.144,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1989-06-18",
+        "election": "1989 European Parliament election in Germany (DKP)",
+        "votes": 57704,
+        "voteShare": 0.205,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1989.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1979-06-10",
+        "election": "1979 European Parliament election in Germany (DKP)",
+        "votes": 112055,
+        "voteShare": 0.402,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1979.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-26",
+        "election": "2021 German federal election",
+        "votes": 14957,
+        "voteShare": 0.032,
+        "seats": 0,
+        "totalSeats": 735,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-09-27",
+        "election": "2009 German federal election",
+        "votes": 1894,
+        "voteShare": 0.004,
+        "seats": 0,
+        "totalSeats": 622,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-09-22",
+        "election": "2013 German federal election",
+        "seats": 0,
+        "totalSeats": 631,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-24",
+        "election": "2017 German federal election",
+        "votes": 11558,
+        "voteShare": 0.025,
+        "seats": 0,
+        "totalSeats": 709,
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -10107,6 +10350,39 @@
       {
         "url": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/europawahl-2024/42_24_endgueltiges-ergebnis.html",
         "label": "Federal Returning Officer · European election results",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Previous European election source (2019)",
+        "url": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_Germany"
+      },
+      {
+        "label": "Federal Returning Officer · 2021 German federal election · final second votes and seats after the partial Berlin repeat on 11 February 2024",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2021/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Germany",
+        "label": "Earlier result reference · 2024 European Parliament election in Germany"
+      },
+      {
+        "label": "Federal Returning Officer · 2024 European Parliament election in Germany · final votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/europawahlen/2024/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2009 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2009.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2013 German federal election · constituency votes only (1,699)",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2013/ergebnisse/bund-99.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
         "checkedAt": "2026-12-26"
       }
     ],
@@ -51650,6 +51926,11 @@
         "label": "Wikipedia (pt, CC BY-SA 4.0) · founders",
         "url": "https://pt.wikipedia.org/w/index.php?oldid=71341751",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Federal Returning Officer · 2005 German federal election · final second votes and seats",
+        "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "wikipedia": [
@@ -51690,14 +51971,14 @@
     ],
     "results": [
       {
-        "election": "2005 German federal election",
         "date": "2005-09-18",
-        "voteShare": 8.7,
-        "votes": 3764168,
+        "election": "2005 German federal election",
+        "votes": 4118194,
+        "voteShare": 8.709,
         "seats": 54,
         "totalSeats": 614,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392222164",
-        "checkedAt": "2026-12-24"
+        "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2005.html",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 German federal election",
@@ -51740,6 +52021,36 @@
         "totalSeats": 400,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392222164",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "date": "1994-06-12",
+        "election": "1994 European Parliament election in Germany (PDS)",
+        "votes": 1670316,
+        "voteShare": 4.717,
+        "seats": 0,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1994.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1999-06-13",
+        "election": "1999 European Parliament election in Germany (PDS)",
+        "votes": 1567745,
+        "voteShare": 5.794,
+        "seats": 6,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/1999.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2004-06-13",
+        "election": "2004 European Parliament election in Germany (PDS)",
+        "votes": 1579109,
+        "voteShare": 6.124,
+        "seats": 7,
+        "totalSeats": 99,
+        "source": "https://bundeswahlleiterin.de/europawahlen/2004.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",

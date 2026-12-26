@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Germany, 26 December 2026
+
+Added 28 German profiles and reconciled party results for all ten European elections, the six Bundestag elections since 2005 and the latest election in each Land. Preserved previous references, dated membership claims and existing party IDs. Corrected state eligibility using party statutes and distinguished the two Gartenpartei records, the two climate lists in Baden-Württemberg and the historical NPD from the later party using that name.
+
+German state pickers now use the selected Land's returns. Federal ranking excludes state results, including legacy records with no region code. The regression tests check the assembled catalog after alias resolution, including DKP and Die Linke, against 32 sets of official vote and seat totals. They also check eligibility across state lines. See COVERAGE.md for outstanding historical and profile gaps.
+
+The import preview reported no changes. Regenerated the catalog report. After resolving the DKP merge, profile formatting and membership conflicts, all 328 unit tests and the Pages build passed on the integrated branch. The first browser run lost Chromium in the organization suite and timed out launching the remaining suites. The standalone organization check and four subsequent full runs passed all applicable checks, including 9/9 suites with isolated profiles and remote requests blocked. After the Spain and raster artwork updates landed upstream, the German changes were reapplied unchanged and the combined tree passed 335 unit tests and the Pages build.
+
 ## Swedish Socialist Party hammer, 26 December 2026
 
 Set white logo contrast for Sweden’s Socialistiska partiet (1929–1948). Browser pixel checks confirmed that the hammer stays white after the red flag field is removed.
