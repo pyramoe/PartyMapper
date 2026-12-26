@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Nordic ballot and council results, 26 December 2026
+
+Added an offline election browser to the party details for Denmark, Finland, Iceland, Norway, Åland, the Faroe Islands and Greenland. The 69 tables include 4,771 result rows. The country totals and their component areas are separate views. The browser loads them on demand, with searchable names, votes, shares, seats and links to the underlying figures. Expanded local histories and updated 118 existing records across these jurisdictions. Added 32 Norwegian party, group and electoral list records. Oslo and Møre og Romsdal split from the remainder of Norway and inherit earlier region picks. The Sámi Parliament remains a separate layer.
+
+Regression checks cover valid votes, council counts, seat totals, Norwegian boundaries and opening Helsinki results offline. Earlier Sámi elections and most Faroese local lists still need research. See COVERAGE.md for sources and limits.
+
 ## Oman and the Arabian Gulf, 26 December 2026
 
 Moved the four existing Omani records with cross-border coverage to the transnational catalog and retained their saved IDs. Added the Arab Action Party in Oman and Kuwait’s People’s Union Party. The combined catalog gained 16 selectable historical records across five countries. The transnational loader now carries shared aliases into country searches. Tests check the full country matrix, historical status, automatic fill exclusion, Arabic and English searches, and shared local artwork.

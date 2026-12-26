@@ -22,6 +22,21 @@
     "quality": "source-checked",
     "sources": [
       {
+        "url": "https://kvf.fo/valurslit/",
+        "label": "Kringvarp Føroya · Kommunuval 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-10.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Klaksvíkar kommuna",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-24.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Tórshavnar kommuna",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "url": "https://kvf.fo/valurslit/lv2026/data/sum-57.pdf",
         "label": "Kringvarp Føroya final results"
       },
@@ -444,7 +459,30 @@
     ],
     "governmentRole": "main-government",
     "leader": "Beinir Johannesen",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2024-11-12",
+        "chamber": "Municipal councils",
+        "ballot": "Fólkaflokkurin",
+        "source": "https://kvf.fo/valurslit/",
+        "seatsSource": "https://kvf.fo/valurslit/",
+        "rows": [
+          {
+            "area": "Klaksvíkar kommuna",
+            "votes": 1396,
+            "validVotes": 3578,
+            "seats": 5
+          },
+          {
+            "area": "Tórshavnar kommuna",
+            "votes": 1899,
+            "validVotes": 13482,
+            "seats": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "fo-sambandsflokkurin",
@@ -465,6 +503,21 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://kvf.fo/valurslit/",
+        "label": "Kringvarp Føroya · Kommunuval 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-10.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Klaksvíkar kommuna",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-24.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Tórshavnar kommuna",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://kvf.fo/valurslit/lv2026/data/sum-57.pdf",
         "label": "Kringvarp Føroya final results"
@@ -1004,7 +1057,30 @@
     ],
     "governmentRole": "government",
     "leader": "Bárður á Steig Nielsen (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2024-11-12",
+        "chamber": "Municipal councils",
+        "ballot": "Sambandsflokkurin",
+        "source": "https://kvf.fo/valurslit/",
+        "seatsSource": "https://kvf.fo/valurslit/",
+        "rows": [
+          {
+            "area": "Klaksvíkar kommuna",
+            "votes": 736,
+            "validVotes": 3578,
+            "seats": 2
+          },
+          {
+            "area": "Tórshavnar kommuna",
+            "votes": 1315,
+            "validVotes": 13482,
+            "seats": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "fo-javnadarflokkurin",
@@ -1022,6 +1098,21 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://kvf.fo/valurslit/",
+        "label": "Kringvarp Føroya · Kommunuval 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-10.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Klaksvíkar kommuna",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-24.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Tórshavnar kommuna",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://kvf.fo/valurslit/lv2026/data/sum-57.pdf",
         "label": "Kringvarp Føroya final results"
@@ -1484,7 +1575,30 @@
     ],
     "governmentRole": "government",
     "leader": "Aksel V. Johannesen (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2024-11-12",
+        "chamber": "Municipal councils",
+        "ballot": "Javnaðarflokkurin",
+        "source": "https://kvf.fo/valurslit/",
+        "seatsSource": "https://kvf.fo/valurslit/",
+        "rows": [
+          {
+            "area": "Klaksvíkar kommuna",
+            "votes": 485,
+            "validVotes": 3578,
+            "seats": 1
+          },
+          {
+            "area": "Tórshavnar kommuna",
+            "votes": 2463,
+            "validVotes": 13482,
+            "seats": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "fo-sjalvstyri",
@@ -1505,6 +1619,16 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://kvf.fo/valurslit/",
+        "label": "Kringvarp Føroya · Kommunuval 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-10.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Klaksvíkar kommuna",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://kvf.fo/valurslit/lv2026/data/sum-57.pdf",
         "label": "Kringvarp Føroya final results"
@@ -2017,7 +2141,24 @@
     ],
     "governmentRole": "opposition",
     "leader": "Sámal Petur í Grund (acting)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2024-11-12",
+        "chamber": "Municipal councils",
+        "ballot": "Sjálvstýri",
+        "source": "https://kvf.fo/valurslit/",
+        "seatsSource": "https://kvf.fo/valurslit/",
+        "rows": [
+          {
+            "area": "Klaksvíkar kommuna",
+            "votes": 302,
+            "validVotes": 3578,
+            "seats": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "fo-tjodveldi",
@@ -2044,6 +2185,21 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://kvf.fo/valurslit/",
+        "label": "Kringvarp Føroya · Kommunuval 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-10.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Klaksvíkar kommuna",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-24.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Tórshavnar kommuna",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://kvf.fo/valurslit/lv2026/data/sum-57.pdf",
         "label": "Kringvarp Føroya final results"
@@ -2409,7 +2565,30 @@
     ],
     "governmentRole": "main-opposition",
     "leader": "Sirið Stenberg",
-    "leaderAsOf": "2026-12-18"
+    "leaderAsOf": "2026-12-18",
+    "localResults": [
+      {
+        "date": "2024-11-12",
+        "chamber": "Municipal councils",
+        "ballot": "Tjóðveldi",
+        "source": "https://kvf.fo/valurslit/",
+        "seatsSource": "https://kvf.fo/valurslit/",
+        "rows": [
+          {
+            "area": "Klaksvíkar kommuna",
+            "votes": 622,
+            "validVotes": 3578,
+            "seats": 2
+          },
+          {
+            "area": "Tórshavnar kommuna",
+            "votes": 3427,
+            "validVotes": 13482,
+            "seats": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "fo-framsokn",
@@ -2428,6 +2607,16 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://kvf.fo/valurslit/",
+        "label": "Kringvarp Føroya · Kommunuval 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-24.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Tórshavnar kommuna",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://kvf.fo/valurslit/lv2026/data/sum-57.pdf",
         "label": "Kringvarp Føroya final results"
@@ -2535,7 +2724,24 @@
     ],
     "governmentRole": "opposition",
     "leader": "Ruth Vang",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2024-11-12",
+        "chamber": "Municipal councils",
+        "ballot": "Framsókn",
+        "source": "https://kvf.fo/valurslit/",
+        "seatsSource": "https://kvf.fo/valurslit/",
+        "rows": [
+          {
+            "area": "Tórshavnar kommuna",
+            "votes": 692,
+            "validVotes": 13482,
+            "seats": 0
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "fo-midflokkurin",
@@ -2557,6 +2763,21 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://kvf.fo/valurslit/",
+        "label": "Kringvarp Føroya · Kommunuval 2024",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-10.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Klaksvíkar kommuna",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kvf.fo/valurslit/data/ps-24.html",
+        "label": "Kringvarp Føroya · Kommunuval 2024 · Tórshavnar kommuna",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://kvf.fo/valurslit/lv2026/data/sum-57.pdf",
         "label": "Kringvarp Føroya final results"
@@ -2737,7 +2958,30 @@
     ],
     "governmentRole": "opposition",
     "leader": "Steffan Klein Poulsen",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2024-11-12",
+        "chamber": "Municipal councils",
+        "ballot": "Miðflokkurin",
+        "source": "https://kvf.fo/valurslit/",
+        "seatsSource": "https://kvf.fo/valurslit/",
+        "rows": [
+          {
+            "area": "Klaksvíkar kommuna",
+            "votes": 37,
+            "validVotes": 3578,
+            "seats": 0
+          },
+          {
+            "area": "Tórshavnar kommuna",
+            "votes": 247,
+            "validVotes": 13482,
+            "seats": 0
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gl-demokraatit",
@@ -2759,6 +3003,11 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "label": "Greenland municipal returns, Wikipedia contributors, revision 1352391108 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://naalakkersuisut.gl/-/media/publikationer/indenrigsanliggende/2026/valgnvnets-valgbog-inatsisartut-2025-endelig-godkendelse-110326-underskrevet.pdf",
         "label": "Greenland election authority final results"
@@ -2942,7 +3191,48 @@
     ],
     "governmentRole": "main-government",
     "leader": "Jens-Frederik Nielsen (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2025-04-01",
+        "chamber": "Municipal councils",
+        "ballot": "Demokraatit",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "seatsSource": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "rows": [
+          {
+            "area": "Avannaata",
+            "votes": 1245,
+            "validVotes": 4823,
+            "seats": 4
+          },
+          {
+            "area": "Kujalleq",
+            "votes": 1089,
+            "validVotes": 2753,
+            "seats": 7
+          },
+          {
+            "area": "Qeqertalik",
+            "votes": 672,
+            "validVotes": 2517,
+            "seats": 4
+          },
+          {
+            "area": "Qeqqata",
+            "votes": 781,
+            "validVotes": 3671,
+            "seats": 2
+          },
+          {
+            "area": "Sermersooq",
+            "votes": 1665,
+            "validVotes": 7795,
+            "seats": 4
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gl-naleraq",
@@ -2961,6 +3251,11 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "label": "Greenland municipal returns, Wikipedia contributors, revision 1352391108 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://naalakkersuisut.gl/-/media/publikationer/indenrigsanliggende/2026/valgnvnets-valgbog-inatsisartut-2025-endelig-godkendelse-110326-underskrevet.pdf",
         "label": "Greenland election authority final results"
@@ -3091,7 +3386,48 @@
     ],
     "governmentRole": "support",
     "leader": "Pele Broberg",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2025-04-01",
+        "chamber": "Municipal councils",
+        "ballot": "Naleraq",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "seatsSource": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "rows": [
+          {
+            "area": "Avannaata",
+            "votes": 838,
+            "validVotes": 4823,
+            "seats": 3
+          },
+          {
+            "area": "Kujalleq",
+            "votes": 20,
+            "validVotes": 2753,
+            "seats": 0
+          },
+          {
+            "area": "Qeqertalik",
+            "votes": 182,
+            "validVotes": 2517,
+            "seats": 1
+          },
+          {
+            "area": "Qeqqata",
+            "votes": 871,
+            "validVotes": 3671,
+            "seats": 4
+          },
+          {
+            "area": "Sermersooq",
+            "votes": 498,
+            "validVotes": 7795,
+            "seats": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gl-inuit-ataqatigiit",
@@ -3114,6 +3450,11 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "label": "Greenland municipal returns, Wikipedia contributors, revision 1352391108 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://naalakkersuisut.gl/-/media/publikationer/indenrigsanliggende/2026/valgnvnets-valgbog-inatsisartut-2025-endelig-godkendelse-110326-underskrevet.pdf",
         "label": "Greenland election authority final results"
@@ -3410,7 +3751,48 @@
     ],
     "governmentRole": "government",
     "leader": "Múte Bourup Egede (chairperson)",
-    "leaderAsOf": "2026-12-13"
+    "leaderAsOf": "2026-12-13",
+    "localResults": [
+      {
+        "date": "2025-04-01",
+        "chamber": "Municipal councils",
+        "ballot": "Inuit Ataqatigiit",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "seatsSource": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "rows": [
+          {
+            "area": "Avannaata",
+            "votes": 414,
+            "validVotes": 4823,
+            "seats": 1
+          },
+          {
+            "area": "Kujalleq",
+            "votes": 619,
+            "validVotes": 2753,
+            "seats": 3
+          },
+          {
+            "area": "Qeqertalik",
+            "votes": 455,
+            "validVotes": 2517,
+            "seats": 3
+          },
+          {
+            "area": "Qeqqata",
+            "votes": 408,
+            "validVotes": 3671,
+            "seats": 2
+          },
+          {
+            "area": "Sermersooq",
+            "votes": 2767,
+            "validVotes": 7795,
+            "seats": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gl-siumut",
@@ -3430,6 +3812,11 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "label": "Greenland municipal returns, Wikipedia contributors, revision 1352391108 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://naalakkersuisut.gl/-/media/publikationer/indenrigsanliggende/2026/valgnvnets-valgbog-inatsisartut-2025-endelig-godkendelse-110326-underskrevet.pdf",
         "label": "Greenland election authority final results"
@@ -3719,7 +4106,48 @@
     ],
     "governmentRole": "government",
     "leader": "Aleqa Hammond (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2025-04-01",
+        "chamber": "Municipal councils",
+        "ballot": "Siumut",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "seatsSource": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "rows": [
+          {
+            "area": "Avannaata",
+            "votes": 1755,
+            "validVotes": 4823,
+            "seats": 7
+          },
+          {
+            "area": "Kujalleq",
+            "votes": 831,
+            "validVotes": 2753,
+            "seats": 5
+          },
+          {
+            "area": "Qeqertalik",
+            "votes": 995,
+            "validVotes": 2517,
+            "seats": 6
+          },
+          {
+            "area": "Qeqqata",
+            "votes": 1231,
+            "validVotes": 3671,
+            "seats": 6
+          },
+          {
+            "area": "Sermersooq",
+            "votes": 2511,
+            "validVotes": 7795,
+            "seats": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gl-atassut",
@@ -3740,6 +4168,11 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "label": "Greenland municipal returns, Wikipedia contributors, revision 1352391108 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://naalakkersuisut.gl/-/media/publikationer/indenrigsanliggende/2026/valgnvnets-valgbog-inatsisartut-2025-endelig-godkendelse-110326-underskrevet.pdf",
         "label": "Greenland election authority final results"
@@ -4023,7 +4456,48 @@
     ],
     "governmentRole": "government",
     "leader": "Aqqalu Jerimiassen",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2025-04-01",
+        "chamber": "Municipal councils",
+        "ballot": "Atassut",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "seatsSource": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "rows": [
+          {
+            "area": "Avannaata",
+            "votes": 546,
+            "validVotes": 4823,
+            "seats": 2
+          },
+          {
+            "area": "Kujalleq",
+            "votes": 129,
+            "validVotes": 2753,
+            "seats": 0
+          },
+          {
+            "area": "Qeqertalik",
+            "votes": 213,
+            "validVotes": 2517,
+            "seats": 1
+          },
+          {
+            "area": "Qeqqata",
+            "votes": 298,
+            "validVotes": 3671,
+            "seats": 1
+          },
+          {
+            "area": "Sermersooq",
+            "votes": 202,
+            "validVotes": 7795,
+            "seats": 0
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gl-qulleq",
@@ -4043,6 +4517,11 @@
     "verifiedAt": "2026-12-24",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "label": "Greenland municipal returns, Wikipedia contributors, revision 1352391108 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://naalakkersuisut.gl/-/media/publikationer/indenrigsanliggende/2026/valgnvnets-valgbog-inatsisartut-2025-endelig-godkendelse-110326-underskrevet.pdf",
         "label": "Greenland election authority final results"
@@ -4105,6 +4584,41 @@
     "qid": "Q132291445",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Qulleq_(political_party)"
+    ],
+    "localResults": [
+      {
+        "date": "2025-04-01",
+        "chamber": "Municipal councils",
+        "ballot": "Qulleq",
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "seatsSource": "https://en.wikipedia.org/w/index.php?oldid=1352391108",
+        "rows": [
+          {
+            "area": "Avannaata",
+            "votes": 25,
+            "validVotes": 4823,
+            "seats": 0
+          },
+          {
+            "area": "Kujalleq",
+            "votes": 65,
+            "validVotes": 2753,
+            "seats": 0
+          },
+          {
+            "area": "Qeqqata",
+            "votes": 82,
+            "validVotes": 3671,
+            "seats": 0
+          },
+          {
+            "area": "Sermersooq",
+            "votes": 43,
+            "validVotes": 7795,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -4123,6 +4637,56 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "label": "ÅSUB · municipal elections 2023 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "label": "ÅSUB · municipal elections 2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "label": "ÅSUB · municipal elections 2019 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "label": "ÅSUB · municipal elections 2015",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "label": "ÅSUB · municipal elections 2015 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "label": "ÅSUB · municipal elections 2011",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "label": "ÅSUB · municipal elections 2011 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "label": "ÅSUB · municipal elections 2007",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2007 · seats",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -4228,14 +4792,18 @@
       {
         "chamber": "Lagtinget",
         "seats": 9,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Liberals_for_%C3%85land"
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
       },
       {
-        "chamber": "Municipalities",
-        "seats": 34,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Liberals_for_%C3%85land"
+        "chamber": "Municipal councils",
+        "seats": 32,
+        "totalSeats": 208,
+        "year": 2023,
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -4362,7 +4930,282 @@
     ],
     "governmentRole": "main-government",
     "leader": "Katrin Sjögren (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2023-10-15",
+        "chamber": "Municipal councils",
+        "ballot": "Liberalerna på Åland",
+        "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 260,
+            "validVotes": 1223,
+            "seats": 4
+          },
+          {
+            "area": "Geta",
+            "votes": 60,
+            "validVotes": 283,
+            "seats": 2
+          },
+          {
+            "area": "Hammarland",
+            "votes": 117,
+            "validVotes": 768,
+            "seats": 2
+          },
+          {
+            "area": "Jomala",
+            "votes": 695,
+            "validVotes": 2688,
+            "seats": 6
+          },
+          {
+            "area": "Lemland",
+            "votes": 461,
+            "validVotes": 1026,
+            "seats": 8
+          },
+          {
+            "area": "Saltvik",
+            "votes": 146,
+            "validVotes": 864,
+            "seats": 3
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1430,
+            "validVotes": 5440,
+            "seats": 7
+          }
+        ]
+      },
+      {
+        "date": "2019-10-20",
+        "chamber": "Municipal councils",
+        "ballot": "Liberalerna på Åland",
+        "source": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 316,
+            "validVotes": 1248,
+            "seats": 5
+          },
+          {
+            "area": "Hammarland",
+            "votes": 115,
+            "validVotes": 794,
+            "seats": 2
+          },
+          {
+            "area": "Jomala",
+            "votes": 359,
+            "validVotes": 2548,
+            "seats": 2
+          },
+          {
+            "area": "Lemland",
+            "votes": 399,
+            "validVotes": 1060,
+            "seats": 6
+          },
+          {
+            "area": "Saltvik",
+            "votes": 164,
+            "validVotes": 969,
+            "seats": 3
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1297,
+            "validVotes": 5545,
+            "seats": 6
+          }
+        ]
+      },
+      {
+        "date": "2015-10-18",
+        "chamber": "Municipal councils",
+        "ballot": "Liberalerna på Åland",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 403,
+            "validVotes": 1209,
+            "seats": 6
+          },
+          {
+            "area": "Geta",
+            "votes": 50,
+            "validVotes": 261,
+            "seats": 1
+          },
+          {
+            "area": "Hammarland",
+            "votes": 236,
+            "validVotes": 765,
+            "seats": 5
+          },
+          {
+            "area": "Jomala",
+            "votes": 240,
+            "validVotes": 2209,
+            "seats": 2
+          },
+          {
+            "area": "Lemland",
+            "votes": 387,
+            "validVotes": 1021,
+            "seats": 6
+          },
+          {
+            "area": "Saltvik",
+            "votes": 182,
+            "validVotes": 938,
+            "seats": 3
+          },
+          {
+            "area": "Sund",
+            "votes": 166,
+            "validVotes": 572,
+            "seats": 5
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1282,
+            "validVotes": 5578,
+            "seats": 6
+          }
+        ]
+      },
+      {
+        "date": "2011-10-16",
+        "chamber": "Municipal councils",
+        "ballot": "Liberalerna på Åland",
+        "source": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 316,
+            "validVotes": 1137,
+            "seats": 5
+          },
+          {
+            "area": "Föglö",
+            "votes": 180,
+            "validVotes": 328,
+            "seats": 6
+          },
+          {
+            "area": "Geta",
+            "votes": 70,
+            "validVotes": 256,
+            "seats": 2
+          },
+          {
+            "area": "Hammarland",
+            "votes": 202,
+            "validVotes": 707,
+            "seats": 4
+          },
+          {
+            "area": "Jomala",
+            "votes": 254,
+            "validVotes": 1899,
+            "seats": 2
+          },
+          {
+            "area": "Lemland",
+            "votes": 260,
+            "validVotes": 857,
+            "seats": 5
+          },
+          {
+            "area": "Sund",
+            "votes": 150,
+            "validVotes": 502,
+            "seats": 4
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1099,
+            "validVotes": 5146,
+            "seats": 6
+          }
+        ]
+      },
+      {
+        "date": "2007-10-21",
+        "chamber": "Municipal councils",
+        "ballot": "Liberalerna på Åland",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 61,
+            "validVotes": 526,
+            "seats": 1
+          },
+          {
+            "area": "Finström",
+            "votes": 595,
+            "validVotes": 1173,
+            "seats": 9
+          },
+          {
+            "area": "Geta",
+            "votes": 86,
+            "validVotes": 232,
+            "seats": 3
+          },
+          {
+            "area": "Hammarland",
+            "votes": 153,
+            "validVotes": 708,
+            "seats": 3
+          },
+          {
+            "area": "Jomala",
+            "votes": 356,
+            "validVotes": 1751,
+            "seats": 3
+          },
+          {
+            "area": "Lemland",
+            "votes": 224,
+            "validVotes": 832,
+            "seats": 4
+          },
+          {
+            "area": "Saltvik",
+            "votes": 220,
+            "validVotes": 927,
+            "seats": 4
+          },
+          {
+            "area": "Sund",
+            "votes": 194,
+            "validVotes": 546,
+            "seats": 5
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1646,
+            "validVotes": 5089,
+            "seats": 9
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ax-center",
@@ -4381,6 +5224,56 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "label": "ÅSUB · municipal elections 2023 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "label": "ÅSUB · municipal elections 2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "label": "ÅSUB · municipal elections 2019 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "label": "ÅSUB · municipal elections 2015",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "label": "ÅSUB · municipal elections 2015 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "label": "ÅSUB · municipal elections 2011",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "label": "ÅSUB · municipal elections 2011 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "label": "ÅSUB · municipal elections 2007",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2007 · seats",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -4482,28 +5375,26 @@
     "founded": "1976-02-22",
     "parliamentaryRepresentation": [
       {
-        "chamber": "Eduskunta, (Åland Coalition)",
+        "chamber": "Eduskunta (Åland Coalition)",
         "seats": 1,
         "checkedAt": "2026-12-02",
         "url": "https://en.wikipedia.org/wiki/%C3%85land_Centre"
       },
       {
         "chamber": "Lagtinget",
-        "seats": 7,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/%C3%85land_Centre"
+        "seats": 6,
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
       },
       {
-        "chamber": "Municipalities",
-        "seats": 36,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/%C3%85land_Centre"
-      },
-      {
-        "chamber": "Eduskunta (Åland Coalition)",
-        "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/%C3%85land_Centre"
+        "chamber": "Municipal councils",
+        "seats": 35,
+        "totalSeats": 208,
+        "year": 2023,
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -4633,6 +5524,263 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Karl-Anders Bergman"
+    ],
+    "localResults": [
+      {
+        "date": "2023-10-15",
+        "chamber": "Municipal councils",
+        "ballot": "Åländsk Center",
+        "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 636,
+            "validVotes": 1223,
+            "seats": 9
+          },
+          {
+            "area": "Hammarland",
+            "votes": 224,
+            "validVotes": 768,
+            "seats": 5
+          },
+          {
+            "area": "Jomala",
+            "votes": 481,
+            "validVotes": 2688,
+            "seats": 4
+          },
+          {
+            "area": "Lemland",
+            "votes": 223,
+            "validVotes": 1026,
+            "seats": 3
+          },
+          {
+            "area": "Saltvik",
+            "votes": 453,
+            "validVotes": 864,
+            "seats": 8
+          },
+          {
+            "area": "Sund",
+            "votes": 200,
+            "validVotes": 531,
+            "seats": 5
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 356,
+            "validVotes": 5440,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "2019-10-20",
+        "chamber": "Municipal councils",
+        "ballot": "Åländsk Center",
+        "source": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 631,
+            "validVotes": 1248,
+            "seats": 10
+          },
+          {
+            "area": "Hammarland",
+            "votes": 279,
+            "validVotes": 794,
+            "seats": 6
+          },
+          {
+            "area": "Jomala",
+            "votes": 772,
+            "validVotes": 2548,
+            "seats": 5
+          },
+          {
+            "area": "Lemland",
+            "votes": 343,
+            "validVotes": 1060,
+            "seats": 6
+          },
+          {
+            "area": "Saltvik",
+            "votes": 539,
+            "validVotes": 969,
+            "seats": 9
+          },
+          {
+            "area": "Sund",
+            "votes": 290,
+            "validVotes": 560,
+            "seats": 7
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 492,
+            "validVotes": 5545,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "2015-10-18",
+        "chamber": "Municipal councils",
+        "ballot": "Åländsk Center",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 481,
+            "validVotes": 1209,
+            "seats": 7
+          },
+          {
+            "area": "Hammarland",
+            "votes": 195,
+            "validVotes": 765,
+            "seats": 4
+          },
+          {
+            "area": "Jomala",
+            "votes": 639,
+            "validVotes": 2209,
+            "seats": 5
+          },
+          {
+            "area": "Lemland",
+            "votes": 312,
+            "validVotes": 1021,
+            "seats": 5
+          },
+          {
+            "area": "Saltvik",
+            "votes": 484,
+            "validVotes": 938,
+            "seats": 8
+          },
+          {
+            "area": "Sund",
+            "votes": 181,
+            "validVotes": 572,
+            "seats": 4
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 601,
+            "validVotes": 5578,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "2011-10-16",
+        "chamber": "Municipal councils",
+        "ballot": "Åländsk Center",
+        "source": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 530,
+            "validVotes": 1137,
+            "seats": 8
+          },
+          {
+            "area": "Hammarland",
+            "votes": 388,
+            "validVotes": 707,
+            "seats": 9
+          },
+          {
+            "area": "Jomala",
+            "votes": 455,
+            "validVotes": 1899,
+            "seats": 4
+          },
+          {
+            "area": "Lemland",
+            "votes": 159,
+            "validVotes": 857,
+            "seats": 3
+          },
+          {
+            "area": "Saltvik",
+            "votes": 444,
+            "validVotes": 918,
+            "seats": 8
+          },
+          {
+            "area": "Sund",
+            "votes": 148,
+            "validVotes": 502,
+            "seats": 4
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 535,
+            "validVotes": 5146,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "2007-10-21",
+        "chamber": "Municipal councils",
+        "ballot": "Åländsk Center",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 188,
+            "validVotes": 526,
+            "seats": 6
+          },
+          {
+            "area": "Finström",
+            "votes": 526,
+            "validVotes": 1173,
+            "seats": 8
+          },
+          {
+            "area": "Hammarland",
+            "votes": 374,
+            "validVotes": 708,
+            "seats": 8
+          },
+          {
+            "area": "Jomala",
+            "votes": 445,
+            "validVotes": 1751,
+            "seats": 5
+          },
+          {
+            "area": "Lemland",
+            "votes": 153,
+            "validVotes": 832,
+            "seats": 3
+          },
+          {
+            "area": "Saltvik",
+            "votes": 438,
+            "validVotes": 927,
+            "seats": 7
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 403,
+            "validVotes": 5089,
+            "seats": 2
+          }
+        ]
+      }
     ]
   },
   {
@@ -4656,6 +5804,56 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "label": "ÅSUB · municipal elections 2023 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "label": "ÅSUB · municipal elections 2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "label": "ÅSUB · municipal elections 2019 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "label": "ÅSUB · municipal elections 2015",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "label": "ÅSUB · municipal elections 2015 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "label": "ÅSUB · municipal elections 2011",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "label": "ÅSUB · municipal elections 2011 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "label": "ÅSUB · municipal elections 2007",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2007 · seats",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -4751,14 +5949,18 @@
       {
         "chamber": "Lagtinget",
         "seats": 5,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Non-aligned_Coalition"
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
       },
       {
-        "chamber": "Municipalities",
-        "seats": 24,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Non-aligned_Coalition"
+        "chamber": "Municipal councils",
+        "seats": 18,
+        "totalSeats": 208,
+        "year": 2023,
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -4871,6 +6073,269 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Bert Häggblom"
+    ],
+    "localResults": [
+      {
+        "date": "2023-10-15",
+        "chamber": "Municipal councils",
+        "ballot": "Obunden Samling på Åland",
+        "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 23,
+            "validVotes": 521,
+            "seats": 0
+          },
+          {
+            "area": "Finström",
+            "votes": 49,
+            "validVotes": 1223,
+            "seats": 1
+          },
+          {
+            "area": "Hammarland",
+            "votes": 344,
+            "validVotes": 768,
+            "seats": 7
+          },
+          {
+            "area": "Jomala",
+            "votes": 149,
+            "validVotes": 2688,
+            "seats": 1
+          },
+          {
+            "area": "Lemland",
+            "votes": 24,
+            "validVotes": 1026,
+            "seats": 0
+          },
+          {
+            "area": "Saltvik",
+            "votes": 171,
+            "validVotes": 864,
+            "seats": 3
+          },
+          {
+            "area": "Sund",
+            "votes": 103,
+            "validVotes": 531,
+            "seats": 3
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 579,
+            "validVotes": 5440,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "2019-10-20",
+        "chamber": "Municipal councils",
+        "ballot": "Obunden Samling på Åland",
+        "source": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 284,
+            "validVotes": 549,
+            "seats": 7
+          },
+          {
+            "area": "Finström",
+            "votes": 44,
+            "validVotes": 1248,
+            "seats": 0
+          },
+          {
+            "area": "Hammarland",
+            "votes": 314,
+            "validVotes": 794,
+            "seats": 6
+          },
+          {
+            "area": "Jomala",
+            "votes": 137,
+            "validVotes": 2548,
+            "seats": 1
+          },
+          {
+            "area": "Saltvik",
+            "votes": 151,
+            "validVotes": 969,
+            "seats": 2
+          },
+          {
+            "area": "Sund",
+            "votes": 77,
+            "validVotes": 560,
+            "seats": 1
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 638,
+            "validVotes": 5545,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "2015-10-18",
+        "chamber": "Municipal councils",
+        "ballot": "Obunden Samling på Åland",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 134,
+            "validVotes": 557,
+            "seats": 3
+          },
+          {
+            "area": "Finström",
+            "votes": 48,
+            "validVotes": 1209,
+            "seats": 1
+          },
+          {
+            "area": "Jomala",
+            "votes": 77,
+            "validVotes": 2209,
+            "seats": 0
+          },
+          {
+            "area": "Saltvik",
+            "votes": 163,
+            "validVotes": 938,
+            "seats": 2
+          },
+          {
+            "area": "Sund",
+            "votes": 19,
+            "validVotes": 572,
+            "seats": 0
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 433,
+            "validVotes": 5578,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "2011-10-16",
+        "chamber": "Municipal councils",
+        "ballot": "Obunden Samling på Åland",
+        "source": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 202,
+            "validVotes": 521,
+            "seats": 5
+          },
+          {
+            "area": "Finström",
+            "votes": 44,
+            "validVotes": 1137,
+            "seats": 1
+          },
+          {
+            "area": "Hammarland",
+            "votes": 43,
+            "validVotes": 707,
+            "seats": 1
+          },
+          {
+            "area": "Jomala",
+            "votes": 364,
+            "validVotes": 1899,
+            "seats": 4
+          },
+          {
+            "area": "Lemland",
+            "votes": 319,
+            "validVotes": 857,
+            "seats": 6
+          },
+          {
+            "area": "Saltvik",
+            "votes": 157,
+            "validVotes": 918,
+            "seats": 3
+          },
+          {
+            "area": "Sund",
+            "votes": 70,
+            "validVotes": 502,
+            "seats": 2
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 439,
+            "validVotes": 5146,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "2007-10-21",
+        "chamber": "Municipal councils",
+        "ballot": "Obunden Samling på Åland",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 196,
+            "validVotes": 526,
+            "seats": 5
+          },
+          {
+            "area": "Finström",
+            "votes": 28,
+            "validVotes": 1173,
+            "seats": 0
+          },
+          {
+            "area": "Hammarland",
+            "votes": 62,
+            "validVotes": 708,
+            "seats": 1
+          },
+          {
+            "area": "Jomala",
+            "votes": 255,
+            "validVotes": 1751,
+            "seats": 2
+          },
+          {
+            "area": "Lemland",
+            "votes": 304,
+            "validVotes": 832,
+            "seats": 6
+          },
+          {
+            "area": "Saltvik",
+            "votes": 243,
+            "validVotes": 927,
+            "seats": 4
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 184,
+            "validVotes": 5089,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -4889,6 +6354,56 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "label": "ÅSUB · municipal elections 2023 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "label": "ÅSUB · municipal elections 2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "label": "ÅSUB · municipal elections 2019 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "label": "ÅSUB · municipal elections 2015",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "label": "ÅSUB · municipal elections 2015 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "label": "ÅSUB · municipal elections 2011",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "label": "ÅSUB · municipal elections 2011 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "label": "ÅSUB · municipal elections 2007",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2007 · seats",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -4989,10 +6504,20 @@
     "founded": "1971",
     "parliamentaryRepresentation": [
       {
-        "chamber": "Parliament of Åland (Lagtinget)",
-        "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/%C3%85land_Social_Democrats"
+        "chamber": "Lagtinget",
+        "seats": 3,
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "chamber": "Municipal councils",
+        "seats": 12,
+        "totalSeats": 208,
+        "year": 2023,
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -5119,7 +6644,282 @@
     ],
     "governmentRole": "government",
     "leader": "Arsim Zekaj (chair)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2023-10-15",
+        "chamber": "Municipal councils",
+        "ballot": "Ålands Socialdemokrater",
+        "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 35,
+            "validVotes": 521,
+            "seats": 0
+          },
+          {
+            "area": "Finström",
+            "votes": 174,
+            "validVotes": 1223,
+            "seats": 2
+          },
+          {
+            "area": "Jomala",
+            "votes": 310,
+            "validVotes": 2688,
+            "seats": 2
+          },
+          {
+            "area": "Lemland",
+            "votes": 35,
+            "validVotes": 1026,
+            "seats": 0
+          },
+          {
+            "area": "Saltvik",
+            "votes": 39,
+            "validVotes": 864,
+            "seats": 0
+          },
+          {
+            "area": "Sund",
+            "votes": 51,
+            "validVotes": 531,
+            "seats": 1
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1269,
+            "validVotes": 5440,
+            "seats": 7
+          }
+        ]
+      },
+      {
+        "date": "2019-10-20",
+        "chamber": "Municipal councils",
+        "ballot": "Ålands Socialdemokrater",
+        "source": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 27,
+            "validVotes": 549,
+            "seats": 0
+          },
+          {
+            "area": "Finström",
+            "votes": 121,
+            "validVotes": 1248,
+            "seats": 2
+          },
+          {
+            "area": "Jomala",
+            "votes": 304,
+            "validVotes": 2548,
+            "seats": 2
+          },
+          {
+            "area": "Lemland",
+            "votes": 55,
+            "validVotes": 1060,
+            "seats": 0
+          },
+          {
+            "area": "Saltvik",
+            "votes": 52,
+            "validVotes": 969,
+            "seats": 1
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1158,
+            "validVotes": 5545,
+            "seats": 6
+          }
+        ]
+      },
+      {
+        "date": "2015-10-18",
+        "chamber": "Municipal councils",
+        "ballot": "Ålands Socialdemokrater",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 44,
+            "validVotes": 557,
+            "seats": 1
+          },
+          {
+            "area": "Finström",
+            "votes": 141,
+            "validVotes": 1209,
+            "seats": 2
+          },
+          {
+            "area": "Hammarland",
+            "votes": 44,
+            "validVotes": 765,
+            "seats": 0
+          },
+          {
+            "area": "Jomala",
+            "votes": 308,
+            "validVotes": 2209,
+            "seats": 2
+          },
+          {
+            "area": "Lemland",
+            "votes": 59,
+            "validVotes": 1021,
+            "seats": 0
+          },
+          {
+            "area": "Saltvik",
+            "votes": 52,
+            "validVotes": 938,
+            "seats": 1
+          },
+          {
+            "area": "Sund",
+            "votes": 103,
+            "validVotes": 572,
+            "seats": 2
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1373,
+            "validVotes": 5578,
+            "seats": 7
+          }
+        ]
+      },
+      {
+        "date": "2011-10-16",
+        "chamber": "Municipal councils",
+        "ballot": "Ålands Socialdemokrater",
+        "source": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 38,
+            "validVotes": 521,
+            "seats": 1
+          },
+          {
+            "area": "Finström",
+            "votes": 126,
+            "validVotes": 1137,
+            "seats": 2
+          },
+          {
+            "area": "Hammarland",
+            "votes": 74,
+            "validVotes": 707,
+            "seats": 1
+          },
+          {
+            "area": "Jomala",
+            "votes": 378,
+            "validVotes": 1899,
+            "seats": 3
+          },
+          {
+            "area": "Lemland",
+            "votes": 40,
+            "validVotes": 857,
+            "seats": 0
+          },
+          {
+            "area": "Saltvik",
+            "votes": 47,
+            "validVotes": 918,
+            "seats": 0
+          },
+          {
+            "area": "Sund",
+            "votes": 134,
+            "validVotes": 502,
+            "seats": 3
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1408,
+            "validVotes": 5146,
+            "seats": 7
+          }
+        ]
+      },
+      {
+        "date": "2007-10-21",
+        "chamber": "Municipal councils",
+        "ballot": "Ålands Socialdemokrater",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 28,
+            "validVotes": 526,
+            "seats": 0
+          },
+          {
+            "area": "Finström",
+            "votes": 24,
+            "validVotes": 1173,
+            "seats": 0
+          },
+          {
+            "area": "Föglö",
+            "votes": 6,
+            "validVotes": 324,
+            "seats": 0
+          },
+          {
+            "area": "Hammarland",
+            "votes": 119,
+            "validVotes": 708,
+            "seats": 3
+          },
+          {
+            "area": "Jomala",
+            "votes": 276,
+            "validVotes": 1751,
+            "seats": 3
+          },
+          {
+            "area": "Lemland",
+            "votes": 42,
+            "validVotes": 832,
+            "seats": 0
+          },
+          {
+            "area": "Saltvik",
+            "votes": 26,
+            "validVotes": 927,
+            "seats": 0
+          },
+          {
+            "area": "Sund",
+            "votes": 98,
+            "validVotes": 546,
+            "seats": 2
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1084,
+            "validVotes": 5089,
+            "seats": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ax-moderat",
@@ -5137,6 +6937,36 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "label": "ÅSUB · municipal elections 2023 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "label": "ÅSUB · municipal elections 2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "label": "ÅSUB · municipal elections 2019 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "label": "ÅSUB · municipal elections 2015",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "label": "ÅSUB · municipal elections 2015 · seats",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -5193,8 +7023,18 @@
       {
         "chamber": "Lagtinget",
         "seats": 4,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Moderate_Coalition_for_%C3%85land"
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "chamber": "Municipal councils",
+        "seats": 21,
+        "totalSeats": 208,
+        "year": 2023,
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -5231,7 +7071,168 @@
     ],
     "governmentRole": "opposition",
     "leader": "Wille Valve (chairperson)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "localResults": [
+      {
+        "date": "2023-10-15",
+        "chamber": "Municipal councils",
+        "ballot": "Moderat Samling för Åland",
+        "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 67,
+            "validVotes": 521,
+            "seats": 2
+          },
+          {
+            "area": "Finström",
+            "votes": 82,
+            "validVotes": 1223,
+            "seats": 1
+          },
+          {
+            "area": "Jomala",
+            "votes": 823,
+            "validVotes": 2688,
+            "seats": 7
+          },
+          {
+            "area": "Lemland",
+            "votes": 132,
+            "validVotes": 1026,
+            "seats": 2
+          },
+          {
+            "area": "Saltvik",
+            "votes": 55,
+            "validVotes": 864,
+            "seats": 1
+          },
+          {
+            "area": "Sund",
+            "votes": 62,
+            "validVotes": 531,
+            "seats": 1
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1274,
+            "validVotes": 5440,
+            "seats": 7
+          }
+        ]
+      },
+      {
+        "date": "2019-10-20",
+        "chamber": "Municipal councils",
+        "ballot": "Moderat Samling för Åland",
+        "source": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 46,
+            "validVotes": 549,
+            "seats": 1
+          },
+          {
+            "area": "Finström",
+            "votes": 33,
+            "validVotes": 1248,
+            "seats": 0
+          },
+          {
+            "area": "Hammarland",
+            "votes": 7,
+            "validVotes": 794,
+            "seats": 0
+          },
+          {
+            "area": "Jomala",
+            "votes": 796,
+            "validVotes": 2548,
+            "seats": 6
+          },
+          {
+            "area": "Lemland",
+            "votes": 150,
+            "validVotes": 1060,
+            "seats": 2
+          },
+          {
+            "area": "Saltvik",
+            "votes": 32,
+            "validVotes": 969,
+            "seats": 0
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1258,
+            "validVotes": 5545,
+            "seats": 6
+          }
+        ]
+      },
+      {
+        "date": "2015-10-18",
+        "chamber": "Municipal councils",
+        "ballot": "Moderat Samling för Åland",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=43",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val_2015.pdf#page=48",
+        "rows": [
+          {
+            "area": "Eckerö",
+            "votes": 99,
+            "validVotes": 557,
+            "seats": 2
+          },
+          {
+            "area": "Finström",
+            "votes": 68,
+            "validVotes": 1209,
+            "seats": 1
+          },
+          {
+            "area": "Hammarland",
+            "votes": 33,
+            "validVotes": 765,
+            "seats": 0
+          },
+          {
+            "area": "Jomala",
+            "votes": 775,
+            "validVotes": 2209,
+            "seats": 6
+          },
+          {
+            "area": "Lemland",
+            "votes": 263,
+            "validVotes": 1021,
+            "seats": 4
+          },
+          {
+            "area": "Saltvik",
+            "votes": 57,
+            "validVotes": 938,
+            "seats": 1
+          },
+          {
+            "area": "Sund",
+            "votes": 77,
+            "validVotes": 572,
+            "seats": 2
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1431,
+            "validVotes": 5578,
+            "seats": 7
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ax-hallbart",
@@ -5249,6 +7250,31 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2023",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "label": "ÅSUB · municipal elections 2023 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "label": "ÅSUB · municipal elections 2019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "label": "ÅSUB · municipal elections 2019 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.doria.fi/bitstream/handle/10024/178090/lindholm_malin.pdf?sequence=2#page=39",
+        "label": "Malin Lindholm · 2015 list and 2019 party origins, pp. 39–40",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -5303,8 +7329,18 @@
       {
         "chamber": "Lagtinget",
         "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Sustainable_Initiative"
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "chamber": "Municipal councils",
+        "seats": 4,
+        "totalSeats": 208,
+        "year": 2023,
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -5331,7 +7367,78 @@
     ],
     "governmentRole": "opposition",
     "leader": "Robert Laaksonen, Erica Scott (chairperson)",
-    "leaderAsOf": "2026-12-16"
+    "leaderAsOf": "2026-12-16",
+    "localResults": [
+      {
+        "date": "2023-10-15",
+        "chamber": "Municipal councils",
+        "ballot": "Hållbart initiativ",
+        "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=45",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=50",
+        "rows": [
+          {
+            "area": "Hammarland",
+            "votes": 83,
+            "validVotes": 768,
+            "seats": 1
+          },
+          {
+            "area": "Jomala",
+            "votes": 74,
+            "validVotes": 2688,
+            "seats": 0
+          },
+          {
+            "area": "Lemland",
+            "votes": 66,
+            "validVotes": 1026,
+            "seats": 1
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 428,
+            "validVotes": 5440,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "2019-10-20",
+        "chamber": "Municipal councils",
+        "ballot": "Hållbart initiativ",
+        "source": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=44",
+        "seatsSource": "https://www.asub.ax/sites/default/files/media/document/Lagtings-%20och%20kommunalvalet%202019.pdf#page=49",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 32,
+            "validVotes": 1248,
+            "seats": 0
+          },
+          {
+            "area": "Hammarland",
+            "votes": 74,
+            "validVotes": 794,
+            "seats": 1
+          },
+          {
+            "area": "Lemland",
+            "votes": 65,
+            "validVotes": 1060,
+            "seats": 1
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 386,
+            "validVotes": 5545,
+            "seats": 2
+          }
+        ]
+      }
+    ],
+    "sourceNotes": [
+      "The list of the same name in 2015 was a separate electoral initiative. The present party was founded in 2019."
+    ]
   },
   {
     "id": "ax-pro",
@@ -5342,6 +7449,11 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://alandsradio.ax/nyheter/pro-aland-registrerat-tage-mattsson-och-marianne-gronholm-styrelsemedlemmar",
+        "label": "Ålands Radio · registration and board",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -5376,7 +7488,20 @@
     "ideologies": [
       "Autonomism"
     ],
-    "notes": "At the launch, Veronica Thörnroos identified Åland’s self-government, archipelago transport, health care and local businesses as priorities."
+    "notes": "At the launch, Veronica Thörnroos identified Åland’s self-government, archipelago transport, health care and local businesses as priorities.",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Lagtinget",
+        "seats": 1,
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Veronica Thörnroos (chair)",
+    "leaderAsOf": "2026-12-26",
+    "englishName": "Pro Åland"
   },
   {
     "id": "ax-gron-vanster",
@@ -5388,6 +7513,11 @@
     "verifiedAt": "2026-12-02",
     "quality": "source-checked",
     "sources": [
+      {
+        "url": "https://www.nyan.ax/ledare/gron-vanster-har-en-plats-i-politiken/",
+        "label": "Nya Åland · formation of the parliamentary group, 12 November 2025",
+        "checkedAt": "2026-12-26"
+      },
       {
         "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
         "label": "Åland Parliament current groups"
@@ -5426,7 +7556,23 @@
     "ideologies": [
       "Environmentalism"
     ],
-    "notes": "In the Lagting, Mogens Lindén questioned whether continuous growth is compatible with climate and biodiversity goals."
+    "notes": "In the Lagting, Mogens Lindén questioned whether continuous growth is compatible with climate and biodiversity goals.",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Lagtinget",
+        "seats": 1,
+        "totalSeats": 30,
+        "year": 2026,
+        "url": "https://www.lagtinget.ax/ledamoter/partigrupp",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Mogens Lindén (Lagting representative)",
+    "leaderAsOf": "2026-12-26",
+    "founded": "2025",
+    "sourceNotes": [
+      "The date refers to the establishment of the parliamentary group."
+    ]
   },
   {
     "id": "je-reform",

@@ -144,7 +144,8 @@ const regions = {
     SE321:'Y|Västernorrland', SE331:'AC|Västerbotten', SE332:'BD|Norrbotten',
   },
   NO: {
-    'NO020,NO060,NO071,NO072,NO081,NO083,NO084,NO085,NO092,NO093,NO094,NO0A1,NO0A2,NO0A3,NO0B2':'0|Rest of Norway',
+    'NO020,NO060,NO071,NO072,NO083,NO084,NO085,NO092,NO093,NO094,NO0A1,NO0A2,NO0B2':'0|Rest of Norway',
+    NO081:'03|Oslo', NO0A3:'15|Møre og Romsdal',
     NO073:'56|Finnmark',
   },
 };
@@ -2236,6 +2237,7 @@ function nutsRegions(id, reader) {
     const paths = packRings(reader(code.split(','),code==='BE3'?new Set(['BE336']):new Set()),mainlandWindow,0);
     const previousRegion = {
       'GB-NE':'GB-ENG', 'GB-YKS':'GB-ENG', 'GB-CON':'GB-ENG',
+      'NO-03':'NO-0', 'NO-15':'NO-0',
       'CH-ZG':'CH-0', 'FR-64':'FR-NAQ', 'FR-66':'FR-OCC',
       'FR-44':'FR-PDL', 'FR-6AE':'FR-GES', 'IT-BZ':'IT-32', 'IT-TN':'IT-32',
       'NL-GR':'NL-0', 'NL-DR':'NL-0', 'NL-ZE':'NL-0', 'NL-NB':'NL-0',
@@ -2305,13 +2307,14 @@ if (process.argv[2] === '--complete-regions') {
 }
 
 // Use the same Eurostat coastline for Sweden and its county groups.
-if (process.argv[2] === '--swedish-counties') {
+if (['--swedish-counties','--norwegian-counties'].includes(process.argv[2])) {
+  const id = process.argv[2] === '--swedish-counties' ? 'SE' : 'NO';
   const file = new URL('../data/geography.json',import.meta.url);
   const geography = JSON.parse(await readFile(file,'utf8'));
-  const country = geography.countries.find(c => c.id === 'SE');
+  const country = geography.countries.find(c => c.id === id);
   const reader = topologyReader(JSON.parse(await readFile(process.argv[3],'utf8')));
-  country.paths = packRings(reader(['SE']),mainlandWindow,0);
-  country.regions = nutsRegions('SE',reader);
+  country.paths = packRings(reader([id]),mainlandWindow,0);
+  country.regions = nutsRegions(id,reader);
   await writeFile(file,JSON.stringify(geography)+'\n');
   process.exit(0);
 }

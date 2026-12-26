@@ -27650,7 +27650,7 @@
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1970",
+    "founded": "1967",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "ideologies": [],
@@ -27661,6 +27661,11 @@
       "https://en.wikipedia.org/wiki/%C3%85landic_Left"
     ],
     "sources": [
+      {
+        "url": "https://www.doria.fi/bitstream/handle/10024/175610/wennstrom_joakim.pdf?sequence=2#page=52",
+        "label": "Joakim Wennström · Den åländska folkdemokratins uppgång och fall, pp. 52–55",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1254166821",
@@ -27683,7 +27688,8 @@
       }
     ],
     "sourceNotes": [
-      "The earlier 1980 end date conflicts with the 1983 election. ÅSUB groups this list with seven write-ins in 1979 and three in 1983. The list totals below exclude those votes."
+      "The earlier 1980 end date conflicts with the 1983 election. ÅSUB groups this list with seven write-ins in 1979 and three in 1983. The list totals below exclude those votes.",
+      "1967 marks documented use of the list name. The earlier organization had already contested elections."
     ],
     "results": [
       {
@@ -27706,27 +27712,59 @@
         "source": "https://en.wikipedia.org/wiki/%C3%85landic_Left",
         "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "abbreviation": "ÅV",
+    "position": "left",
+    "notes": "The People’s Democrats in Åland used this electoral list by 1967 and last contested a legislative election in 1983."
   },
   {
     "id": "ax-free-aland",
     "country": "AX",
     "regions": [],
-    "nativeName": "Free Åland",
-    "aliases": [],
+    "nativeName": "Fria Åland",
+    "aliases": [
+      "Free Åland"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Ålandic independence",
+      "Separatism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
       {
+        "url": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=38",
+        "label": "ÅSUB · Lagting elections 1979–2023, Table 18",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Parlamentswahl_in_%C3%85land_1987",
+        "label": "German Wikipedia contributors · 1987 Åland election, list orientation (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · List of political parties in Åland (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1346231355",
         "checkedAt": "2026-12-24"
+      }
+    ],
+    "englishName": "Free Åland",
+    "abbreviation": "FÅ",
+    "results": [
+      {
+        "date": "1987-10-18",
+        "election": "1987 Ålandic legislative election",
+        "votes": 280,
+        "voteShare": 2.63,
+        "seats": 0,
+        "totalSeats": 30,
+        "source": "https://www.asub.ax/sites/default/files/media/document/VAL%202023.pdf#page=38",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -27735,9 +27773,10 @@
     "country": "AX",
     "regions": [],
     "nativeName": "HUT-gruppen",
-    "englishName": "Hut Group",
+    "englishName": "Group for Sustainable Development",
     "aliases": [
-      "Hut Group"
+      "Hut Group",
+      "Gruppen för hållbar utveckling"
     ],
     "formerNames": [],
     "status": "defunct",
@@ -27745,7 +27784,8 @@
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "ideologies": [
-      "Environmentalism"
+      "Environmentalism",
+      "Sustainable development"
     ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -27783,7 +27823,9 @@
         "checkedAt": "2026-12-26"
       }
     ],
-    "founded": "2007"
+    "founded": "2007",
+    "abbreviation": "HUT",
+    "notes": "The group fielded four candidates in 2007 and argued that all parties should promote sustainable development."
   },
   {
     "id": "az-aip",
@@ -101770,6 +101812,11 @@
     ],
     "sources": [
       {
+        "url": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "label": "Danmarks Statistik · Valgene til kommunalbestyrelser og regionsråd 2025, tables 1–4 and 17–18",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389022341",
         "checkedAt": "2026-12-24"
@@ -101786,6 +101833,23 @@
     ],
     "historicalEvents": [
       "National affiliation: The Free Hash Movement."
+    ],
+    "localResults": [
+      {
+        "date": "2025-11-18",
+        "chamber": "Municipal councils",
+        "ballot": "Hampepartiet",
+        "source": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "seatsSource": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "rows": [
+          {
+            "area": "København",
+            "votes": 526,
+            "validVotes": 349397,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -139112,6 +139176,68 @@
     "website": "https://avoinpuolue.fi/",
     "aliasIds": [
       "candidate-882d3c57db8ebbf5e123b179"
+    ],
+    "localResults": [
+      {
+        "chamber": "Municipal councils",
+        "date": "2025-04-13",
+        "source": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__kvaa/14yj.px/",
+        "seatsSource": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__kvaa/14yl.px/",
+        "ballot": "AP",
+        "rows": [
+          {
+            "area": "Espoo",
+            "votes": 15,
+            "validVotes": 131919,
+            "seats": 0
+          },
+          {
+            "area": "Helsinki",
+            "votes": 637,
+            "validVotes": 341611,
+            "seats": 0
+          },
+          {
+            "area": "Vantaa",
+            "votes": 8,
+            "validVotes": 88225,
+            "seats": 0
+          },
+          {
+            "area": "Tampere",
+            "votes": 14,
+            "validVotes": 121016,
+            "seats": 0
+          },
+          {
+            "area": "Lieksa",
+            "votes": 6,
+            "validVotes": 4376,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "chamber": "Wellbeing services counties",
+        "date": "2025-04-13",
+        "source": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__alvaa/14y4.px/",
+        "seatsSource": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__alvaa/153i.px/",
+        "ballot": "AP",
+        "rows": [
+          {
+            "area": "West Uusimaa",
+            "votes": 34,
+            "validVotes": 202827,
+            "seats": 0
+          },
+          {
+            "area": "Pirkanmaa",
+            "votes": 40,
+            "validVotes": 234405,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -216621,6 +216747,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391420762",
         "checkedAt": "2026-12-24"
@@ -216636,6 +216767,23 @@
     ],
     "historicalEvents": [
       "National affiliation: Bright Future (2014)."
+    ],
+    "localResults": [
+      {
+        "date": "2010-05-29",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Besti flokkurinn",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 20666,
+            "validVotes": 59523,
+            "seats": 6
+          }
+        ]
+      }
     ]
   },
   {
@@ -216675,6 +216823,11 @@
       "https://is.wikipedia.org/wiki/Bj%C3%B6rt_framt%C3%AD%C3%B0"
     ],
     "sources": [
+      {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1364937984",
@@ -216721,7 +216874,24 @@
       "candidate-3f7bd72fb258f908c6d100a4"
     ],
     "dissolved": "2019",
-    "website": "https://www.bjortframtid.is/"
+    "website": "https://www.bjortframtid.is/",
+    "localResults": [
+      {
+        "date": "2014-05-31",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Björt framtíð",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 8539,
+            "validVotes": 54645,
+            "seats": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "is-communist-party-of-iceland",
@@ -216826,6 +216996,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1294872413",
         "checkedAt": "2026-12-24"
@@ -216886,6 +217061,23 @@
       "Þór Saari",
       "Gísli Tryggvason",
       "Lýður Árnason"
+    ],
+    "localResults": [
+      {
+        "date": "2014-05-31",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Dögun",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 774,
+            "validVotes": 54645,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -216920,6 +217112,11 @@
     ],
     "sources": [
       {
+        "url": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "label": "Reykjavík electoral commission · 2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1311749037",
         "checkedAt": "2026-12-24"
@@ -216932,6 +217129,23 @@
     ],
     "aliasIds": [
       "candidate-4ce59972e7f7ffe295e04995"
+    ],
+    "localResults": [
+      {
+        "date": "2018-05-26",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Frelsisflokkurinn",
+        "source": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "seatsSource": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 147,
+            "validVotes": 58971,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -217269,6 +217483,11 @@
     ],
     "sources": [
       {
+        "url": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "label": "Reykjavík electoral commission · 2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385856991",
         "checkedAt": "2026-12-24"
@@ -217293,6 +217512,23 @@
     ],
     "aliasIds": [
       "candidate-633807110adb7fce2b3386b3"
+    ],
+    "localResults": [
+      {
+        "date": "2018-05-26",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Íslenska þjóðfylkingin",
+        "source": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "seatsSource": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 125,
+            "validVotes": 58971,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -217424,6 +217660,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388977191",
         "checkedAt": "2026-12-24"
@@ -217476,6 +217717,23 @@
     "historicalEvents": [
       "Merged into People's Unity Party – Socialist Party in 1938.",
       "International affiliation: Communist International."
+    ],
+    "localResults": [
+      {
+        "date": "1934",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Kommúnistaflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 1147,
+            "validVotes": 14279,
+            "seats": 1
+          }
+        ]
+      }
     ]
   },
   {
@@ -217516,6 +217774,16 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/althingiskosningar-2021/",
+        "label": "Statistics Iceland via Karp · Alþingi 2021, constituency results (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2021_Icelandic_parliamentary_election",
+        "label": "English Wikipedia contributors · 2021 Icelandic parliamentary election (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032239",
         "checkedAt": "2026-12-24"
@@ -217527,6 +217795,16 @@
       }
     ],
     "results": [
+      {
+        "date": "2021-09-25",
+        "election": "2021 Icelandic parliamentary election",
+        "votes": 845,
+        "voteShare": 0.423071,
+        "seats": 0,
+        "totalSeats": 63,
+        "source": "https://en.wikipedia.org/wiki/2021_Icelandic_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
       {
         "election": "2021 Icelandic parliamentary election",
         "date": "2021",
@@ -217616,6 +217894,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388984329",
         "checkedAt": "2026-12-24"
@@ -217675,7 +217958,54 @@
     "historicalEvents": [
       "National affiliation: People's Alliance (since 1963)."
     ],
-    "notes": "The party campaigned to leave NATO and end the American military presence in Iceland."
+    "notes": "The party campaigned to leave NATO and end the American military presence in Iceland.",
+    "localResults": [
+      {
+        "date": "1962",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Þjóðvarnarflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 1471,
+            "validVotes": 36368,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "date": "1958",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Þjóðvarnarflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 1831,
+            "validVotes": 34693,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "date": "1954",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Þjóðvarnarflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 3260,
+            "validVotes": 31604,
+            "seats": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "is-new-force",
@@ -217779,6 +218109,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388987252",
         "checkedAt": "2026-12-24"
@@ -217809,6 +218144,38 @@
     ],
     "aliasIds": [
       "candidate-86829f3e83ac8346d9f7013a"
+    ],
+    "localResults": [
+      {
+        "date": "1938",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Flokkur þjóðernissinna",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 277,
+            "validVotes": 18076,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "date": "1934",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Flokkur þjóðernissinna",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 399,
+            "validVotes": 14279,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -217848,6 +218215,16 @@
       "https://is.wikipedia.org/wiki/Al%C3%BE%C3%BD%C3%B0ufylkingin"
     ],
     "sources": [
+      {
+        "url": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "label": "Reykjavík electoral commission · 2018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1374494732",
@@ -217899,7 +218276,39 @@
     "aliasIds": [
       "candidate-48d3659e98246e32bead02ab"
     ],
-    "dissolved": "2022"
+    "dissolved": "2022",
+    "localResults": [
+      {
+        "date": "2018-05-26",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðufylkingin",
+        "source": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "seatsSource": "https://reykjavik.is/sites/default/files/skjol_borgarstjornarfundur/urslit_borgarstjornarkosninga_26_mai_2018_0.pdf",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 149,
+            "validVotes": 58971,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "date": "2014-05-31",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðufylkingin",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 219,
+            "validVotes": 54645,
+            "seats": 0
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "is-rainbow",
@@ -218247,6 +218656,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388984394",
         "checkedAt": "2026-12-24"
@@ -218291,7 +218705,24 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "leader": "Hannibal Valdimarsson (founding chair), Magnús Torfi Ólafsson (1974)"
+    "leader": "Hannibal Valdimarsson (founding chair), Magnús Torfi Ólafsson (1974)",
+    "localResults": [
+      {
+        "date": "1970",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Samtök frjálslyndra og vinstri manna",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 3106,
+            "validVotes": 43779,
+            "seats": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "it-a-manca-pro-s-indipendentzia",
@@ -295224,6 +295655,26 @@
     ],
     "sources": [
       {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2021 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2013 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
         "checkedAt": "2026-12-24"
@@ -295244,10 +295695,10 @@
         "election": "2021 Norwegian Sámi parliamentary election",
         "date": "2021-09-13",
         "votes": 738,
-        "voteShare": 5.3,
+        "voteShare": 5.33,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24",
+        "checkedAt": "2026-12-26",
         "assembly": "NO-SAMI",
         "seats": 0,
         "totalSeats": 39
@@ -295256,10 +295707,10 @@
         "election": "2017 Norwegian Sámi parliamentary election",
         "date": "2017-09-11",
         "votes": 911,
-        "voteShare": 7.8,
+        "voteShare": 7.75,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24",
+        "checkedAt": "2026-12-26",
         "assembly": "NO-SAMI",
         "seats": 1,
         "totalSeats": 39
@@ -295268,10 +295719,10 @@
         "election": "2013 Norwegian Sámi parliamentary election",
         "date": "2013-09-09",
         "votes": 1145,
-        "voteShare": 11.5,
+        "voteShare": 11.54,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24",
+        "checkedAt": "2026-12-26",
         "assembly": "NO-SAMI",
         "seats": 4,
         "totalSeats": 39
@@ -295280,10 +295731,10 @@
         "election": "2009 Norwegian Sámi parliamentary election",
         "date": "2009-09-14",
         "votes": 949,
-        "voteShare": 10,
+        "voteShare": 10.04,
         "scope": "regional",
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389008097",
-        "checkedAt": "2026-12-24",
+        "checkedAt": "2026-12-26",
         "assembly": "NO-SAMI",
         "seats": 3,
         "totalSeats": 39
@@ -295902,6 +296353,21 @@
     ],
     "sources": [
       {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 1997 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1997_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 1993 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1993_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392864325",
         "checkedAt": "2026-12-24"
@@ -295919,25 +296385,34 @@
     ],
     "results": [
       {
+        "date": "2001-09-10",
         "election": "2001 Norwegian parliamentary election",
-        "date": "2001",
+        "votes": 2353,
+        "voteShare": 0.09,
         "seats": 0,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392864325",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
       },
       {
+        "date": "1997-09-15",
         "election": "1997 Norwegian parliamentary election",
-        "date": "1997",
+        "votes": 3805,
+        "voteShare": 0.15,
         "seats": 0,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392864325",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/wiki/1997_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
       },
       {
+        "date": "1993-09-13",
         "election": "1993 Norwegian parliamentary election",
-        "date": "1993",
+        "votes": 11694,
+        "voteShare": 0.47,
         "seats": 0,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392864325",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/wiki/1993_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -296796,6 +297271,11 @@
     ],
     "sources": [
       {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392737569",
         "checkedAt": "2026-12-24"
@@ -296808,11 +297288,14 @@
     ],
     "results": [
       {
+        "date": "2001-09-10",
         "election": "2001 Norwegian parliamentary election",
-        "date": "2001",
+        "votes": 1609,
+        "voteShare": 0.06,
         "seats": 0,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392737569",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -296904,6 +297387,11 @@
     "europeanAffiliations": [],
     "sources": [
       {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · List of political parties in Norway (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385746202",
         "checkedAt": "2026-12-24"
@@ -296927,7 +297415,19 @@
       "https://en.wikipedia.org/wiki/Northern_Parliament"
     ],
     "website": "https://www.nordting.no/",
-    "notes": "An arts and activism project that convenes travelling assemblies to debate power, resources and identity in the North."
+    "notes": "An arts and activism project that convenes travelling assemblies to debate power, resources and identity in the North.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian parliamentary election",
+        "votes": 59,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "no-norway-party",
@@ -296949,6 +297449,11 @@
     "europeanAffiliations": [],
     "sources": [
       {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · List of political parties in Norway (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385746202",
         "checkedAt": "2026-12-24"
@@ -296967,7 +297472,19 @@
     "leader": "Frank Henning Skoland",
     "leaderAsOf": "2026-12-25",
     "website": "https://norgespartiet.no",
-    "abbreviation": "NP"
+    "abbreviation": "NP",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian parliamentary election",
+        "votes": 151,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "no-np",
@@ -297007,6 +297524,11 @@
     ],
     "sources": [
       {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389006959",
         "checkedAt": "2026-12-24"
@@ -297024,11 +297546,14 @@
     ],
     "results": [
       {
+        "date": "2009-09-14",
         "election": "2009 Norwegian parliamentary election",
-        "date": "2009",
+        "votes": 183,
+        "voteShare": 0.01,
         "seats": 0,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389006959",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -297665,14 +298190,6 @@
         "totalSeats": 165,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1386425589",
         "checkedAt": "2026-12-25"
-      },
-      {
-        "election": "1993 Norwegian parliamentary election",
-        "date": "1993-09-12",
-        "seats": 0,
-        "totalSeats": 165,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1386425589",
-        "checkedAt": "2026-12-25"
       }
     ]
   },
@@ -298100,6 +298617,11 @@
     "europeanAffiliations": [],
     "sources": [
       {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · List of political parties in Norway (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385746202",
         "checkedAt": "2026-12-24"
@@ -298129,7 +298651,19 @@
     ],
     "leader": "Geir Kjartan Mogen",
     "leaderAsOf": "2026-12-25",
-    "website": "https://www.verdipartiet.no/"
+    "website": "https://www.verdipartiet.no/",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian parliamentary election",
+        "votes": 148,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "no-welfare-and-innovation-party",
@@ -298138,7 +298672,10 @@
     "nativeName": "Velferd og Innovasjonspartiet",
     "englishName": "Welfare and Innovation Party",
     "aliases": [],
-    "formerNames": [],
+    "formerNames": [
+      "Helsepartiet",
+      "Nye Helsepartiet"
+    ],
     "status": "active",
     "manualSelectable": true,
     "founded": "2016",
@@ -298151,6 +298688,26 @@
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2021 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2021_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Velferd og Innovasjonspartiet · 2024 name change",
+        "url": "https://www.vipartiet.no/nyheter/nye-helsepartiet-blir-til-velferd-og-innovasjonspartiet/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · electoral history",
+        "url": "https://snl.no/Velferd-_og_innovasjonspartiet",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "English Wikipedia contributors · List of political parties in Norway (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1385746202",
@@ -298188,6 +298745,26 @@
         "seats": 0,
         "totalSeats": 169,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2021-09-13",
+        "election": "2021 Norwegian parliamentary election",
+        "votes": 6490,
+        "voteShare": 0.22,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2021_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian parliamentary election",
+        "votes": 10337,
+        "voteShare": 0.35,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
         "checkedAt": "2026-12-26"
       }
     ]
@@ -404574,6 +405151,1992 @@
         "seats": 16,
         "checkedAt": "2026-12-26",
         "url": "https://www.val.se/download/18.7faaad3f1a0b0c300e41900/1791381756787/mandatfordelning-jamforelser-mellan-2022-och-2026.xlsx"
+      }
+    ]
+  },
+  {
+    "id": "no-dni",
+    "country": "NO",
+    "nativeName": "Partiet DNI",
+    "englishName": "DNI Party",
+    "regions": [],
+    "status": "active",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Det norske industriparti",
+      "Norwegian Industry Party"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Centrism",
+      "Welfarism",
+      "Euroscepticism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "abbreviation": "DNI",
+    "founded": "2024-01-28",
+    "leader": "Owe Ingemann Waltherzøe",
+    "founders": [
+      "Owe Ingemann Waltherzøe"
+    ],
+    "splitFrom": [
+      "Industri- og Næringspartiet"
+    ],
+    "position": "centre",
+    "website": "https://www.partietdni.no/",
+    "headquarters": [
+      "Porsgrunn"
+    ],
+    "notes": "The party describes itself as independent of the parliamentary blocs. It opposes the EEA agreement and wind power development.",
+    "results": [
+      {
+        "date": "2025-09-08",
+        "election": "2025 Norwegian parliamentary election",
+        "votes": 5280,
+        "voteShare": 0.16,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Partiet DNI",
+        "url": "https://snl.no/Partiet_DNI",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Brønnøysund Register Centre · Partiet DNI",
+        "url": "https://virksomhet.brreg.no/nb/oppslag/enheter/932991497",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Proff · foundation date",
+        "url": "https://www.proff.no/selskap/partiet-dni/porsgrunn/partipolitiske-organisasjoner/IFFH8UH10K2",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "VG · founder and original name",
+        "url": "https://www.vg.no/nyheter/i/69bLlr/adresseavisen-trakk-seg-fra-inp-naa-starter-owe-ingemann-waltherzoee-eget-parti",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Stortingsvalget 2025 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Stortingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valgdirektoratet · parliamentary election results, 2025",
+        "url": "https://valgresultat.no/valg/2025?type=st&year=2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2025 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-redd-ulleval",
+    "country": "NO",
+    "nativeName": "Redd Ullevål sykehus",
+    "englishName": "Save Ullevål Hospital",
+    "regions": [
+      "NO-03"
+    ],
+    "status": "active",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Single-issue politics",
+      "Health care"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "abbreviation": "RUS",
+    "founded": "2018-04-06",
+    "leader": "Lene Christine Sundfær Haug",
+    "listLeader": "Lene Sundfær Haug",
+    "website": "https://www.reddullevalsykehus.no/",
+    "headquarters": [
+      "Oslo"
+    ],
+    "notes": "The association campaigns to retain Ullevål Hospital. Its 2025 parliamentary list stood in Oslo alone. The founding date refers to the association.",
+    "results": [
+      {
+        "date": "2025-09-08",
+        "election": "2025 Norwegian parliamentary election",
+        "votes": 2361,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Redd Ullevål sykehus · association and board",
+        "url": "https://www.reddullevalsykehus.no/om-oss.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valgdirektoratet · Oslo candidate lists, 2025",
+        "url": "https://www.valg.no/globalassets/valgdata/lister-og-kandidater/valgdistrikt/lister-og-kandidater-oslo-2025.pdf#page=15",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Stortingsvalget 2025 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Stortingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valgdirektoratet · parliamentary election results, 2025",
+        "url": "https://valgresultat.no/valg/2025?type=st&year=2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2025 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-nordmorslista",
+    "country": "NO",
+    "nativeName": "Nordmørslista",
+    "englishName": "Nordmøre List",
+    "regions": [
+      "NO-15"
+    ],
+    "status": "active",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Regionalism",
+      "Health care"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "founded": "2015-04-16",
+    "listLeader": "Steinar Wiik Sørvik (2017)",
+    "website": "https://www.nordmorslista.no/",
+    "notes": "The cross-party list formed after the decision to close Kristiansund hospital. It won one county seat and five Kristiansund council seats in 2023. In June 2026 it confirmed plans to wind up after the 2023–2027 term.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian parliamentary election",
+        "votes": 2135,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nordmørslista · history and decision on dissolution",
+        "url": "https://www.nordmorslista.no/om-nordmorslista/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Valgdirektoratet · Møre og Romsdal candidate lists, 2017",
+        "url": "https://www.valg.no/globalassets/dokumenter-2017/valglister-og-kandidater-2017/14-more-og-romsdal.pdf#page=7",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sameeatnanlista",
+    "country": "NO",
+    "nativeName": "Sámeeatnanlista",
+    "englishName": "Sameland List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Sámeeatnanlistu",
+      "Sámeeatnan"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "listLeader": "Sissel Gaup",
+    "notes": "The list contested only the Ávjovárri constituency in 2025.",
+    "results": [
+      {
+        "date": "2025-09-08",
+        "election": "2025 Norwegian Sámi parliamentary election",
+        "votes": 52,
+        "voteShare": 0.28,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · approved 2025 candidate lists, Ávjovárri",
+        "url": "https://sametinget.no/politikk/valg/godkjente-valglister-til-sametingsvalget-2025/valgkrets-2-avjovarri/?sprak=1",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2025",
+        "url": "https://snl.no/Sametingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2025 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2025 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-min-sapmi",
+    "country": "NO",
+    "nativeName": "Min Sápmi",
+    "englishName": "Our Sápmi",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "active",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [
+      "Samisk Arbeiderfellesskap",
+      "Sámi Bargiidoktavuohta"
+    ],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "founded": "2025",
+    "leader": "Arild Pettersen Inga (parliamentary leader)",
+    "founders": [
+      "Arild Pettersen Inga",
+      "Per Mathis Oskal"
+    ],
+    "splitFrom": [
+      "Arbeiderpartiet"
+    ],
+    "headquarters": [
+      "Karasjok"
+    ],
+    "notes": "Two members elected on Labour lists formed the group before the first sitting of the 2025 term. It had no separate ballot in that election.",
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Sámi Parliament of Norway",
+        "seats": 2,
+        "totalSeats": 39,
+        "year": 2025,
+        "url": "https://sametinget.no/politikk/politisk-organisering-og-ledelse/partier-representanter-og-parlamentariske-ledere/min-sapmi/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [],
+    "sources": [
+      {
+        "label": "Sametinget · Min Sápmi parliamentary group",
+        "url": "https://sametinget.no/politikk/politisk-organisering-og-ledelse/partier-representanter-og-parlamentariske-ledere/min-sapmi/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2025",
+        "url": "https://snl.no/Sametingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Brønnøysund Register Centre · Min Sapmi",
+        "url": "https://virksomhet.brreg.no/nb/oppslag/enheter/936404863",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Lokalhistoriewiki · 2025 parliamentary groups",
+        "url": "https://lokalhistoriewiki.no/wiki/Sametingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-avjovari-daloniid",
+    "country": "NO",
+    "nativeName": "Ávjovári Dáloniid listu",
+    "englishName": "Ávjovárri Residents List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Ávjovári Daloniid listu",
+      "Ávjovári Fastboendes liste"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "listLeader": "Isak Mathis O. Hætta (2021)",
+    "notes": "The residents’ list did not contest the 2025 ballot. The 2021 result follows the English election table. The Norwegian table reverses its name and that of the elected reindeer herders’ list.",
+    "results": [
+      {
+        "date": "2021-09-13",
+        "election": "2021 Norwegian Sámi parliamentary election",
+        "votes": 189,
+        "voteShare": 1.37,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sametinget · 2021 Ávjovárri candidate lists",
+        "url": "https://sametinget.no/_f/p1/if805a452-6367-4562-a404-4208d5f7ec12/godkjente-valglister-valgkrets-2-avjovarri.pdf#page=1",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2021",
+        "url": "https://snl.no/Sametingsvalget_2021",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2025",
+        "url": "https://snl.no/Sametingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2021 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2021 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2021",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-nsr-sab",
+    "country": "NO",
+    "nativeName": "NSR og SáB fellesliste",
+    "englishName": "Norwegian Sámi Association and Sámi People’s Party joint list",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Norgga Sámiid Riikkasearvvi ja Sámeálbmot Bellodaga oktasašlista",
+      "Fellesliste NSR/SfP"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "abbreviation": "NSR–SáB",
+    "notes": "The joint ticket stood in Tana in 2005 and in the Eastern constituency in 2009, 2013 and 2017. Its votes and seats are separate from each member’s own lists.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 493,
+        "voteShare": 4.19,
+        "seats": 2,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2013-09-09",
+        "election": "2013 Norwegian Sámi parliamentary election",
+        "votes": 465,
+        "voteShare": 4.69,
+        "seats": 2,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian Sámi parliamentary election",
+        "votes": 366,
+        "voteShare": 3.87,
+        "seats": 2,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 265,
+        "voteShare": 2.97,
+        "seats": 1,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2013 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2013 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2009 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2009",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-siella",
+    "country": "NO",
+    "nativeName": "Šiella",
+    "englishName": "Šiella",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests",
+      "Social democracy",
+      "Socialism"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "listLeader": "Vibeke Larsen (presidential candidate, 2017)",
+    "position": "centre-left",
+    "notes": "The separate ballot of Sámi Democrats and Šiella is recorded under the joint list.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 272,
+        "voteShare": 2.31,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-aarjel-saemiej",
+    "country": "NO",
+    "nativeName": "Åarjel-Saemiej Gïelh",
+    "englishName": "Southern Sámi Voices",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Åarjel-Saemiej Gielh",
+      "Sørsamiske stemmer"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "abbreviation": "ÅSG",
+    "notes": "A Southern Sámi constituency list. Its 2021 filing missed the deadline. The party did not stand in 2025.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 200,
+        "voteShare": 1.7,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2013-09-09",
+        "election": "2013 Norwegian Sámi parliamentary election",
+        "votes": 205,
+        "voteShare": 2.07,
+        "seats": 2,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian Sámi parliamentary election",
+        "votes": 146,
+        "voteShare": 1.55,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2021",
+        "url": "https://snl.no/Sametingsvalget_2021",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2025",
+        "url": "https://snl.no/Sametingsvalget_2025",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2013 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2013 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2009 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2009",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-guovdageainnu-dalon",
+    "country": "NO",
+    "nativeName": "Guovdageainnu Dálon searvi",
+    "englishName": "Kautokeino Residents Association",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Kautokeino fastboendes liste (2017)"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "abbreviation": "GDS",
+    "notes": "One of two distinct residents’ lists in Ávjovárri in 2017.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 177,
+        "voteShare": 1.51,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-demokratene-siella",
+    "country": "NO",
+    "nativeName": "Fellesliste Samedemokratene og Šiella",
+    "englishName": "Sámi Democrats and Šiella joint list",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 117,
+        "voteShare": 1,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-jiehkkevarri",
+    "country": "NO",
+    "nativeName": "Jiehkkevárri",
+    "englishName": "Jiehkkevárri",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "The list ran in the Gáisi constituency.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 82,
+        "voteShare": 0.7,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-samieana",
+    "country": "NO",
+    "nativeName": "Sámieana",
+    "englishName": "Sámieana",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "The list ran in Ávjovárri in 2017.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 78,
+        "voteShare": 0.66,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-fastboendes-2017",
+    "country": "NO",
+    "nativeName": "Fastboendes liste på Sametinget",
+    "englishName": "Permanent Residents List for the Sámi Parliament",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "This list contested Ávjovárri separately from Guovdageainnu Dálon searvi in 2017.",
+    "results": [
+      {
+        "date": "2017-09-11",
+        "election": "2017 Norwegian Sámi parliamentary election",
+        "votes": 76,
+        "voteShare": 0.65,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2017",
+        "url": "https://snl.no/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2017 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2017 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2017",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-kautokeino-fastboendes",
+    "country": "NO",
+    "nativeName": "Kautokeino Fastboendes Liste",
+    "englishName": "Kautokeino Permanent Residents List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Dáloniid Listu",
+      "Fastboendes liste"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "The results follow the earlier residents’ lists. Separate records preserve the competing ballots in 2017 and the Ávjovárri list in 2021.",
+    "results": [
+      {
+        "date": "2013-09-09",
+        "election": "2013 Norwegian Sámi parliamentary election",
+        "votes": 264,
+        "voteShare": 2.66,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian Sámi parliamentary election",
+        "votes": 124,
+        "voteShare": 1.31,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 158,
+        "voteShare": 1.77,
+        "seats": 1,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 182,
+        "voteShare": 2.77,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2013",
+        "url": "https://snl.no/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2013 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2013 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2009 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2009",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-naering-og-natur",
+    "country": "NO",
+    "nativeName": "Næring og natur",
+    "englishName": "Livelihoods and Nature",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "The list contested the Ávjovárri constituency.",
+    "results": [
+      {
+        "date": "2013-09-09",
+        "election": "2013 Norwegian Sámi parliamentary election",
+        "votes": 132,
+        "voteShare": 1.33,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2013",
+        "url": "https://snl.no/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2013 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2013 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-samer-sorpa",
+    "country": "NO",
+    "nativeName": "Samer sørpå",
+    "englishName": "Sámi in the South",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "The list contested the Southern Norway constituency.",
+    "results": [
+      {
+        "date": "2013-09-09",
+        "election": "2013 Norwegian Sámi parliamentary election",
+        "votes": 122,
+        "voteShare": 1.23,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Store norske leksikon · Sametingsvalget 2013",
+        "url": "https://snl.no/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2013 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2013 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2013",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-samer-sor-norge",
+    "country": "NO",
+    "nativeName": "Samer bosatt i Sør-Norge",
+    "englishName": "Sámi Residents in Southern Norway",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Sámit Mátta/Lulli-Norggas"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian Sámi parliamentary election",
+        "votes": 191,
+        "voteShare": 2.02,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 163,
+        "voteShare": 1.83,
+        "seats": 1,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 130,
+        "voteShare": 1.98,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2009 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2009",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-felleslista",
+    "country": "NO",
+    "nativeName": "Felleslista",
+    "englishName": "Common List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Oktasaslista"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "This list ran in the Eastern constituency.",
+    "results": [
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian Sámi parliamentary election",
+        "votes": 110,
+        "voteShare": 1.16,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2009 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2009",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-ofelas",
+    "country": "NO",
+    "nativeName": "Ofelaš",
+    "englishName": "Ofelaš",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "This list ran in the Eastern constituency.",
+    "results": [
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian Sámi parliamentary election",
+        "votes": 75,
+        "voteShare": 0.79,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2009 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2009",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-sjaddo",
+    "country": "NO",
+    "nativeName": "Sjaddo",
+    "englishName": "Sjaddo",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "This list ran in the Vesthavet constituency.",
+    "results": [
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian Sámi parliamentary election",
+        "votes": 55,
+        "voteShare": 0.58,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2009 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2009",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-varanger",
+    "country": "NO",
+    "nativeName": "NSR/SáB – Samefolkets forbund",
+    "englishName": "Sámi People’s Association joint list",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "notes": "Statistics Norway reports this Varanger ballot separately from the NSR and SáB ticket in Tana.",
+    "results": [
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 240,
+        "voteShare": 2.69,
+        "seats": 1,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-sorlista",
+    "country": "NO",
+    "nativeName": "Sørlista",
+    "englishName": "Southern List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Åarjel læstoe"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 139,
+        "voteShare": 1.56,
+        "seats": 1,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-badjeolbmuid",
+    "country": "NO",
+    "nativeName": "Kárásjoga Badjeolbmuid Listu",
+    "englishName": "Karasjok Reindeer Herders List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [
+      "Badjeolbmuid Listu"
+    ],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests",
+      "Reindeer herding interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 106,
+        "voteShare": 1.19,
+        "seats": 0,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 56,
+        "voteShare": 0.85,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-midtre-nordland",
+    "country": "NO",
+    "nativeName": "Midtre Nordland Tverrpolitiske Liste",
+    "englishName": "Central Nordland Cross-Party List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "abbreviation": "MNTL",
+    "results": [
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 38,
+        "voteShare": 0.43,
+        "seats": 0,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-rod-valgallianse",
+    "country": "NO",
+    "nativeName": "Samisk Rød Valgallianse",
+    "englishName": "Sámi Red Electoral Alliance",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian Sámi parliamentary election",
+        "votes": 28,
+        "voteShare": 0.31,
+        "seats": 0,
+        "totalSeats": 43,
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2005 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2005",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-valgforbund-demokratene",
+    "country": "NO",
+    "nativeName": "Samenes valgforbund og Samedemokratene",
+    "englishName": "Sámi Electoral Association and Sámi Democrats",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 109,
+        "voteShare": 1.66,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-sorsameland",
+    "country": "NO",
+    "nativeName": "Sørsameland-lista",
+    "englishName": "South Sápmi List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 93,
+        "voteShare": 1.42,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-gaske-dajvesne",
+    "country": "NO",
+    "nativeName": "Gaske-Dajvesne",
+    "englishName": "Gaske-Dajvesne",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 86,
+        "voteShare": 1.31,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-havlandets",
+    "country": "NO",
+    "nativeName": "Havlandets liste",
+    "englishName": "Havlandet List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 64,
+        "voteShare": 0.97,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-midtre-nordland-sijdda",
+    "country": "NO",
+    "nativeName": "Midtre Nordland Sijdda",
+    "englishName": "Central Nordland Sijdda",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 52,
+        "voteShare": 0.79,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "no-sami-nord-salten",
+    "country": "NO",
+    "nativeName": "Nord-Salten fellesliste",
+    "englishName": "North Salten Joint List",
+    "regions": [
+      "NO-SAMI"
+    ],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
+    "aliases": [],
+    "formerNames": [],
+    "ideologies": [
+      "Sámi interests"
+    ],
+    "europeanAffiliations": [],
+    "internationalAffiliations": [],
+    "results": [
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 45,
+        "voteShare": 0.68,
+        "seats": 0,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Norwegian Wikipedia contributors · Sametingsvalget 2001 (CC BY-SA 4.0)",
+        "url": "https://no.wikipedia.org/wiki/Sametingsvalget_2001",
+        "checkedAt": "2026-12-26"
       }
     ]
   }

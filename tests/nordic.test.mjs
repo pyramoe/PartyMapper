@@ -50,3 +50,50 @@ test('Árja belongs only to the Norwegian Sámi ballot', () => {
   assert.deepEqual(party.regions, ['NO-SAMI']);
   assert.ok(party.results.length && party.results.every(r => r.assembly === 'NO-SAMI'));
 });
+
+import ballots from '../web/nordic-results.js';
+
+test('Nordic ballot tables reconcile to valid votes and identify their sources', () => {
+  for (const [country, elections] of Object.entries(ballots)) {
+    assert.equal(new Set(elections.map(e => e.name)).size, elections.length, country);
+    for (const { name, areas, source, seatsSource } of elections) {
+      assert.match(source, /^https?:\/\//);
+      assert.match(seatsSource, /^https?:\/\//);
+      assert.equal(new Set(areas.map(a => a.name)).size, areas.length, name);
+      for (const area of areas) {
+        const label = name + ' ' + area.name;
+        assert.ok(area.valid > 0, label);
+        assert.equal(new Set(area.results.map(r => r[0])).size, area.results.length, label);
+        assert.equal(area.results.reduce((n, r) => n + r[1], 0), area.valid, label);
+        for (const [list, votes, seats] of area.results) {
+          assert.ok(list && Number.isInteger(votes) && votes >= 0, label);
+          assert.ok(Number.isInteger(seats) && seats >= 0, label);
+        }
+      }
+    }
+  }
+});
+
+test('Local council tables cover the expected jurisdictions and seats', () => {
+  for (const [country, name, count, seats, aggregate] of [
+    ['FI', 'Municipal councils 2025', 292, 8586, true],
+    ['FI', 'Wellbeing services counties 2025', 21, 1379, true],
+    ['DK', 'Municipal councils 2025 · Denmark', 98, 2432],
+    ['DK', 'Regional councils 2025 · Denmark', 4, 134],
+    ['GL', 'Municipal councils 2025 · Greenland', 5, 81],
+  ]) {
+    const { areas } = ballots[country].find(e => e.name === name);
+    const councils = aggregate ? areas.slice(1) : areas;
+    assert.equal(councils.length, count);
+    assert.equal(councils.flatMap(a => a.results).reduce((n, r) => n + r[2], 0), seats);
+    if (aggregate) assert.equal(councils.reduce((n, a) => n + a.valid, 0), areas[0].valid);
+  }
+});
+
+test('Norwegian county ballots inherit the previous map region independently of the Sámi layer', () => {
+  const { regions } = readData('geography').countries.find(c => c.id === 'NO');
+  for (const [id, region] of [['no-redd-ulleval', 'NO-03'], ['no-nordmorslista', 'NO-15']]) {
+    assert.deepEqual(catalog.lookup(id).regions, [region]);
+    assert.equal(regions.find(r => r.id === region).previousRegion, 'NO-0');
+  }
+});

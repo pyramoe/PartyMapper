@@ -1,5 +1,15 @@
 # Party data coverage
 
+## Nordic ballot and council results, 26 December 2026
+
+The offline ballot tables retain a source for votes and seats. Counts include separate nationwide totals where available. Rows are party or list results, including published aggregate categories, and do not represent individual candidates.
+
+- Finland uses Statistics Finland StatFin tables 14yj/14yl, 14y4/153i, 13sw/13t4 and 14gv, plus the European Parliament's 2024 seat allocation. Includes all 292 mainland municipalities and 21 wellbeing services counties in 2025 and all 13 Eduskunta constituencies in 2023. Constituency associations and other combined returns remain grouped. The Finnish Nordic Resistance Movement branch is recorded as dissolved under Supreme Court decision HD 2020:68.
+- Norway includes Storting returns for 2017, 2021 and 2025 and seven Sámi Parliament elections from 2001 through 2025. The 2005 result uses Statistics Norway's 444 votes for Samenes Folkeforbund (8,928 total). Labour's four 2025 electoral seats are separate from the later two-member Min Sápmi group. Historical list continuity, early elections, leadership and current activity remain incomplete.
+- Denmark includes Statistics Denmark returns for the 2026 Folketing and all 98 municipalities and four regions in 2025. Separate Faroese and Greenlandic views include their Folketing seats and domestic legislatures. Municipal coverage includes all five Greenlandic municipalities (Wikipedia contributors, revision 1352391108, CC BY-SA 4.0) and only Klaksvík and Tórshavn in the Faroes.
+- ÅSUB supplies Åland's twelve Lagting elections from 1979 to 2023 and five rounds of municipal returns since 2007. Ungrouped lists remain combined. Iceland includes all 25 Reykjavík elections from 1930 to 2026 and national and constituency results in 2021 and 2024. The Reykjavík series does not cover other councils. Adapted from Statistics Iceland via [Karp](https://karp.is/kosningar/borgarstjornarkosningar/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The 2021 constituency split separates Ábyrg framtíð's 144 Reykjavík North votes from the combined smaller parties.
+- Historical election summaries adapted from Wikipedia contributors retain their article links and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution. Regional officer lists, unverified activity, missing artwork and undocumented ideologies remain open where there is insufficient evidence.
+
 ## Oman and the Arabian Gulf, 26 December 2026
 
 The [historical catalog](data/transnational-parties.json) has 19 choices for five movements. A choice can represent a political program even where a local branch has not been verified. None of the 19 qualifies for automatic fills.

@@ -20,6 +20,14 @@ await withPage(async ({ call, run, query, click, change, errors }) => {
   const layer = '#map-canvas [data-geometry-id="SE-SAMI"]';
 
   await click('[data-region-choice="europe"]');
+  await click('[data-territory="FI"]');
+  await click('[data-party-detail="fi-kok"]');
+  await click('.pm-nordic-results summary');
+  await eventually(() => query('.pm-nordic-results tbody tr'), 'offline Finnish election results');
+  await change('.pm-nordic-results select[aria-label="Council"]', 'Helsinki');
+  assert.deepEqual(await run(() => [...document.querySelector('.pm-nordic-results tbody tr').cells]
+    .map(cell => cell.textContent).filter((_, i) => i !== 2)), ['KOK', '81,879', '21']);
+  await click('[data-party-detail="fi-kok"]');
   await click('[data-territory="SE"]');
   assert.ok(await query('[data-party-choice="se-s"]'));
   assert.ok(!await query('[data-party-choice="se-samelandspartiet"]'), 'Sámi parties are not national Swedish parties.');

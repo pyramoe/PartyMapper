@@ -594,23 +594,31 @@ function ppdbDetails(party) {
     fields);
 }
 
-function swedishResults() {
-  const panel = el("details", { className: "pm-local-results pm-sweden-results" },
-    el("summary", {}, "Browse all Swedish ballots · 2022–2026"));
+const ballotCountries = {
+  SE: "Sweden", FI: "Finland", NO: "Norway", DK: "Denmark",
+  FO: "Faroe Islands", GL: "Greenland", IS: "Iceland", AX: "Åland"
+};
+
+function ballotResults(country) {
+  const swedish = country === "SE";
+  const label = swedish ? "Swedish election" : ballotCountries[country] + " election";
+  const panel = el("details", { className: "pm-local-results " + (swedish ? "pm-sweden-results" : "pm-nordic-results") },
+    el("summary", {}, swedish ? "Browse all Swedish ballots · 2022–2026" : "Browse election results by ballot"));
   const body = el("div", {}, "Loading results…");
   panel.append(body);
   panel.addEventListener("toggle", async function load() {
     if (!panel.open) return;
     panel.removeEventListener("toggle", load);
     try {
-      const { default: elections } = await import("./sweden-results.js");
-      const election = el("select", { "aria-label": "Swedish election" },
+      const elections = swedish ? (await import("./sweden-results.js")).default
+        : (await import("./nordic-results.js")).default[country];
+      const election = el("select", { "aria-label": label },
         elections.map(item => el("option", {}, item.name)));
       const area = el("select", { "aria-label": "Council" });
       const search = el("input", { type: "search", placeholder: "Find a ballot name", "aria-label": "Find a ballot name" });
       const summary = el("div", { "aria-live": "polite" });
       const rows = el("tbody", {});
-      const table = el("table", { "aria-label": "Swedish election results" },
+      const table = el("table", { "aria-label": label + " results" },
         el("thead", {}, el("tr", {}, ["Ballot", "Votes", "Share", "Seats"].map(label => el("th", { scope: "col" }, label)))), rows);
       const scroll = el("div", { className: "pm-council-scroll" }, table);
       const normalize = value => value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
@@ -791,7 +799,7 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   ));
   add(allResults.length > 1 ? "Election results" : "Latest result", resultRows.length ? el("div", { className: "pm-result-list" }, resultRows) : null);
   add("Local results", array(party.localResults).map(localElectionDetails));
-  if (party.country === "SE") add("Sweden", swedishResults());
+  if (ballotCountries[party.country]) add(ballotCountries[party.country], ballotResults(party.country));
   add("Status", party.status && titleCase(party.status));
   add("Reported status", party.reportedStatus && titleCase(party.reportedStatus));
   add("Wikipedia roster", currentRoster(party).join(" • "));

@@ -45,7 +45,7 @@ For a comparison, duplicate the map, open **Auto-fill** and turn off **Only fill
 
 ## What the map covers
 
-The bundled [geography](data/geography.json) has **238 country-level entries**, **373 nested region shapes** and **57 optional parliamentary layers**. The editor combines **over 18,000 parties and organizations**, with local artwork for **over 10,000**. Initials can stand in for missing artwork. Historical parties, joint lists, international organizations and groups inside other parties all contribute to the total.
+The bundled [geography](data/geography.json) has **238 country-level entries**, **375 nested region shapes** and **57 optional parliamentary layers**. The editor combines **over 18,000 parties and organizations**, with local artwork for **over 10,000**. Initials can stand in for missing artwork. Historical parties, joint lists, international organizations and groups inside other parties all contribute to the total.
 
 | Map region | What to expect |
 | --- | --- |

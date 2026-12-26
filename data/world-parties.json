@@ -256791,6 +256791,11 @@
     "wikidataId": "Q15980840",
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Humanist_Party_(Iceland)"
       },
@@ -256862,7 +256867,39 @@
         "checkedAt": "2026-12-25"
       }
     ],
-    "qid": "Q15980840"
+    "qid": "Q15980840",
+    "localResults": [
+      {
+        "date": "2002",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Húmanistar",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 126,
+            "validVotes": 68364,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "date": "1998",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Húmanistar",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 392,
+            "validVotes": 63946,
+            "seats": 0
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "in-ph",
@@ -261962,6 +261999,36 @@
     "logoUrl": "/data/logos/6a241efa8f1e43b17a2d5c5025647c86b47b9cb0604903ca78bfaee5d807fbfd.svg",
     "sources": [
       {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2013 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2013_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2009 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2009_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2005 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2005_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 1997 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1997_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Norwegian parliamentary election 1993 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/1993_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Norway"
       }
@@ -261986,6 +262053,98 @@
     "sourceNotes": [
       "International Anti-Imperialist League",
       "Wikipedia"
+    ],
+    "results": [
+      {
+        "election": "2025 Norwegian parliamentary election",
+        "date": "2025-09-08",
+        "votes": 50,
+        "voteShare": 0,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2021 Norwegian parliamentary election",
+        "date": "2021-09-13",
+        "votes": 301,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://www.ssb.no/en/valg/stortingsvalg/artikler/general-election-survey--tables/_/attachment/inline/8028534f-92dc-4a47-8292-e4d4e169a31e%3A1e156fd345cd1ce21b6dbf6cf5b6916a3b3f4f7c/RAPP2024-34.pdf#page=8",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2017 Norwegian parliamentary election",
+        "date": "2017-09-11",
+        "votes": 309,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://www.ssb.no/en/valg/stortingsvalg/artikler/general-election-survey--tables/_/attachment/inline/8028534f-92dc-4a47-8292-e4d4e169a31e%3A1e156fd345cd1ce21b6dbf6cf5b6916a3b3f4f7c/RAPP2024-34.pdf#page=8",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2013-09-09",
+        "election": "2013 Norwegian parliamentary election",
+        "votes": 611,
+        "voteShare": 0.02,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2013_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2009-09-14",
+        "election": "2009 Norwegian parliamentary election",
+        "votes": 697,
+        "voteShare": 0.03,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2009_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2005-09-12",
+        "election": "2005 Norwegian parliamentary election",
+        "votes": 1070,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 169,
+        "source": "https://en.wikipedia.org/wiki/2005_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian parliamentary election",
+        "votes": 1726,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1997-09-15",
+        "election": "1997 Norwegian parliamentary election",
+        "votes": 1979,
+        "voteShare": 0.08,
+        "seats": 0,
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/wiki/1997_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "1993-09-13",
+        "election": "1993 Norwegian parliamentary election",
+        "votes": 361,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 165,
+        "source": "https://en.wikipedia.org/wiki/1993_Norwegian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -262652,6 +262811,11 @@
     "logoUrl": "/data/logos/f956257df496b99c68e1a5693c63aec2349c6033f37d6d353daf1712ccf8c19e.svg",
     "sources": [
       {
+        "url": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "label": "Danmarks Statistik · Valgene til kommunalbestyrelser og regionsråd 2025, tables 1–4 and 17–18",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Denmark"
       }
@@ -262676,6 +262840,44 @@
     "sourceNotes": [
       "IMCWP",
       "Wikipedia"
+    ],
+    "localResults": [
+      {
+        "date": "2025-11-18",
+        "chamber": "Municipal councils",
+        "ballot": "DKP - Kommunisterne",
+        "source": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "seatsSource": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "rows": [
+          {
+            "area": "København",
+            "votes": 383,
+            "validVotes": 349397,
+            "seats": 0
+          },
+          {
+            "area": "Struer",
+            "votes": 25,
+            "validVotes": 11906,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "date": "2025-11-18",
+        "chamber": "Regional councils",
+        "ballot": "DKP - Kommunisterne",
+        "source": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "seatsSource": "https://www.statisticsdenmark.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?ext=befolkning&fi=9201716982336&fo=0",
+        "rows": [
+          {
+            "area": "Region Østdanmark",
+            "votes": 1401,
+            "validVotes": 1449758,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -262724,6 +262926,230 @@
     "sourceNotes": [
       "IMCWP",
       "Wikipedia"
+    ],
+    "localResults": [
+      {
+        "chamber": "Municipal councils",
+        "date": "2025-04-13",
+        "source": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__kvaa/14yj.px/",
+        "seatsSource": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__kvaa/14yl.px/",
+        "ballot": "SKP",
+        "rows": [
+          {
+            "area": "Espoo",
+            "votes": 128,
+            "validVotes": 131919,
+            "seats": 0
+          },
+          {
+            "area": "Karkkila",
+            "votes": 13,
+            "validVotes": 3316,
+            "seats": 0
+          },
+          {
+            "area": "Tuusula",
+            "votes": 22,
+            "validVotes": 17876,
+            "seats": 0
+          },
+          {
+            "area": "Vantaa",
+            "votes": 160,
+            "validVotes": 88225,
+            "seats": 0
+          },
+          {
+            "area": "Lapinjärvi",
+            "votes": 4,
+            "validVotes": 1032,
+            "seats": 0
+          },
+          {
+            "area": "Loimaa",
+            "votes": 23,
+            "validVotes": 6601,
+            "seats": 0
+          },
+          {
+            "area": "Kotka",
+            "votes": 65,
+            "validVotes": 19930,
+            "seats": 0
+          },
+          {
+            "area": "Taipalsaari",
+            "votes": 4,
+            "validVotes": 2194,
+            "seats": 0
+          },
+          {
+            "area": "Pori",
+            "votes": 41,
+            "validVotes": 34471,
+            "seats": 0
+          },
+          {
+            "area": "Nokia",
+            "votes": 48,
+            "validVotes": 14656,
+            "seats": 0
+          },
+          {
+            "area": "Tampere",
+            "votes": 242,
+            "validVotes": 121016,
+            "seats": 0
+          },
+          {
+            "area": "Jyväskylä",
+            "votes": 195,
+            "validVotes": 62527,
+            "seats": 0
+          },
+          {
+            "area": "Seinäjoki",
+            "votes": 27,
+            "validVotes": 27516,
+            "seats": 0
+          },
+          {
+            "area": "Mäntyharju",
+            "votes": 18,
+            "validVotes": 3249,
+            "seats": 0
+          },
+          {
+            "area": "Kuopio",
+            "votes": 38,
+            "validVotes": 50306,
+            "seats": 0
+          },
+          {
+            "area": "Joensuu",
+            "votes": 48,
+            "validVotes": 31101,
+            "seats": 0
+          },
+          {
+            "area": "Pudasjärvi",
+            "votes": 4,
+            "validVotes": 2904,
+            "seats": 0
+          },
+          {
+            "area": "Kemijärvi",
+            "votes": 2,
+            "validVotes": 3309,
+            "seats": 0
+          },
+          {
+            "area": "Kemi",
+            "votes": 39,
+            "validVotes": 7566,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "chamber": "Wellbeing services counties",
+        "date": "2025-04-13",
+        "source": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__alvaa/14y4.px/",
+        "seatsSource": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__alvaa/153i.px/",
+        "ballot": "SKP",
+        "rows": [
+          {
+            "area": "East Uusimaa",
+            "votes": 34,
+            "validVotes": 41603,
+            "seats": 0
+          },
+          {
+            "area": "Central Uusimaa",
+            "votes": 85,
+            "validVotes": 78558,
+            "seats": 0
+          },
+          {
+            "area": "West Uusimaa",
+            "votes": 242,
+            "validVotes": 202827,
+            "seats": 0
+          },
+          {
+            "area": "Vantaa and Kerava",
+            "votes": 223,
+            "validVotes": 98933,
+            "seats": 0
+          },
+          {
+            "area": "Satakunta",
+            "votes": 77,
+            "validVotes": 84793,
+            "seats": 0
+          },
+          {
+            "area": "Pirkanmaa",
+            "votes": 416,
+            "validVotes": 234405,
+            "seats": 0
+          },
+          {
+            "area": "Kymenlaakso",
+            "votes": 134,
+            "validVotes": 60707,
+            "seats": 0
+          },
+          {
+            "area": "South Karelia",
+            "votes": 45,
+            "validVotes": 49472,
+            "seats": 0
+          },
+          {
+            "area": "South Savo",
+            "votes": 58,
+            "validVotes": 52323,
+            "seats": 0
+          },
+          {
+            "area": "North Savo",
+            "votes": 66,
+            "validVotes": 96747,
+            "seats": 0
+          },
+          {
+            "area": "North Karelia",
+            "votes": 65,
+            "validVotes": 62204,
+            "seats": 0
+          },
+          {
+            "area": "Central Finland",
+            "votes": 284,
+            "validVotes": 110022,
+            "seats": 0
+          },
+          {
+            "area": "South Ostrobothnia",
+            "votes": 43,
+            "validVotes": 78577,
+            "seats": 0
+          },
+          {
+            "area": "North Ostrobothnia",
+            "votes": 87,
+            "validVotes": 159468,
+            "seats": 0
+          },
+          {
+            "area": "Lapland",
+            "votes": 130,
+            "validVotes": 71472,
+            "seats": 0
+          }
+        ]
+      }
     ]
   },
   {
@@ -277847,8 +278273,7 @@
       "Suomen vastarintaliike (2008–2016)"
     ],
     "founded": "2008",
-    "status": "active",
-    "governmentRole": "extraparliamentary",
+    "status": "defunct",
     "position": "far-right",
     "ideologies": [
       "Neo-Nazism",
@@ -277877,11 +278302,17 @@
     "notes": "Finnish branch of the pan-Nordic neo-Nazi Nordic Resistance Movement (founded 2008). Officially outlawed by the Supreme Court of Finland in September 2020; the broader organization was designated a Specially Designated Global Terrorist (SDGT) by the United States in June 2024.",
     "sources": [
       {
+        "label": "Supreme Court of Finland · HD 2020:68",
+        "url": "https://korkeinoikeus.fi/material/collections/20210329152816/7PAYiEkpd/KOK_Vuosikertomus_2020_Ruotsi_WEB.pdf#page=15",
+        "retrievedAt": "2026-12-26T00:00:00.000Z"
+      },
+      {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nordic_Resistance_Movement",
         "retrievedAt": "2026-12-16T11:48:00.000Z"
       }
-    ]
+    ],
+    "dissolved": "2020"
   },
   {
     "id": "ht-cabinet",
@@ -302690,7 +303121,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
         "assembly": "NO-SAMI",
         "votes": 7064,
-        "voteShare": 38.01
+        "voteShare": 38.01,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Norwegian Sámi parliamentary election",
@@ -302701,7 +303133,8 @@
         "seats": 17,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Norwegian Sámi parliamentary election",
@@ -302712,7 +303145,8 @@
         "seats": 16,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Norwegian Sámi parliamentary election",
@@ -302723,7 +303157,8 @@
         "seats": 11,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Norwegian Sámi parliamentary election",
@@ -302734,21 +303169,45 @@
         "seats": 11,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Norwegian Sámi parliamentary election",
         "date": "2005-09-12",
         "scope": "regional",
         "votes": 2351,
-        "voteShare": 26.34,
+        "voteShare": 26.33,
         "seats": 16,
         "totalSeats": 43,
-        "source": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 2036,
+        "voteShare": 30.99,
+        "seats": 14,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
       }
     ],
     "sources": [
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
@@ -302860,7 +303319,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
         "assembly": "NO-SAMI",
         "votes": 5927,
-        "voteShare": 31.89
+        "voteShare": 31.89,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Norwegian Sámi parliamentary election",
@@ -302871,7 +303331,8 @@
         "seats": 9,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Norwegian Sámi parliamentary election",
@@ -302882,7 +303343,8 @@
         "seats": 3,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Norwegian Sámi parliamentary election",
@@ -302893,7 +303355,8 @@
         "seats": 3,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Norwegian Sámi parliamentary election",
@@ -302904,7 +303367,8 @@
         "seats": 1,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Norwegian Sámi parliamentary election",
@@ -302914,11 +303378,17 @@
         "voteShare": 1.84,
         "seats": 1,
         "totalSeats": 43,
-        "source": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
@@ -303001,7 +303471,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
         "assembly": "NO-SAMI",
         "votes": 891,
-        "voteShare": 4.79
+        "voteShare": 4.79,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Norwegian Sámi parliamentary election",
@@ -303012,7 +303483,8 @@
         "seats": 1,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Norwegian Sámi parliamentary election",
@@ -303023,7 +303495,8 @@
         "seats": 1,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Norwegian Sámi parliamentary election",
@@ -303034,7 +303507,8 @@
         "seats": 0,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Norwegian Sámi parliamentary election",
@@ -303045,18 +303519,20 @@
         "seats": 0,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Norwegian Sámi parliamentary election",
         "date": "2005-09-12",
         "scope": "regional",
         "votes": 345,
-        "voteShare": 3.87,
+        "voteShare": 3.86,
         "seats": 1,
         "totalSeats": 43,
-        "source": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Norwegian parliamentary election",
@@ -303067,6 +303543,18 @@
         "totalSeats": 169,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1386020068",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 248,
+        "voteShare": 3.77,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
       },
       {
         "election": "2001 Norwegian parliamentary election",
@@ -303080,6 +303568,16 @@
       }
     ],
     "sources": [
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
@@ -303157,7 +303655,8 @@
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
         "assembly": "NO-SAMI",
         "votes": 443,
-        "voteShare": 2.38
+        "voteShare": 2.38,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Norwegian Sámi parliamentary election",
@@ -303168,7 +303667,8 @@
         "seats": 1,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Norwegian Sámi parliamentary election",
@@ -303179,7 +303679,8 @@
         "seats": 1,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2013 Norwegian Sámi parliamentary election",
@@ -303190,7 +303691,8 @@
         "seats": 1,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2013_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Norwegian Sámi parliamentary election",
@@ -303201,21 +303703,45 @@
         "seats": 2,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Norwegian Sámi parliamentary election",
         "date": "2005-09-12",
         "scope": "regional",
         "votes": 254,
-        "voteShare": 2.85,
+        "voteShare": 2.84,
         "seats": 1,
         "totalSeats": 43,
-        "source": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 300,
+        "voteShare": 4.57,
+        "seats": 1,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
       }
     ],
     "sources": [
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "2025 Norwegian Sámi parliamentary election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
@@ -311374,7 +311900,8 @@
         "seats": 0,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2025_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Norwegian Sámi parliamentary election",
@@ -311385,7 +311912,8 @@
         "seats": 0,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2021_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2017 Norwegian Sámi parliamentary election",
@@ -311396,7 +311924,8 @@
         "seats": 0,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2017_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2009 Norwegian Sámi parliamentary election",
@@ -311407,21 +311936,45 @@
         "seats": 0,
         "totalSeats": 39,
         "source": "https://en.wikipedia.org/wiki/2009_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2005 Norwegian Sámi parliamentary election",
         "date": "2005-09-12",
         "scope": "regional",
-        "votes": 442,
-        "voteShare": 4.95,
+        "votes": 444,
+        "voteShare": 4.97,
         "seats": 0,
         "totalSeats": 43,
-        "source": "https://en.wikipedia.org/wiki/2005_Norwegian_S%C3%A1mi_parliamentary_election",
-        "assembly": "NO-SAMI"
+        "source": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "assembly": "NO-SAMI",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2001-09-10",
+        "election": "2001 Norwegian Sámi parliamentary election",
+        "votes": 430,
+        "voteShare": 6.54,
+        "seats": 2,
+        "totalSeats": 39,
+        "source": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26",
+        "assembly": "NO-SAMI",
+        "scope": "regional"
       }
     ],
     "sources": [
+      {
+        "label": "Statistics Norway · Samisk statistikk 2006, approved votes by party and district",
+        "url": "https://gtsvn.uit.no/freecorpus/orig/nob/facta/other_files/nos_d343.pdf#page=49",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · Sámi parliamentary election 2001 (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/2001_Norwegian_S%C3%A1mi_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People's_Federation_of_the_Saami",
@@ -311449,6 +312002,12 @@
     "leaderAsOf": "2026-12-25",
     "headquarters": [
       "Langfjordhamn"
+    ],
+    "formerNames": [
+      "Samenes Valgforbund"
+    ],
+    "sourceNotes": [
+      "Statistics Norway reports 444 votes out of 8,928 in 2005. The English Wikipedia summary gives 442 out of 8,926."
     ]
   },
   {
@@ -338240,6 +338799,26 @@
     ],
     "sources": [
       {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "label": "ÅSUB · municipal elections 2011",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "label": "ÅSUB · municipal elections 2011 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "label": "ÅSUB · municipal elections 2007",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "label": "ÅSUB · municipal elections 2007 · seats",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978638",
         "checkedAt": "2026-12-24"
@@ -338266,7 +338845,69 @@
     "aliasIds": [
       "candidate-4bfff70a674d27e66a1fd8fd"
     ],
-    "abbreviation": "MSÅ"
+    "abbreviation": "MSÅ",
+    "localResults": [
+      {
+        "date": "2011-10-16",
+        "chamber": "Municipal councils",
+        "ballot": "Moderaterna",
+        "source": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=41",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/lagtingkommunalval2011.pdf#page=46",
+        "rows": [
+          {
+            "area": "Finström",
+            "votes": 121,
+            "validVotes": 1137,
+            "seats": 1
+          },
+          {
+            "area": "Jomala",
+            "votes": 271,
+            "validVotes": 1899,
+            "seats": 3
+          },
+          {
+            "area": "Lemland",
+            "votes": 79,
+            "validVotes": 857,
+            "seats": 1
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1285,
+            "validVotes": 5146,
+            "seats": 7
+          }
+        ]
+      },
+      {
+        "date": "2007-10-21",
+        "chamber": "Municipal councils",
+        "ballot": "Frisinnad Samverkan",
+        "source": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=40",
+        "seatsSource": "https://www.asub.ax/sites/default/files/statistics/val2007.pdf#page=45",
+        "rows": [
+          {
+            "area": "Jomala",
+            "votes": 295,
+            "validVotes": 1751,
+            "seats": 3
+          },
+          {
+            "area": "Lemland",
+            "votes": 109,
+            "validVotes": 832,
+            "seats": 2
+          },
+          {
+            "area": "Mariehamn",
+            "votes": 1547,
+            "validVotes": 5089,
+            "seats": 9
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ar-fdt",
@@ -349246,6 +349887,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1340660819",
         "checkedAt": "2026-12-24"
@@ -349270,6 +349916,53 @@
     "leader": "Sigurjón Þórðarson",
     "headquarters": [
       "Reykjavík"
+    ],
+    "localResults": [
+      {
+        "date": "2010-05-29",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Frjálslyndir og óháðir",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 274,
+            "validVotes": 59523,
+            "seats": 0
+          }
+        ]
+      },
+      {
+        "date": "2006",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Frjálslyndir og óháðir",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 6527,
+            "validVotes": 64895,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "2002",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Frjálslyndir og óháðir",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4141,
+            "validVotes": 68364,
+            "seats": 1
+          }
+        ]
+      }
     ]
   },
   {
@@ -366924,6 +367617,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388975526",
         "checkedAt": "2026-12-24"
@@ -366945,7 +367643,144 @@
     "aliasIds": [
       "candidate-3355398e31ad6cc9921e28d3"
     ],
-    "leader": "Hannibal Valdimarsson"
+    "leader": "Hannibal Valdimarsson",
+    "localResults": [
+      {
+        "date": "1990",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4739,
+            "validVotes": 56112,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "1986",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 10695,
+            "validVotes": 52812,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "1982",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 9355,
+            "validVotes": 49262,
+            "seats": 4
+          }
+        ]
+      },
+      {
+        "date": "1978",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 13864,
+            "validVotes": 46582,
+            "seats": 5
+          }
+        ]
+      },
+      {
+        "date": "1974",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 8512,
+            "validVotes": 46701,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "1970",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 7167,
+            "validVotes": 43779,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "1966",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 7668,
+            "validVotes": 38990,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "1962",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 6114,
+            "validVotes": 36368,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "1958",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðubandalag",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 6698,
+            "validVotes": 34693,
+            "seats": 3
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gh-people-s-convention-party",
@@ -379275,6 +380110,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388988164",
         "checkedAt": "2026-12-24"
@@ -379290,6 +380130,203 @@
     ],
     "aliasIds": [
       "candidate-318ccadfabf41cfa1854b045"
+    ],
+    "localResults": [
+      {
+        "date": "1986",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 5276,
+            "validVotes": 52812,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "1982",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 3949,
+            "validVotes": 49262,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "1978",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 6250,
+            "validVotes": 46582,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "1970",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4601,
+            "validVotes": 43779,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "1966",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 5679,
+            "validVotes": 38990,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "1962",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 3961,
+            "validVotes": 36368,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "1958",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 2860,
+            "validVotes": 34693,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "1954",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4274,
+            "validVotes": 31604,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "1950",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4047,
+            "validVotes": 28289,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "1946",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 3952,
+            "validVotes": 24346,
+            "seats": 2
+          }
+        ]
+      },
+      {
+        "date": "1942",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4212,
+            "validVotes": 19178,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "1934",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4675,
+            "validVotes": 14279,
+            "seats": 5
+          }
+        ]
+      },
+      {
+        "date": "1930",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Alþýðuflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 3897,
+            "validVotes": 11287,
+            "seats": 5
+          }
+        ]
+      }
     ]
   },
   {
@@ -390364,6 +391401,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388982033",
         "checkedAt": "2026-12-24"
@@ -390379,6 +391421,38 @@
     ],
     "aliasIds": [
       "candidate-60a64e718b297409f887a426"
+    ],
+    "localResults": [
+      {
+        "date": "1990",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Kvennaframboð, –listi",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 3384,
+            "validVotes": 56112,
+            "seats": 1
+          }
+        ]
+      },
+      {
+        "date": "1986",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Kvennaframboð, –listi",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4265,
+            "validVotes": 52812,
+            "seats": 1
+          }
+        ]
+      }
     ]
   },
   {
@@ -391233,7 +392307,7 @@
     "color": "#2D2D2D",
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1995",
+    "founded": "1999-08-16",
     "dissolved": "2007",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
@@ -391271,6 +392345,11 @@
     ],
     "sources": [
       {
+        "url": "https://archive.ph/OiJg4",
+        "label": "Ålands Framstegsgrupp · archived founding and election history",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388978633",
         "checkedAt": "2026-12-24"
@@ -391294,7 +392373,9 @@
     "aliasIds": [
       "candidate-9b8fd2295126567b789b2a4e"
     ],
-    "abbreviation": "Åfg"
+    "abbreviation": "ÅFG",
+    "leader": "Ronald Boman (Lagting representative)",
+    "notes": "The group reported formation on 16 August 1999 and registration on 6 July 2000. It held a single seat in the Lagting in both 1999 and 2003."
   },
   {
     "id": "it-eviva",
@@ -393204,6 +394285,11 @@
     ],
     "sources": [
       {
+        "url": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "label": "Statistics Iceland via Karp · KOS03107, Reykjavík 1930–2022 (CC BY 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388977203",
         "checkedAt": "2026-12-24"
@@ -393217,6 +394303,68 @@
     "historicalEvents": [
       "Published the newspaper Þjóðviljinn.",
       "Ran in the People's Alliance from 1956 and merged into it in 1968."
+    ],
+    "localResults": [
+      {
+        "date": "1954",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Sósíalistaflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 6107,
+            "validVotes": 31604,
+            "seats": 3
+          }
+        ]
+      },
+      {
+        "date": "1950",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Sósíalistaflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 7501,
+            "validVotes": 28289,
+            "seats": 4
+          }
+        ]
+      },
+      {
+        "date": "1946",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Sósíalistaflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 6946,
+            "validVotes": 24346,
+            "seats": 4
+          }
+        ]
+      },
+      {
+        "date": "1942",
+        "chamber": "Reykjavík City Council",
+        "ballot": "Sósíalistaflokkur",
+        "source": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "seatsSource": "https://karp.is/kosningar/borgarstjornarkosningar/",
+        "rows": [
+          {
+            "area": "Reykjavík",
+            "votes": 4558,
+            "validVotes": 19178,
+            "seats": 4
+          }
+        ]
+      }
     ]
   },
   {
