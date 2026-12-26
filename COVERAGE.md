@@ -1,5 +1,13 @@
 # Party data coverage
 
+## International membership categories and parliamentary profiles, 26 December 2026
+
+Updated 248 profiles across 114 territories. Of these, 215 have recorded seats and 201 link directly to nonregional chambers. Added 229 dated directory roles for 223 parties across LI (62), EPP (50), COPPPAL (34), SI (27), ECR Party (21), APGF (17), CALD (9) and IDU (9). The 23 observer listings no longer imply full membership for ideology inheritance.
+
+The other 25 profiles gained or corrected basic data including dates, founders, offices, aliases, prior names, leadership, a website and a parliamentary bloc's ideology. Regenerated the coverage report. No seat or vote totals changed.
+
+Open questions include conflicting Liberal International listings for Mongolia's Civil Will–Green Party, Cameroon's SDF versus Cameroon Front, the current CCM office in Nevis, the founding date of Farlu and the leadership of two Philippine lists whose filings identify signers without a precise title. The 2009 Abang Lingkod registration does not establish its formation date.
+
 ## Nordic election and profile coverage, 26 December 2026
 
 The merged catalog accounts for every European Parliament seat in Denmark proper since 1979, Finland since 1996 and Sweden since 1995 through 2024. The 1979 and 1984 Danish figures exclude Greenland’s separate seat. The 2019 totals include seats assigned when the UK left the EU. Some unsuccessful lists remain missing.

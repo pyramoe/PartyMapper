@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## International membership categories and parliamentary profiles, 26 December 2026
+
+Checked 229 direct directory entries against existing labels and confirmed each source and role on the loaded profile. The initial unit run caught that rosterLinks requires workbook reference IDs. Stored the directory observations in sourced relationships instead, preserving all workbook records. A current directory role qualifies the generic membership implied by a label. Added a regression test for observers and members. The final unit run passed all 290 tests and the Pages build succeeded.
+
+Reviewed Senegal's AKS electoral coalition separately from the later party and retained the old abbreviation as an alias. Guam's Republican leadership page and officer list distinguish Shawn Gumataotao from national committeeman Juan Carlos Benitez. Kept Malawi's launch-only dates out of founding fields. Chile's November Servel register still includes Evópoli after the February dissolution order. PTR continued political activity despite losing registration.
+
+Next membership checks include sr-abop's [reported minimum](https://www.srherald.com/suriname/2025/03/29/brunswijk-er-is-geen-onrust-binnen-de-abop/) in March 2025 and sr-ndp's [2015 electoral filing](https://chs.gov.sr/wp-content/uploads/2024/02/04_verslag_chs_verkiezingen_25_mei_2015_coronie.pdf#page=16). Seek newer figures for st-mlstp, za-vfplus, in-aap, ph-akbayan and sg-pap. MK's intake and BNG's membership growth cannot establish totals.
+
+All nine offline browser suites passed with isolated profiles. Other sessions continued editing the shared catalog during the run. Verified the profile changes by field against the previous revision and kept concurrent edits out of this batch.
+
 ## Nordic party and election records, 26 December 2026
 
 Updated 214 source records across the five Nordic states, Åland, the Faroe Islands and Greenland. Added European Parliament and island election histories, completed vote counts, clarified leadership and historical names, and restricted Árja to Norway’s Sámi Parliament. The net increase is 458 result rows and 604 rows with vote counts, including observations shared across catalogs.

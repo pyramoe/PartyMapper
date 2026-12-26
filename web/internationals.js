@@ -58,7 +58,10 @@ function affiliations(party, byLabel, edited, ties = []) {
   }
   for (const label of labels) {
     const entry = byLabel.get(label);
-    if (entry && !best.has(entry.id)) add(entry, 'member');
+    if (!entry || best.has(entry.id)) continue;
+    // A directory can qualify a listed affiliation, including observer status.
+    const listing = ties.find(tie => tie.sourceType === 'directory' && tie.period === 'current' && tie.international.id === entry.id);
+    add(entry, listing?.relationship ?? 'member', listing?.role);
   }
   // Researched ties fill gaps in the rosters. A tie that is not membership keeps its own name.
   if (!relabelled) for (const { international, relationship, role } of ties) {

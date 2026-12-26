@@ -112,6 +112,17 @@ test('changing an affiliation changes the inherited ideologies', () => {
   assert.deepEqual(party.ideologies, ['Socialism']);
 });
 
+test('directory observers do not inherit doctrine from a bare affiliation label', () => {
+  const party = { id: 'x', ideologies: [], internationalAffiliations: ['IST / International Socialist Tendency'] };
+  const listing = { international: 'ist', relationship: 'observer', role: 'Observer', period: 'current', sourceType: 'directory' };
+  const result = withInternationalProfile(party, index, { relationships: [listing] });
+  assert.equal(result.internationalTies[0].role, 'Observer');
+  assert.ok(!result.ideologies.includes('Cliffism'));
+  const member = { ...listing, relationship: 'member', role: 'Full member' };
+  const joined = withInternationalProfile(party, index, { relationships: [member] });
+  assert.ok(joined.ideologies.includes('Cliffism'));
+});
+
 test('shared doctrine without membership is shown as such', () => {
   const party = catalog.parties.get('de-revolinks');
   const result = withInternationalProfile(party, index, evidence['de-revolinks']);
