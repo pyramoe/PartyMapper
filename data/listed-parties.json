@@ -112820,7 +112820,9 @@
     "regions": [],
     "nativeName": "الاتحاد الاشتراكى العربى",
     "englishName": "Arab Socialist Union",
-    "aliases": [],
+    "aliases": [
+      "الاتحاد الاشتراكي العربي"
+    ],
     "formerNames": [],
     "color": "#F0001C",
     "status": "defunct",
@@ -112828,7 +112830,7 @@
     "founded": "1962",
     "dissolved": "1978-10-02",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "founders": [
       "Gamal Abdel Nasser"
     ],
@@ -112905,10 +112907,10 @@
     ],
     "transliteration": "Al-Ittihad al-Ishtiraki al-Arabi",
     "historicalEvents": [
-      "Founded in 1962.",
-      "Dissolved in 1978."
+      "Gamal Abdel Nasser established the union under the National Charter in 1962. Its program included nationalization and land reform."
     ],
-    "leader": "Anwar Sadat"
+    "leader": "Anwar Sadat",
+    "abbreviation": "ASU"
   },
   {
     "id": "eg-call-of-egypt",
@@ -112945,11 +112947,43 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18712146?oldid=1488214467",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Call_of_Egypt",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2015 Egyptian House of Representatives (list seats only)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379344019",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Nidaa Misr",
     "historicalEvents": [
-      "Founded in 2014."
+      "The alliance contested the 2015 election after the Revolutionary Guards Party chose to run separately."
+    ],
+    "coalition": {
+      "members": [
+        "eg-hrcp",
+        "eg-watp",
+        "eg-new-ind",
+        "eg-apje",
+        "eg-hdp"
+      ],
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Call_of_Egypt",
+      "jointList": false
+    },
+    "results": [
+      {
+        "election": "2015 Egyptian House of Representatives (list seats only)",
+        "date": "2015",
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379344019",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -112989,12 +113023,30 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5062763?oldid=1487686507",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Centrist_Coalition",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Wasat",
     "historicalEvents": [
-      "Founded in 2013."
-    ]
+      "The alliance followed the Moderate Current Coalition ahead of expected parliamentary elections in 2013."
+    ],
+    "coalition": {
+      "members": [
+        "eg-ghad-thawra",
+        "eg-virtue",
+        "eg-authenticity",
+        "eg-strong-egypt",
+        "eg-current",
+        "eg-reform-renaissance"
+      ],
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Centrist_Coalition",
+      "jointList": false
+    }
   },
   {
     "id": "eg-civil-democratic-current",
@@ -113003,6 +113055,8 @@
     "nativeName": "التيار المدني الديمقراطي",
     "englishName": "Civil Democratic Current",
     "aliases": [
+      "Democratic Alliance for Civil Forces",
+      "Democratic Civilian Alliance",
       "Coalition of Social Justice and Democracy"
     ],
     "formerNames": [],
@@ -113033,12 +113087,32 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q15980908?oldid=1445958677",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Civil_Democratic_Current",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Tayyar al-Madani al-Dimuqrati",
     "historicalEvents": [
-      "Founded in 2014."
-    ]
+      "The alliance sought changes to the election law and withdrew from the 2015 parliamentary contest."
+    ],
+    "coalition": {
+      "members": [
+        "eg-karama",
+        "eg-dostour",
+        "eg-spap",
+        "eg-freedom-egypt",
+        "eg-popular-current",
+        "eg-bread-freedom",
+        "eg-esp",
+        "eg-esdp"
+      ],
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Civil_Democratic_Current",
+      "jointList": false
+    }
   },
   {
     "id": "eg-civil-democratic-movement",
@@ -113046,7 +113120,10 @@
     "regions": [],
     "nativeName": "الحركة المدنية الديمقراطية",
     "englishName": "Civil Democratic Movement",
-    "aliases": [],
+    "aliases": [
+      "Civil Democratic Movement (2012)",
+      "Democratic Civil Current"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -113073,13 +113150,35 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5124468?oldid=1730231292",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Civil_Democratic_Movement_(2012)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
     "transliteration": "Al-Haraka al-Madaniya al-Dimuqratiya",
     "historicalEvents": [
-      "Founded in 2012."
-    ]
+      "The 2012 coalition opposed Muslim Brotherhood control of state institutions. It predates the movement launched in 2017."
+    ],
+    "coalition": {
+      "members": [
+        "eg-adnp",
+        "eg-dfp",
+        "eg-ecp",
+        "eg-ecp-comm",
+        "eg-green",
+        "eg-fep",
+        "eg-freedom-egypt",
+        "eg-ghad-thawra",
+        "eg-lotep",
+        "eg-wafd"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Civil_Democratic_Movement_(2012)",
+      "jointList": false
+    }
   },
   {
     "id": "eg-coalition-for-the-defense-of-sharia",
@@ -113087,7 +113186,10 @@
     "regions": [],
     "nativeName": "تحالف الدفاع عن الشريعة",
     "englishName": "Coalition for the Defense of Sharia",
-    "aliases": [],
+    "aliases": [
+      "Get United Coalition",
+      "Islamic Sharia Application Coalition"
+    ],
     "formerNames": [],
     "color": "#009000",
     "status": "defunct",
@@ -113119,12 +113221,31 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5137963?oldid=1487686780",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Coalition_for_the_Defense_of_Sharia",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Difa an al-Sharia",
     "historicalEvents": [
-      "Founded in 2012."
-    ]
+      "The alliance pressed for constitutional provisions consistent with Sharia. Published accounts differ on its size."
+    ],
+    "coalition": {
+      "members": [
+        "eg-fjp",
+        "eg-nour",
+        "eg-islamic",
+        "eg-bdp",
+        "eg-authenticity",
+        "eg-people",
+        "eg-reform"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Coalition_for_the_Defense_of_Sharia",
+      "jointList": false
+    }
   },
   {
     "id": "eg-democratic-alliance-for-egypt",
@@ -113190,14 +113311,57 @@
         "label": "Turkish Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=35249020",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Alliance_for_Egypt",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al Jazeera Centre for Studies · two Reform parties on the same slate",
+        "url": "https://studies.aljazeera.net/ar/reports/2012/07/201271103413876925.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Tahaluf al-Dimuqrati min Ajl Misr",
     "historicalEvents": [
-      "Founded in 2011."
+      "Freedom and Justice led this parliamentary alliance after several parties left to contest the 2011–12 elections on other lists.",
+      "The roster also names Ahrar. Its relationship to the party recorded as dissolved in 2011 needs confirmation."
     ],
     "dissolved": "2012",
-    "color": "#A7CF40"
+    "color": "#A7CF40",
+    "coalition": {
+      "members": [
+        "eg-fjp",
+        "eg-geel",
+        "eg-easp",
+        "eg-ghad-thawra",
+        "eg-karama",
+        "eg-reform",
+        "eg-reform-renaissance",
+        "eg-islamic"
+      ],
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Democratic_Alliance_for_Egypt",
+      "jointList": false
+    },
+    "results": [
+      {
+        "election": "2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
+        "date": "2011",
+        "votes": 10138134,
+        "voteShare": 37.5,
+        "seats": 235,
+        "totalSeats": 498,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "eg-democratic-jihad-party",
@@ -113205,7 +113369,10 @@
     "regions": [],
     "nativeName": "حزب الجهاد الديمقراطي",
     "englishName": "Democratic Jihad Party",
-    "aliases": [],
+    "aliases": [
+      "Islamic Democratic Jihad Party",
+      "Islamist Jihadi Party"
+    ],
     "formerNames": [],
     "color": "#009000",
     "status": "defunct",
@@ -113238,11 +113405,16 @@
         "label": "Wikidata · identifier (CC0) · organizationType, founded",
         "url": "https://www.wikidata.org/wiki/Q15980854?oldid=1912500527",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Jihad_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Jihad al-Dimuqrati",
     "historicalEvents": [
-      "Founded in 2012."
+      "Former Egyptian Islamic Jihad members helped form the party. It backed Ahmed Shafiq in the 2012 presidential contest."
     ],
     "organizationType": "political party"
   },
@@ -113287,11 +113459,21 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q20982158?oldid=1487686610",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egypt_(electoral_coalition)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2015 Egyptian House of Representatives (list seats only)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379344019",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Misr",
     "historicalEvents": [
-      "Founded in 2015."
+      "The Egyptian Front and Independent Current Coalition shared this list in the 2015 House election."
     ],
     "coalition": {
       "members": [
@@ -113301,7 +113483,17 @@
       "year": 2015,
       "url": "https://en.wikipedia.org/w/index.php?oldid=1389021334",
       "jointList": false
-    }
+    },
+    "results": [
+      {
+        "election": "2015 Egyptian House of Representatives (list seats only)",
+        "date": "2015",
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379344019",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "eg-egypt-revival-party",
@@ -113334,13 +113526,30 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q5348331?oldid=1450967816",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egypt_Revival_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Ahram Online · new parties after the NDP dissolution",
+        "url": "https://english.ahram.org.eg/NewsContent/33/0/26897/Elections-/0/NDP-Offshoots.aspx",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Youm7 · April 6 Movement’s September 2011 list",
+        "url": "https://www.youm7.com/amp/2011/9/5/6-%D8%A5%D8%A8%D8%B1%D9%8A%D9%84-%D8%AA%D9%86%D8%B4%D8%B1-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A8%D9%80-8-%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A3%D8%B3%D8%B3%D9%87%D8%A7-%D9%81%D9%84%D9%88%D9%84/486866",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb Masr al-Nahda",
     "historicalEvents": [
-      "Listed by Wikipedia among the political parties of Egypt."
+      "Former National Democratic Party members organized the group before the Union Party superseded it in 2011.",
+      "In 2011 Ahram Online described Hossam Badrawi as the main backer and identified young former NDP members as the party’s main constituency."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founded": "2011"
   },
   {
     "id": "eg-egypt-s-unity",
@@ -113373,11 +113582,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q20982159?oldid=1488214529",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egypt's_Unity",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Wahdat Misr",
     "historicalEvents": [
-      "Founded in 2015."
+      "The alliance announced plans to contest the 2015 House election."
     ]
   },
   {
@@ -113425,15 +113639,62 @@
         "label": "Hebrew Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://he.wikipedia.org/w/index.php?oldid=44412177",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Bloc",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2012 Egyptian Shura Council (alliance list votes and total elected seats)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1337217306",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Kutla al-Misriya",
     "historicalEvents": [
-      "Founded in 2011.",
-      "Dissolved in 2012."
+      "Dissolved in 2012.",
+      "By November 2011 the election slate had narrowed to the Free Egyptians, Social Democrats and Tagammu."
     ],
     "headquarters": [
       "Cairo"
+    ],
+    "coalition": {
+      "members": [
+        "eg-fep",
+        "eg-esdp",
+        "eg-tagammu"
+      ],
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Egyptian_Bloc",
+      "jointList": false
+    },
+    "results": [
+      {
+        "election": "2012 Egyptian Shura Council (alliance list votes and total elected seats)",
+        "date": "2012",
+        "votes": 348957,
+        "voteShare": 5.43,
+        "seats": 8,
+        "totalSeats": 180,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1337217306",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
+        "date": "2011",
+        "votes": 2402238,
+        "voteShare": 8.9,
+        "seats": 35,
+        "totalSeats": 498,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -113442,13 +113703,16 @@
     "regions": [],
     "nativeName": "المنظمة الشيوعية المصرية",
     "englishName": "Egyptian Communist Organisation",
-    "aliases": [],
+    "aliases": [
+      "MISHMISH",
+      "م.ش.م"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1948",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Communism",
       "Socialism"
@@ -113473,7 +113737,11 @@
     ],
     "transliteration": "Al-Munazzama al-Shuyuiya al-Misriya",
     "historicalEvents": [
-      "Banned by the authorities."
+      "Two groups that broke away from HADITU united in 1948. Arrests in Cairo in August 1950 halted their work, and the organization dissolved in 1954."
+    ],
+    "dissolved": "1954",
+    "splitFrom": [
+      "Democratic Movement for National Liberation"
     ]
   },
   {
@@ -113517,12 +113785,32 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18205899?oldid=1487686674",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Front",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Gabha al-Masreya",
     "historicalEvents": [
-      "Founded in 2014."
-    ]
+      "Eight parties founded the front in August 2014. It joined the Independent Current Coalition on the Egypt list for 2015."
+    ],
+    "coalition": {
+      "members": [
+        "eg-congress",
+        "eg-elghad",
+        "eg-tagammu",
+        "eg-mep",
+        "eg-misr-baladi",
+        "eg-geel",
+        "eg-rpp",
+        "eg-epm"
+      ],
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Egyptian_Front",
+      "jointList": false
+    }
   },
   {
     "id": "eg-egyptian-hope-party",
@@ -113530,7 +113818,9 @@
     "regions": [],
     "nativeName": "حزب الأمل المصرى",
     "englishName": "Egyptian Hope Party",
-    "aliases": [],
+    "aliases": [
+      "Alamal"
+    ],
     "formerNames": [],
     "status": "uncertain",
     "manualSelectable": true,
@@ -113562,11 +113852,16 @@
         "label": "Wikidata · statements (CC0)",
         "url": "https://www.wikidata.org/wiki/Q17380565",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Hope_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Amal al-Masri",
     "historicalEvents": [
-      "Founded in 2014."
+      "Former Constitution Party members established the group and announced plans to run in 2015."
     ],
     "headquarters": [
       "Egypt"
@@ -113617,11 +113912,16 @@
         "label": "Arabic Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://ar.wikipedia.org/w/index.php?oldid=77104559",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Liberation_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb ut-Tahrir il-Masri",
     "historicalEvents": [
-      "Listed by Wikipedia among the political parties of Egypt."
+      "The Sufi party drew support from the Azmiyya order and joined the Egyptian Bloc in 2011."
     ],
     "founded": "2011",
     "founders": [
@@ -113635,7 +113935,10 @@
     "regions": [],
     "nativeName": "تحالف الأمة المصرية",
     "englishName": "Egyptian Nation Alliance",
-    "aliases": [],
+    "aliases": [
+      "Egyptian National Alliance",
+      "Egyptian Patriotism Alliance"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -113670,14 +113973,29 @@
         "label": "Italian Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://it.wikipedia.org/w/index.php?oldid=149850675",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Nation_Alliance",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahalof El-Umma El-Masriya",
     "historicalEvents": [
-      "Founded in 2012.",
-      "Dissolved in 2013."
+      "Dissolved in 2013.",
+      "The twelve-party grouping included New Wafd, the Democratic Front and Ghad El-Thawra."
     ],
-    "leader": "Amr Moussa"
+    "leader": "Amr Moussa",
+    "coalition": {
+      "members": [
+        "eg-ghad-thawra",
+        "eg-dfp",
+        "eg-wafd"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Egyptian_Nation_Alliance",
+      "jointList": false
+    }
   },
   {
     "id": "eg-egyptian-nation-party",
@@ -113722,11 +114040,16 @@
         "label": "Arabic Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://ar.wikipedia.org/w/index.php?oldid=76329828",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Nation_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Umma al-Misriya",
     "historicalEvents": [
-      "Founded in 2012."
+      "Supporters of Hazem Salah Abu Ismail established the party. It adopted the Flag Party name in 2013."
     ],
     "dissolved": "2013",
     "headquarters": [
@@ -113743,7 +114066,9 @@
     "aliases": [
       "National Front Coalition"
     ],
-    "formerNames": [],
+    "formerNames": [
+      "National Front Coalition"
+    ],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "2014-08-04",
@@ -113779,12 +114104,31 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q15980935?oldid=1487686177",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Wafd_Alliance",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Wafd al-Misri",
     "historicalEvents": [
-      "Founded in 2014."
-    ]
+      "Launched under the Wafd name in August 2014, the alliance lost several parties to For the Love of Egypt."
+    ],
+    "coalition": {
+      "members": [
+        "eg-wafd",
+        "eg-rdp",
+        "eg-conservative",
+        "eg-wai",
+        "eg-apje",
+        "eg-adl",
+        "eg-reform-renaissance"
+      ],
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Egyptian_Wafd_Alliance",
+      "jointList": false
+    }
   },
   {
     "id": "eg-fle",
@@ -113794,7 +114138,9 @@
     "englishName": "For the Love of Egypt",
     "abbreviation": "FLE",
     "aliases": [
-      "Fe Hubb Masr"
+      "Fe Hubb Masr",
+      "Out of Love of Egypt",
+      "In Egypt’s Love"
     ],
     "formerNames": [],
     "color": "#8B0000",
@@ -113829,22 +114175,70 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q19604399?oldid=2264382084",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/For_the_Love_of_Egypt",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2015 Egyptian House of Representatives (list seats only)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379344019",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Dot Masr · list coordinators and initial lineup",
+        "url": "https://www.dotmsr.com/News/196/212390/%D9%81%D9%8A-%D8%AD%D8%A8-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D9%85%D9%86%D8%B3%D9%82%D9%8A-%D9%82%D9%88%D8%A7%D8%A6%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Ahram Online · first phase of the 2015 House election",
+        "url": "https://english.ahram.org.eg/NewsPrint/161593.aspx",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
-        "election": "2015 Egyptian parliamentary election",
+        "election": "2015 Egyptian parliamentary election (overall alliance tally, including list seats)",
         "date": "2015",
         "seats": 165,
         "totalSeats": 596,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389020015",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "2015 Egyptian House of Representatives (list seats only)",
+        "date": "2015",
+        "seats": 120,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379344019",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Fe Hubb Masr",
     "historicalEvents": [
-      "Merged into Nation's Future Party in 2018."
-    ]
+      "The organizing committee initially announced 72 independents and 48 nominees from eleven parties and movements.",
+      "Merged into Nation's Future Party in 2018.",
+      "The list brought together parties and public figures after Kamal Ganzouri withdrew from the 2015 race."
+    ],
+    "coalition": {
+      "members": [
+        "eg-nfp",
+        "eg-fep",
+        "eg-wafd",
+        "eg-hdp",
+        "eg-congress",
+        "eg-rdp",
+        "eg-conservative",
+        "eg-tamarod",
+        "eg-elghad",
+        "eg-tagammu",
+        "eg-sadat"
+      ],
+      "year": 2015,
+      "url": "https://www.dotmsr.com/News/196/212390/%D9%81%D9%8A-%D8%AD%D8%A8-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D9%85%D9%86%D8%B3%D9%82%D9%8A-%D9%82%D9%88%D8%A7%D8%A6%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9",
+      "jointList": true
+    }
   },
   {
     "id": "eg-free-nation-coalition",
@@ -113881,12 +114275,26 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5499936?oldid=1487686624",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Free_Nation_Coalition",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Watan al-Hur",
     "historicalEvents": [
-      "Founded in 2013."
-    ]
+      "Authenticity and Flag initially participated before moving to the Nation Alliance."
+    ],
+    "coalition": {
+      "members": [
+        "eg-authenticity",
+        "eg-flag"
+      ],
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Free_Nation_Coalition",
+      "jointList": false
+    }
   },
   {
     "id": "eg-independent-current-coalition",
@@ -113894,7 +114302,9 @@
     "regions": [],
     "nativeName": "تيار الاستقلال",
     "englishName": "Independent Current Coalition",
-    "aliases": [],
+    "aliases": [
+      "Supporting the President coalition"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -113920,12 +114330,26 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18210561?oldid=2374144703",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Independent_Current_Coalition",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tayyar al-Istiqlal",
     "historicalEvents": [
-      "Founded in 2014."
-    ]
+      "The Independent Party Current established the coalition in June 2014. It later shared a list with the Egyptian Front."
+    ],
+    "coalition": {
+      "members": [
+        "eg-dpp",
+        "eg-easp"
+      ],
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Independent_Current_Coalition",
+      "jointList": false
+    }
   },
   {
     "id": "eg-independent-party-current",
@@ -113968,13 +114392,27 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q6016970?oldid=1488213785",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Independent_Party_Current",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tayyar al-Hizb al-Mustaqill",
     "historicalEvents": [
-      "Founded in 2012."
+      "Democratic Peace and the Arab Democratic Nasserists prepared a common electoral platform for anticipated elections."
     ],
-    "organizationType": "political party"
+    "organizationType": "Electoral coalition",
+    "coalition": {
+      "members": [
+        "eg-adnp",
+        "eg-dpp"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Independent_Party_Current",
+      "jointList": false
+    }
   },
   {
     "id": "eg-islamic-alliance-to-support-egypt",
@@ -113989,7 +114427,9 @@
     "founded": "2015",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Islamism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q19604431",
@@ -114007,11 +114447,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q19604431?oldid=2468961514",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Islamic_Alliance_to_Support_Egypt",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Tahaluf al-Islami li-Daam Misr",
     "historicalEvents": [
-      "Founded in 2015."
+      "Dissidents from the Muslim Brotherhood and al-Gamaa al-Islamiyya organized for the 2015 election."
     ]
   },
   {
@@ -114021,6 +114466,8 @@
     "nativeName": "الكتلة الإسلامية",
     "englishName": "Islamist Bloc",
     "aliases": [
+      "Alliance for Egypt",
+      "Salafi Bloc",
       "The Islamist Bloc"
     ],
     "formerNames": [],
@@ -114030,7 +114477,13 @@
     "founded": "2011-11-03",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "ideologies": [
+      "Islamism",
+      "Salafism",
+      "Religious conservatism",
+      "Sunni Islamism",
+      "Conservatism"
+    ],
     "position": "centre-right to far-right",
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -114049,22 +114502,59 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1641138?oldid=1446084960",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Islamist_Bloc",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2012 Egyptian Shura Council (alliance list votes and total elected seats)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1337217306",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
-        "election": "2011–12 Egyptian parliamentary election",
+        "election": "2012 Egyptian Shura Council (alliance list votes and total elected seats)",
+        "date": "2012",
+        "votes": 1840014,
+        "voteShare": 28.63,
+        "seats": 45,
+        "totalSeats": 180,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1337217306",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
         "date": "2011",
+        "votes": 7534266,
+        "voteShare": 27.8,
         "seats": 123,
-        "totalSeats": 596,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389012940",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 498,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Kutla al-Islamiya",
     "historicalEvents": [
-      "Founded in 2011."
-    ]
+      "Al-Nour and Authenticity left the Democratic Alliance and joined Building and Development for the 2011–12 vote."
+    ],
+    "coalition": {
+      "members": [
+        "eg-nour",
+        "eg-authenticity",
+        "eg-bdp"
+      ],
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Islamist_Bloc",
+      "jointList": false
+    }
   },
   {
     "id": "eg-islamist-coalition",
@@ -114111,12 +114601,28 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6082858?oldid=1487686692",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Islamist_Coalition",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Itilaf al-Islami",
     "historicalEvents": [
-      "Founded in 2013."
-    ]
+      "Several Islamist parties announced a common front in February 2013."
+    ],
+    "coalition": {
+      "members": [
+        "eg-islamic",
+        "eg-bdp",
+        "eg-egyptian-nation-party",
+        "eg-people"
+      ],
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Islamist_Coalition",
+      "jointList": false
+    }
   },
   {
     "id": "eg-ittihad-party",
@@ -114124,7 +114630,10 @@
     "regions": [],
     "nativeName": "حزب الاتحاد",
     "englishName": "Ittihad Party",
-    "aliases": [],
+    "aliases": [
+      "Ettihad Party",
+      "Union Party (1924)"
+    ],
     "formerNames": [],
     "color": "#6495ED",
     "status": "defunct",
@@ -114132,7 +114641,7 @@
     "founded": "1924",
     "dissolved": "1936",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Yahya Ibrahim",
     "headquarters": [
       "Cairo"
@@ -114166,16 +114675,73 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q19895457?oldid=2201537960",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "label": "English Wikipedia contributors · 1925 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "label": "English Wikipedia contributors · 1926 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · 1929 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391604451",
+        "label": "English Wikipedia contributors · 1931 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
     "transliteration": "Hizb al-Ittihad",
     "historicalEvents": [
-      "Founded in 1924.",
-      "Dissolved in 1936."
+      "The royalist party contested elections under the monarchy. In 1931 it came second to Ismail Sidky’s People’s Party."
     ],
     "founders": [
       "King Fuad I"
+    ],
+    "results": [
+      {
+        "election": "1931 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1931",
+        "votes": 10351,
+        "voteShare": 23.75,
+        "seats": 40,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391604451",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1929 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1929",
+        "votes": 49437,
+        "voteShare": 4.93,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1926 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1926",
+        "votes": 70643,
+        "voteShare": 6.22,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1925 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1925",
+        "votes": 11465,
+        "voteShare": 17.03,
+        "seats": 29,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -114184,14 +114750,17 @@
     "regions": [],
     "nativeName": "الرابطة الإسرائيلية لمكافحة الصهيونية",
     "englishName": "Jewish Anti-Zionist League",
-    "aliases": [],
+    "aliases": [
+      "Ligue juive contre le sionisme",
+      "الرابطة اليهودية المناهضة للصهيونية"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1946",
     "dissolved": "1948",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Ezra Harari",
     "headquarters": [
       "Cairo"
@@ -114225,7 +114794,7 @@
     ],
     "transliteration": "Al-Rabita al-Israiliya li-Mukafahat al-Sahyuniya",
     "historicalEvents": [
-      "Banned by the authorities."
+      "The league maintained branches in Cairo and Alexandria and organized campaigns in Cairo’s Jewish neighborhoods."
     ]
   },
   {
@@ -114276,12 +114845,28 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q20982170?oldid=1487686600",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Leftist_Alliance",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Tahaluf al-Yasari",
     "historicalEvents": [
-      "Founded in 2015."
-    ]
+      "The four parties considered coordinating individual candidacies for the 2015 parliamentary election."
+    ],
+    "coalition": {
+      "members": [
+        "eg-tagammu",
+        "eg-spap",
+        "eg-ecp-comm",
+        "eg-esp"
+      ],
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Leftist_Alliance",
+      "jointList": false
+    }
   },
   {
     "id": "eg-liberal-constitutional-party",
@@ -114289,7 +114874,10 @@
     "regions": [],
     "nativeName": "حزب الاحرار الدستوريين",
     "englishName": "Liberal Constitutional Party",
-    "aliases": [],
+    "aliases": [
+      "Liberal Constitutionalist Party",
+      "حزب الأحرار الدستوريين"
+    ],
     "formerNames": [],
     "color": "#483D8B",
     "status": "defunct",
@@ -114297,7 +114885,7 @@
     "founded": "1922-10-30",
     "dissolved": "1953-01-17",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Muhammad Ali Alluba",
     "headquarters": [
       "Cairo"
@@ -114330,13 +114918,118 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q743164?oldid=2575754553",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1931_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · opposition boycott (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1924_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · 1924 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "label": "English Wikipedia contributors · 1925 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "label": "English Wikipedia contributors · 1926 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · 1929 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379534921",
+        "label": "English Wikipedia contributors · 1936 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "label": "English Wikipedia contributors · 1945 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "label": "English Wikipedia contributors · 1950 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Ahrar al-Dusturiyyin",
     "historicalEvents": [
-      "Banned by the authorities."
+      "The party emerged from a split with the Wafd in 1922. It joined the Wafd in boycotting the 1931 election under the new constitution."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1950 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1950",
+        "votes": 292444,
+        "voteShare": 11.76,
+        "seats": 27,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1945 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1945",
+        "votes": 427899,
+        "voteShare": 24.27,
+        "seats": 75,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1936 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1936",
+        "votes": 157454,
+        "voteShare": 12.29,
+        "seats": 15,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379534921",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1929 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1929",
+        "votes": 189014,
+        "voteShare": 18.85,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1926 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1926",
+        "votes": 216025,
+        "voteShare": 19.03,
+        "seats": 29,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1925 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1925",
+        "votes": 13771,
+        "voteShare": 20.45,
+        "seats": 40,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1923–24 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1924",
+        "votes": 16690,
+        "voteShare": 24.72,
+        "seats": 20,
+        "source": "https://en.wikipedia.org/wiki/1924_Egyptian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "eg-liberal-egyptian-party",
@@ -114383,11 +115076,17 @@
         "label": "Wikidata · identifier (CC0) · organizationType, dissolved",
         "url": "https://www.wikidata.org/wiki/Q1505003?oldid=2017751298",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Liberal_Egyptian_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Hizb al-Misri al-Liberali",
     "historicalEvents": [
-      "Merged into Egyptian Social Democratic Party in 2011."
+      "Merged into Egyptian Social Democratic Party in 2011.",
+      "The party previously operated under the name Mother Egypt Party."
     ],
     "organizationType": "political party"
   },
@@ -114405,7 +115104,7 @@
     "founded": "1953-01-23",
     "dissolved": "1957-05-28",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Gamal Abdel Nasser",
     "headquarters": [
       "Cairo"
@@ -114456,12 +115155,16 @@
         "label": "Russian Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=156474503",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Union_(United_Arab_Republic)",
+        "label": "English Wikipedia contributors · transition from the Liberation Rally (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hayat al-Tahrir",
     "historicalEvents": [
-      "Founded in 1953.",
-      "Dissolved in 1957."
+      "The Free Officers announced the Liberation Rally on 23 January 1953 and launched it on 10 February. The National Union replaced it in 1957."
     ],
     "founders": [
       "Gamal Abdel Nasser"
@@ -114498,11 +115201,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q19604443?oldid=1488201701",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Long_Live_Egypt",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahya Misr",
     "historicalEvents": [
-      "Founded in 2014."
+      "New Dawn and the Egyptian Revolution Party planned to contest the 2015 election together."
     ]
   },
   {
@@ -114513,15 +115221,19 @@
     "englishName": "Democratic Movement for National Liberation",
     "abbreviation": "M.D.L.N.",
     "aliases": [
-      "الحركة الديمقراطية للتحرر الوطنى"
+      "الحركة الديمقراطية للتحرر الوطنى",
+      "HADITU",
+      "HADETO",
+      "DMNL",
+      "Mouvement démocratique de libération nationale"
     ],
     "formerNames": [],
     "status": "merged",
     "manualSelectable": true,
-    "founded": "1947",
-    "dissolved": "1955",
+    "founded": "1947-07",
+    "dissolved": "1955-02",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Henri Curiel",
     "ideologies": [
       "Communism",
@@ -114532,6 +115244,7 @@
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "successors": [
+      "Unified Egyptian Communist Party",
       "UECP"
     ],
     "qid": "Q5255652",
@@ -114549,12 +115262,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5255652?oldid=1643026495",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unified_Egyptian_Communist_Party",
+        "label": "English Wikipedia contributors · 1955 merger (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hadetu",
     "historicalEvents": [
-      "Merged into UECP in 1955.",
-      "Banned by the authorities."
+      "The Egyptian Movement for National Liberation and Iskra formed HADITU in July 1947. The movement published al-Jamahir and joined the Unified Egyptian Communist Party in February 1955."
+    ],
+    "predecessors": [
+      "Egyptian Movement for National Liberation",
+      "Iskra"
     ]
   },
   {
@@ -114596,12 +115317,30 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6531692?oldid=2069401761",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Moderate_Current_Coalition",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Tayyar al-Mutadil",
     "historicalEvents": [
-      "Founded in 2012."
-    ]
+      "After the 2011–12 vote the coalition brought parties and youth movements together before the formation of the Centrist Coalition."
+    ],
+    "coalition": {
+      "members": [
+        "eg-wasat",
+        "eg-current",
+        "eg-strong-egypt",
+        "eg-civilization",
+        "eg-adl",
+        "eg-april-6"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Moderate_Current_Coalition",
+      "jointList": false
+    }
   },
   {
     "id": "eg-nation-alliance",
@@ -114645,12 +115384,31 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6970038?oldid=2570885418",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Nation_Alliance_(Egypt)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Umma",
     "historicalEvents": [
-      "Founded in 2013."
-    ]
+      "Some participants had previously worked together in the Free Nation Coalition."
+    ],
+    "coalition": {
+      "members": [
+        "eg-flag",
+        "eg-authenticity",
+        "eg-people",
+        "eg-islamic",
+        "eg-virtue",
+        "eg-new-labour",
+        "eg-reform"
+      ],
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Nation_Alliance_(Egypt)",
+      "jointList": false
+    }
   },
   {
     "id": "eg-national-alliance",
@@ -114684,12 +115442,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18379384?oldid=1488202472",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/National_Alliance_(Egypt)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Tahaluf al-Watani",
     "historicalEvents": [
-      "Founded in 2014.",
-      "Dissolved in 2015."
+      "Dissolved in 2015.",
+      "Former prime minister Kamal Ganzouri organized the list before withdrawing in February 2015."
     ]
   },
   {
@@ -114728,12 +115491,17 @@
         "label": "Wikidata · statements (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18379408",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/National_Bloc_(Egypt)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Kutla al-Wataniya",
     "historicalEvents": [
-      "Founded in 2013.",
-      "National affiliation: Civil Democratic Current."
+      "National affiliation: Civil Democratic Current.",
+      "Former Constitution Party members established the party."
     ],
     "headquarters": [
       "Egypt"
@@ -114784,15 +115552,32 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q20982188?oldid=1487686919",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/National_Front_Alliance_(Egypt)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Jabha al-Wataniya",
     "historicalEvents": [
-      "Founded in 2015."
+      "After Reawakening of Egypt withdrew, the alliance contested the 2015 election in Dakahlia. Its platform advocated progressive taxation."
     ],
     "founders": [
       "Abdelgelil Mostafa"
-    ]
+    ],
+    "coalition": {
+      "members": [
+        "eg-adnp",
+        "eg-future-egypt",
+        "eg-karama",
+        "eg-tagammu",
+        "eg-congress"
+      ],
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/National_Front_Alliance_(Egypt)",
+      "jointList": false
+    }
   },
   {
     "id": "eg-national-party",
@@ -114810,7 +115595,7 @@
     "founded": "1895",
     "dissolved": "1952-07-23",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "founders": [
       "Mustafa Kamil Pasha"
     ],
@@ -114846,14 +115631,147 @@
         "label": "Italian Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://it.wikipedia.org/w/index.php?oldid=145397847",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/eg/egyptcountrystud00metz/egyptcountrystud00metz.pdf#page=87",
+        "label": "Library of Congress · Egypt: A Country Study · parties of 1907",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1924_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · 1924 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "label": "English Wikipedia contributors · 1925 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "label": "English Wikipedia contributors · 1926 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · 1929 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391604451",
+        "label": "English Wikipedia contributors · 1931 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379534921",
+        "label": "English Wikipedia contributors · 1936 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1331346227",
+        "label": "English Wikipedia contributors · 1942 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "label": "English Wikipedia contributors · 1945 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "label": "English Wikipedia contributors · 1950 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Hizb al-Watani",
     "historicalEvents": [
-      "Banned by the authorities."
+      "Mustafa Kamil’s nationalist movement began in 1895. Its first congress formally established the party on 22 October 1907."
     ],
     "leader": "Muhammad Farid",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1950 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1950",
+        "votes": 37512,
+        "voteShare": 1.51,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1945 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1945",
+        "votes": 67700,
+        "voteShare": 3.84,
+        "seats": 7,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1942 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1942",
+        "votes": 18687,
+        "voteShare": 1.47,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1331346227",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1936 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1936",
+        "votes": 20275,
+        "voteShare": 1.58,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379534921",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1931 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1931",
+        "votes": 1904,
+        "voteShare": 4.37,
+        "seats": 8,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391604451",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1929 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1929",
+        "votes": 30880,
+        "voteShare": 3.08,
+        "seats": 4,
+        "source": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1926 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1926",
+        "votes": 22136,
+        "voteShare": 1.95,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1925 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1925",
+        "votes": 2931,
+        "voteShare": 4.35,
+        "seats": 7,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1923–24 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1924",
+        "votes": 5103,
+        "voteShare": 7.56,
+        "seats": 7,
+        "source": "https://en.wikipedia.org/wiki/1924_Egyptian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "eg-national-salvation-front",
@@ -114861,7 +115779,10 @@
     "regions": [],
     "nativeName": "جبهة الأنقاذ الوطني",
     "englishName": "National Salvation Front",
-    "aliases": [],
+    "aliases": [
+      "جبهة الإنقاذ الوطني",
+      "National Front for Salvation of the Revolution"
+    ],
     "formerNames": [],
     "color": "#9966CC",
     "status": "inactive",
@@ -114894,20 +115815,55 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1710290?oldid=2296284037",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/National_Salvation_Front_(Egypt)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Jabhat al-Inqadh al-Watani",
     "historicalEvents": [
-      "Founded in 2012."
-    ]
+      "The front opposed President Morsi’s constitutional declaration of 22 November 2012 and called for a new constituent assembly."
+    ],
+    "coalition": {
+      "members": [
+        "eg-dostour",
+        "eg-popular-current",
+        "eg-adnp",
+        "eg-free-egypt",
+        "eg-nac",
+        "eg-rdp",
+        "eg-esp",
+        "eg-spp",
+        "eg-geel",
+        "eg-freedom-egypt",
+        "eg-ecp-comm",
+        "eg-fep",
+        "eg-wafd",
+        "eg-tagammu",
+        "eg-spap",
+        "eg-congress",
+        "eg-esdp",
+        "eg-karama"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/National_Salvation_Front_(Egypt)",
+      "jointList": false
+    },
+    "abbreviation": "NSF"
   },
   {
     "id": "eg-national-unified-list-for-egypt",
     "country": "EG",
     "regions": [],
-    "nativeName": "National Unified List for Egypt",
+    "nativeName": "القائمة الوطنية من أجل مصر",
     "englishName": "National Unified List for Egypt",
-    "aliases": [],
+    "aliases": [
+      "National List for Egypt",
+      "National Unified Coalition",
+      "القائمة الوطنية الموحدة من أجل مصر"
+    ],
     "formerNames": [],
     "color": "#283279",
     "status": "active",
@@ -114933,11 +115889,91 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q137704036?oldid=2469130299",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Al-Masry Al-Youm · 2025 House list participants",
+        "url": "https://www.almasryalyoum.com/news/details/3561085",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Veto · 2025 Egyptian House of Representatives (list seats only)",
+        "url": "https://www.vetogate.com/5542545",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Egypt State Information Service · 2025 Egyptian Senate (list seats only)",
+        "url": "https://sis.gov.eg/en/media-center/news/president-el-sisi-appoints-100-new-members-to-egypt-s-senate",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Ahram Weekly · 2020 Egyptian House of Representatives (list seats only)",
+        "url": "https://english.ahram.org.eg/News/396952.aspx",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2020 Egyptian Senate (list seats only)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379344200",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "transliteration": "Al-Qaima al-Wataniya al-Muwahhada min Ajl Misr",
+    "transliteration": "Al-Qaima al-Wataniyya min Ajl Misr",
     "historicalEvents": [
-      "Founded in 2020."
+      "The 2025 House slate brought together twelve parties and the CPYP youth platform. Its membership differs from earlier elections."
+    ],
+    "coalition": {
+      "members": [
+        "eg-nfp",
+        "eg-hdp",
+        "eg-natfront",
+        "eg-rpp",
+        "eg-rdp",
+        "eg-esdp",
+        "eg-adl",
+        "eg-wafd",
+        "eg-tagammu",
+        "eg-congress",
+        "eg-efp",
+        "eg-eradet",
+        "eg-cpyp"
+      ],
+      "year": 2025,
+      "url": "https://www.almasryalyoum.com/news/details/3561085",
+      "jointList": true
+    },
+    "organizationType": "Electoral coalition",
+    "results": [
+      {
+        "election": "2025 Egyptian House of Representatives (list seats only)",
+        "date": "2025",
+        "seats": 284,
+        "totalSeats": 284,
+        "source": "https://www.vetogate.com/5542545",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2025 Egyptian Senate (list seats only)",
+        "date": "2025",
+        "seats": 100,
+        "totalSeats": 100,
+        "source": "https://sis.gov.eg/en/media-center/news/president-el-sisi-appoints-100-new-members-to-egypt-s-senate",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2020 Egyptian House of Representatives (list seats only)",
+        "date": "2020",
+        "seats": 284,
+        "totalSeats": 284,
+        "source": "https://english.ahram.org.eg/News/396952.aspx",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2020 Egyptian Senate (list seats only)",
+        "date": "2020",
+        "seats": 100,
+        "totalSeats": 100,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379344200",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -114954,7 +115990,7 @@
     "founded": "1957-05-28",
     "dissolved": "1962",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Gamal Abdel Nasser",
     "headquarters": [
       "Cairo"
@@ -115012,8 +116048,7 @@
     ],
     "transliteration": "Al-Ittihad al-Qawmi",
     "historicalEvents": [
-      "Founded in 1957.",
-      "Dissolved in 1962."
+      "Nasser created the union by decree in May 1957. It extended to Syria during the United Arab Republic and gave way to the Arab Socialist Union in Egypt in 1962."
     ],
     "founders": [
       "Gamal Abdel Nasser"
@@ -115026,7 +116061,8 @@
     "nativeName": "تحالف نواب الشعب",
     "englishName": "People's Representatives Coalition",
     "aliases": [
-      "Coalition of the People’s Representatives"
+      "Coalition of the People’s Representatives",
+      "Parliamentarians"
     ],
     "formerNames": [],
     "status": "defunct",
@@ -115052,11 +116088,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7165741?oldid=1487686638",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/People's_Representatives_Coalition",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf Nuwwab al-Shaab",
     "historicalEvents": [
-      "Founded in 2012."
+      "Former National Democratic Party legislators organized the coalition. Members formed We Are the People in 2014."
     ]
   },
   {
@@ -115066,7 +116107,8 @@
     "nativeName": "حزب الريادة",
     "englishName": "Pioneer Party",
     "aliases": [
-      "Al Riyada"
+      "Al Riyada",
+      "Leadership Party"
     ],
     "formerNames": [],
     "status": "uncertain",
@@ -115076,7 +116118,9 @@
     "verifiedAt": "2026-12-24",
     "leader": "Haitham Abu Khalil",
     "leaderAsOf": "2026-12-01",
-    "ideologies": [],
+    "ideologies": [
+      "Islamism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "qid": "Q7196752",
@@ -115094,11 +116138,22 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q7196752?oldid=2043764787",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Pioneer_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Future Studies Forum · 2024 directory, row 78",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Riyada",
     "historicalEvents": [
-      "Founded in 2011."
+      "Former Muslim Brotherhood members established the civil party in June 2011.",
+      "The 2024 directory classifies the party as Islamist. Its founders described the project as civil."
     ],
     "organizationType": "political party"
   },
@@ -115149,12 +116204,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q20982214?oldid=1487464283",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Reawakening_of_Egypt",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Sahwet Misr",
     "historicalEvents": [
-      "Founded in 2014.",
-      "Dissolved in 2015."
+      "Dissolved in 2015.",
+      "Abdelgelil Mostafa organized a slate for the 2015 House election but withdrew it in September."
     ]
   },
   {
@@ -115163,7 +116223,10 @@
     "regions": [],
     "nativeName": "التحالف الديمقراطي الثوري",
     "englishName": "Revolutionary Democratic Coalition",
-    "aliases": [],
+    "aliases": [
+      "Democratic Revolutionary Coalition",
+      "United Revolutionary Front"
+    ],
     "formerNames": [],
     "color": "#9966CC",
     "status": "defunct",
@@ -115193,13 +116256,31 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2786464?oldid=1912492210",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Democratic_Coalition",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Tahaluf al-Dimuqrati al-Thawri",
     "historicalEvents": [
-      "Founded in 2012.",
-      "Dissolved in 2015."
-    ]
+      "Dissolved in 2015.",
+      "Leftist parties and labor movements formed the coalition in September 2012 and organized protests in 2013."
+    ],
+    "coalition": {
+      "members": [
+        "eg-spap",
+        "eg-tagammu",
+        "eg-ecp-comm",
+        "eg-esp",
+        "eg-wdp",
+        "eg-wpp"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Revolutionary_Democratic_Coalition",
+      "jointList": false
+    }
   },
   {
     "id": "eg-saadist-institutional-party",
@@ -115207,7 +116288,10 @@
     "regions": [],
     "nativeName": "حزب الهيئة السعدية",
     "englishName": "Saadist Institutional Party",
-    "aliases": [],
+    "aliases": [
+      "Saadist Party",
+      "الحزب السعدي"
+    ],
     "formerNames": [],
     "color": "#C71585",
     "status": "defunct",
@@ -115215,7 +116299,7 @@
     "founded": "1938-01-04",
     "dissolved": "1953-01-17",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Ahmad Maher Pasha",
     "headquarters": [
       "Cairo"
@@ -115246,14 +116330,61 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q12186375?oldid=2529789199",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342508",
+        "label": "English Wikipedia contributors · 1938 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "label": "English Wikipedia contributors · 1945 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "label": "English Wikipedia contributors · 1950 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Haya al-Saadiya",
     "historicalEvents": [
-      "Founded in 1938.",
-      "Dissolved in 1953."
+      "Ahmad Maher and Mahmoud Fahmy el-Nokrashy left the Wafd to establish the party in 1938. The Saadists won the most seats in 1945."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Ahmad Maher Pasha",
+      "Mahmoud Fahmy el-Nokrashy Pasha"
+    ],
+    "results": [
+      {
+        "election": "1950 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1950",
+        "votes": 406693,
+        "voteShare": 16.35,
+        "seats": 28,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1945 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1945",
+        "votes": 739717,
+        "voteShare": 41.95,
+        "seats": 126,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1938 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1938",
+        "votes": 451146,
+        "voteShare": 25.43,
+        "seats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342508",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "eg-social-justice-coalition",
@@ -115261,7 +116392,9 @@
     "regions": [],
     "nativeName": "تحالف العدالة الاجتماعية",
     "englishName": "Social Justice Coalition",
-    "aliases": [],
+    "aliases": [
+      "Social Justice Alliance"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -115299,12 +116432,33 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18211020?oldid=2375741516",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Social_Justice_Coalition_(2014)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Adala al-Ijtimaiya",
     "historicalEvents": [
-      "Founded in 2014."
-    ]
+      "The National Association for Change called for the alliance in 2014. The Communist, Equality and Development and Quiver parties later left.",
+      "The roster also names Ahrar. Its relationship to the party recorded as dissolved in 2011 needs confirmation."
+    ],
+    "coalition": {
+      "members": [
+        "eg-nac",
+        "eg-ncp",
+        "eg-knights",
+        "eg-rep",
+        "eg-people",
+        "eg-dup",
+        "eg-fscp",
+        "eg-future-egypt"
+      ],
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Social_Justice_Coalition_(2014)",
+      "jointList": false
+    }
   },
   {
     "id": "eg-social-justice-coalition-2012",
@@ -115347,16 +116501,32 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7550692?oldid=2462449839",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Social_Justice_Coalition_(2012)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "distinctOrganization": true,
     "transliteration": "Tahaluf al-Adala al-Ijtimaiya",
     "historicalEvents": [
-      "Founded in 2012."
+      "Hussein Abdel-Ghani organized this electoral alliance two years before a separate group adopted the same name."
     ],
     "founders": [
       "Hussein Abdel-Ghani"
-    ]
+    ],
+    "coalition": {
+      "members": [
+        "eg-esdp",
+        "eg-esp",
+        "eg-spap",
+        "eg-dostour"
+      ],
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Social_Justice_Coalition_(2012)",
+      "jointList": false
+    }
   },
   {
     "id": "eg-the-revolution-continues-alliance",
@@ -115364,7 +116534,10 @@
     "regions": [],
     "nativeName": "تحالف الثورة مستمرة",
     "englishName": "The Revolution Continues Alliance",
-    "aliases": [],
+    "aliases": [
+      "Completing the Revolution",
+      "Istikmal al-Thawra"
+    ],
     "formerNames": [],
     "color": "#003366",
     "status": "defunct",
@@ -115401,26 +116574,53 @@
         "label": "Turkish Wikipedia contributors · profile (CC BY-SA 4.0)",
         "url": "https://tr.wikipedia.org/w/index.php?oldid=23206644",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/The_Revolution_Continues_Alliance",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
       {
-        "election": "2011–12 Egyptian parliamentary election",
+        "election": "2011–12 Egyptian People’s Assembly (alliance list votes and total elected seats)",
         "date": "2011",
+        "votes": 745863,
+        "voteShare": 2.8,
         "seats": 9,
-        "totalSeats": 596,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389012588",
-        "checkedAt": "2026-12-24"
+        "totalSeats": 498,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384365240",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Tahaluf al-Thawra Mustamirra",
     "historicalEvents": [
-      "Founded in 2011.",
-      "Dissolved in 2012."
+      "Dissolved in 2012.",
+      "A dispute over candidate selection in the Egyptian Bloc helped bring this alternative slate together in October 2011."
     ],
     "headquarters": [
       "Cairo"
-    ]
+    ],
+    "coalition": {
+      "members": [
+        "eg-spap",
+        "eg-esp",
+        "eg-current",
+        "eg-freedom-egypt",
+        "eg-eqdev",
+        "eg-ryc",
+        "eg-eap"
+      ],
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/The_Revolution_Continues_Alliance",
+      "jointList": false
+    },
+    "abbreviation": "RCA"
   },
   {
     "id": "eg-umma-party",
@@ -115463,21 +116663,66 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q4118170?oldid=2515935410",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Umma_Party_(Egypt)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 1990 Egyptian parliamentary election",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379343615",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 1987 Egyptian parliamentary election",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379343533",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Future Studies Forum · 2024 directory, row 75",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Umma",
     "historicalEvents": [
-      "Founded in 1983."
+      "The party advocated Islamic law as the main legislative source alongside a socialist and democratic system.",
+      "The 2024 survey places the party on the left and dates its origins to 1982, a year before the recorded establishment date."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1990 Egyptian parliamentary election",
+        "date": "1990",
+        "seats": 0,
+        "totalSeats": 444,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379343615",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1987 Egyptian parliamentary election",
+        "date": "1987",
+        "votes": 13031,
+        "voteShare": 0.19,
+        "seats": 0,
+        "totalSeats": 448,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379343533",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "left"
   },
   {
     "id": "eg-united-nasserist-party",
     "country": "EG",
     "regions": [],
-    "nativeName": "United Nasserist Party",
+    "nativeName": "الحزب الناصري الموحد",
     "englishName": "United Nasserist Party",
-    "aliases": [],
+    "aliases": [
+      "Unified Nasserist Party",
+      "الحزب الناصرى الموحد"
+    ],
     "formerNames": [],
     "status": "uncertain",
     "manualSelectable": true,
@@ -115507,11 +116752,16 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q13141281?oldid=2017761825",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Al-Ahram · founding conference",
+        "url": "https://gate.ahram.org.eg/News/295935.aspx",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Al-Hizb al-Nasiri al-Muwahhad",
     "historicalEvents": [
-      "Founded in 2012."
+      "Four Nasserist groups announced a unification project in 2012. The announcement alone does not establish that the constituent parties ceased operating."
     ],
     "organizationType": "political party"
   },
@@ -115521,7 +116771,10 @@
     "regions": [],
     "nativeName": "حزب الوفد",
     "englishName": "Wafd Party",
-    "aliases": [],
+    "aliases": [
+      "Al-Wafd",
+      "Egyptian Delegation"
+    ],
     "formerNames": [],
     "color": "#1C6339",
     "status": "defunct",
@@ -115529,7 +116782,7 @@
     "founded": "1919",
     "dissolved": "1953-01",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "founders": [
       "Saad Zaghloul"
     ],
@@ -115565,14 +116818,128 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q748617?oldid=2510730893",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1924_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · 1924 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "label": "English Wikipedia contributors · 1925 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "label": "English Wikipedia contributors · 1926 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · 1929 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379534921",
+        "label": "English Wikipedia contributors · 1936 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342508",
+        "label": "English Wikipedia contributors · 1938 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1331346227",
+        "label": "English Wikipedia contributors · 1942 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "label": "English Wikipedia contributors · 1950 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Wafd",
     "historicalEvents": [
-      "Banned by the authorities."
+      "The Wafd won a parliamentary majority in 1924 and Saad Zaghloul formed a government. The party won again in 1950, the last parliamentary election under the monarchy."
     ],
     "leader": "Mustafa al-Nahhas",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "results": [
+      {
+        "election": "1950 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1950",
+        "votes": 1357206,
+        "voteShare": 54.56,
+        "seats": 226,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1942 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1942",
+        "votes": 738675,
+        "voteShare": 58.3,
+        "seats": 232,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1331346227",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1938 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1938",
+        "votes": 111106,
+        "voteShare": 6.26,
+        "seats": 14,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342508",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1936 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1936",
+        "votes": 794966,
+        "voteShare": 62.05,
+        "seats": 190,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379534921",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1929 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1929",
+        "votes": 610461,
+        "voteShare": 60.88,
+        "seats": 216,
+        "source": "https://en.wikipedia.org/wiki/1929_Egyptian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1926 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1926",
+        "votes": 771737,
+        "voteShare": 67.98,
+        "seats": 171,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1321457426",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1925 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1925",
+        "votes": 31482,
+        "voteShare": 46.75,
+        "seats": 113,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1316117707",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1923–24 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1924",
+        "votes": 33354,
+        "voteShare": 49.41,
+        "seats": 179,
+        "source": "https://en.wikipedia.org/wiki/1924_Egyptian_parliamentary_election",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "eg-youth-for-egypt-party",
@@ -115580,7 +116947,9 @@
     "regions": [],
     "nativeName": "حزب الشباب من أجل مصر",
     "englishName": "Youth for Egypt Party",
-    "aliases": [],
+    "aliases": [
+      "حزب شباب من أجل مصر"
+    ],
     "formerNames": [],
     "color": "#009000",
     "status": "uncertain",
@@ -115610,13 +116979,1584 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q17071598?oldid=1488214364",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Youth_for_Egypt_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Shorouk · formation project",
+        "url": "https://www.shorouknews.com/news/view.aspx?cdate=01102013&id=7245f254-7c3c-4e44-ba7a-c1023e40bb34",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Masrawy · interview with Amr Emara",
+        "url": "https://www.masrawy.com/news/news_egypt/details/2013/10/25/73977/-%D9%85%D9%86%D8%B4%D9%82%D9%88%D9%86-%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A7%D9%86-%D9%8A%D9%82%D8%B1%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B9%D8%A7%D8%AF-%D8%B9%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D9%82%D8%AA%D9%84-",
+        "checkedAt": "2026-12-26"
       }
     ],
     "transliteration": "Hizb al-Shabab min Ajl Misr",
     "historicalEvents": [
-      "Listed by Wikipedia among the political parties of Egypt."
+      "Former Muslim Brotherhood members organized the party and explored cooperation with Al-Nour.",
+      "In 2013 Amr Emara coordinated the Brotherhood Youth Alliance, which began organizing Youth for Egypt.",
+      "In October 2013 Emara said the organizers had suspended the launch after receiving threats. Reports of electoral talks followed in 2014."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founded": "2013",
+    "coverageNote": "The founding year dates the organizing project. Registration remains unconfirmed."
+  },
+  {
+    "id": "eg-25-30",
+    "country": "EG",
+    "regions": [],
+    "englishName": "25-30 Alliance",
+    "nativeName": "تحالف 25-30",
+    "transliteration": "Tahaluf 25-30",
+    "founded": "2014-07-20",
+    "organizationType": "Electoral coalition",
+    "aliases": [
+      "25–30 Bloc",
+      "تكتل ٢٥-٣٠",
+      "تكتل 25-30"
+    ],
+    "formerNames": [],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "historicalEvents": [
+      "Independent candidates organized for the 2015 House election. The name recalls 25 January 2011 and 30 June 2013."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/25-30_Alliance"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/25-30_Alliance",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "ideologies": [
+      "Secularism",
+      "Feminism",
+      "Electoral reform"
+    ],
+    "position": "centre-left"
+  },
+  {
+    "id": "eg-30-june",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب 30 يونيو",
+    "englishName": "30 June Party",
+    "transliteration": "Hizb Thalathin Yunyu",
+    "aliases": [
+      "June 30 Party",
+      "حزب ٣٠ يونيو"
+    ],
+    "formerNames": [],
+    "founded": "2014",
+    "status": "unverified",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "organizationType": "political party",
+    "ideologies": [
+      "Centrism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The Supreme Administrative Court approved the party on 28 January 2015 after the Political Parties Affairs Committee objected to its membership rules."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, entry 40",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Mal · final ruling on the party’s formation",
+        "url": "https://almalnews.com/204121/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AD%D8%B2%D8%A8-%D8%B9%D9%86%D8%A7%D9%86-%D9%88%D9%8A%D8%B1%D9%81%D8%B6/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "centre"
+  },
+  {
+    "id": "eg-abna-misr",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب أبناء مصر",
+    "englishName": "Sons of Egypt Party",
+    "transliteration": "Hizb Abna Misr",
+    "aliases": [
+      "Abnaa Masr",
+      "Al-Muwagaha",
+      "Hizb al-Muwajaha"
+    ],
+    "formerNames": [
+      "حزب المواجهة",
+      "Confrontation Party"
+    ],
+    "founded": "2014-04-16",
+    "status": "active",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "organizationType": "political party",
+    "ideologies": [
+      "Centrism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The committee approved the Confrontation Party on 16 April 2014. It acquired legal personality the next day.",
+      "An extraordinary congress on 28 September 2019 elected Medhat Barakat and renamed the party Sons of Egypt."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, entry 79",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Egyptian Official Gazette · issue 15 bis C, Confrontation Party",
+        "url": "https://manshurat.org/en/file/7008/download?token=gJH7wbro#page=1",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Tareeq · extraordinary congress and name change",
+        "url": "https://www.altreeq.com/75952",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sons of Egypt · statement by the chairman",
+        "url": "https://www.abnamisr.com/5920",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "centre",
+    "leader": "Medhat Barakat (chairperson)",
+    "leaderAsOf": "2026-11-21",
+    "verifiedAt": "2026-11-21",
+    "website": "https://www.abnamisr.com/",
+    "founders": [
+      "Mohamed Zakaria Gomaa Aboul Ela"
+    ]
+  },
+  {
+    "id": "eg-cpyp",
+    "country": "EG",
+    "regions": [],
+    "englishName": "Coordination of Youth Parties and Politicians",
+    "nativeName": "تنسيقية شباب الأحزاب والسياسيين",
+    "transliteration": "Tansiqiyyat Shabab al-Ahzab wal-Siyasiyyin",
+    "founded": "2018-04",
+    "organizationType": "Political platform",
+    "aliases": [
+      "Coordination of Party Youth and Politicians",
+      "تنسيقية شباب الأحزاب"
+    ],
+    "formerNames": [],
+    "status": "active",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "historicalEvents": [
+      "The platform brings together young politicians across party lines. It participated alongside twelve parties in the 2025 House list."
+    ],
+    "abbreviation": "CPYP",
+    "website": "https://cpyp.net/",
+    "sources": [
+      {
+        "label": "CPYP · statutes and formation",
+        "url": "https://cpyp.net/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A-%D9%84%D8%AA%D9%86%D8%B3%D9%8A%D9%82%D9%8A%D8%A9-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Masry Al-Youm · 2025 House list participants",
+        "url": "https://www.almasryalyoum.com/news/details/3561085",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "CPYP · official site",
+        "url": "https://cpyp.net/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "CPYP · parliamentary activity, 18 December 2026",
+        "url": "https://cpyp.net/16509",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "eg-ecp-1958",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "الحزب الشيوعي المصري",
+    "englishName": "Egyptian Communist Party (1958)",
+    "transliteration": "Al-Hizb al-Shuyui al-Misri",
+    "aliases": [
+      "Communist Party of Egypt (1958)"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "defunct",
+    "founded": "1958-01-08",
+    "dissolved": "1965",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Communism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The united party split in 1958 over relations with Nasser. The two main currents dissolved in 1965, a decade before the later Egyptian Communist Party formed."
+    ],
+    "sources": [
+      {
+        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=toledo1430392180&disposition=inline#page=96",
+        "label": "University of Toledo · history of the 1958 merger, split and 1965 dissolutions",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Egyptian_Communist_Party",
+        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "predecessors": [
+      "United Egyptian Communist Party",
+      "Egyptian Workers and Peasants Communist Party"
+    ]
+  },
+  {
+    "id": "eg-ecp-raya",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "الحزب الشيوعي المصري",
+    "englishName": "Egyptian Communist Party (Raya group)",
+    "transliteration": "Al-Hizb al-Shuyui al-Misri",
+    "aliases": [
+      "Al-Raya",
+      "Ar-Rayat ash-Sha’ab"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "merged",
+    "founded": "1949",
+    "dissolved": "1957",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The underground party took its nickname from its newspaper. The Raya group and the Unified party formed the United Egyptian Communist Party in 1957."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Egyptian_Communist_Party_(ar-Rayat_ash-Sha%27ab)"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Egyptian_Communist_Party_(ar-Rayat_ash-Sha%27ab)",
+        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Egyptian_Communist_Party",
+        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q96377041",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "far-left",
+    "leader": "Fuad Mursi and Ismail Sabri Abdullah",
+    "successors": [
+      "United Egyptian Communist Party"
+    ],
+    "qid": "Q96377041"
+  },
+  {
+    "id": "eg-kayan-masr",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب كيان مصر",
+    "englishName": "Kayan Masr Party",
+    "transliteration": "Hizb Kayan Misr",
+    "aliases": [
+      "Kayan Misr",
+      "كيان شباب مصر"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "organizationType": "political party",
+    "founded": "2025-12",
+    "status": "active",
+    "verifiedAt": "2026-12-06",
+    "website": "https://kayanmasr.org/",
+    "leader": "Ahmed Abdel Aal Khalil (chairperson)",
+    "leaderAsOf": "2026-12-06",
+    "historicalEvents": [
+      "Kayan Shabab Masr began as a youth initiative in 2018. It announced the launch of a political party in December 2025."
+    ],
+    "sources": [
+      {
+        "label": "Kayan Masr · origins of the youth initiative",
+        "url": "https://kayanmasr.org/frequently-questions",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Masry Al-Youm · party launch",
+        "url": "https://www.almasryalyoum.com/news/details/4150747",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Youm7 · chair and statement of 6 December 2026",
+        "url": "https://www.youm7.com/story/2026/12/6/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AD%D8%B2%D8%A8-%D9%83%D9%8A%D8%A7%D9%86-%D9%85%D8%B5%D8%B1-%D9%84%D8%A7-%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D9%85%D8%B9-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%B8%D9%88%D8%B1%D8%A9-%D9%88%D9%85%D8%B5%D9%84%D8%AD%D8%A9/7645269",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-kefaya",
+    "country": "EG",
+    "regions": [],
+    "englishName": "Egyptian Movement for Change",
+    "nativeName": "الحركة المصرية من أجل التغيير",
+    "transliteration": "Al-Haraka al-Misriyya min Ajl al-Taghyir",
+    "founded": "2004",
+    "organizationType": "Political movement",
+    "aliases": [
+      "كفاية",
+      "Kefaya",
+      "Kifaya",
+      "Enough"
+    ],
+    "formerNames": [],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "historicalEvents": [
+      "The movement brought opponents of Hosni Mubarak together to challenge another presidential term and hereditary succession."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Kefaya"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Kefaya",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "ideologies": [
+      "Liberal democracy",
+      "Social justice"
+    ]
+  },
+  {
+    "id": "eg-misr-october",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب مصر أكتوبر",
+    "englishName": "Egypt October Party",
+    "transliteration": "Hizb Misr Uktubar",
+    "aliases": [
+      "Misr October Party",
+      "حزب مصر اكتوبر"
+    ],
+    "formerNames": [],
+    "founded": "2011-12-27",
+    "status": "active",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "organizationType": "political party",
+    "ideologies": [
+      "Centrism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The Political Parties Affairs Committee accepted the application filed by Ali Mostafa Mohamed Hegab in December 2011."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, entry 36",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Ahram · recognition of the party",
+        "url": "https://gate.ahram.org.eg/News/153692.aspx",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Cairo 24 · party chair in February 2026",
+        "url": "https://www.cairo24.com/2366683",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Youm7 · reorganization of party offices",
+        "url": "https://www.youm7.com/story/2024/6/8/%D8%AD%D8%B2%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D9%8A%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AD%D9%88%D9%84-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B4%D9%83%D9%8A%D9%84/6603300",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "centre",
+    "leader": "Gehan Madih (chairperson)",
+    "leaderAsOf": "2026-02-06",
+    "verifiedAt": "2026-02-06",
+    "founders": [
+      "Ali Mostafa Mohamed Hegab"
+    ],
+    "coverageNote": "The 2024 directory gives 2023. Al-Ahram reported official recognition on 27 December 2011."
+  },
+  {
+    "id": "eg-nac",
+    "country": "EG",
+    "regions": [],
+    "englishName": "National Association for Change",
+    "nativeName": "الجمعية الوطنية للتغيير",
+    "transliteration": "Al-Jamiyya al-Wataniyya lil-Taghyir",
+    "founded": "2010-02",
+    "organizationType": "Political movement",
+    "aliases": [
+      "National Assembly for Change"
+    ],
+    "formerNames": [],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "historicalEvents": [
+      "Mohamed ElBaradei brought together supporters of electoral reform across party lines in February 2010."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Association_for_Change"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/National_Association_for_Change",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "abbreviation": "NAC",
+    "founders": [
+      "Mohamed ElBaradei"
+    ],
+    "ideologies": [
+      "Democracy",
+      "Social justice"
+    ]
+  },
+  {
+    "id": "eg-nasr-baladi",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب نصر بلادي",
+    "englishName": "Victory of My Country Party",
+    "transliteration": "Hizb Nasr Biladi",
+    "aliases": [
+      "Nasr Balady",
+      "حزب نصر بلدى",
+      "حزب نصر بلادى"
+    ],
+    "formerNames": [],
+    "founded": "2012",
+    "status": "unverified",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "organizationType": "political party",
+    "ideologies": [
+      "Social liberalism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The party issued a May Day message in 2015 under chairman Helmy El-Hadidi."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, entry 19",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Copts United · May Day statement",
+        "url": "https://www.copts-united.com/Article.php?A=200854&I=2250",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Helmy El-Hadidi (chairperson)",
+    "leaderAsOf": "2015"
+  },
+  {
+    "id": "eg-national-liberal",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "الحزب الليبرالي القومي",
+    "englishName": "National Liberal Party",
+    "transliteration": "Al-Hizb al-Libirali al-Qawmi",
+    "aliases": [
+      "Liberal National Party"
+    ],
+    "formerNames": [],
+    "founded": "2023",
+    "status": "unverified",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "organizationType": "political party",
+    "ideologies": [
+      "National liberalism",
+      "Nationalism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The 2024 directory dates the party to 2023 and classifies it as national liberal."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, entry 56",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "coverageNote": "The directory is the only source located for this name. Registration, leadership and recent activity remain unconfirmed."
+  },
+  {
+    "id": "eg-national-liberation-front",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "جبهة التحرير القومي",
+    "englishName": "National Liberation Front",
+    "aliases": [
+      "حزب جبهة التحرير القومي",
+      "جبهة التحرير القومى"
+    ],
+    "formerNames": [],
+    "transliteration": "Jabhat al-Tahrir al-Qawmi",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "2011",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political organization",
+    "ideologies": [
+      "Nasserism",
+      "Arab nationalism",
+      "Arab socialism",
+      "Nationalism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The 2024 Egyptian directory dates this Nasserist front to 2011. Its legal registration and later political activity remain unconfirmed."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, row 47 and methodological cautions, pp. 11–12",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-new-liberal-constitutional",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب الأحرار الدستوريين الجديد",
+    "englishName": "New Liberal Constitutional Party",
+    "aliases": [
+      "New Constitutional Liberals Party",
+      "حزب الأحرار الدستوريين"
+    ],
+    "formerNames": [],
+    "transliteration": "Hizb al-Ahrar al-Dusturiyyin al-Jadid",
+    "status": "active",
+    "manualSelectable": true,
+    "founded": "2013-04-14",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Liberalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The Political Parties Committee accepted the new party’s notice in April 2013. Its organizers invoked the Liberal Constitutional Party founded in 1922. In March 2026 its chair called for reform of Egypt’s party system."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, row 34 and methodological cautions, pp. 11–12",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Youm7 · acceptance of the founding notice, 8 May 2013",
+        "url": "https://www.youm7.com/story/2013/5/8/%D8%A7%D9%84%D8%A3%D8%AD%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%8A%D8%B9%D9%8A%D8%AF-%D8%A5%D8%B4%D9%87%D8%A7%D8%B1%D9%87-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B3%D8%B9%D9%8A%D9%86-%D8%B9%D8%A7%D9%85%D8%A7%D9%8B-%D9%85%D9%86-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%87/1054396",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Masry Al-Youm · leadership election, 12 May 2023",
+        "url": "https://www.almasryalyoum.com/news/details/2885139",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Ahl Masr · interview with the party chair, 19 March 2026",
+        "url": "https://ahlmasrnews.com/news/egypt-news/13456596/%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D8%AC%D8%AF%D9%8A-%D8%B9%D9%81%D9%8A%D9%81%D9%8A-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D8%AD%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1-%D9%88%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84-%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B5%D9%86%D9%88%D8%B9%D8%A9",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "centre",
+    "leader": "Mohamed Magdy Afifi",
+    "leaderAsOf": "2026-03-19",
+    "founders": [
+      "Mohamed al-Mansoury"
+    ],
+    "distinctOrganization": true
+  },
+  {
+    "id": "eg-qawmiyyun-1938",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "القوميون",
+    "englishName": "Qawmiyyun (1938)",
+    "transliteration": "Al-Qawmiyyun",
+    "aliases": [],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "defunct",
+    "founded": "1938",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "electoral alliance",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The Liberal Constitutional, Ittihad, People’s and National parties contested the 1938 election together. The coalition total cannot be assigned to any one partner."
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/1938_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · coalition membership (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342508",
+        "label": "English Wikipedia contributors · 1938 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Mohamed Mahmoud",
+    "results": [
+      {
+        "election": "1938 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1938",
+        "votes": 755951,
+        "voteShare": 42.61,
+        "seats": 105,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342508",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-reform-equality",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب الإصلاح والمساواة",
+    "englishName": "Reform and Equality Party",
+    "aliases": [],
+    "formerNames": [],
+    "transliteration": "Hizb al-Islah wal-Musawa",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "2011-04-01",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Centrism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Young participants in the January uprising launched the initiative in Gharbia in April 2011 and invited members across Egypt. Its registration remains unconfirmed."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, row 44 and methodological cautions, pp. 11–12",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Marefa · proposed party and launch in Gharbia",
+        "url": "https://www.marefa.org/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD_%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%88%D8%A7%D8%A9",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "centre"
+  },
+  {
+    "id": "eg-reform-freedom",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب الإصلاح والحرية",
+    "englishName": "Reform and Freedom Party",
+    "aliases": [],
+    "formerNames": [],
+    "transliteration": "Hizb al-Islah wal-Hurriya",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "2011",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Salafism",
+      "Islamism",
+      "Sunni Islamism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The party emerged after the January 2011 uprising. Its program called for democratic participation and freedom of expression. The 2024 directory describes it as Salafi."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, row 43 and methodological cautions, pp. 11–12",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Marefa · party program and headquarters",
+        "url": "https://www.marefa.org/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD_%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "headquarters": [
+      "Cairo"
+    ]
+  },
+  {
+    "id": "eg-reform-renaissance",
+    "country": "EG",
+    "regions": [],
+    "englishName": "Reform and Renaissance Party",
+    "nativeName": "حزب الإصلاح والنهضة",
+    "transliteration": "Hizb al-Islah wal-Nahda",
+    "aliases": [
+      "Al-Eslah we Al-Nahda",
+      "الإصلاح والنهضة"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "status": "active",
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "founded": "2011-07-18",
+    "leader": "Hesham Mustafa Abdel Aziz",
+    "leaderAsOf": "2026-08-28",
+    "verifiedAt": "2026-08-28",
+    "ideologies": [
+      "Social liberalism",
+      "National liberalism",
+      "Liberalism",
+      "Nationalism"
+    ],
+    "website": "https://eslahnahda.com/",
+    "qid": "Q7307429",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Reform_and_Renaissance_Party",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9"
+    ],
+    "historicalEvents": [
+      "The party grew out of an Alexandria social reform initiative. The parties committee approved it on 17 July 2011. It joined the Democratic Alliance and won no seats in the 2011–12 election.",
+      "Hesham Mustafa Abdel Aziz advocated an Egyptian form of social liberalism. The 2024 party directory classifies the party as national liberal."
+    ],
+    "results": [
+      {
+        "election": "2011–12 Egyptian parliamentary election",
+        "date": "2012-01-21",
+        "seats": 0,
+        "totalSeats": 498,
+        "source": "https://studies.aljazeera.net/ar/reports/2012/07/201271103413876925.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia (CC BY-SA 4.0) · leader",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389014378",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Al-Masry Al-Youm · registration of Reform and Renaissance",
+        "url": "https://www.almasryalyoum.com/news/details/144492",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al Jazeera Centre for Studies · parties 2 and 6, leadership and 2011–12 seats",
+        "url": "https://studies.aljazeera.net/ar/reports/2012/07/201271103413876925.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, entries 46 and 60",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikidata (CC0) · identity, founding date and articles",
+        "url": "https://www.wikidata.org/wiki/Q7307429?oldid=1384946223",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Reform and Renaissance · social liberalism",
+        "url": "https://eslahnahda.com/news/5986",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Reform and Renaissance · party delegation and chair",
+        "url": "https://eslahnahda.com/news/12223",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-revolution-continues-party",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب الثورة مستمرة",
+    "englishName": "Revolution Continues Party",
+    "aliases": [
+      "The Revolution Continues Party"
+    ],
+    "formerNames": [],
+    "transliteration": "Hizb al-Thawra Mustamirra",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "2013",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Liberalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Mohamed Shabana represented the founders when they filed papers with the Political Parties Committee in February 2013. The 2011 electoral alliance used a similar name."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, row 33 and methodological cautions, pp. 11–12",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Youm7 · founding application, 5 February 2013",
+        "url": "https://www.youm7.com/story/2013/2/5/%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A3%D9%88%D8%B1%D8%A7%D9%82-%D8%AD%D8%B2%D8%A8%D9%89-%D8%A7%D9%84%D9%88%D8%B7%D9%86-%D9%88%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/934888",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Youm7 · party directory, entry 12, 14 November 2017",
+        "url": "https://www.youm7.com/story/2017/11/14/%D8%A8%D8%B9%D8%AF-%D9%81%D8%AA%D8%AD-%D8%AE%D8%A7%D9%84%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D9%86%D9%86%D8%B4%D8%B1-%D8%A3%D8%B3%D9%85%D8%A7%D8%A1-80-%D8%AD%D8%B2%D8%A8%D8%A7/3508989",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "centre",
+    "distinctOrganization": true
+  },
+  {
+    "id": "eg-ryc",
+    "country": "EG",
+    "regions": [],
+    "englishName": "Coalition of the Youth of the Revolution",
+    "nativeName": "ائتلاف شباب الثورة",
+    "transliteration": "Itilaf Shabab al-Thawra",
+    "founded": "2011",
+    "organizationType": "Political coalition",
+    "aliases": [
+      "Revolution Youth Coalition",
+      "Coalition of Revolutionary Youth"
+    ],
+    "formerNames": [],
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "historicalEvents": [
+      "Youth groups including April 6 negotiated with the military council after Mubarak left office. The coalition dissolved after the presidential transition."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Coalition_of_the_Youth_of_the_Revolution"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Coalition_of_the_Youth_of_the_Revolution",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Anadolu · dissolution announced in Cairo",
+        "url": "https://www.aa.com.tr/ar/archive/%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A8%D9%85%D8%B5%D8%B1-%D9%8A%D8%AD%D9%84-%D9%86%D9%81%D8%B3%D9%87/356982",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "dissolved": "2012-07-07",
+    "abbreviation": "RYC"
+  },
+  {
+    "id": "eg-shaab-1930",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب الشعب",
+    "englishName": "People’s Party (1930)",
+    "transliteration": "Hizb al-Shaab",
+    "aliases": [
+      "Hizb al-Shab",
+      "Shaab Party"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "defunct",
+    "founded": "1930-11-17",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Ismail Sidky chaired the founding meeting. The party won the 1931 election under the new constitution while the Wafd and Liberal Constitutionalists boycotted it."
+    ],
+    "sources": [
+      {
+        "url": "https://downloads.hindawi.org/books/74840315.pdf#page=1912",
+        "label": "Hindawi · مصر في قصص كُتابها المعاصرين · founding meeting",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/1931_Egyptian_parliamentary_election",
+        "label": "English Wikipedia contributors · Sidky government (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391604451",
+        "label": "English Wikipedia contributors · 1931 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Ismail Sidky",
+    "results": [
+      {
+        "election": "1931 Egyptian parliamentary election · Chamber of Deputies (indirect)",
+        "date": "1931",
+        "votes": 25286,
+        "voteShare": 58.01,
+        "seats": 84,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391604451",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-support-egypt",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "ائتلاف دعم مصر",
+    "englishName": "Support Egypt Coalition",
+    "transliteration": "Itilaf Daam Misr",
+    "aliases": [
+      "Egypt Support Coalition",
+      "Support Egypt Bloc",
+      "Daam Masr"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "organizationType": "Parliamentary bloc",
+    "manualSelectable": true,
+    "status": "inactive",
+    "founded": "2015-12",
+    "leader": "Sameh Seif El-Yazal (founding chair)",
+    "leaderAsOf": "2015-12-18",
+    "historicalEvents": [
+      "On 18 December 2015 independents and party MPs elected Sameh Seif El-Yazal to chair the parliamentary bloc. The deputies retained their own party memberships.",
+      "Mohamed El-Sewedy and Abdel Hadi El-Qasabi subsequently led the bloc during the first legislative term."
+    ],
+    "sources": [
+      {
+        "label": "Youm7 · founding meeting and individual membership",
+        "url": "https://www.youm7.com/story/2015/12/18/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%AF%D8%B9%D9%85-%D9%85%D8%B5%D8%B1-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%86%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81-%D9%84%D8%A7-%D8%AA%D8%B3%D9%82%D8%B7-%D8%B9%D8%B6%D9%88%D9%8A%D8%AA%D9%87%D9%85/2498574",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Watan · parliamentary terms and leadership succession",
+        "url": "https://www.elwatannews.com/news/details/4978412",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-tahrir-youth",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب شباب التحرير",
+    "englishName": "Tahrir Youth Party",
+    "aliases": [
+      "Shabab El Tahrir Party"
+    ],
+    "formerNames": [],
+    "transliteration": "Hizb Shabab al-Tahrir",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "2011-02",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Journalist Wael al-Ibrashi announced the initiative in February 2011 to bring Tahrir Square protesters into party politics. Formal registration remains unconfirmed."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, row 80 and methodological cautions, pp. 11–12",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Youm7 · founding announcement, 28 February 2011",
+        "url": "https://www.youm7.com/story/2011/2/28/%D9%88%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%A5%D8%A8%D8%B1%D8%A7%D8%B4%D9%89-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%AD%D8%B2%D8%A8-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/360307",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "founders": [
+      "Wael al-Ibrashi"
+    ]
+  },
+  {
+    "id": "eg-tamarod",
+    "country": "EG",
+    "regions": [],
+    "englishName": "Tamarod",
+    "nativeName": "تمرد",
+    "transliteration": "Tamarrud",
+    "founded": "2013-04-28",
+    "organizationType": "Political movement",
+    "aliases": [
+      "Rebel",
+      "Tamarrod",
+      "حركة تمرد"
+    ],
+    "formerNames": [],
+    "status": "uncertain",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "historicalEvents": [
+      "The petition campaign called for early presidential elections and helped organize the protests of 30 June 2013 against Mohamed Morsi."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Tamarod"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · history and affiliations (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Tamarod",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "founders": [
+      "Mahmoud Badr"
+    ]
+  },
+  {
+    "id": "eg-umma-1907",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب الأمة",
+    "englishName": "Umma Party (1907)",
+    "transliteration": "Hizb al-Umma",
+    "aliases": [
+      "Al-Umma",
+      "People’s Party (1907)"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "defunct",
+    "founded": "1907-09-21",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Egyptian nationalism",
+      "Nationalism",
+      "Liberalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Ahmad Lutfi al-Sayyid advocated reform of Egyptian institutions and negotiations with Britain as a route to self-government.",
+      "The party grew around the newspaper Al-Jarida and advocated constitutional government and educational reform."
+    ],
+    "sources": [
+      {
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/eg/egyptcountrystud00metz/egyptcountrystud00metz.pdf#page=87",
+        "label": "Library of Congress · Egypt: A Country Study · parties of 1907",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Egypt State Information Service · history of political parties",
+        "url": "https://sis.gov.eg/ar/%D9%85%D8%B5%D8%B1/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D9%83%D9%85/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9/",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-unified-ecp-1955",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "الحزب الشيوعي المصري الموحد",
+    "englishName": "Unified Egyptian Communist Party",
+    "transliteration": "Al-Hizb al-Shuyui al-Misri al-Muwahhad",
+    "aliases": [],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "merged",
+    "founded": "1955-02",
+    "dissolved": "1957",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "HADITU and six smaller organizations combined in 1955. The party organized resistance in Port Said during the Suez War and later joined the Raya group."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Unified_Egyptian_Communist_Party"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Unified_Egyptian_Communist_Party",
+        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q7884921",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "far-left",
+    "predecessors": [
+      "Democratic Movement for National Liberation"
+    ],
+    "successors": [
+      "United Egyptian Communist Party"
+    ],
+    "qid": "Q7884921"
+  },
+  {
+    "id": "eg-united-ecp-1957",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "الحزب الشيوعي المصري المتحد",
+    "englishName": "United Egyptian Communist Party",
+    "transliteration": "Al-Hizb al-Shuyui al-Misri al-Muttahid",
+    "aliases": [],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "merged",
+    "founded": "1957",
+    "dissolved": "1958-01-08",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Marxism–Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Two communist parties united in 1957. Accounts disagree on the month. A further merger with the workers and peasants party followed in January 1958."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/United_Egyptian_Communist_Party"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Egyptian_Communist_Party",
+        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=toledo1430392180&disposition=inline#page=96",
+        "label": "University of Toledo · history of the 1958 merger, split and 1965 dissolutions",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q17027689",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "far-left",
+    "predecessors": [
+      "Unified Egyptian Communist Party",
+      "Egyptian Communist Party (Raya group)"
+    ],
+    "successors": [
+      "Egyptian Communist Party (1958)"
+    ],
+    "qid": "Q17027689"
+  },
+  {
+    "id": "eg-unity-freedom",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب الوحدة والحرية",
+    "englishName": "Unity and Freedom Party",
+    "aliases": [],
+    "formerNames": [],
+    "transliteration": "Hizb al-Wahda wal-Hurriya",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "founded": "2011-08",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Ahmed Rasem al-Nafis announced plans for a party in Cairo in August 2011. He advocated a civil state and membership across religious communities. The announcement concerned a proposed party."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, row 52 and methodological cautions, pp. 11–12",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Egypt Independent · founding proposal, 24 August 2011",
+        "url": "https://www.egyptindependent.com/egyptian-shia-prepare-first-political-party/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "founders": [
+      "Ahmed Rasem al-Nafis"
+    ]
+  },
+  {
+    "id": "eg-voice-of-egypt",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب صوت مصر",
+    "englishName": "Voice of Egypt Party",
+    "transliteration": "Hizb Sawt Misr",
+    "aliases": [
+      "Sout Masr"
+    ],
+    "formerNames": [],
+    "founded": "2011-10-17",
+    "status": "active",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "organizationType": "political party",
+    "ideologies": [
+      "Centrism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The committee accepted the party’s filing on 17 October 2011 alongside those of the Virtue and Revolution parties."
+    ],
+    "sources": [
+      {
+        "label": "Future Studies Forum · 2024 Egyptian party directory, entry 15",
+        "url": "https://future-studies-forum.com/wp-content/uploads/2024/12/%D8%B3%D9%85%D8%A7%D8%AA-%D9%88%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2024.pdf#page=11",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Manshurat · committee decision and effective date",
+        "url": "https://www.manshurat.org/node/2998",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Ahram · founding representative",
+        "url": "https://www.ahram.org.eg/Al-Mashhad-Al-Syiassy/News/127560.aspx",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Egyptke · interview on the national dialogue",
+        "url": "https://www.egyptke.com/173345",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "centre",
+    "founders": [
+      "Nasr Mohamed Eid Suleiman"
+    ],
+    "leader": "Nasr Suleiman (chairperson)",
+    "leaderAsOf": "2026-02-01",
+    "verifiedAt": "2026-02-01"
+  },
+  {
+    "id": "eg-wafdist-bloc",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "الكتلة الوفدية المستقلة",
+    "englishName": "Independent Wafdist Bloc",
+    "transliteration": "Al-Kutla al-Wafdiyya al-Mustaqilla",
+    "aliases": [
+      "Wafdist Block",
+      "Wafdist Bloc",
+      "الكتلة الوفدية"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "defunct",
+    "founded": "1942",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Makram Ebeid formed the bloc after his expulsion from the Wafd. It contested the 1945 election during a Wafd boycott."
+    ],
+    "sources": [
+      {
+        "url": "https://www.bibalex.gov.eg/Attachments/Publications/Files/2018041710492646859_.pdf#page=130",
+        "label": "Bibliotheca Alexandrina · Copts in Egyptian Politics · formation of the bloc",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "label": "English Wikipedia contributors · 1945 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "label": "English Wikipedia contributors · 1950 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "leader": "Makram Ebeid",
+    "founders": [
+      "Makram Ebeid"
+    ],
+    "splitFrom": [
+      "Wafd Party"
+    ],
+    "results": [
+      {
+        "election": "1950 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1950",
+        "votes": 14803,
+        "voteShare": 0.6,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1945 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1945",
+        "votes": 354570,
+        "voteShare": 20.11,
+        "seats": 18,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384417359",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "eg-workers-peasants-1946",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب العمال والفلاحين الشيوعي المصري",
+    "englishName": "Egyptian Workers and Peasants Communist Party",
+    "transliteration": "Hizb al-Ummal wal-Fallahin al-Shuyui al-Misri",
+    "aliases": [
+      "Tasht",
+      "Workers and Peasants Communist Party"
+    ],
+    "formerNames": [
+      "Popular Vanguard for Liberation",
+      "الطليعة الشعبية للتحرير",
+      "Workers’ Vanguard"
+    ],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "merged",
+    "founded": "1946-09",
+    "dissolved": "1958-01-08",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Communism",
+      "Socialism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "The Popular Vanguard for Liberation operated underground. Its second congress adopted the workers and peasants name in March 1957 before the merger the following January."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Workers_and_Peasants_Communist_Party"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Workers_and_Peasants_Communist_Party",
+        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=toledo1430392180&disposition=inline#page=96",
+        "label": "University of Toledo · history of the 1958 merger, split and 1965 dissolutions",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q96415526",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "far-left",
+    "founders": [
+      "Raymond Duwaik",
+      "Youssef Darwish",
+      "Ahmed Rushdi Salih",
+      "Sadiq Sa’ad"
+    ],
+    "successors": [
+      "Egyptian Communist Party (1958)"
+    ],
+    "qid": "Q96415526"
+  },
+  {
+    "id": "eg-young-egypt-1933",
+    "country": "EG",
+    "regions": [],
+    "nativeName": "حزب مصر الفتاة",
+    "englishName": "Young Egypt Party (1933)",
+    "transliteration": "Hizb Misr al-Fatat",
+    "aliases": [
+      "Misr al-Fatah",
+      "Green Shirts",
+      "Socialist Party (1950)"
+    ],
+    "formerNames": [],
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "status": "defunct",
+    "founded": "1933-10",
+    "dissolved": "1953",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "ideologies": [
+      "Fascism",
+      "Egyptian nationalism",
+      "Anti-colonialism",
+      "Ultranationalism",
+      "Nationalism"
+    ],
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "historicalEvents": [
+      "Ahmed Hussein founded Young Egypt as an association. Its paramilitary wing wore green shirts. By the 1950 election it contested seats under the Socialist Party name."
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Young_Egypt_Party_(1933)"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Young_Egypt_Party_(1933)",
+        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q502165",
+        "label": "Wikidata · identifier (CC0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "label": "English Wikipedia contributors · 1950 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikimedia Commons · Flag of the Young Egypt Party.svg · Wheatley2 (CC0 1.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Young_Egypt_Party.svg",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "position": "far-right",
+    "headquarters": [
+      "Cairo"
+    ],
+    "founders": [
+      "Ahmed Hussein"
+    ],
+    "leader": "Ahmed Hussein",
+    "qid": "Q502165",
+    "results": [
+      {
+        "election": "1950 Egyptian parliamentary election · Chamber of Deputies",
+        "date": "1950",
+        "votes": 16499,
+        "voteShare": 0.66,
+        "seats": 1,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1379342721",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "color": "#00672B",
+    "secondaryColors": [
+      "#FFFFFF"
+    ],
+    "colorSource": "Wikimedia Commons · Flag of the Young Egypt Party.svg · Wheatley2 (CC0 1.0)"
   },
   {
     "id": "er-independent-moslem-league",

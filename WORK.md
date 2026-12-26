@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Egypt, 26 December 2026
+
+Added 32 organizations across the two domestic catalogs. Retained the curated 1921 Egyptian Communist Party as the single record for that organization. Updated 116 existing records and added 83 net election results. Corrected duplicate 2011–12 entries, preserved historical identities and linked dated rosters to their parties. The 2015 For the Love of Egypt list and the subsequent Support Egypt parliamentary bloc have separate IDs. Kept existing IDs and moved the misplaced Reform and Renaissance name and leadership source to the separate party. The Egyptians Party retains its former names. Reviewed the Nubian Nile registration attempt and kept the nationwide map scope. [Coverage notes](COVERAGE.md#egypt-26-december-2026) describe the remaining identification, status, date, vote and artwork gaps.
+
+The Egypt tests check Arabic names, IDs, list membership, historical seats, unallocated seats, national eligibility and the 1933 movement’s artwork. Refreshed the generated catalog report separately from these notes. The final run passed 305 unit tests and all nine browser suites with remote requests blocked. The Pages build included 19 runtime data files and 16,309 referenced logos.
+
 ## International roster review, 26 December 2026
 
 Compared 3,060 previously unsupported labels across 124 internationals with available directories, archived rosters, congress records and party statements. The [review](docs/international-roster-review.json) indexes every pair by stable ID. It links 2,191 documented ties on 1,744 profiles to the dated records in [ideology evidence](data/ideology-evidence.json). The other 869 retain the source checked and the reason a relationship could not be verified. The [interview with the Uruguayan delegation](https://www.carasycaretas.com.uy/internacionales/el-foro-san-pablo-se-reunira-el-martes-y-miercoles-la-sede-del-frente-amplio-n101534/amp) identifies Chile’s Frente Amplio as an invited non-member. Removed that Forum label and kept the invitation on the profile.

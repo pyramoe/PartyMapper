@@ -194,7 +194,7 @@ test('supplements preserve scope, verification and distinct local identities', (
   assert.equal(party('lv-kds').status, 'unverified');
   assert.ok(party('lv-kds').ideologies.includes('Christian democracy'));
   const manual = report.unverified.filter(id => partyCanBeSelected(party(id)));
-  assert.deepEqual(manual.filter(id => party(id).country === 'EG'), ['eg-apm', 'eg-ecwp', 'eg-udep']);
+  assert.deepEqual(manual.filter(id => party(id).country === 'EG'), ['eg-30-june', 'eg-apm', 'eg-ecwp', 'eg-nasr-baladi', 'eg-national-liberal', 'eg-nubian', 'eg-reform', 'eg-udep']);
   // km-cnpac is on the owner's list, but no independent source for it was found.
   assert.ok(manual.includes('km-cnpac'));
   assert.equal(manual.filter(id => party(id).country !== 'EG').length, 45);
