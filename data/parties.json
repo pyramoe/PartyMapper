@@ -65767,20 +65767,42 @@
     "id": "epm-fr-batisseurs",
     "country": "FR",
     "regions": [],
-    "nativeName": "The Builders",
+    "nativeName": "Les Bâtisseurs",
     "englishName": "The Builders",
     "abbreviation": "LB",
-    "aliases": [],
+    "aliases": [
+      "The Builders"
+    ],
     "color": "#091E5D",
     "ideologies": [],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "La Dépêche · launch of Les Bâtisseurs",
+        "url": "https://www.ladepeche.fr/2025/10/10/il-ne-sagit-pas-de-lancer-un-enieme-parti-politique-avec-les-batisseurs-aurelien-pradie-tente-de-rebondir-12984477.php",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_France",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Aurélien Pradié · movement launch and website",
+        "url": "https://www.youtube.com/watch?v=DUFJEgvhJiI",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "La Dépêche · interview with Aurélien Pradié",
+        "url": "https://www.ladepeche.fr/2026/06/09/entretien-une-equipe-capable-de-proposer-une-autre-offre-y-compris-a-lelection-presidentielle-le-depute-du-lot-qui-a-claque-la-porte-des-republicains-13409172.php",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -65790,7 +65812,15 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2025",
+    "leader": "Aurélien Pradié",
+    "founders": [
+      "Aurélien Pradié"
+    ],
+    "position": "centre-right",
+    "website": "https://mouvement-lesbatisseurs.fr/",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-fr-cap21",
@@ -65868,6 +65898,16 @@
         "voteShare": 0.42,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 98700,
+        "voteShare": 0.57,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
       }
     ],
     "dissolved": "2021-02-27",
@@ -65972,13 +66012,16 @@
     "id": "epm-fr-centristes",
     "country": "FR",
     "regions": [],
-    "nativeName": "Les Centristes",
-    "englishName": "The Centrists",
-    "abbreviation": "LC",
+    "nativeName": "Le Nouveau Centre",
+    "englishName": "New Centre",
+    "abbreviation": "NC",
     "qid": "Q853418",
     "aliases": [
       "New Centre",
-      "PSLE - LES CENTRISTES"
+      "PSLE - LES CENTRISTES",
+      "Les Centristes",
+      "The Centrists",
+      "LC"
     ],
     "founded": "2007-05-29",
     "color": "#6F97CF",
@@ -65991,10 +66034,10 @@
     "europeanAffiliations": [
       "EPP / European People's Party"
     ],
-    "website": "https://www.les-centristes.fr/",
+    "website": "https://www.lenouveaucentre.fr/",
     "status": "active",
-    "verifiedAt": "2026-12-25",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -66022,6 +66065,11 @@
         "label": "Membership · Le Nouveau Centre (Les Centristes) · official membership overview, nearly 8,000 members",
         "url": "https://www.lenouveaucentre.fr/questions/qui-sont-les-centristes/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Le Nouveau Centre · leadership and name history",
+        "url": "https://www.lenouveaucentre.fr/le-parti/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -66035,7 +66083,8 @@
       "https://en.wikipedia.org/wiki/The_Centrists"
     ],
     "formerNames": [
-      "Nouveau Centre"
+      "Nouveau Centre",
+      "Les Centristes"
     ],
     "internationalAffiliations": [],
     "parliamentaryRepresentation": [
@@ -66066,14 +66115,14 @@
     ],
     "epGroup": "EPP",
     "governmentRole": "opposition",
-    "leader": "Hervé Morin",
+    "leader": "Hervé Morin (president)",
     "founders": [
       "Hervé Morin"
     ],
     "splitFrom": [
       "Union for French Democracy"
     ],
-    "leaderAsOf": "2026-12-01",
+    "leaderAsOf": "2026-12-26",
     "results": [
       {
         "election": "2012 French legislative election",
@@ -66100,7 +66149,10 @@
       "count": 8000,
       "date": "2026-12-17",
       "qualifier": "approximate"
-    }
+    },
+    "historicalEvents": [
+      "The party adopted the name Les Centristes in 2016 and returned to Le Nouveau Centre in 2026."
+    ]
   },
   {
     "id": "epm-fr-cj",
@@ -66253,6 +66305,16 @@
     ],
     "results": [
       {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 12750,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1962 French legislative election",
         "date": "1962-11-25",
         "votes": 1404177,
@@ -66379,9 +66441,9 @@
     ],
     "europeanAffiliations": [],
     "website": "http://www.corsicalibera.com/",
-    "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "status": "merged",
+    "verifiedAt": "2026-12-26",
+    "quality": "curated",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -66399,6 +66461,11 @@
         "label": "Corsica Libera · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389008865",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Alta Frequenza · Corsica Libera and Patriotti join Nazione",
+        "url": "https://www.alta-frequenza.corsica/actu/nazione_nouvelle_structure_independantiste_dans_laquelle_se_fondent_corsica_libera_et_patriotti_s_est_lancee_118774",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -66418,16 +66485,15 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "parliamentaryRepresentation": [
-      {
-        "chamber": "Corsican Assembly",
-        "seats": 1,
-        "checkedAt": "2026-12-02",
-        "url": "https://en.wikipedia.org/wiki/Corsica_Libera"
-      }
-    ],
     "leader": "Jean-Guy Talamoni",
-    "leaderAsOf": "2026-12-01"
+    "manualSelectable": true,
+    "dissolved": "2024-01-28",
+    "successors": [
+      "Nazione"
+    ],
+    "historicalEvents": [
+      "Merged into Nazione on 28 January 2024."
+    ]
   },
   {
     "id": "epm-fr-debout",
@@ -66628,9 +66694,11 @@
     "country": "FR",
     "regions": [],
     "nativeName": "Écologie Positive",
-    "englishName": "Écologie Positive",
+    "englishName": "Positive Ecology",
     "abbreviation": "EP",
-    "aliases": [],
+    "aliases": [
+      "Écologie Positive"
+    ],
     "color": "#16B00F",
     "ideologies": [
       "Green politics",
@@ -66638,12 +66706,22 @@
     ],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Écologie Positive · leadership",
+        "url": "https://www.ecologiepositive.eu/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Écologie Positive · party profile on LinkedIn",
+        "url": "https://fr.linkedin.com/company/ecologie-positive",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -66654,7 +66732,14 @@
     ],
     "position": "centre-left",
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.ecologiepositive.eu/",
+    "founded": "2022",
+    "founders": [
+      "Yann Wehrling"
+    ],
+    "leader": "Yann Wehrling (president)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-fr-ecosol",
@@ -67117,10 +67202,12 @@
     "id": "epm-fr-fp",
     "country": "FR",
     "regions": [],
-    "nativeName": "Progressive Federation",
+    "nativeName": "Fédération progressiste",
     "englishName": "Progressive Federation",
     "abbreviation": "FP",
-    "aliases": [],
+    "aliases": [
+      "Progressive Federation"
+    ],
     "color": "#007C3A",
     "ideologies": [
       "Social liberalism",
@@ -67130,16 +67217,12 @@
     ],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
-      },
-      {
-        "url": "https://en.wikipedia.org/wiki/Progressive_Federation",
-        "label": "Wikipedia reference linked by EuropePartyMap"
       },
       {
         "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Rebsamen",
@@ -67149,6 +67232,21 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Fédération progressiste · leadership",
+        "url": "https://federationprogressiste.com/notre-federation/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Public Sénat · party launch",
+        "url": "https://www.publicsenat.fr/actualites/non-classe/francois-rebsamen-lance-un-parti-pour-attirer-tous-les-decus-du-ps-et-soutenir",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Public Sénat · launch of the party",
+        "url": "https://www.publicsenat.fr/actualites/politique/francois-rebsamen-lance-un-parti-pour-attirer-tous-les-decus-du-ps-et-soutenir",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -67162,7 +67260,15 @@
     ],
     "internationalAffiliations": [],
     "formerNames": [],
-    "contextQid": "Q383499"
+    "contextQid": "Q383499",
+    "website": "https://federationprogressiste.com/",
+    "leader": "François Rebsamen (president)",
+    "founded": "2022",
+    "founders": [
+      "François Rebsamen"
+    ],
+    "position": "centre-left",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-fr-gc",
@@ -67383,18 +67489,22 @@
     "id": "epm-fr-ideal",
     "country": "FR",
     "regions": [],
-    "nativeName": "Ideal Citizens",
+    "nativeName": "Idéal Citoyens",
     "englishName": "Ideal Citizens",
     "abbreviation": "IC",
-    "aliases": [],
+    "aliases": [
+      "Ideal Citizens",
+      "IdéalCitoyenS",
+      "La France Vraiment"
+    ],
     "color": "#130050",
     "ideologies": [
       "Direct democracy"
     ],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -67404,6 +67514,16 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Idéal Citoyens · movement history",
+        "url": "https://ideal-citoyens.fr/qui-sommes-nous/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Idéal Citoyens · origins and former name",
+        "url": "https://ideal-citoyens.fr/what-we-do/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -67413,7 +67533,11 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [
+      "La France Vraiment"
+    ],
+    "website": "https://ideal-citoyens.fr/",
+    "founded": "2017"
   },
   {
     "id": "epm-fr-idl",
@@ -67508,7 +67632,8 @@
     "qid": "Q127413320",
     "aliases": [
       "L'Association pour une République écologique et sociale",
-      "Association pour la république écologique et sociale"
+      "Association pour la république écologique et sociale",
+      "Alliance pour la République écologique et sociale"
     ],
     "founded": "2024-05-21",
     "color": "#7F4FD9",
@@ -67522,8 +67647,8 @@
     "europeanAffiliations": [],
     "website": "https://www.l-apres.fr/",
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -67550,6 +67675,11 @@
         "label": "Party website",
         "url": "https://www.l-apres.fr/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "L’APRÈS · founders and aims",
+        "url": "https://www.l-apres.fr/pages/6rju0u8IWfJ0wAyMYDVmoq/qui-sommes-nous",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -67582,7 +67712,15 @@
       "count": 5000,
       "date": "2026-02-05",
       "qualifier": "approximate"
-    }
+    },
+    "founders": [
+      "Clémentine Autain",
+      "Alexis Corbière",
+      "Hendrik Davi",
+      "Raquel Garrido",
+      "Pascale Martin",
+      "Danielle Simonnet"
+    ]
   },
   {
     "id": "epm-fr-ldm",
@@ -67924,10 +68062,13 @@
     "id": "epm-fr-lvp",
     "country": "FR",
     "regions": [],
-    "nativeName": "The Popular Greens",
+    "nativeName": "Les Verts Populaires",
     "englishName": "The Popular Greens",
     "abbreviation": "LVP",
-    "aliases": [],
+    "aliases": [
+      "The Popular Greens",
+      "Les Verts populaires"
+    ],
     "color": "#27B380",
     "ideologies": [
       "Green politics",
@@ -67935,12 +68076,22 @@
     ],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
         "label": "EuropePartyMap party listing"
+      },
+      {
+        "label": "Les Verts Populaires · platform",
+        "url": "https://www.lesvertspopulaires-lemouvement.fr/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Angers Infos · foundation and origins",
+        "url": "https://angers-infos.fr/les-verts-populaires-se-developpent-en-anjou/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -67949,9 +68100,14 @@
         "sourceId": "FR:lvp"
       }
     ],
-    "position": "centre-left",
+    "position": "left",
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.lesvertspopulaires-lemouvement.fr/",
+    "founded": "2026",
+    "splitFrom": [
+      "Les Écologistes"
+    ]
   },
   {
     "id": "epm-fr-mdp",
@@ -68091,7 +68247,29 @@
     "splitFrom": [
       "The Greens"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "results": [
+      {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 61457,
+        "voteShare": 0.36,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in France",
+        "date": "1999-06-13",
+        "votes": 268038,
+        "voteShare": 1.52,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389657177",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "epm-fr-mnr",
@@ -68163,6 +68341,16 @@
     "leaderAsOf": "2026-12-01",
     "results": [
       {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 53606,
+        "voteShare": 0.31,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2002 French legislative election",
         "date": "2002-06-09",
         "votes": 276376,
@@ -68171,6 +68359,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1360742791",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1999 European Parliament election in France",
+        "date": "1999-06-13",
+        "votes": 578837,
+        "voteShare": 3.28,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389657177",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -68291,6 +68489,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392957503",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 1455841,
+        "voteShare": 8.46,
+        "seats": 6,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "François Bayrou (president)",
@@ -68386,6 +68594,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 297273,
+        "voteShare": 1.73,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2002 French legislative election",
         "date": "2002-06-09",
         "votes": 422448,
@@ -68394,6 +68612,36 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1360742791",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1999 European Parliament election in France",
+        "date": "1999-06-13",
+        "votes": 1195863,
+        "voteShare": 6.78,
+        "seats": 6,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389657177",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 771061,
+        "voteShare": 3.96,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1989 European Parliament election in France",
+        "date": "1989-06-18",
+        "votes": 749741,
+        "voteShare": 4.13,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1235310321",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -68480,6 +68728,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1360742791",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 494986,
+        "voteShare": 2.54,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -68641,6 +68899,16 @@
         "voteShare": 0.05,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 549734,
+        "voteShare": 2.9,
+        "seats": 0,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
       }
     ],
     "founders": [
@@ -68725,10 +68993,12 @@
     "id": "epm-fr-nf",
     "country": "FR",
     "regions": [],
-    "nativeName": "We France",
+    "nativeName": "Nous France",
     "englishName": "We France",
     "abbreviation": "NF",
-    "aliases": [],
+    "aliases": [
+      "We France"
+    ],
     "color": "#61B0DE",
     "ideologies": [
       "Conservatism",
@@ -68736,8 +69006,8 @@
     ],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -68747,6 +69017,16 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Nous France · launch",
+        "url": "https://www.nousfrance.fr/2022/09/xavier-bertrand-lance-son-parti-politique-pour-tout-changer-a-droite-le-jdd/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Nous France · organization",
+        "url": "https://www.nousfrance.fr/organisation/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -68756,17 +69036,27 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.nousfrance.fr/",
+    "founded": "2022-09",
+    "founders": [
+      "Xavier Bertrand"
+    ],
+    "leader": "Xavier Bertrand (president)",
+    "position": "right",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-fr-npa",
     "country": "FR",
     "regions": [],
-    "nativeName": "New Anticapitalist Party",
+    "nativeName": "Nouveau Parti anticapitaliste",
     "englishName": "New Anticapitalist Party",
     "abbreviation": "NPA",
     "qid": "Q1045425",
-    "aliases": [],
+    "aliases": [
+      "New Anticapitalist Party"
+    ],
     "founded": "2009",
     "color": "#C0081F",
     "ideologies": [
@@ -68781,8 +69071,8 @@
     "europeanAffiliations": [],
     "website": "https://nouveaupartianticapitaliste.org/",
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -68791,6 +69081,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/New_Anticapitalist_Party",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · original name and split",
+        "url": "https://en.wikipedia.org/wiki/New_Anticapitalist_Party",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -68808,16 +69103,21 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/New_Anticapitalist_Party"
     ],
-    "mergedInto": "fr-npa-revolutionnaires"
+    "mergedInto": "fr-npa-revolutionnaires",
+    "historicalEvents": [
+      "The party split into L’Anticapitaliste and Révolutionnaires in December 2022."
+    ]
   },
   {
     "id": "epm-fr-olf",
     "country": "FR",
     "regions": [],
-    "nativeName": "Dare France",
+    "nativeName": "Oser la France",
     "englishName": "Dare France",
     "abbreviation": "OLF",
-    "aliases": [],
+    "aliases": [
+      "Dare France"
+    ],
     "color": "#ED0F1A",
     "ideologies": [
       "Gaullism",
@@ -68825,8 +69125,8 @@
     ],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -68836,6 +69136,16 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · ideologies",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Oser la France · history and leadership",
+        "url": "https://www.oserlafrance.fr/fr/qui-sommes-nous",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Oser la France · leadership",
+        "url": "https://www.oserlafrance.fr/fr/lequipe-nationale",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -68845,7 +69155,14 @@
       }
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.oserlafrance.fr/",
+    "founded": "2017-11-22",
+    "founders": [
+      "Julien Aubert"
+    ],
+    "leader": "Julien Aubert (president)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-fr-pb",
@@ -68911,7 +69228,19 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "leader": "Mathieu Guihard (president)",
-    "leaderAsOf": "2026-12-14"
+    "leaderAsOf": "2026-12-14",
+    "results": [
+      {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 32805,
+        "voteShare": 0.19,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "epm-fr-pdf",
@@ -69070,8 +69399,8 @@
     "europeanAffiliations": [],
     "website": "https://www.lepartidegauche.fr/",
     "status": "active",
-    "verifiedAt": "2026-12-02",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -69089,6 +69418,11 @@
         "label": "Left Party (France) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389824856",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Parti de gauche · national coordination",
+        "url": "https://www.lepartidegauche.fr/organisation/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -69115,11 +69449,11 @@
         "url": "https://en.wikipedia.org/wiki/Left_Party_(France)"
       }
     ],
-    "leader": "Éric Coquerel, Danielle Simonnet (coordinators)",
+    "leader": "Isabelle-Hélène Lerner-Sultana, Jean-Christophe Sellin (national coordinators)",
     "splitFrom": [
       "Socialist Party"
     ],
-    "leaderAsOf": "2026-12-05"
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-fr-pirate",
@@ -69203,18 +69537,34 @@
     "epGroup": "Greens/EFA",
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 0.13,
-        "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
-      },
-      {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in France",
         "voteShare": 0.11,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391513228",
+        "votes": 28119,
+        "totalSeats": 81,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 0.13,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391514217",
+        "votes": 30105,
+        "totalSeats": 79,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 39338,
+        "voteShare": 0.21,
+        "seats": 0,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
       }
     ],
     "notes": "PPI · listed as a former ordinary member.",
@@ -69827,6 +70177,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 121573,
+        "voteShare": 0.71,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2002 French legislative election",
         "date": "2002-06-09",
         "votes": 388891,
@@ -69845,6 +70205,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1358277466",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 2344457,
+        "voteShare": 12.03,
+        "seats": 13,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1993 French legislative election",
@@ -69983,7 +70353,10 @@
         "election": "2024 European Parliament election in France",
         "voteShare": 0.02,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391513228",
+        "votes": 4120,
+        "totalSeats": 81,
+        "checkedAt": "2026-12-26"
       }
     ],
     "splitFrom": [
@@ -71228,15 +71601,17 @@
     "englishName": "Overseas, Territories, Independents, Liberty, Ecology and Solidarity",
     "abbreviation": "Utiles",
     "qid": "Q124963155",
-    "aliases": [],
+    "aliases": [
+      "Ultra-marins, Territoires, Indépendants, Liberté, Écologie et Solidarité"
+    ],
     "color": "#2D9B9E",
     "ideologies": [
       "Centrism"
     ],
     "europeanAffiliations": [],
     "status": "active",
-    "verifiedAt": "2026-12-25",
-    "quality": "reference-imported",
+    "verifiedAt": "2026-12-26",
+    "quality": "source-checked",
     "sources": [
       {
         "url": "https://europepartymap.app/parties.js?v=391813f35a66",
@@ -71250,6 +71625,16 @@
         "label": "French Wikipedia (CC BY-SA 4.0) · founded, website",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241605298",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "UTILES · presidential address, September 2026",
+        "url": "https://www.utiles-leparti.fr/about-1",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · full name",
+        "url": "https://fr.wikipedia.org/wiki/Utiles_(parti)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sourceRecords": [
@@ -71268,7 +71653,9 @@
     "website": "https://www.utiles-leparti.fr/",
     "headquarters": [
       "Paris"
-    ]
+    ],
+    "leader": "Bertrand Pancher (president)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "epm-fr-via",
@@ -134012,6 +134399,26 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392860318",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 724441,
+        "voteShare": 3.82,
+        "seats": 0,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 304585,
+        "voteShare": 1.77,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Nicolas Dupont-Aignan",
@@ -134268,9 +134675,14 @@
         "label": "Membership · Génération.s · Wikipedia (CC BY-SA)",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242262079",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · Génération.s leadership",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ration.s",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "quality": "source-checked",
     "sourceRecords": [
       {
@@ -134345,8 +134757,8 @@
     ],
     "governmentRole": "opposition",
     "notes": "Former European Spring / DiEM25 affiliated party.",
-    "leader": "Benoît Hamon",
-    "leaderAsOf": "2026-12-01",
+    "leader": "Hella Kribi-Romdhane, Benjamin Lucas (national coordinators)",
+    "leaderAsOf": "2026-12-26",
     "headquarters": [
       "Paris"
     ],
@@ -134354,7 +134766,10 @@
       "count": 1500,
       "date": "2024-02",
       "qualifier": "claimed"
-    }
+    },
+    "founders": [
+      "Benoît Hamon"
+    ]
   },
   {
     "id": "fr-ge",
@@ -134436,6 +134851,16 @@
         "voteShare": 1.82,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
+      },
+      {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 392291,
+        "voteShare": 2.01,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1993 French legislative election",
@@ -134601,18 +135026,18 @@
         "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election"
       },
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 13.48,
-        "seats": 13,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
-      },
-      {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in France",
         "voteShare": 5.5,
         "seats": 5,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 13.48,
+        "seats": 13,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
       },
       {
         "election": "2017 French legislative election",
@@ -134623,6 +135048,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392860318",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 1696442,
+        "voteShare": 8.95,
+        "seats": 6,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2012 French legislative election",
@@ -135149,7 +135584,289 @@
       "count": 37620,
       "date": "2026",
       "qualifier": "dues-paid"
-    }
+    },
+    "results": [
+      {
+        "election": "2017 French legislative election",
+        "date": "2017-06-11",
+        "votes": 615487,
+        "voteShare": 2.72,
+        "seats": 10,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392860318",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2007 French legislative election",
+        "date": "2007-06-10",
+        "votes": 1115663,
+        "voteShare": 4.29,
+        "seats": 15,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393136677",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2002 French legislative election",
+        "date": "2002-06-09",
+        "votes": 1216178,
+        "voteShare": 4.82,
+        "seats": 21,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393280026",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 European Parliament election in France",
+        "date": "1999-06-13",
+        "votes": 1196491,
+        "voteShare": 6.78,
+        "seats": 6,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389657177",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1997 French legislative election",
+        "date": "1997-05-25",
+        "votes": 2519281,
+        "voteShare": 9.94,
+        "seats": 35,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393351664",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 1342222,
+        "voteShare": 6.89,
+        "seats": 7,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1993 French legislative election",
+        "date": "1993-03-21",
+        "votes": 2336254,
+        "voteShare": 9.18,
+        "seats": 23,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1360742154",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1989 European Parliament election in France",
+        "date": "1989-06-18",
+        "votes": 1401171,
+        "voteShare": 7.72,
+        "seats": 7,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1235310321",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1988 French legislative election",
+        "date": "1988-06-05",
+        "votes": 2765761,
+        "voteShare": 11.32,
+        "seats": 27,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1380091700",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1986 French legislative election",
+        "date": "1986-03-16",
+        "votes": 2740972,
+        "voteShare": 9.77,
+        "seats": 35,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1380081831",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1984 European Parliament election in France",
+        "date": "1984-06-17",
+        "votes": 2261312,
+        "voteShare": 11.21,
+        "seats": 10,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1294755020",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1981 French legislative election",
+        "date": "1981-06-14",
+        "votes": 4065540,
+        "voteShare": 16.17,
+        "seats": 44,
+        "totalSeats": 491,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352084308",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1979 European Parliament election in France",
+        "date": "1979-06-10",
+        "votes": 4153710,
+        "voteShare": 20.52,
+        "seats": 19,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1372121075",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1978 French legislative election",
+        "date": "1978-03-12",
+        "votes": 5870402,
+        "voteShare": 20.55,
+        "seats": 86,
+        "totalSeats": 491,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391442489",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1973 French legislative election",
+        "date": "1973-03-04",
+        "votes": 5063981,
+        "voteShare": 21.35,
+        "seats": 73,
+        "totalSeats": 490,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389647828",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1968 French legislative election",
+        "date": "1968-06-23",
+        "votes": 4434832,
+        "voteShare": 20.02,
+        "seats": 34,
+        "totalSeats": 487,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1376219310",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1967 French legislative election",
+        "date": "1967-03-05",
+        "votes": 5029808,
+        "voteShare": 22.46,
+        "seats": 73,
+        "totalSeats": 487,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384633175",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1962 French legislative election",
+        "date": "1962-11-18",
+        "votes": 4003553,
+        "voteShare": 21.84,
+        "seats": 41,
+        "totalSeats": 465,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384633067",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1958 French legislative election",
+        "date": "1958-11-23",
+        "votes": 3882204,
+        "voteShare": 18.94,
+        "seats": 10,
+        "totalSeats": 466,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384632784",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1956 French legislative election",
+        "date": "1956-01-02",
+        "votes": 5514403,
+        "voteShare": 25.89,
+        "seats": 147,
+        "totalSeats": 544,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1381303870",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1951 French legislative election",
+        "date": "1951-06-17",
+        "votes": 5056605,
+        "voteShare": 26.43,
+        "seats": 97,
+        "totalSeats": 544,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354885361",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "November 1946 French legislative election",
+        "date": "1946-11-10",
+        "votes": 5489288,
+        "voteShare": 28.59,
+        "seats": 166,
+        "totalSeats": 544,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384065169",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "June 1946 French legislative election",
+        "date": "1946-06-02",
+        "votes": 5199111,
+        "voteShare": 26.15,
+        "seats": 146,
+        "totalSeats": 522,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1295153013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1945 French legislative election",
+        "date": "1945-10-21",
+        "votes": 5005336,
+        "voteShare": 26.08,
+        "seats": 148,
+        "totalSeats": 522,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1295024588",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1936 French legislative election",
+        "date": "1936-04-26",
+        "votes": 1502404,
+        "voteShare": 15.26,
+        "seats": 72,
+        "totalSeats": 612,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1360667642",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1932 French legislative election",
+        "date": "1932-05-01",
+        "votes": 796630,
+        "voteShare": 8.32,
+        "seats": 12,
+        "totalSeats": 605,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1317847501",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1928 French legislative election",
+        "date": "1928-04-22",
+        "votes": 1066099,
+        "voteShare": 11.26,
+        "seats": 14,
+        "totalSeats": 602,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1334995142",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1924 French legislative election",
+        "date": "1924-05-11",
+        "votes": 885993,
+        "voteShare": 9.82,
+        "seats": 26,
+        "totalSeats": 574,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1317844327",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "fr-pcof",
@@ -135445,18 +136162,18 @@
         "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election"
       },
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 6.19,
-        "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
-      },
-      {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in France",
         "voteShare": 13.83,
         "seats": 13,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 6.19,
+        "seats": 6,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
       },
       {
         "election": "2017 French legislative election",
@@ -135479,6 +136196,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 2838160,
+        "voteShare": 16.48,
+        "seats": 14,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2007 French legislative election",
         "date": "2007-06-17",
         "votes": 6436520,
@@ -135487,6 +136214,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393136677",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 4960756,
+        "voteShare": 28.9,
+        "seats": 31,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 French legislative election",
@@ -135509,6 +136246,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 2824173,
+        "voteShare": 14.49,
+        "seats": 15,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1993 French legislative election",
         "date": "1993-03-21",
         "votes": 4476716,
@@ -135517,6 +136264,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1360742154",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1989 European Parliament election in France",
+        "date": "1989-06-18",
+        "votes": 4286354,
+        "voteShare": 23.61,
+        "seats": 22,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1235310321",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1988 French legislative election",
@@ -135537,6 +136294,16 @@
         "totalSeats": 573,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1380081831",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1984 European Parliament election in France",
+        "date": "1984-06-17",
+        "votes": 4188875,
+        "voteShare": 20.76,
+        "seats": 20,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1294755020",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1981 French legislative election",
@@ -135620,7 +136387,19 @@
     "formerNames": [],
     "founded": "1995",
     "leader": "François Alfonsi",
-    "leaderAsOf": "2026-12-24"
+    "leaderAsOf": "2026-12-24",
+    "results": [
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 65054,
+        "voteShare": 0.34,
+        "seats": 0,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "fr-rec",
@@ -135902,11 +136681,12 @@
     "status": "active",
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 23.34,
-        "seats": 23,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
+        "date": "2024-06-30",
+        "election": "2024 French legislative election",
+        "voteShare": 29.26,
+        "seats": 125,
+        "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election",
+        "votes": 9379092
       },
       {
         "date": "2024-06-09",
@@ -135914,22 +136694,6 @@
         "voteShare": 31.37,
         "seats": 30,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
-      },
-      {
-        "date": "2024-06-30",
-        "election": "Parliamentary election",
-        "voteShare": 29.26,
-        "seats": 125,
-        "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election",
-        "votes": 9379092
-      },
-      {
-        "date": "2024-06-30",
-        "election": "2024 French legislative election",
-        "voteShare": 29.26,
-        "seats": 125,
-        "source": "https://en.wikipedia.org/wiki/2024_French_legislative_election",
-        "votes": 9379092
       },
       {
         "election": "2022 French legislative election",
@@ -135942,6 +136706,13 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 23.34,
+        "seats": 23,
+        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
+      },
+      {
         "election": "2017 French legislative election",
         "date": "2017-06-11",
         "votes": 2990454,
@@ -135950,6 +136721,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392860318",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 4712461,
+        "voteShare": 24.86,
+        "seats": 24,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2012 French legislative election",
@@ -135962,6 +136743,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 1091691,
+        "voteShare": 6.34,
+        "seats": 3,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2007 French legislative election",
         "date": "2007-06-17",
         "votes": 1116136,
@@ -135970,6 +136761,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393136677",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 1684947,
+        "voteShare": 9.81,
+        "seats": 7,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2002 French legislative election",
@@ -135982,6 +136783,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1999 European Parliament election in France",
+        "date": "1999-06-13",
+        "votes": 1005285,
+        "voteShare": 5.7,
+        "seats": 5,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1389657177",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1997 French legislative election",
         "date": "1997-06-01",
         "votes": 3785383,
@@ -135992,6 +136803,16 @@
         "checkedAt": "2026-12-25"
       },
       {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 2050086,
+        "voteShare": 10.52,
+        "seats": 11,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "1993 French legislative election",
         "date": "1993-03-21",
         "votes": 3159477,
@@ -136000,6 +136821,16 @@
         "totalSeats": 577,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1360742154",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1989 European Parliament election in France",
+        "date": "1989-06-18",
+        "votes": 2129668,
+        "voteShare": 11.73,
+        "seats": 10,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1235310321",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1988 French legislative election",
@@ -136020,6 +136851,16 @@
         "totalSeats": 573,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1380081831",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "election": "1984 European Parliament election in France",
+        "date": "1984-06-17",
+        "votes": 2210334,
+        "voteShare": 10.95,
+        "seats": 10,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1294755020",
+        "checkedAt": "2026-12-26"
       }
     ],
     "representation": {
@@ -136471,18 +137312,34 @@
     ],
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 1.17,
-        "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
-      },
-      {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in France",
         "voteShare": 1.02,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391513228",
+        "votes": 253036,
+        "totalSeats": 81,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 1.17,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391514217",
+        "votes": 265469,
+        "totalSeats": 79,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 76907,
+        "voteShare": 0.41,
+        "seats": 0,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "François Asselineau (president)",
@@ -246078,10 +246935,10 @@
     "id": "fr-new-people-s-front",
     "country": "FR",
     "nativeName": "Nouveau Front populaire",
-    "englishName": "New People's Front",
+    "englishName": "New Popular Front",
     "abbreviation": "NFP",
     "color": "#DC2626",
-    "founded": "2024",
+    "founded": "2024-06-10",
     "position": "left",
     "ideologies": [
       "Social democracy",
@@ -246105,10 +246962,15 @@
         "label": "New Popular Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391952224",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · New Popular Front foundation",
+        "url": "https://en.wikipedia.org/wiki/New_Popular_Front",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-07",
+    "verifiedAt": "2026-12-26",
     "quality": "curated",
     "qid": "Q126487286",
     "founders": [
@@ -246116,7 +246978,11 @@
       "Manuel Bompard",
       "Marine Tondelier",
       "Fabien Roussel"
-    ]
+    ],
+    "aliases": [
+      "New People's Front"
+    ],
+    "organizationType": "Electoral alliance"
   },
   {
     "id": "fr-union-of-the-right-and-centre",
@@ -246185,14 +247051,14 @@
   {
     "id": "fr-brittany-movement-and-progress",
     "country": "FR",
-    "nativeName": "Brittany Movement and Progress",
-    "englishName": "Brittany Movement and Progress",
+    "nativeName": "Pour la Bretagne !",
+    "englishName": "For Brittany!",
     "color": "#1FB9B1",
     "founded": "2010",
     "ideologies": [
       "Regionalism"
     ],
-    "website": "http://mouvement-bretagne-progres.fr",
+    "website": "https://www.pourlabretagne.bzh/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/For_Brittany!"
     ],
@@ -246213,16 +247079,34 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · position",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241317770",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Agence Bretagne Presse · movement renaming",
+        "url": "https://abp.bzh/le-mbp-devient-pour-la-bretagne--44878",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors · Pour la Bretagne ! (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/Pour_la_Bretagne_!",
+        "checkedAt": "2026-12-26"
       }
     ],
     "status": "active",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "quality": "curated",
     "qid": "Q3326461",
     "colorSource": "Wikipedia · For Brittany!",
     "leader": "André Lavanant (general secretary)",
     "leaderAsOf": "2026-12-01",
-    "position": "left"
+    "position": "left",
+    "aliases": [
+      "Breizh War Raok !",
+      "MBP",
+      "Brittany Movement and Progress"
+    ],
+    "formerNames": [
+      "Mouvement Bretagne et Progrès"
+    ]
   },
   {
     "id": "fr-amuitahira-a-o-te-nuna-a-ma-ohi",

@@ -1131,18 +1131,21 @@
     ],
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 2.49,
-        "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
-      },
-      {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in France",
         "voteShare": 2.36,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 2.49,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391514217",
+        "votes": 564949,
+        "totalSeats": 79,
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -10507,18 +10510,81 @@
     "affiliations": [],
     "results": [
       {
-        "date": "2019-05-26",
-        "election": "2019 European Parliament election in France",
-        "voteShare": 0.78,
-        "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2019_European_Parliament_election_in_France"
-      },
-      {
         "date": "2024-06-09",
         "election": "2024 European Parliament election in France",
         "voteShare": 0.49,
         "seats": 0,
         "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_France"
+      },
+      {
+        "date": "2019-05-26",
+        "election": "2019 European Parliament election in France",
+        "voteShare": 0.78,
+        "seats": 0,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391514217",
+        "votes": 176339,
+        "totalSeats": 79,
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2014 European Parliament election in France",
+        "date": "2014-05-25",
+        "votes": 222491,
+        "voteShare": 1.17,
+        "seats": 0,
+        "totalSeats": 74,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1352346749",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 205975,
+        "voteShare": 1.2,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2002 French legislative election",
+        "date": "2002-06-09",
+        "votes": 301984,
+        "voteShare": 1.2,
+        "seats": 0,
+        "totalSeats": 577,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393280026",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 442723,
+        "voteShare": 2.27,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1989 European Parliament election in France",
+        "date": "1989-06-18",
+        "votes": 258663,
+        "voteShare": 1.43,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1235310321",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1984 European Parliament election in France",
+        "date": "1984-06-17",
+        "votes": 417702,
+        "voteShare": 2.07,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1294755020",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -16809,7 +16875,7 @@
     "website": "https://www.leftcom.org/fr",
     "color": "#A31621",
     "regions": [],
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-26",
     "quality": "curated",
     "parliamentaryRepresentation": [],
     "results": [],
@@ -16819,9 +16885,15 @@
         "label": "Official website (ICT)",
         "url": "https://www.leftcom.org/fr",
         "retrievedAt": "2026-12-16T01:25:00.000Z"
+      },
+      {
+        "label": "Internationalist Communist Tendency · Paris founding meeting",
+        "url": "https://www.leftcom.org/en/articles/2024-07-17/in-memory-of-olivier",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "affiliationStatus": "National section"
+    "affiliationStatus": "National section",
+    "founded": "2023-09"
   },
   {
     "id": "fr-igcl",
@@ -50045,6 +50117,11 @@
         "url": "https://groupemarxiste.info/2026/12/07/en-defense-dandreas-malm/",
         "label": "Publication archive · 2026",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Tendance CLAIRE · first GMI bulletin and merger",
+        "url": "https://tendanceclaire.org/breve.php?id=5461",
+        "checkedAt": "2026-12-26"
       }
     ],
     "internationalAffiliations": [
@@ -50059,7 +50136,12 @@
     ],
     "website": "https://groupemarxiste.info/",
     "position": "far-left",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-26",
+    "founded": "2013",
+    "predecessors": [
+      "Comité communiste internationaliste (trotskyste)",
+      "Groupe bolchevik"
+    ]
   },
   {
     "id": "fr-org-935",
@@ -50113,6 +50195,11 @@
         "url": "https://web.archive.org/web/20240313215351/https://iclfi.org/fra",
         "label": "Wayback Machine · indexed capture 2024-03-13 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Spartacist · French edition subject index, founding of the French section",
+        "url": "https://www.marxists.org/history/etol/document/icl-spartacists/periodicals/spartacist-french/Subject%20Index%20_%20Spart%20Fren%20No%201-14.pdf#page=1",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://iclfi.org/fra",
@@ -50126,9 +50213,10 @@
     "internationalAffiliations": [
       "ICL-FI / International Communist League (Fourth Internationalist)"
     ],
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-26",
     "notes": "Reported publication: Le Bolchévik",
-    "abbreviation": "LTF"
+    "abbreviation": "LTF",
+    "founded": "1975-07"
   },
   {
     "id": "fr-org-347",
@@ -92708,7 +92796,7 @@
     "website": "https://www.autonomiedeclasse.org/",
     "status": "active",
     "quality": "curated",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "notes": "Observer of the International Socialist Tendency. The Danish IST section calls it a sister organization; the official IST list does not name it.",
     "sources": [
       {
@@ -92720,8 +92808,14 @@
         "label": "Internationale Socialister · interview with an A2C member",
         "url": "https://socialister.dk/antiracistisk-kamp-i-frankrig-interview-med-fransk-anti-racist/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Autonomie de classe · organizational history",
+        "url": "https://www.autonomiedeclasse.org/qui-sommes-nous/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2016"
   },
   {
     "id": "ru-socialist-tendency",

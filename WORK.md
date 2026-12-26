@@ -6,6 +6,12 @@ Added an offline election browser to the party details for Denmark, Finland, Ice
 
 Regression checks cover valid votes, council counts, seat totals, Norwegian boundaries and opening Helsinki results offline. Earlier Sámi elections and most Faroese local lists still need research. See COVERAGE.md for sources and limits.
 
+## France, 26 December 2026
+
+Added 12 historical organizations and five regional movements. Updated 105 existing records across the party files, including all 20 parliamentary groups. Reconciled the Senate chart to the chamber's 26 December count and linked Mayotte's two MRGS seats. The election history grew by 105 results net. Removed a repeated 2024 RN result and separated the June and November 1946 ballots. The France tests cover historical namesakes, results, parliamentary groups and regional eligibility.
+
+Ten overseas-only organizations keep their IDs and move to their territorial catalogs. A saved France-wide pick using one of these IDs is no longer eligible there. The European profile index now follows territorial eligibility. See COVERAGE.md for outstanding identities, geographic limits and differences between election tables.
+
 ## Oman and the Arabian Gulf, 26 December 2026
 
 Moved the four existing Omani records with cross-border coverage to the transnational catalog and retained their saved IDs. Added the Arab Action Party in Oman and Kuwait’s People’s Union Party. The combined catalog gained 16 selectable historical records across five countries. The transnational loader now carries shared aliases into country searches. Tests check the full country matrix, historical status, automatic fill exclusion, Arabic and English searches, and shared local artwork.

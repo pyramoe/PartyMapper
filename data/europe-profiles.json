@@ -28714,6 +28714,11 @@
       "organizationType": "cross-border party record"
     }
   },
+  "fr-abertzaleen-batasuna": {
+    "fields": {
+      "organizationType": "political movement"
+    }
+  },
   "fr-ad": {
     "item": "Q2344776",
     "revision": 2511448089,
@@ -28736,11 +28741,6 @@
     "revision": 2549885165,
     "fields": {
       "organizationType": "political organization"
-    }
-  },
-  "fr-ageg": {
-    "fields": {
-      "organizationType": "political party"
     }
   },
   "fr-agir": {
@@ -28779,19 +28779,9 @@
       "organizationType": "political party"
     }
   },
-  "fr-apr": {
-    "fields": {
-      "organizationType": "political party"
-    }
-  },
   "fr-asfe": {
     "fields": {
       "organizationType": "political alliance"
-    }
-  },
-  "fr-banian": {
-    "fields": {
-      "organizationType": "political party"
     }
   },
   "fr-batasuna": {
@@ -28837,6 +28827,16 @@
       "organizationType": "political party"
     }
   },
+  "fr-cartel": {
+    "fields": {
+      "organizationType": "Coalition"
+    }
+  },
+  "fr-cd-1966": {
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "fr-cdc-66": {
     "fields": {
       "relatedTerritories": [
@@ -28854,6 +28854,11 @@
   "fr-club-de-clichy": {
     "item": "Q2980127",
     "revision": 2582434850,
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
+  "fr-cnrs": {
     "fields": {
       "organizationType": "political party"
     }
@@ -28909,11 +28914,6 @@
       "organizationType": "parliamentary group"
     }
   },
-  "fr-crea": {
-    "fields": {
-      "organizationType": "political party"
-    }
-  },
   "fr-crpcc": {
     "fields": {
       "organizationType": "political committee"
@@ -28940,11 +28940,6 @@
     "revision": 2556878234,
     "fields": {
       "organizationType": "parliamentary group of the French National Assembly"
-    }
-  },
-  "fr-dus": {
-    "fields": {
-      "organizationType": "political party"
     }
   },
   "fr-eac": {
@@ -29061,11 +29056,6 @@
       ]
     }
   },
-  "fr-er": {
-    "fields": {
-      "organizationType": "political party"
-    }
-  },
   "fr-erc": {
     "fields": {
       "relatedTerritories": [
@@ -29104,11 +29094,6 @@
       "relatedTerritories": [
         "ES"
       ]
-    }
-  },
-  "fr-ez": {
-    "fields": {
-      "organizationType": "political party"
     }
   },
   "fr-fa": {
@@ -29156,6 +29141,11 @@
       "organizationType": "political party"
     }
   },
+  "fr-federation-republicaine": {
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "fr-feuillants": {
     "item": "Q509825",
     "revision": 2559783509,
@@ -29195,11 +29185,6 @@
       "organizationType": "political alliance"
     }
   },
-  "fr-fra": {
-    "fields": {
-      "organizationType": "political party"
-    }
-  },
   "fr-french-india-socialist-party": {
     "item": "Q5501792",
     "revision": 2343056630,
@@ -29226,6 +29211,11 @@
     "revision": 2501943976,
     "fields": {
       "organizationType": "political party"
+    }
+  },
+  "fr-front-populaire-1936": {
+    "fields": {
+      "organizationType": "Coalition"
     }
   },
   "fr-g-s": {
@@ -29648,6 +29638,11 @@
       "organizationType": "political party"
     }
   },
+  "fr-mossa-palatina": {
+    "fields": {
+      "organizationType": "political movement"
+    }
+  },
   "fr-mouvement-ondulatoire-unifie": {
     "fields": {
       "organizationType": "political party"
@@ -29660,14 +29655,9 @@
       "organizationType": "political party"
     }
   },
-  "fr-mptu": {
+  "fr-mrp": {
     "fields": {
-      "organizationType": "political movement"
-    }
-  },
-  "fr-mrgs": {
-    "fields": {
-      "organizationType": "political movement"
+      "organizationType": "political party"
     }
   },
   "fr-nar": {
@@ -29682,6 +29672,11 @@
     "revision": 2561407501,
     "fields": {
       "organizationType": "parliamentary group of the French National Assembly"
+    }
+  },
+  "fr-nazione": {
+    "fields": {
+      "organizationType": "political movement"
     }
   },
   "fr-ncri": {
@@ -29994,6 +29989,11 @@
         "checkedAt": "2026-12-21"
       }
     ]
+  },
+  "fr-oui-pays-catalan": {
+    "fields": {
+      "organizationType": "political movement"
+    }
   },
   "fr-pa": {
     "item": "Q27867942",
@@ -30419,6 +30419,11 @@
       "organizationType": "political party"
     }
   },
+  "fr-ri": {
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "fr-rn": {
     "item": "Q205150",
     "revision": 2580929412,
@@ -30497,6 +30502,11 @@
     "revision": 2422461424,
     "fields": {
       "organizationType": "electoral list"
+    }
+  },
+  "fr-sabaudia-mrs": {
+    "fields": {
+      "organizationType": "political movement"
     }
   },
   "fr-senate-republicans": {
@@ -30672,6 +30682,11 @@
       "organizationType": "political party"
     }
   },
+  "fr-udca": {
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "fr-udf": {
     "item": "Q827415",
     "revision": 2581538563,
@@ -30702,9 +30717,19 @@
       "organizationType": "parliamentary group of the French National Assembly"
     }
   },
+  "fr-udr-1967": {
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "fr-udsr": {
     "item": "Q2164587",
     "revision": 2511447376,
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
+  "fr-udt": {
     "fields": {
       "organizationType": "political party"
     }
@@ -30756,6 +30781,11 @@
       ]
     }
   },
+  "fr-unr": {
+    "fields": {
+      "organizationType": "political party"
+    }
+  },
   "fr-upml": {
     "item": "Q111600906",
     "revision": 2536956148,
@@ -30791,6 +30821,11 @@
   "fr-urc": {
     "fields": {
       "organizationType": "political organization"
+    }
+  },
+  "fr-usr": {
+    "fields": {
+      "organizationType": "political party"
     }
   },
   "gb-32-county-sovereignty-movement": {

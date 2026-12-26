@@ -141199,17 +141199,25 @@
   {
     "id": "fr-ades",
     "country": "FR",
-    "regions": [],
-    "nativeName": "Democracy Ecology Solidarity Association",
+    "regions": [
+      "FR-ARA"
+    ],
+    "nativeName": "Association pour la démocratie, l’écologie et la solidarité",
     "englishName": "Democracy Ecology Solidarity Association",
     "abbreviation": "ADES",
-    "aliases": [],
+    "aliases": [
+      "Democracy Ecology Solidarity Association"
+    ],
     "formerNames": [],
-    "status": "uncertain",
+    "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "ideologies": [],
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Green politics",
+      "Localism",
+      "Environmentalism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -141217,8 +141225,24 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "ADES · history of the Grenoble movement",
+        "url": "https://www.ades-grenoble.org/wordpress/2015/04/10/elements-dhistoire-de-lades/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "ADES · December 2026 commentary on local government",
+        "url": "https://www.ades-grenoble.org/wordpress/2026/12/04/etat-desprit-des-maires-6-mois-apres-les-elections-municipales-de-2026/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "position": "left",
+    "headquarters": [
+      "Grenoble"
+    ],
+    "website": "https://www.ades-grenoble.org/wordpress/",
+    "notes": "Grenoble metropolitan movement. The association adopted the ADES name in 1994. Its map region extends beyond the Grenoble area."
   },
   {
     "id": "fr-ae",
@@ -141344,17 +141368,19 @@
   },
   {
     "id": "fr-ageg",
-    "country": "FR",
+    "country": "GF",
     "regions": [],
-    "nativeName": "On the left in French Guiana",
+    "nativeName": "À gauche en Guyane",
     "englishName": "On the left in French Guiana",
     "abbreviation": "AGEG",
-    "aliases": [],
+    "aliases": [
+      "On the left in French Guiana"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Albéric Benth",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -141364,8 +141390,25 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "France-Guyane · AGEG and PSG electoral agreement",
+        "url": "https://www.franceguyane.fr/actualite/politique/le-psg-et-lageg-un-mariage-de-raison-666270.php",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors · À gauche en Guyane (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/%C3%80_gauche_en_Guyane",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2009",
+    "position": "left",
+    "notes": "Formed as an association in 2003 and became a political party in 2009.",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/%C3%80_gauche_en_Guyane"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "fr-al",
@@ -141416,21 +141459,35 @@
         "url": "https://nl.wikipedia.org/w/index.php?oldid=71843488",
         "checkedAt": "2026-12-25"
       }
+    ],
+    "results": [
+      {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 16944,
+        "voteShare": 0.1,
+        "seats": 0,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
     "id": "fr-anap",
     "country": "FR",
     "regions": [],
-    "nativeName": "The Future Does Not Wait",
+    "nativeName": "L’Avenir n’attend pas",
     "englishName": "The Future Does Not Wait",
     "abbreviation": "ANAP",
-    "aliases": [],
+    "aliases": [
+      "The Future Does Not Wait"
+    ],
     "formerNames": [],
     "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Juliette Méadel",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -141440,22 +141497,39 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "L’Avenir n’attend pas · mission",
+        "url": "https://www.lavenirnattendpas.fr/le-mouvement/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Juliette Méadel · founder biography on LinkedIn",
+        "url": "https://fr.linkedin.com/in/juliettemeadel",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "website": "https://www.lavenirnattendpas.fr/",
+    "founded": "2012",
+    "founders": [
+      "Juliette Méadel"
     ]
   },
   {
     "id": "fr-apr",
-    "country": "FR",
+    "country": "RE",
     "regions": [],
-    "nativeName": "Popular Action of Réunion",
+    "nativeName": "Action populaire de La Réunion",
     "englishName": "Popular Action of Réunion",
     "abbreviation": "APR",
-    "aliases": [],
+    "aliases": [
+      "Popular Action of Réunion"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Claude Hoarau",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -141465,22 +141539,34 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Imaz Press Réunion · second APR congress",
+        "url": "https://imazpress.com/actus-reunion/deuxieme-congres-d-action-populaire-de-la-reunion",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2016",
+    "founders": [
+      "Claude Hoarau"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "fr-asfe",
     "country": "FR",
     "regions": [],
-    "nativeName": "Solidary Alliance of French People Abroad",
+    "nativeName": "Alliance solidaire des Français de l’étranger",
     "englishName": "Solidary Alliance of French People Abroad",
     "abbreviation": "ASFE",
-    "aliases": [],
+    "aliases": [
+      "Solidary Alliance of French People Abroad"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Évelyne Renaud-Garabedian",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -141490,24 +141576,37 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "ASFE · history",
+        "url": "https://alliancesolidaire.org/notre-histoire/",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "website": "https://alliancesolidaire.org/",
+    "founded": "2014",
+    "founders": [
+      "Jean-Pierre Bansard"
     ]
   },
   {
     "id": "fr-banian",
-    "country": "FR",
+    "country": "RE",
     "regions": [],
-    "nativeName": "Banian",
+    "nativeName": "Bâtir notre île ansanm",
     "englishName": "Banian",
-    "aliases": [],
+    "aliases": [
+      "Banian"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Patrice Selly",
     "ideologies": [
-      "Localism"
+      "Localism",
+      "Regionalism"
     ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -141516,22 +141615,43 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Antenne Réunion · launch of Banian",
+        "url": "https://www.linfo.re/la-reunion/politique/patrice-selly-le-banian-incarne-une-nouvelle-facon-de-pratiquer-la-politique",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Zinfos974 · regional congress and platform",
+        "url": "https://www.zinfos974.com/collectivite-unique-tarif-aerien-plafonne-quotas-patrice-selly-devoile-la-ligne-politique-regionale-de-banian/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "abbreviation": "BANIAN",
+    "founded": "2020",
+    "founders": [
+      "Patrice Selly"
+    ],
+    "leaderAsOf": "2026-09-06",
+    "organizationType": "political party"
   },
   {
     "id": "fr-be",
     "country": "FR",
-    "regions": [],
-    "nativeName": "Brittany Ecology",
+    "regions": [
+      "FR-BRE"
+    ],
+    "nativeName": "Bretagne Écologie",
     "englishName": "Brittany Ecology",
     "abbreviation": "BE",
-    "aliases": [],
+    "aliases": [
+      "Brittany Ecology"
+    ],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Progressivism",
       "Green politics",
@@ -141548,8 +141668,21 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "French Wikipedia contributors · Bretagne Écologie (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/Bretagne_%C3%89cologie",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2009-07-04",
+    "headquarters": [
+      "Mézières-sur-Couesnon"
+    ],
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Bretagne_%C3%89cologie"
+    ],
+    "notes": "Participated in the 2010 and 2015 Brittany regional elections. Current activity has not been confirmed."
   },
   {
     "id": "fr-bonapartists",
@@ -141911,7 +142044,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Communism",
       "Socialism"
@@ -141943,25 +142076,42 @@
         "label": "Organization website",
         "url": "https://senateurscrce.fr/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Sénat · group presidents and totals including affiliated and attached members",
+        "url": "https://www.senat.fr/senateurs/grp.html",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "leader": "Cécile Cukierman",
+    "leader": "Cécile Cukierman (president)",
     "founded": "1938",
-    "website": "https://senateurscrce.fr/"
+    "website": "https://senateurscrce.fr/",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate",
+        "seats": 18,
+        "checkedAt": "2026-12-26",
+        "url": "https://www.senat.fr/senateurs/grp.html"
+      }
+    ],
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "fr-crea",
-    "country": "FR",
+    "country": "RE",
     "regions": [],
-    "nativeName": "Citizens of Reunion Island in Action",
+    "nativeName": "Citoyens de La Réunion en action",
     "englishName": "Citizens of Reunion Island in Action",
     "abbreviation": "CREA",
-    "aliases": [],
+    "aliases": [
+      "Citizens of Reunion Island in Action"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Vanessa Miranville",
     "ideologies": [
       "Localism",
@@ -141974,8 +142124,23 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Association register · W9R4002650 via La Vie du Village",
+        "url": "https://97.lavieduvillage.fr/Association.php?NumAssociation=W9R4002650",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Zinfos974 · CREA leadership and 2026 municipal campaign",
+        "url": "https://www.zinfos974.com/vanessa-miranville-officialise-sa-candidature-pour-un-nouveau-mandat-a-la-possession/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2011-12-14",
+    "headquarters": [
+      "La Possession"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "fr-dr",
@@ -141993,9 +142158,9 @@
     "manualSelectable": true,
     "founded": "2002-06-25",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "Laurent Wauquiez",
-    "leaderAsOf": "2026-12-12",
+    "verifiedAt": "2026-12-26",
+    "leader": "Laurent Wauquiez (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "Neo-Gaullism",
       "Liberal conservatism",
@@ -142026,27 +142191,48 @@
         "label": "Party website · address",
         "url": "http://www2.assemblee-nationale.fr/17/les-groupes-politiques/droite-republicaine",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "http://www2.assemblee-nationale.fr/17/les-groupes-politiques/droite-republicaine",
     "headquarters": [
       "Paris"
+    ],
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 47,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
     ]
   },
   {
     "id": "fr-dus",
-    "country": "FR",
+    "country": "NCL",
     "regions": [],
-    "nativeName": "Unitary Dynamik South",
+    "nativeName": "Dynamik unitaire Sud",
     "englishName": "Unitary Dynamik South",
     "abbreviation": "DUS",
-    "aliases": [],
+    "aliases": [
+      "Unitary Dynamik South"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "Sylvain Pabouty",
+    "verifiedAt": "2026-12-26",
+    "leader": "Henri Kaoua Wedoi",
     "ideologies": [
       "Kanak nationalism",
       "Scientific socialism",
@@ -142062,27 +142248,55 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Académie de Nouvelle-Calédonie · DUS, p. 7",
+        "url": "https://histoire-geo.ac-noumea.nc/IMG/pdf/lexique_vd_.pdf#page=7",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors · Dynamik unitaire Sud (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/Dynamik_unitaire_Sud",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "La Voix du Caillou · DUS presidency",
+        "url": "https://voixducaillou.nc/2026/08/14/le-reveil-de-la-dus/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2011-11-05",
+    "founders": [
+      "Sylvain Pabouty"
+    ],
+    "leaderAsOf": "2026-08-14",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Dynamik_unitaire_Sud"
+    ],
+    "notes": "Founded by dissidents from Palika in the South Province of New Caledonia.",
+    "organizationType": "political party"
   },
   {
     "id": "fr-ecological-and-social",
     "country": "FR",
     "regions": [],
-    "nativeName": "Ecologiste et Social",
+    "nativeName": "Groupe Écologiste et Social",
     "englishName": "Ecological and Social",
     "aliases": [
-      "Ecologist Group"
+      "Ecologist Group",
+      "Ecologiste et Social"
     ],
-    "formerNames": [],
+    "formerNames": [
+      "Groupe écologiste",
+      "Groupe écologiste – NUPES"
+    ],
     "color": "#3E7F54",
-    "status": "defunct",
+    "status": "active",
     "manualSelectable": true,
-    "founded": "2012-06",
-    "dissolved": "2016-05-19",
+    "founded": "2012-06-26",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
-    "leader": "Marine Tondelier",
+    "verifiedAt": "2026-12-26",
+    "leader": "Cyrielle Chatelain (president)",
     "ideologies": [
       "Green politics",
       "Alter-globalization",
@@ -142112,19 +142326,49 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · position, website",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242267553",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · dissolution and reconstitution",
+        "url": "https://fr.wikipedia.org/wiki/Groupe_%C3%89cologiste_et_social",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre-left",
-    "website": "https://ecologisteetsocial.fr/"
+    "website": "https://ecologisteetsocial.fr/",
+    "abbreviation": "EcoS",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 39,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
+    ],
+    "leaderAsOf": "2026-12-10",
+    "historicalEvents": [
+      "The group dissolved on 19 May 2016 and reformed on 22 June 2022. It took its current name in 2024."
+    ]
   },
   {
     "id": "fr-ecologist-group",
     "country": "FR",
     "regions": [],
-    "nativeName": "Groupe écologiste du Sénat",
+    "nativeName": "Groupe écologiste – Solidarité et Territoires",
     "englishName": "Ecologist group",
     "aliases": [
-      "Ecologist group in the Senate"
+      "Ecologist group in the Senate",
+      "Groupe écologiste du Sénat"
     ],
     "formerNames": [],
     "color": "#79B41D",
@@ -142132,9 +142376,9 @@
     "manualSelectable": true,
     "founded": "2012-01-11",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
-    "leader": "Marine Tondelier",
-    "leaderAsOf": "2026-11-20",
+    "verifiedAt": "2026-12-26",
+    "leader": "Mélanie Vogel (president)",
+    "leaderAsOf": "2026-12-26",
     "ideologies": [
       "Green politics",
       "Environmentalism"
@@ -142166,12 +142410,27 @@
         "label": "Party website · address",
         "url": "https://ecologiste-senat.fr/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Sénat · group presidents and totals including affiliated and attached members",
+        "url": "https://www.senat.fr/senateurs/grp.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "left to centre-left",
     "website": "https://ecologiste-senat.fr/",
     "headquarters": [
       "Paris"
+    ],
+    "abbreviation": "GEST",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate",
+        "seats": 15,
+        "checkedAt": "2026-12-26",
+        "url": "https://www.senat.fr/senateurs/grp.html"
+      }
     ]
   },
   {
@@ -142335,20 +142594,23 @@
   },
   {
     "id": "fr-er",
-    "country": "FR",
+    "country": "RE",
     "regions": [],
-    "nativeName": "Endemik Réunion",
+    "nativeName": "Endémik Réunion",
     "englishName": "Endemik Réunion",
     "abbreviation": "ER",
-    "aliases": [],
+    "aliases": [
+      "Endemik Réunion"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Localism",
-      "Direct democracy"
+      "Direct democracy",
+      "Participatory democracy"
     ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
@@ -142357,8 +142619,25 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Association register · creation of Association Endemik La Réunion via Net1901",
+        "url": "https://www.net1901.org/association/ASSOCIATION-ENDEMIK-LA-REUNION%2C1000147734.html?id_local=e149",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Pappers · Endémik statutes",
+        "url": "https://www.pappers.fr/entreprise/association-endemik-la-reunion-911532299",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Imaz Press Réunion · participation in 2026 municipal elections",
+        "url": "https://imazpress.com/courrier-des-lecteurs/la-participation-citoyenne-pour-les-municipales-2026",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2022",
+    "organizationType": "political party"
   },
   {
     "id": "fr-esnt",
@@ -142372,7 +142651,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Ronan Dantec",
     "ideologies": [
       "Socialism",
@@ -142394,11 +142673,18 @@
         "label": "Annuaire des entreprises (France) · party register",
         "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/880033899",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Ensemble sur nos territoires · launch following the European elections",
+        "url": "https://ensemblesurnosterritoires.fr/a-propos/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
       "Nantes"
-    ]
+    ],
+    "founded": "2019",
+    "website": "https://ensemblesurnosterritoires.fr/"
   },
   {
     "id": "fr-etoile-nord-africaine",
@@ -142522,6 +142808,18 @@
     ],
     "headquarters": [
       "Paris"
+    ],
+    "results": [
+      {
+        "election": "2009 European Parliament election in France",
+        "date": "2009-06-07",
+        "votes": 2803759,
+        "voteShare": 16.28,
+        "seats": 14,
+        "totalSeats": 72,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1281768902",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -142576,7 +142874,7 @@
   },
   {
     "id": "fr-ez",
-    "country": "FR",
+    "country": "GP",
     "regions": [],
     "nativeName": "Eko Zabym",
     "englishName": "Eko Zabym",
@@ -142586,7 +142884,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Olivier Serva",
     "ideologies": [
       "Localism"
@@ -142603,11 +142901,24 @@
         "label": "Annuaire des entreprises (France) · party register",
         "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/534395595",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Annuaire des entreprises · Eko Zabym",
+        "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/53439559500018",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Pappers · Eko Zabym statutes",
+        "url": "https://www.pappers.fr/entreprise/eko-zabym-534395595",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
       "Les Abymes"
-    ]
+    ],
+    "founded": "2010-11-06",
+    "notes": "Local movement in Les Abymes, Guadeloupe.",
+    "organizationType": "political party"
   },
   {
     "id": "fr-faf",
@@ -142927,19 +143238,23 @@
     "results": [
       {
         "election": "1968 French legislative election",
-        "date": "1968",
+        "date": "1968-06-23",
         "votes": 3660250,
         "voteShare": 16.53,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392287959",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1376219310",
+        "checkedAt": "2026-12-26",
+        "seats": 57,
+        "totalSeats": 487
       },
       {
         "election": "1967 French legislative election",
-        "date": "1967",
-        "votes": 4224110,
-        "voteShare": 18.96,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1392287959",
-        "checkedAt": "2026-12-24"
+        "date": "1967-03-05",
+        "votes": 4207166,
+        "voteShare": 18.79,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384633175",
+        "checkedAt": "2026-12-26",
+        "seats": 118,
+        "totalSeats": 487
       }
     ]
   },
@@ -142968,7 +143283,7 @@
   },
   {
     "id": "fr-fra",
-    "country": "FR",
+    "country": "RE",
     "regions": [],
     "nativeName": "France Réunion Avenir",
     "englishName": "France Réunion Avenir",
@@ -142978,7 +143293,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Jacquet Hoarau",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -142993,11 +143308,15 @@
         "label": "Annuaire des entreprises (France) · party register",
         "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/339071698",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Association register · FRA scope, W9R2004853 via ManaFrance",
+        "url": "https://manafrance.org/association/france-reunion-avenir-fra-W9R2004853",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "headquarters": [
-      "Saint-Denis"
-    ]
+    "notes": "The association registered in Le Tampon as W9R2004853 has a political mandate specific to Réunion. A namesake in Saint-Denis has a separate registration.",
+    "organizationType": "political party"
   },
   {
     "id": "fr-french-india-socialist-party",
@@ -143232,9 +143551,9 @@
     "manualSelectable": true,
     "founded": "2007-06-26",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "André Chassaigne",
-    "leaderAsOf": "2026-10-16",
+    "verifiedAt": "2026-12-26",
+    "leader": "Stéphane Peu (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "Socialism",
       "Left-wing nationalism",
@@ -143258,9 +143577,28 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2450519?oldid=2557691784",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "website": "https://groupe-communiste.assemblee-nationale.fr"
+    "website": "https://groupe-communiste.assemblee-nationale.fr",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 17,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
+    ]
   },
   {
     "id": "fr-gh",
@@ -143269,12 +143607,14 @@
     "nativeName": "Generation Hope",
     "englishName": "Generation Hope",
     "abbreviation": "GH",
-    "aliases": [],
+    "aliases": [
+      "Hope Party"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Jules Charville",
     "ideologies": [
       "Participatory democracy"
@@ -143286,8 +143626,16 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Faxinfo · introduction of the Generation Hope list in Saint Martin",
+        "url": "https://faxinfo.fr/en/jules-charville-presente-generation-hope/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2017",
+    "position": "centre",
+    "notes": "The year refers to the first Generation Hope list. The local territorial profile is mf-gh."
   },
   {
     "id": "fr-girondins",
@@ -143390,7 +143738,9 @@
   {
     "id": "fr-has",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-64"
+    ],
     "nativeName": "Herriko Alderdi Sozialista",
     "englishName": "Basque Socialist Party",
     "abbreviation": "HAS",
@@ -143401,7 +143751,7 @@
     "founded": "1974",
     "dissolved": "1975",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Basque independence",
       "Revolutionary socialism",
@@ -143511,9 +143861,9 @@
     "manualSelectable": true,
     "founded": "2022-06-28",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "Édouard Philippe",
-    "leaderAsOf": "2026-10-23",
+    "verifiedAt": "2026-12-26",
+    "leader": "Laurent Marcangeli (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "Liberal conservatism",
       "Conservatism"
@@ -143540,6 +143890,16 @@
         "label": "Groupe Horizons et indépendants · Wikipedia (fr, CC BY-SA 4.0) · position",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242639419",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -143560,21 +143920,33 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "position": "centre to right"
+    "position": "centre to right",
+    "abbreviation": "HOR",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 35,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
+    ]
   },
   {
     "id": "fr-idg",
     "country": "FR",
     "regions": [],
-    "nativeName": "Left Democratic Initiative",
+    "nativeName": "Initiative démocratique de gauche",
     "englishName": "Left Democratic Initiative",
     "abbreviation": "IDG",
-    "aliases": [],
+    "aliases": [
+      "Left Democratic Initiative"
+    ],
     "formerNames": [],
     "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Roland Renard",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -143584,7 +143956,19 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "French Wikipedia contributors · Initiative démocratique de gauche (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/Initiative_d%C3%A9mocratique_de_gauche",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "founded": "1991",
+    "founders": [
+      "Roland Renard"
+    ],
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Initiative_d%C3%A9mocratique_de_gauche"
     ]
   },
   {
@@ -143860,9 +144244,9 @@
     "manualSelectable": true,
     "founded": "2017-06-27",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
-    "leader": "Manuel Bompard",
-    "leaderAsOf": "2026-10-23",
+    "verifiedAt": "2026-12-26",
+    "leader": "Mathilde Panot (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "Democratic socialism",
       "Anti-neoliberalism",
@@ -143899,6 +144283,16 @@
         "label": "Party website · address",
         "url": "https://www2.assemblee-nationale.fr/17/les-groupes-politiques/la-france-insoumise-nouveau-front-populaire",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -143923,6 +144317,16 @@
     "position": "far-left",
     "headquarters": [
       "Paris"
+    ],
+    "abbreviation": "LFI-NFP",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 70,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
     ]
   },
   {
@@ -144151,15 +144555,19 @@
     "id": "fr-lfrs",
     "country": "FR",
     "regions": [],
-    "nativeName": "A Republican and United France",
+    "nativeName": "La France républicaine et solidaire",
     "englishName": "A Republican and United France",
     "abbreviation": "LFRS",
-    "aliases": [],
-    "formerNames": [],
+    "aliases": [
+      "A Republican and United France"
+    ],
+    "formerNames": [
+      "L’Engagement"
+    ],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Vincent Guibert",
     "ideologies": [
       "Social democracy",
@@ -144175,8 +144583,20 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "La France républicaine et solidaire · change of name",
+        "url": "https://frs.assoconnect.com/articles/216896-communique-de-presse",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Le Monde · launch of L’Engagement",
+        "url": "https://www.lemonde.fr/politique/article/2021/01/12/arnaud-montebourg-fait-un-pas-de-plus-vers-la-presidentielle_6065925_823448.html",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "website": "https://frs.assoconnect.com/",
+    "founded": "2021-01-10"
   },
   {
     "id": "fr-lirt",
@@ -144190,13 +144610,13 @@
     ],
     "formerNames": [],
     "color": "#66AAEE",
-    "status": "uncertain",
+    "status": "active",
     "manualSelectable": true,
     "founded": "2017-10-03",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
-    "leader": "Édouard Philippe",
-    "leaderAsOf": "2026-10-07",
+    "verifiedAt": "2026-12-26",
+    "leader": "Claude Malhuret (president)",
+    "leaderAsOf": "2026-12-26",
     "ideologies": [
       "Liberalism",
       "Social liberalism",
@@ -144232,6 +144652,11 @@
         "label": "Annuaire des entreprises (France) · party register",
         "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/832635676",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Sénat · group presidents and totals including affiliated and attached members",
+        "url": "https://www.senat.fr/senateurs/grp.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "results": [
@@ -144255,21 +144680,32 @@
     "website": "https://www.independants-senat.fr/",
     "headquarters": [
       "Paris"
+    ],
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate",
+        "seats": 14,
+        "checkedAt": "2026-12-26",
+        "url": "https://www.senat.fr/senateurs/grp.html"
+      }
     ]
   },
   {
     "id": "fr-ll",
     "country": "FR",
     "regions": [],
-    "nativeName": "The Localists",
+    "nativeName": "Les Localistes",
     "englishName": "The Localists",
     "abbreviation": "LL",
-    "aliases": [],
+    "aliases": [
+      "The Localists"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Hervé Juvin",
     "ideologies": [
       "Green conservatism",
@@ -144283,7 +144719,17 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Academia Christiana · Hervé Juvin, formation of Les Localistes",
+        "url": "https://www.academiachristiana.org/post/la-solution-c-est-de-revenir-au-local-herv%C3%A9-juvin-explique",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "founded": "2021",
+    "founders": [
+      "Hervé Juvin",
+      "Andréa Kotarac"
     ]
   },
   {
@@ -144298,7 +144744,7 @@
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Catherine Conconne",
     "ideologies": [
       "Localism"
@@ -144311,8 +144757,14 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "France-Antilles · founding meeting after the Martinique territorial election",
+        "url": "https://www.martinique.franceantilles.fr/actualite/politique/la-martinique-ensemble-de-catherine-conconne-est-desormais-un-mouvement-politique-593774.php",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2021-07-04"
   },
   {
     "id": "fr-lnd",
@@ -144381,11 +144833,14 @@
     "id": "fr-lrem",
     "country": "FR",
     "regions": [],
-    "nativeName": "Ensemble pour la République",
-    "englishName": "Together for the Republic",
-    "abbreviation": "LREM",
+    "nativeName": "Groupe Ensemble pour la République",
+    "englishName": "Together for the Republic group",
+    "abbreviation": "EPR",
     "aliases": [
-      "Renaissance group"
+      "Renaissance group",
+      "Ensemble pour la République",
+      "LREM",
+      "Together for the Republic"
     ],
     "formerNames": [],
     "color": "#FFE25A",
@@ -144393,9 +144848,9 @@
     "manualSelectable": true,
     "founded": "2017-06-27",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "Gabriel Attal",
-    "leaderAsOf": "2026-11-26",
+    "verifiedAt": "2026-12-26",
+    "leader": "Gabriel Attal (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "Liberalism"
     ],
@@ -144416,14 +144871,34 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q30584989?oldid=2556884957",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 89,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
+    ]
   },
   {
     "id": "fr-ls",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-PAC"
+    ],
     "nativeName": "Ligue du Sud",
     "englishName": "League of the South",
     "abbreviation": "LS",
@@ -144434,7 +144909,7 @@
     "manualSelectable": true,
     "founded": "2010-06-23",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Jacques Bompard",
     "leaderAsOf": "2026-12-01",
     "founders": [
@@ -144472,6 +144947,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q3240530?oldid=2519543036",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "France Politique · Ligue du Sud electoral history",
+        "url": "https://www.france-politique.fr/wiki/Ligue_du_Sud_%28LDS%29",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://liguedusud.fr",
@@ -144536,15 +145016,17 @@
     "id": "fr-mdc",
     "country": "FR",
     "regions": [],
-    "nativeName": "Citizens Movement",
+    "nativeName": "Mouvement des citoyens",
     "englishName": "Citizens Movement",
     "abbreviation": "MDC",
-    "aliases": [],
+    "aliases": [
+      "Citizens Movement"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Jean-Marie Alexandre",
     "ideologies": [
       "Republicanism",
@@ -144558,7 +145040,22 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Mouvement des citoyens · national bureau",
+        "url": "https://www.mouvementdescitoyens.fr/bureau-national",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors · refounding of the MDC (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/Mouvement_des_citoyens_%28France%29",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "website": "https://www.mouvementdescitoyens.fr/",
+    "founded": "2018-11-12",
+    "historicalEvents": [
+      "Delegates from the Mouvement républicain et citoyen refounded the MDC on 12 November 2018. The original movement dates to 1993."
     ]
   },
   {
@@ -144645,17 +145142,19 @@
   },
   {
     "id": "fr-mptu",
-    "country": "FR",
+    "country": "RE",
     "regions": [],
-    "nativeName": "Trait d'Union Political Movement",
+    "nativeName": "Mouvement politique Trait-d’Union",
     "englishName": "Trait d'Union Political Movement",
     "abbreviation": "MPTU",
-    "aliases": [],
+    "aliases": [
+      "Trait d'Union Political Movement"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Michel Vergoz",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -144665,22 +145164,35 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Michel Vergoz · founding of the MPTU",
+        "url": "https://www.michelvergoz.re/biographie",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2022",
+    "founders": [
+      "Michel Vergoz"
+    ],
+    "organizationType": "political movement"
   },
   {
     "id": "fr-mrgs",
-    "country": "FR",
+    "country": "YT",
     "regions": [],
-    "nativeName": "Movement for the Renewal of the Great South",
+    "nativeName": "Mouvement pour le renouveau du Grand Sud",
     "englishName": "Movement for the Renewal of the Great South",
     "abbreviation": "MRGS",
-    "aliases": [],
+    "aliases": [
+      "Movement for the Renewal of the Great South",
+      "Mouvement du renouveau du Grand Sud"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Salime Mdéré",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -144690,8 +145202,23 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Association register · MRGS, W9T1006910 via Assoce.fr",
+        "url": "https://assoce.fr/waldec/W9T1006910/MOUVEMENT-POUR-LE-RENOUVEAU-DU-GRAND-SUD-M-R-G-S-",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Ministère de l’Intérieur · Bouéni, MRGS municipal list",
+        "url": "https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/976/C2976604L002.php",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2019",
+    "headquarters": [
+      "Bouéni"
+    ],
+    "organizationType": "political movement"
   },
   {
     "id": "fr-nar",
@@ -144762,9 +145289,9 @@
     "manualSelectable": true,
     "founded": "2022-06-28",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "Marine Le Pen",
-    "leaderAsOf": "2026-12-23",
+    "verifiedAt": "2026-12-26",
+    "leader": "Sébastien Chenu (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "French nationalism",
       "Right-wing populism",
@@ -144799,12 +145326,32 @@
         "label": "Party website · address",
         "url": "https://deputes-rn.fr/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://deputes-rn.fr/",
     "position": "far-right",
     "headquarters": [
       "Paris"
+    ],
+    "abbreviation": "RN",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 120,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
     ]
   },
   {
@@ -144903,17 +145450,19 @@
   {
     "id": "fr-occitanie-ecologie",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-OCC",
+      "FR-66"
+    ],
     "nativeName": "Occitanie Écologie",
-    "englishName": "Occitanie Écologie",
+    "englishName": "Occitanie Ecology",
     "abbreviation": "OÉ",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "José Bové",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Green politics",
       "Environmentalism"
@@ -144925,8 +145474,15 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "La Dépêche · launch of the regional collective",
+        "url": "https://www.ladepeche.fr/2021/05/07/regionales-en-occitanie-jose-bove-et-agnes-langevine-saffichent-au-soutien-de-carole-delga-9530162.php",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "founded": "2021",
+    "notes": "Agnès Langevine announced the collective during the 2021 regional campaign. José Bové supported it. Its subsequent activity is unconfirmed."
   },
   {
     "id": "fr-of",
@@ -145274,7 +145830,9 @@
   {
     "id": "fr-popular-republican-union-of-gironde",
     "country": "FR",
-    "regions": [],
+    "regions": [
+      "FR-NAQ"
+    ],
     "nativeName": "Union populaire républicaine de la Gironde",
     "englishName": "Popular Republican Union of Gironde",
     "aliases": [],
@@ -145284,7 +145842,7 @@
     "founded": "1925",
     "dissolved": "1930",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "leader": "Philippe Henriot",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -145314,7 +145872,8 @@
     "headquarters": [
       "Bordeaux"
     ],
-    "position": "right"
+    "position": "right",
+    "notes": "Based in Gironde. The available map region extends beyond that department."
   },
   {
     "id": "fr-ppf",
@@ -145930,7 +146489,29 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "results": [
+      {
+        "election": "2004 European Parliament election in France",
+        "date": "2004-06-13",
+        "votes": 131434,
+        "voteShare": 0.77,
+        "seats": 0,
+        "totalSeats": 78,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1388847151",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1994 European Parliament election in France",
+        "date": "1994-06-12",
+        "votes": 84513,
+        "voteShare": 0.43,
+        "seats": 0,
+        "totalSeats": 87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391736477",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   {
     "id": "fr-pup",
@@ -146002,17 +146583,21 @@
     "id": "fr-rd",
     "country": "FR",
     "regions": [],
-    "nativeName": "Democratic Rally",
+    "nativeName": "Rassemblement démocrate pour une monarchie populaire et sociale",
     "englishName": "Democratic Rally",
     "abbreviation": "RD",
-    "aliases": [],
+    "aliases": [
+      "Democratic Rally"
+    ],
     "formerNames": [],
     "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Philippe Cartellier",
-    "ideologies": [],
+    "ideologies": [
+      "Monarchism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -146020,8 +146605,17 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Association register · W012008157 via Assos-France",
+        "url": "https://www.assos-france.fr/association/rassemblement-democrate-pour-une-monarchie-populaire-et-sociale-4125677a",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "headquarters": [
+      "Villars-les-Dombes"
+    ],
+    "founded": "2004-03-16"
   },
   {
     "id": "fr-re",
@@ -146029,9 +146623,10 @@
     "regions": [],
     "nativeName": "Groupe Rassemblement des démocrates, progressistes et indépendants",
     "englishName": "Rally of Democrats, Progressive and Independent group",
-    "abbreviation": "RE",
+    "abbreviation": "RDPI",
     "aliases": [
-      "Rally of Democrats, Progressive and Independent"
+      "Rally of Democrats, Progressive and Independent",
+      "RE"
     ],
     "formerNames": [],
     "color": "#08A1E3",
@@ -146039,9 +146634,9 @@
     "manualSelectable": true,
     "founded": "2017-06-28",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "François Patriat",
-    "leaderAsOf": "2026-10-07",
+    "verifiedAt": "2026-12-26",
+    "leader": "Xavier Iacovelli (president)",
+    "leaderAsOf": "2026-12-26",
     "ideologies": [
       "Liberalism"
     ],
@@ -146062,6 +146657,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q30837274?oldid=2533205764",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Sénat · group presidents and totals including affiliated and attached members",
+        "url": "https://www.senat.fr/senateurs/grp.html",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate",
+        "seats": 16,
+        "checkedAt": "2026-12-26",
+        "url": "https://www.senat.fr/senateurs/grp.html"
       }
     ]
   },
@@ -146257,15 +146866,17 @@
     "id": "fr-rr",
     "country": "FR",
     "regions": [],
-    "nativeName": "Republican Refoundation",
+    "nativeName": "Refondation républicaine",
     "englishName": "Republican Refoundation",
     "abbreviation": "RR",
-    "aliases": [],
+    "aliases": [
+      "Republican Refoundation"
+    ],
     "formerNames": [],
     "status": "uncertain",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Jean-Pierre Chevènement",
     "ideologies": [],
     "internationalAffiliations": [],
@@ -146275,8 +146886,15 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Refondation républicaine · history and program",
+        "url": "https://refondationrepublicaine.fr/qui-sommes-nous/",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "website": "https://refondationrepublicaine.fr/",
+    "founded": "2022"
   },
   {
     "id": "fr-rs",
@@ -146363,6 +146981,18 @@
         "url": "https://www.wikidata.org/wiki/Q126597887?oldid=2422461424",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "results": [
+      {
+        "election": "2024 European Parliament election in France",
+        "date": "2024-06-09",
+        "votes": 582901,
+        "voteShare": 2.35,
+        "seats": 0,
+        "totalSeats": 81,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391513228",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {
@@ -146380,9 +147010,9 @@
     "manualSelectable": true,
     "founded": "2002-12-10",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "leader": "Bruno Retailleau",
-    "leaderAsOf": "2026-10-30",
+    "verifiedAt": "2026-12-26",
+    "leader": "Mathieu Darnaud (president)",
+    "leaderAsOf": "2026-12-26",
     "ideologies": [
       "Liberal conservatism",
       "Conservatism"
@@ -146410,11 +147040,26 @@
         "label": "Party website · address",
         "url": "https://www.lesrepublicains-senat.fr",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Sénat · group presidents and totals including affiliated and attached members",
+        "url": "https://www.senat.fr/senateurs/grp.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "website": "https://www.lesrepublicains-senat.fr",
     "headquarters": [
       "Paris"
+    ],
+    "abbreviation": "LR",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate",
+        "seats": 124,
+        "checkedAt": "2026-12-26",
+        "url": "https://www.senat.fr/senateurs/grp.html"
+      }
     ]
   },
   {
@@ -146498,123 +147143,153 @@
       },
       {
         "election": "1962 French legislative election",
-        "date": "1962",
+        "date": "1962-11-18",
         "votes": 2298729,
-        "voteShare": 12.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "voteShare": 12.54,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384633067",
+        "checkedAt": "2026-12-26",
+        "seats": 65,
+        "totalSeats": 465
       },
       {
         "election": "1958 French legislative election",
-        "date": "1958",
+        "date": "1958-11-23",
         "votes": 3167354,
-        "voteShare": 15.5,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "voteShare": 15.45,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384632784",
+        "checkedAt": "2026-12-26",
+        "seats": 40,
+        "totalSeats": 466
       },
       {
         "election": "1956 French legislative election",
-        "date": "1956",
+        "date": "1956-01-02",
         "votes": 3247431,
-        "voteShare": 15.3,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "voteShare": 15.25,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1381303870",
+        "checkedAt": "2026-12-26",
+        "seats": 88,
+        "totalSeats": 544
       },
       {
         "election": "1951 French legislative election",
-        "date": "1951",
-        "votes": 2894001,
-        "voteShare": 15.4,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
-      },
-      {
-        "election": "June 1946 French legislative election",
-        "date": "1946",
-        "votes": 4187747,
-        "voteShare": 21.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "date": "1951-06-17",
+        "votes": 2744842,
+        "voteShare": 14.35,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354885361",
+        "checkedAt": "2026-12-26",
+        "seats": 94,
+        "totalSeats": 544
       },
       {
         "election": "November 1946 French legislative election",
-        "date": "1946",
-        "votes": 3433901,
-        "voteShare": 17.9,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "date": "1946-11-10",
+        "votes": 3431954,
+        "voteShare": 17.87,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384065169",
+        "checkedAt": "2026-12-26",
+        "seats": 90,
+        "totalSeats": 544
+      },
+      {
+        "election": "June 1946 French legislative election",
+        "date": "1946-06-02",
+        "votes": 4187818,
+        "voteShare": 21.06,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1295153013",
+        "checkedAt": "2026-12-26",
+        "seats": 115,
+        "totalSeats": 522
       },
       {
         "election": "1945 French legislative election",
-        "date": "1945",
+        "date": "1945-10-21",
         "votes": 4561411,
-        "voteShare": 23.8,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "voteShare": 23.77,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1295024588",
+        "checkedAt": "2026-12-26",
+        "seats": 134,
+        "totalSeats": 522
       },
       {
         "election": "1936 French legislative election",
-        "date": "1936",
+        "date": "1936-04-26",
         "votes": 1955306,
         "voteShare": 19.86,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1360667642",
+        "checkedAt": "2026-12-26",
+        "seats": 149,
+        "totalSeats": 612
       },
       {
         "election": "1932 French legislative election",
-        "date": "1932",
+        "date": "1932-05-01",
         "votes": 1964384,
         "voteShare": 20.51,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1317847501",
+        "checkedAt": "2026-12-26",
+        "seats": 129,
+        "totalSeats": 605
       },
       {
         "election": "1928 French legislative election",
-        "date": "1928",
+        "date": "1928-04-22",
         "votes": 1708972,
         "voteShare": 18.05,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1334995142",
+        "checkedAt": "2026-12-26",
+        "seats": 99,
+        "totalSeats": 602
       },
       {
         "election": "1924 French legislative election",
-        "date": "1924",
+        "date": "1924-05-11",
         "votes": 1814000,
         "voteShare": 20.1,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1317844327",
+        "checkedAt": "2026-12-26",
+        "seats": 104,
+        "totalSeats": 574
       },
       {
         "election": "1919 French legislative election",
-        "date": "1919",
+        "date": "1919-11-16",
         "votes": 1728663,
         "voteShare": 21.22,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1377815746",
+        "checkedAt": "2026-12-26",
+        "seats": 67,
+        "totalSeats": 616
       },
       {
         "election": "1914 French legislative election",
-        "date": "1914",
+        "date": "1914-04-26",
         "votes": 1413044,
         "voteShare": 16.76,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1318183021",
+        "checkedAt": "2026-12-26",
+        "seats": 103,
+        "totalSeats": 592
       },
       {
         "election": "1910 French legislative election",
-        "date": "1910",
+        "date": "1910-04-24",
         "votes": 1110561,
         "voteShare": 13.15,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1344352838",
+        "checkedAt": "2026-12-26",
+        "seats": 75,
+        "totalSeats": 587
       },
       {
         "election": "1906 French legislative election",
-        "date": "1906",
+        "date": "1906-05-06",
         "votes": 877221,
         "voteShare": 9.95,
-        "source": "https://en.wikipedia.org/w/index.php?oldid=1389035380",
-        "checkedAt": "2026-12-24"
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1338969949",
+        "checkedAt": "2026-12-26",
+        "seats": 54,
+        "totalSeats": 585
       }
     ],
     "historicalEvents": [
@@ -146628,21 +147303,23 @@
     "id": "fr-soc",
     "country": "FR",
     "regions": [],
-    "nativeName": "Groupe socialiste au Sénat",
+    "nativeName": "Groupe socialiste, écologiste et républicain",
     "englishName": "Socialist group in the Senate",
-    "abbreviation": "SOC",
+    "abbreviation": "SER",
     "aliases": [
-      "Socialist Group in the Senate of France"
+      "Socialist Group in the Senate of France",
+      "Groupe socialiste au Sénat",
+      "SOC"
     ],
     "formerNames": [],
     "color": "#E3265B",
-    "status": "uncertain",
+    "status": "active",
     "manualSelectable": true,
     "founded": "1959",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
-    "leader": "Olivier Faure",
-    "leaderAsOf": "2026-10-07",
+    "verifiedAt": "2026-12-26",
+    "leader": "Patrick Kanner (president)",
+    "leaderAsOf": "2026-12-26",
     "ideologies": [
       "Social democracy",
       "Socialism"
@@ -146674,12 +147351,26 @@
         "label": "Party website · address",
         "url": "https://www.senateurs-socialistes.fr/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Sénat · group presidents and totals including affiliated and attached members",
+        "url": "https://www.senat.fr/senateurs/grp.html",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre-left to left",
     "website": "https://www.senateurs-socialistes.fr/",
     "headquarters": [
       "Paris"
+    ],
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "Senate",
+        "seats": 62,
+        "checkedAt": "2026-12-26",
+        "url": "https://www.senat.fr/senateurs/grp.html"
+      }
     ]
   },
   {
@@ -146816,11 +147507,13 @@
     "id": "fr-socialists",
     "country": "FR",
     "regions": [],
-    "nativeName": "Socialistes",
+    "nativeName": "Socialistes et apparentés",
     "englishName": "Socialists",
-    "abbreviation": "PS",
+    "abbreviation": "SOC",
     "aliases": [
-      "Socialist, Radical, Citizen and Miscellaneous Left"
+      "Socialist, Radical, Citizen and Miscellaneous Left",
+      "Socialistes",
+      "PS"
     ],
     "formerNames": [],
     "color": "#CC0000",
@@ -146828,9 +147521,9 @@
     "manualSelectable": true,
     "founded": "1958",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
-    "leader": "Boris Vallaud",
-    "leaderAsOf": "2026-10-23",
+    "verifiedAt": "2026-12-26",
+    "leader": "Boris Vallaud (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "Social democracy",
       "Environmentalism",
@@ -146863,27 +147556,50 @@
         "label": "Party website · address",
         "url": "https://parti-socialiste.fr/vie-parlementaire/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
     "position": "centre-left to left",
     "website": "https://parti-socialiste.fr/vie-parlementaire/",
     "headquarters": [
       "Paris"
+    ],
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 67,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
     ]
   },
   {
     "id": "fr-ssdac",
     "country": "FR",
-    "regions": [],
-    "nativeName": "Seine-Saint-Denis at Heart!",
+    "regions": [
+      "FR-IDF"
+    ],
+    "nativeName": "La Seine-Saint-Denis au Cœur",
     "englishName": "Seine-Saint-Denis at Heart!",
     "abbreviation": "SSDAC",
-    "aliases": [],
+    "aliases": [
+      "Seine-Saint-Denis at Heart!"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Aly Diouara",
     "ideologies": [
       "Localism"
@@ -146896,7 +147612,23 @@
         "label": "English Wikipedia contributors · List of political parties in France (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392510644",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "La Seine-Saint-Denis au Cœur · movement and municipal campaign",
+        "url": "https://93aucoeur.fr/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Association register · W931024097 via La Gazette France",
+        "url": "https://associations.lagazettefrance.fr/association/la-seine-saint-denis-au-coeur-w931024097",
+        "checkedAt": "2026-12-26"
       }
+    ],
+    "website": "https://93aucoeur.fr/",
+    "notes": "Local movement in Seine-Saint-Denis. The map shows the wider Île-de-France region.",
+    "founded": "2020-11-18",
+    "headquarters": [
+      "La Courneuve"
     ]
   },
   {
@@ -146915,9 +147647,9 @@
     "manualSelectable": true,
     "founded": "2017-06-27",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
-    "leader": "Jean-Paul Mattei",
-    "leaderAsOf": "2026-11-17",
+    "verifiedAt": "2026-12-26",
+    "leader": "Marc Fesneau (president)",
+    "leaderAsOf": "2026-12-10",
     "ideologies": [
       "Liberalism"
     ],
@@ -146943,9 +147675,29 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · position",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=242627664",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "position": "centre"
+    "position": "centre",
+    "abbreviation": "Dem",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 37,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
+    ]
   },
   {
     "id": "fr-the-french-dissent",
@@ -147195,16 +147947,18 @@
     "id": "fr-udr",
     "country": "FR",
     "regions": [],
-    "nativeName": "UDR",
+    "nativeName": "Groupe Union des droites pour la République",
     "englishName": "UDR group",
-    "aliases": [],
+    "aliases": [
+      "UDR"
+    ],
     "formerNames": [],
     "color": "#004B8F",
     "status": "active",
     "manualSelectable": true,
     "founded": "2024-07-18",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Right-libertarianism",
       "Libertarianism"
@@ -147232,10 +147986,30 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · leader",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=241831101",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Assemblée nationale · group totals including affiliated members",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors (CC BY-SA 4.0) · XVIIe législature, group presidents, 10 December 2026",
+        "url": "https://fr.wikipedia.org/wiki/XVIIe_l%C3%A9gislature_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "leader": "Éric Ciotti",
-    "leaderAsOf": "2026-12-25"
+    "leader": "Éric Ciotti (president)",
+    "leaderAsOf": "2026-12-10",
+    "abbreviation": "UDR",
+    "distinctOrganization": true,
+    "parliamentaryRepresentation": [
+      {
+        "chamber": "National Assembly",
+        "seats": 17,
+        "checkedAt": "2026-12-26",
+        "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif"
+      }
+    ]
   },
   {
     "id": "fr-udsr",
@@ -405151,6 +405925,814 @@
         "seats": 16,
         "checkedAt": "2026-12-26",
         "url": "https://www.val.se/download/18.7faaad3f1a0b0c300e41900/1791381756787/mandatfordelning-jamforelser-mellan-2022-och-2026.xlsx"
+      }
+    ]
+  },
+  {
+    "id": "fr-mrp",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Mouvement républicain populaire",
+    "englishName": "Popular Republican Movement",
+    "abbreviation": "MRP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#A0CBE8",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1944-11-25",
+    "dissolved": "1967-09-13",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Christian democracy",
+      "Pro-Europeanism"
+    ],
+    "position": "centre to centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Centre démocrate"
+    ],
+    "qid": "Q1236315",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Popular_Republican_Movement"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388983714",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "1962 French legislative election",
+        "date": "1962-11-18",
+        "votes": 1665695,
+        "voteShare": 9.09,
+        "seats": 36,
+        "totalSeats": 465,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384633067",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1956 French legislative election",
+        "date": "1956-01-02",
+        "votes": 2366321,
+        "voteShare": 11.11,
+        "seats": 71,
+        "totalSeats": 544,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1381303870",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1951 French legislative election",
+        "date": "1951-06-17",
+        "votes": 2369788,
+        "voteShare": 12.39,
+        "seats": 82,
+        "totalSeats": 544,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1354885361",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "November 1946 French legislative election",
+        "date": "1946-11-10",
+        "votes": 5058307,
+        "voteShare": 26.34,
+        "seats": 158,
+        "totalSeats": 544,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384065169",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "June 1946 French legislative election",
+        "date": "1946-06-02",
+        "votes": 5589059,
+        "voteShare": 28.11,
+        "seats": 160,
+        "totalSeats": 522,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1295153013",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1945 French legislative election",
+        "date": "1945-10-21",
+        "votes": 4780338,
+        "voteShare": 24.91,
+        "seats": 141,
+        "totalSeats": 522,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1295024588",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-cd-1966",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Centre démocrate",
+    "englishName": "Democratic Centre",
+    "abbreviation": "CD",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#70C4EE",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1966",
+    "dissolved": "1976",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Christian democracy"
+    ],
+    "position": "centre",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Centre des démocrates sociaux"
+    ],
+    "qid": "Q2037506",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Centre_(France)"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388993887",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "1967 French legislative election",
+        "date": "1967-03-05",
+        "votes": 2864272,
+        "voteShare": 12.79,
+        "seats": 42,
+        "totalSeats": 487,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1384633175",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-cnrs",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Centre national des républicains sociaux",
+    "englishName": "National Centre of Social Republicans",
+    "abbreviation": "CNRS",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#28569B",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1954-06-17",
+    "dissolved": "1958-10-01",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Gaullism",
+      "Conservatism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Union pour la nouvelle République"
+    ],
+    "qid": "Q2239200",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/National_Centre_of_Social_Republicans"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389015792",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-unr",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Union pour la nouvelle République",
+    "englishName": "Union for the New Republic",
+    "abbreviation": "UNR",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#1644AB",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1958-10-01",
+    "dissolved": "1967-11-26",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Gaullism",
+      "Dirigisme",
+      "Social conservatism",
+      "Conservatism"
+    ],
+    "position": "right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Union des démocrates pour la République"
+    ],
+    "qid": "Q7223378",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Union_for_the_New_Republic"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389001271",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-udt",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Union démocratique du travail",
+    "englishName": "Democratic Union of Labour",
+    "abbreviation": "UDT",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#4873AF",
+    "status": "merged",
+    "manualSelectable": true,
+    "founded": "1959-04-14",
+    "dissolved": "1962-11-10",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Left-wing Gaullism",
+      "Labourism",
+      "Socialism"
+    ],
+    "position": "centre to centre-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Union pour la nouvelle République"
+    ],
+    "qid": "Q2680115",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Democratic_Union_of_Labour"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026613",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-udr-1967",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Union des démocrates pour la République",
+    "englishName": "Union of Democrats for the Republic",
+    "abbreviation": "UDR",
+    "aliases": [],
+    "formerNames": [
+      "Union pour la défense de la République"
+    ],
+    "color": "#FF8400",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1967-11-26",
+    "dissolved": "1976-12-05",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Gaullism",
+      "Conservatism",
+      "Pro-Europeanism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Rassemblement pour la République"
+    ],
+    "qid": "Q1904825",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Union_of_Democrats_for_the_Republic"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390344389",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-ri",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Républicains indépendants",
+    "englishName": "Independent Republicans",
+    "abbreviation": "RI",
+    "aliases": [
+      "Fédération nationale des républicains indépendants",
+      "FNRI"
+    ],
+    "formerNames": [],
+    "color": "#132651",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1962-12-06",
+    "dissolved": "1977-05-20",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Liberal conservatism",
+      "Pro-Europeanism",
+      "Conservatism"
+    ],
+    "position": "centre-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Parti républicain"
+    ],
+    "qid": "Q2300622",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Independent_Republicans"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388990793",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-udca",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Union de défense des commerçants et artisans",
+    "englishName": "Union for the Defense of Tradesmen and Artisans",
+    "abbreviation": "UDCA",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#685639",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1953-11-29",
+    "dissolved": "1962",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Poujadism",
+      "Right-wing populism",
+      "Populism"
+    ],
+    "position": "right to far-right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q28154294",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Union_for_the_Defense_of_Tradesmen_and_Artisans"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389023854",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "1956 French legislative election",
+        "date": "1956-01-02",
+        "votes": 2483813,
+        "voteShare": 11.66,
+        "seats": 51,
+        "totalSeats": 544,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1381303870",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-usr",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Union socialiste républicaine",
+    "englishName": "Socialist Republican Union",
+    "abbreviation": "USR",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#DA6699",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1935-12-05",
+    "dissolved": "1940-07-10",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Democratic socialism",
+      "Neosocialism",
+      "Social democracy",
+      "Socialism"
+    ],
+    "position": "centre-left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q3550479",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Socialist_Republican_Union"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389006489",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "1936 French legislative election",
+        "date": "1936-04-26",
+        "votes": 748600,
+        "voteShare": 7.6,
+        "seats": 29,
+        "totalSeats": 612,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1360667642",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-federation-republicaine",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Fédération républicaine",
+    "englishName": "Republican Federation",
+    "abbreviation": "FR",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#374C8E",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1903-11-01",
+    "dissolved": "1945",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Liberal conservatism",
+      "Conservatism",
+      "Republicanism"
+    ],
+    "position": "centre-right to right",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q179456",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Republican_Federation"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388999654",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "results": [
+      {
+        "election": "1914 French legislative election",
+        "date": "1914-04-26",
+        "votes": 1588075,
+        "voteShare": 18.84,
+        "seats": 96,
+        "totalSeats": 592,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1318183021",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1906 French legislative election",
+        "date": "1906-05-06",
+        "votes": 1238048,
+        "voteShare": 14.05,
+        "seats": 66,
+        "totalSeats": 585,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1338969949",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-cartel",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Cartel des gauches",
+    "englishName": "Cartel des Gauches",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#FFB5CB",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1924",
+    "dissolved": "1934",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Radicalism",
+      "Socialism",
+      "Anti-clericalism"
+    ],
+    "position": "centre-left to left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "successors": [
+      "Front populaire"
+    ],
+    "qid": "Q2940552",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Cartel_des_Gauches"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1390313397",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-front-populaire-1936",
+    "country": "FR",
+    "regions": [],
+    "nativeName": "Front populaire",
+    "englishName": "Popular Front",
+    "abbreviation": "FP",
+    "aliases": [],
+    "formerNames": [],
+    "color": "#E53232",
+    "status": "defunct",
+    "manualSelectable": true,
+    "founded": "1936",
+    "dissolved": "1938",
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "ideologies": [
+      "Anti-fascism"
+    ],
+    "position": "left",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "qid": "Q1422284",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Popular_Front_(France)"
+    ],
+    "sources": [
+      {
+        "label": "English Wikipedia contributors · historical profile (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393334406",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "coalition": {
+      "year": 1936,
+      "members": [
+        "fr-sfio",
+        "fr-pcf",
+        "epm-fr-rad",
+        "fr-usr"
+      ],
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393334406"
+    }
+  },
+  {
+    "id": "fr-nazione",
+    "country": "FR",
+    "regions": [
+      "FR-COR"
+    ],
+    "status": "active",
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Nazione",
+    "englishName": "Nation",
+    "founded": "2024-01-28",
+    "ideologies": [
+      "Corsican independence",
+      "Nationalism",
+      "Separatism"
+    ],
+    "predecessors": [
+      "Corsica Libera",
+      "Patriotti"
+    ],
+    "sources": [
+      {
+        "label": "Alta Frequenza · Corsica Libera and Patriotti join Nazione",
+        "url": "https://www.alta-frequenza.corsica/actu/nazione_nouvelle_structure_independantiste_dans_laquelle_se_fondent_corsica_libera_et_patriotti_s_est_lancee_118774",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Corse Net Infos · 2026 response to the autonomy proposal",
+        "url": "https://www.corsenetinfos.corsica/Autonomie-Apres-le-rejet-du-Senat-Nazione-appelle-a-tourner-la-page-de-Beauvau_a93415.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-mossa-palatina",
+    "country": "FR",
+    "regions": [
+      "FR-COR"
+    ],
+    "status": "active",
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Mossa Palatina",
+    "englishName": "Palatine Movement",
+    "founded": "2024-03-09",
+    "position": "far-right",
+    "ideologies": [
+      "Corsican nationalism",
+      "Autonomism",
+      "Identitarianism",
+      "Nationalism"
+    ],
+    "leader": "Nicolas Battini",
+    "leaderAsOf": "2026-09-04",
+    "headquarters": [
+      "Ajaccio"
+    ],
+    "website": "https://www.mossapalatina.fr/",
+    "sources": [
+      {
+        "label": "Mossa Palatina · statutes",
+        "url": "https://www.mossapalatina.fr/i-statuti/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Mossa Palatina · registered office",
+        "url": "https://www.mossapalatina.fr/mentions-legales/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Corse Net Infos · founding meeting",
+        "url": "https://www.corsenetinfos.corsica/A-Ajaccio-Palatinu-lance-son-parti_a76823.html",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Le Monde · leadership and position",
+        "url": "https://www.lemonde.fr/politique/article/2026/09/04/les-relations-dangereuses-de-la-droite-corse-avec-l-extreme-droite_6765791_823448.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-oui-pays-catalan",
+    "country": "FR",
+    "regions": [
+      "FR-66"
+    ],
+    "status": "active",
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Oui au Pays Catalan",
+    "englishName": "Yes to the Catalan Country",
+    "founded": "2016",
+    "ideologies": [
+      "Regionalism",
+      "Progressivism"
+    ],
+    "website": "https://ouiaupayscatalan.com/",
+    "leader": "Jordi Vera (coordinator)",
+    "leaderAsOf": "2026-06-22",
+    "notes": "Advocates a single territorial authority for Pyrénées-Orientales.",
+    "sources": [
+      {
+        "label": "Oui au Pays Catalan · values and territory",
+        "url": "https://ouiaupayscatalan.com/charte-de-valeurs/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Le Journal Catalan · first anniversary",
+        "url": "https://www.le-journal-catalan.com/oui-au-pays-catalan-dresse-son-premier-bilan-apres-un-an-dexistence/44119/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Le Monde · coordinator and 2026 campaign",
+        "url": "https://www.lemonde.fr/politique/article/2026/06/22/les-pyrenees-orientales-lancent-une-consultation-pour-changer-le-nom-du-departement_6708079_823448.html",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-abertzaleen-batasuna",
+    "country": "FR",
+    "regions": [
+      "FR-64"
+    ],
+    "status": "defunct",
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Abertzaleen Batasuna",
+    "englishName": "Union of Patriots",
+    "abbreviation": "AB",
+    "aliases": [
+      "Union des patriotes"
+    ],
+    "manualSelectable": true,
+    "founded": "1988",
+    "dissolved": "2022",
+    "position": "centre-left to left",
+    "ideologies": [
+      "Basque nationalism",
+      "Nationalism"
+    ],
+    "historicalEvents": [
+      "Formed as an electoral coalition in 1988 and became a political movement in 1997.",
+      "Helped establish Euskal Herria Bai in 2007 and dissolved in 2022."
+    ],
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Abertzaleen_Batasuna"
+    ],
+    "sources": [
+      {
+        "label": "Mediabask · founding and voluntary dissolution",
+        "url": "https://www.mediabask.eus/es/info_mbsk/amp/20221122/abertzaleen-batasuna-s-auto-dissout",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors · Abertzaleen Batasuna (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/Abertzaleen_Batasuna",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "fr-sabaudia-mrs",
+    "country": "FR",
+    "regions": [
+      "FR-ARA"
+    ],
+    "status": "active",
+    "quality": "curated",
+    "verifiedAt": "2026-12-26",
+    "internationalAffiliations": [],
+    "europeanAffiliations": [],
+    "nativeName": "Sabaudia – Mouvement Région Savoie",
+    "englishName": "Sabaudia – Savoy Region Movement",
+    "abbreviation": "MRS",
+    "aliases": [
+      "Mouvement Région Savoie",
+      "Sabaudia-MRS"
+    ],
+    "founded": "1972",
+    "headquarters": [
+      "Annecy"
+    ],
+    "leader": "Laurent Blondaz (president)",
+    "leaderAsOf": "2025-11-28",
+    "ideologies": [
+      "Regionalism",
+      "Autonomism"
+    ],
+    "website": "https://sabaudia-mrs.org/",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Sabaudia_-_Mouvement_R%C3%A9gion_Savoie"
+    ],
+    "notes": "Advocates autonomy for Savoie and Haute-Savoie. The map shows the wider Auvergne-Rhône-Alpes region.",
+    "sources": [
+      {
+        "label": "Sabaudia-MRS · 2026 general assembly",
+        "url": "https://sabaudia-mrs.org/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Sabaudia-MRS · president and Haute-Savoie candidacy",
+        "url": "https://sabaudia-mrs.org/index.php/2025/11/28/1753/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "French Wikipedia contributors · Sabaudia (CC BY-SA 4.0)",
+        "url": "https://fr.wikipedia.org/wiki/Sabaudia_-_Mouvement_R%C3%A9gion_Savoie",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
