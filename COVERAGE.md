@@ -1,5 +1,41 @@
 # Party data coverage
 
+## International sources and remaining gaps, 26 December 2026
+
+The catalog covers 232 internationals and 5,584 party–international pairs. Of these, 5,246 have a roster entry or a sourced observation. This includes negative evidence and reports of contact. The remaining 338 have only a label. The [coverage report script](scripts/international-coverage.mjs) lists the affected party IDs for each organization.
+
+| Original 869 labels after the second review | Pairs |
+| --- | ---: |
+| Membership, associate, observer, affiliate or former status, including historical records | 48 |
+| Directory or other listing without a precise grade | 164 |
+| Attendance, representation, signature, cooperation or informal contact | 71 |
+| Lineage or alignment | 11 |
+| Individual or indirect connection | 58 |
+| Historical evidence of non-membership | 1 |
+| Inconclusive | 178 |
+| Label only | 338 |
+
+The four-agent review added observations for 63 of 401 labels. Three describe proposals only. Of the 207 previously inconclusive cases, 32 now have more specific evidence. One additional tentative delegation from the original documented roster also has a stronger source. Six newly linked pairs include the Québec party with observer rights and the Armenian party that signed the S&D memorandum. The corresponding records for other parties remain separate.
+
+The [Turkish account of Saadet’s speech](https://www.milligazete.com.tr/saadet-partisi-icappa-katildi) and the [ICAPP conference roster](http://www.theicapp.org/upload/icapp_new/content/16058513101.pdf) document specific events. The [Sofia Declaration](https://fvd.nl/international/the-sofia-declaration) establishes signatures. The [Nepal Liberal Party announcement](https://liberal.org.np/?p=602) describes associate status. The [evidence file](data/ideology-evidence.json) keeps replaced source records in `previousObservation`. The designation applies to the event or status described in each note. A party can have documented contact while its membership remains unknown.
+
+The largest inconclusive groups are ICAPP (68), Global Greens (30) and Patriots Network (23). Global Greens (34) and the World League for Freedom and Democracy (27) have the most label-only cases. Some conference documents were inaccessible. Regional directories alone do not establish global membership.
+
+Fifteen profiles still lack a defensible founding year. Eight [profile notes](data/internationals.json) now include additional chronology. For example, [Rizospastis reported a Balkan meeting in 1999](https://www.rizospastis.gr/story.do?id=3773548), without identifying it as the first.
+
+### Other seven founding-year cases
+
+| Profile | What the sources date |
+| --- | --- |
+| Nordic Council Social Democrats and Conservatives | A [Finnish council guide](https://norden.diva-portal.org/smash/get/diva2%3A702424/FULLTEXT01.pdf#page=20) dates the right to form party groups to 1973. The [Swedish delegation](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/framstallning-redogorelse/redog-1982836_g6046/html/) records the first allocation of offices by group strength at the 30th session. Neither dates either group’s formation. |
+| Middle East, Eastern Mediterranean and Persian Gulf meeting | The [Greek report of 26 November 2017](https://www.rizospastis.gr/story.do?id=9615817) covers the wider Mediterranean. Continuity with the narrower 2026 meeting remains unclear. |
+| Socialismo o Barbarie | An [issue from April 2004](https://izquierdaweb.com/publicaciones-socialismo-o-barbarie-16/) carries the name. A [proposal later that year](https://www.socialismoobarbarie.org/?p=4070) does not identify a constituent meeting. |
+| Maoist Road | The [publication archive](https://bannedthought.net/International/MaoistRoad/) dates the journal’s debut to 2011. The coordination may have a separate history. |
+| Pathfinder tendency | The [British newspaper archive](https://www.marxists.org/history/etol/newspape/socialist-action-uk-last/index.htm) documents a national split in 1988. The international tendency developed across several parties. |
+| Axis of Resistance | [Chatham House](https://www.chathamhouse.org/sites/default/files/2025-03/2025-03-06-shape-shifting-axis-resistance-mansour-shakeri-haid.pdf#page=11) traces an evolving network. The dates of its earliest bilateral ties and the name’s first use describe different milestones. |
+
+The earlier totals below describe the preceding review.
+
 ## International affiliation follow-up, 26 December 2026
 
 All 232 international profiles now have a catalog connection. The [directory](docs/party-database.md#check-an-international-affiliation) covers 5,578 pairs, including 5,177 with some evidence and 401 supported only by a label. A documented connection can be a meeting, a public statement or a shared leader. It does not necessarily mean membership.

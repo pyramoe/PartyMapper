@@ -76,7 +76,7 @@ test('the follow-up review preserves the original 869 cases and qualifies the ev
     }
   }
   assert.equal(reviewed + missing, 869);
-  assert.ok(reviewed >= 468);
+  assert.ok(reviewed >= 531);
   assert.deepEqual(byKey.get('si/gp-ps').evidence, ['Indirect']);
   assert.deepEqual(byKey.get('icapp/af-jamiat').evidence, ['Uncertain']);
   assert.deepEqual(byKey.get('odca/pa-alianza').relationship, ['member']);
@@ -95,4 +95,36 @@ test('each international has a catalog connection and a date or documented date 
   assert.ok(links.some(row => row.internationalId === 'sipdic' && row.party === 'cz-kdu-csl'));
   assert.ok(!links.some(row => row.internationalId === 'white-international' && row.party === 'cz-kdu-csl'));
   assert.deepEqual(links.find(row => row.internationalId === 'sipdic' && row.party === 'de-bvp').relationship, ['attendance']);
+});
+
+test('new sources qualify earlier labels without erasing the earlier evidence', () => {
+  const tie = (org, id) => links.find(row => row.internationalId === org && row.party === id).observations[0];
+  const revised = links.flatMap(row => row.observations.filter(item => item.previousObservation));
+  assert.ok(revised.length >= 33);
+  for (const item of revised) {
+    const prior = item.previousObservation;
+    assert.equal(prior.international, item.international.id);
+    assert.equal(prior.relationship, 'uncertain');
+    assert.ok(prior.url && prior.note && prior.checkedAt);
+    assert.notEqual(prior.url, item.url);
+  }
+  const delegate = tie('icapp', 'tr-sp');
+  assert.match(delegate.previousObservation.role, /Tentative/);
+  assert.equal(delegate.relationship, 'attendance');
+  assert.equal(delegate.period, 'historical');
+  assert.equal(tie('icapp', 'lb-hezbollah').previousObservation.role, 'Eligible to attend');
+  assert.equal(tie('esn', 'md-revival').relationship, 'signatory');
+  assert.equal(tie('ialp', 'np-nlp').relationship, 'associate');
+  assert.equal(tie('fpva', 'pe-pvp').relationship, 'non-member');
+  assert.equal(tie('fpva', 'ca-qc-climat').relationship, 'observer');
+  assert.equal(tie('gg', 'ca-pvq').relationship, 'alignment');
+});
+
+test('dated preparatory events stay distinct from founding years', () => {
+  for (const [id, year] of [['balkan-meeting', 1999], ['pan-african-left', 2023], ['win', 2009]]) {
+    const org = registry.find(entry => entry.id === id);
+    assert.ok(org.foundingNote.includes(String(year)));
+    assert.ok(org.sources.length >= 2);
+    assert.notEqual(org.founded, String(year));
+  }
 });

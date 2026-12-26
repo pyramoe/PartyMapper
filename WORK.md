@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Second international source review, 26 December 2026
+
+Added 102 sourced observations across 96 previously flagged pairs and six additional connections. Preserved all 33 superseded observations and the original review. Checked local-language coverage, party statements, participant lists and conference minutes. Kept historical events, charter alignment, signatories, individual representatives and indirect links distinct from admission. Added ten sources for eight founding histories. [Coverage and unresolved cases](COVERAGE.md#international-sources-and-remaining-gaps-26-december-2026) records the remaining 338 unsupported labels, 178 inconclusive cases and 15 undated profiles.
+
+Extended the international history tests to check the retained evidence, specific status distinctions and the difference between dated events and founding years.
+
 ## International affiliation follow-up, 26 December 2026
 
 Reviewed the 869 label-only pairs and added evidence to 468. The directory preserves the earlier review in each follow-up observation. The profile now distinguishes uncertain, indirect and historical evidence. The coverage script reports uncertain and indirect party IDs separately. The [coverage breakdown](COVERAGE.md#international-affiliation-follow-up-26-december-2026) records remaining gaps and source limitations.
