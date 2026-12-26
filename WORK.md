@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Oman and the Arabian Gulf, 26 December 2026
+
+Moved the four existing Omani records with cross-border coverage to the transnational catalog and retained their saved IDs. Added the Arab Action Party in Oman and Kuwait’s People’s Union Party. The combined catalog gained 16 selectable historical records across five countries. The transnational loader now carries shared aliases into country searches. Tests check the full country matrix, historical status, automatic fill exclusion, Arabic and English searches, and shared local artwork.
+
+The [coverage notes](COVERAGE.md#oman-and-the-arabian-gulf-26-december-2026) distinguish program territory from documented organizations and record the missing PRM emblem, publication marks, rights gaps and uncertain dates. Refreshed the combined catalog report. The main import preview found no published changes.
+
+All 306 Node tests passed. Two complete runs of the nine browser suites passed with remote requests blocked. An additional browser check picked 25 Gulf entries and verified saved country choices after reload. Visual review found that the old Bahraini National Liberation Front JPEG showed a generic red star. Kept it in the source history only. The final Pages bundle contains 19 data files and 16,318 referenced images.
+
 ## Optional organization hierarchy, 26 December 2026
 
 Added **Show hierarchy** to the picker’s **Sort & filter** controls in **Election result** order and to **Parliament → Organizations**. The shared checkbox starts on. The browser remembers the setting separately from maps. If browser storage is unavailable, the choice lasts for the session. Flat mode ranks individual picker rows, limits searches to matches and lists each linked organization once in Parliament. Switching back restores collapsed groups.

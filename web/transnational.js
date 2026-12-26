@@ -196,7 +196,7 @@ export function transnationalRecords(groups, bundled) {
         website: local.website || prior?.website || metadata.website,
         wikipedia: local.wikipedia || prior?.wikipedia || metadata.wikipedia,
         ideologies: [...new Set([...(metadata.ideologies ?? []), ...(prior?.ideologies ?? []), ...(local.ideologies ?? [])])],
-        aliases: [...new Set([...(prior?.aliases ?? []), ...(local.aliases ?? []), name])],
+        aliases: [...new Set([...(metadata.aliases ?? []), ...(prior?.aliases ?? []), ...(local.aliases ?? []), name])],
         transnationalId: `transnational:${id}`,
         transnationalName: name,
         sharedLogoId: logoId ?? null,

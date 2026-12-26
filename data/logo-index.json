@@ -15689,17 +15689,33 @@
     "logoVariants": []
   },
   "bh-nlfb": {
-    "logo": "/data/logos/d529a3adf983718b1b3763130eb4a8a071f5095cd883c2850443e77c3f8192f0.jpg",
-    "sha256": "d529a3adf983718b1b3763130eb4a8a071f5095cd883c2850443e77c3f8192f0",
-    "format": "jpg",
+    "logo": "/data/logos/adbe08bbc91aa650210b29121550723a7b83d0cb2d200e166da40239f70b49be.png",
+    "sha256": "adbe08bbc91aa650210b29121550723a7b83d0cb2d200e166da40239f70b49be",
+    "format": "png",
     "sanitized": false,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_National_Liberation_Front_-_Bahrain.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Logo_of_the_National_Liberation_Front_-_Bahrain.svg/1280px-Logo_of_the_National_Liberation_Front_-_Bahrain.svg.png",
     "author": "Aldanimarki",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "evidence": "Wikimedia official party logo",
-    "acquiredAt": "2026-12-08T15:35:31.657Z",
-    "logoVariants": []
+    "evidence": "Commons rendering of Aldanimarki’s adaptation of the front’s 30th anniversary membership pin. The source SVG contains embedded raster images.",
+    "acquiredAt": "2026-12-26T15:09:41.146Z",
+    "logoVariants": [],
+    "pinned": true,
+    "previousArtwork": {
+      "logo": "/data/logos/d529a3adf983718b1b3763130eb4a8a071f5095cd883c2850443e77c3f8192f0.jpg",
+      "sha256": "d529a3adf983718b1b3763130eb4a8a071f5095cd883c2850443e77c3f8192f0",
+      "format": "jpg",
+      "sanitized": false,
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_National_Liberation_Front_-_Bahrain.svg",
+      "author": "Aldanimarki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "evidence": "Wikimedia official party logo",
+      "acquiredAt": "2026-12-08T15:35:31.657Z",
+      "logoVariants": [],
+      "reason": "Generic red star. The earlier file does not match the cited front emblem."
+    }
   },
   "bh-org-63": {
     "logo": "/data/logos/4ba5c86a8590a260f8e5acd412aff745c47ccd12441bd9cf2f8c96b97f311017.svg",
@@ -15726,6 +15742,21 @@
     "evidence": "Wikimedia official party logo",
     "acquiredAt": "2026-12-08T15:35:31.657Z",
     "logoVariants": []
+  },
+  "bh-popular-front-for-the-liberation-of-bahrain": {
+    "logo": "/data/logos/ba4cdc9f255714e397bac57fb702e291fb92b068b94df09e2f5a07a18ef5a6de.png",
+    "sha256": "ba4cdc9f255714e397bac57fb702e291fb92b068b94df09e2f5a07a18ef5a6de",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/5833",
+    "assetUrl": "https://humanities-collections.exeter.ac.uk/dame/files/original/1e891c7c51b8d71bc78dc5f25ff2d0f8436f2db9.pdf#page=1",
+    "author": "Popular Front in Bahrain",
+    "license": "Historical publication artwork · no reuse license stated",
+    "licenseUrl": null,
+    "evidence": "Boxed Arabic publisher’s mark from the front’s March 1976 pamphlet The Events of August and the Regime Crisis in Bahrain, cover. University of Exeter Digital Archive of the Middle East. No separate emblem verified.",
+    "acquiredAt": "2026-12-26T15:05:49.240Z",
+    "logoVariants": [],
+    "pinned": true
   },
   "bh-waad": {
     "logo": "/data/logos/35a41b0ced27e5cc83d721f4f8473748c5a6f7170a7d28f21cd022db5688b2e1.png",
@@ -167821,7 +167852,24 @@
     "licenseUrl": null,
     "evidence": "Wikimedia official party logo",
     "acquiredAt": "2026-12-08T15:35:31.657Z",
-    "logoVariants": []
+    "logoVariants": [
+      {
+        "name": "Dove, wrench and pen (2011–2017)",
+        "src": "/data/logos/773d55862f8edccddc24c6b3bcb2ad4ce9b835a4d0f188444236fb8fa20eb446.png",
+        "source": "https://www.taqadomi.com/articles-ar/tlq-llwgw-ljdyd-llhrk-ltqdmy-lkwyty",
+        "sha256": "773d55862f8edccddc24c6b3bcb2ad4ce9b835a4d0f188444236fb8fa20eb446",
+        "format": "png",
+        "sanitized": false,
+        "license": "Published artwork · no reuse license stated",
+        "licenseUrl": null,
+        "acquiredAt": "2026-12-26T15:09:41.143Z",
+        "author": "People’s Union Party in Kuwait, reproduced by the Kuwaiti Progressive Movement",
+        "assetUrl": "https://cdn.prod.website-files.com/64999bd35a0710a072224d23/64bffee3580ea4700cbd9667_PicsArt_03-14-01.45.38-300x300.jpeg",
+        "originalSha256": "d95741f4b5f68d57ec2bc586212cef118bb49e0d6814fc8c44a44502d30c54cb",
+        "evidence": "Upper left emblem in the movement’s history of its logos. The dove, wrench and pen design was also used by the Kuwaiti Progressive Movement from 2011 to 2017.",
+        "pinned": true
+      }
+    ]
   },
   "kw-nda": {
     "logo": "/data/logos/0342445c962b097d409e5ff775a9c4ee24883d09d4bebf409dcce8f63073fa45.png",
@@ -167874,6 +167922,22 @@
     "evidence": "Wikimedia official party logo",
     "acquiredAt": "2026-12-08T15:35:31.657Z",
     "logoVariants": []
+  },
+  "kw-pup": {
+    "logo": "/data/logos/773d55862f8edccddc24c6b3bcb2ad4ce9b835a4d0f188444236fb8fa20eb446.png",
+    "sha256": "773d55862f8edccddc24c6b3bcb2ad4ce9b835a4d0f188444236fb8fa20eb446",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://www.taqadomi.com/articles-ar/tlq-llwgw-ljdyd-llhrk-ltqdmy-lkwyty",
+    "assetUrl": "https://cdn.prod.website-files.com/64999bd35a0710a072224d23/64bffee3580ea4700cbd9667_PicsArt_03-14-01.45.38-300x300.jpeg",
+    "author": "People’s Union Party in Kuwait, reproduced by the Kuwaiti Progressive Movement",
+    "license": "Published artwork · no reuse license stated",
+    "licenseUrl": null,
+    "evidence": "Upper left emblem in the movement’s history of its logos. The dove, wrench and pen design was also used by the Kuwaiti Progressive Movement from 2011 to 2017.",
+    "acquiredAt": "2026-12-26T15:09:41.143Z",
+    "originalSha256": "d95741f4b5f68d57ec2bc586212cef118bb49e0d6814fc8c44a44502d30c54cb",
+    "logoVariants": [],
+    "pinned": true
   },
   "kw-taalof": {
     "logo": "/data/logos/a715e78bb38141ca6e7a9c2293c91d6e5d127b33a4f3e4d8e60230a07ef63d8f.svg",
@@ -195739,19 +195803,51 @@
     "acquiredAt": "2026-12-07T23:16:18.107Z",
     "logoVariants": []
   },
-  "om-fld": {
-    "logo": "/data/logos/312c61128e71318eab688f58ef78068c2b89faa8ebb8f1acab995d99ba477df4.png",
-    "sha256": "312c61128e71318eab688f58ef78068c2b89faa8ebb8f1acab995d99ba477df4",
+  "om-aap": {
+    "logo": "/data/logos/80a8962b099f611084bcb1240f7079f0c764c34430465bd8860814046bc0dc97.png",
+    "sha256": "80a8962b099f611084bcb1240f7079f0c764c34430465bd8860814046bc0dc97",
     "format": "png",
     "sanitized": false,
+    "logoSource": "https://humanities-collections.exeter.ac.uk/dame/files/original/6d66c5c4ba166fefe311b9ad4a4ec52d5081cee6.pdf#page=18",
+    "assetUrl": "https://humanities-collections.exeter.ac.uk/dame/files/original/6d66c5c4ba166fefe311b9ad4a4ec52d5081cee6.pdf#page=18",
+    "author": "Al-Ittihad, National Union of Kuwaiti Students",
+    "license": "Historical publication artwork · no reuse license stated",
+    "licenseUrl": null,
+    "evidence": "Hand-lettered Arabic byline from the party program published in Al-Ittihad, March 1972, p. 35. University of Exeter Digital Archive of the Middle East. No separate party emblem verified.",
+    "acquiredAt": "2026-12-26T15:12:28.943Z",
+    "logoVariants": [],
+    "pinned": true
+  },
+  "om-fld": {
+    "logo": "/data/logos/bfc355998d38e0c683d9aed086c617ebd78b93b7ebc8f55211bcec68bbf2554f.svg",
+    "sha256": "bfc355998d38e0c683d9aed086c617ebd78b93b7ebc8f55211bcec68bbf2554f",
+    "format": "svg",
+    "sanitized": true,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dhofar_Liberation_Front.svg",
-    "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_the_Dhofar_Liberation_Front.svg/330px-Flag_of_the_Dhofar_Liberation_Front.svg.png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Flag_of_the_Dhofar_Liberation_Front.svg",
     "author": "MrPenguin20",
     "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-24T20:37:24.000Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons (PD-textlogo). Dhofar Liberation Front flag, also identified with the united Oman and Arab Gulf Front in 1971–72.",
+    "acquiredAt": "2026-12-26T15:02:54.957Z",
+    "originalSha256": "93b14c5347e221f1df6016ac573b7d6bf04af092d5f24f300f61da89da48ce5a",
+    "logoVariants": [
+      {
+        "name": "Dhofar flag (PNG)",
+        "src": "/data/logos/312c61128e71318eab688f58ef78068c2b89faa8ebb8f1acab995d99ba477df4.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dhofar_Liberation_Front.svg",
+        "sha256": "312c61128e71318eab688f58ef78068c2b89faa8ebb8f1acab995d99ba477df4",
+        "format": "png",
+        "sanitized": false,
+        "assetUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_the_Dhofar_Liberation_Front.svg/330px-Flag_of_the_Dhofar_Liberation_Front.svg.png",
+        "author": "MrPenguin20",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "evidence": "Wikipedia or Wikimedia Commons file",
+        "acquiredAt": "2026-12-24T20:37:24.000Z"
+      }
+    ],
+    "pinned": true
   },
   "om-house-of-busaid": {
     "logo": "/data/logos/80f1f37eeab93d1e29271632554123574eada421d2677d0aeabeb74d159ec74f.svg",
@@ -195766,6 +195862,21 @@
     "acquiredAt": "2026-12-14T16:17:51.537Z",
     "logoVariants": [],
     "institutionalEmblem": "/data/logos/80f1f37eeab93d1e29271632554123574eada421d2677d0aeabeb74d159ec74f.svg"
+  },
+  "om-ndfloag": {
+    "logo": "/data/logos/7492480861eaf51286942380b0f4623f44a0f9020d4bd493f86c80116101a467.png",
+    "sha256": "7492480861eaf51286942380b0f4623f44a0f9020d4bd493f86c80116101a467",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/4644",
+    "assetUrl": "https://humanities-collections.exeter.ac.uk/dame/files/original/2c33cd3e9ffbcc7e5de5a2aaa2b23ef44f1724f9.pdf#page=6",
+    "author": "National Democratic Front for the Liberation of Oman and the Arabian Gulf, reproduced in 9 June",
+    "license": "Historical publication artwork · no reuse license stated",
+    "licenseUrl": null,
+    "evidence": "Full Arabic nameplate heading the NDFLOAG first anniversary communiqué in 9 June, University of Exeter Digital Archive of the Middle East, PDF page 6. Grayscale extract. No separate emblem verified.",
+    "acquiredAt": "2026-12-26T15:05:49.235Z",
+    "logoVariants": [],
+    "pinned": true
   },
   "om-nonpartisan": {
     "logo": "/data/logos/80f1f37eeab93d1e29271632554123574eada421d2677d0aeabeb74d159ec74f.svg",
@@ -195808,21 +195919,84 @@
     "evidence": "Wikipedia or Wikimedia Commons file",
     "acquiredAt": "2026-12-24T15:10:00Z",
     "originalSha256": "3090328b7c3180588693eb89c83af254e2e05b8dc0f5d8833592a51ca745bc29",
-    "logoVariants": []
+    "logoVariants": [
+      {
+        "name": "Popular Front for the Liberation of Oman flag",
+        "src": "/data/logos/4850e4eaa3a8d5b1954d1e3693f53ce1644b070befe10e70d0bde1c316d773c1.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Popular_Front_for_the_Liberation_of_Oman.svg",
+        "sha256": "4850e4eaa3a8d5b1954d1e3693f53ce1644b070befe10e70d0bde1c316d773c1",
+        "format": "svg",
+        "sanitized": true,
+        "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Flag_of_the_Popular_Front_for_the_Liberation_of_Oman.svg",
+        "author": "Zscout370",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "evidence": "Wikimedia Commons flag of the Popular Front for the Liberation of Oman. Sanitized for static display.",
+        "acquiredAt": "2026-12-26T15:02:54.964Z",
+        "originalSha256": "19fee29ff198536e08246d58b8f7f14511c7c67a5273db3ed47eda99e30ce579"
+      }
+    ],
+    "pinned": true
   },
   "om-pfloag": {
-    "logo": "/data/logos/f727d537533081c6cfc906807677a5402b7627f4e33ca23ed7e34aa0e96ce003.png",
-    "sha256": "f727d537533081c6cfc906807677a5402b7627f4e33ca23ed7e34aa0e96ce003",
-    "format": "png",
-    "sanitized": false,
+    "logo": "/data/logos/52268c432b298fd00d90002794ae3db85c6f6e35710794a78667c3776592e915.svg",
+    "sha256": "52268c432b298fd00d90002794ae3db85c6f6e35710794a78667c3776592e915",
+    "format": "svg",
+    "sanitized": true,
     "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Popular_Front_for_the_Liberation_of_Oman_and_the_Arabian_Gulf.svg",
     "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Logo_of_the_Popular_Front_for_the_Liberation_of_Oman_and_the_Arabian_Gulf.svg",
-    "author": "<p>Popular Front for the Liberation of the Occupied Arabian Gulf (<b>PFLOAG</b>)\n</p>\n<b>Vectorization: </b> <a href=\"//commons.wikimedia.org/wiki/User:Mrmw\" title=\"User:Mrmw\">Mrmw</a>",
+    "author": "PFLOAG, vectorized by Mrmw",
     "license": "Public domain",
     "licenseUrl": null,
-    "evidence": "Wikipedia or Wikimedia Commons file",
-    "acquiredAt": "2026-12-25T01:30:00.000Z",
-    "logoVariants": []
+    "evidence": "Wikimedia Commons (PD-Yemen). Full emblem with the Arabic name of the Popular Front for the Liberation of Oman and the Arabian Gulf. Static SVG sanitization omits a blur effect.",
+    "acquiredAt": "2026-12-26T15:02:54.960Z",
+    "originalSha256": "c65fd5dd649053764e34949ec6d07c7a2ed0d212cecd107b6a503351df9f8cde",
+    "logoVariants": [
+      {
+        "name": "Front emblem (PNG)",
+        "src": "/data/logos/f727d537533081c6cfc906807677a5402b7627f4e33ca23ed7e34aa0e96ce003.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Popular_Front_for_the_Liberation_of_Oman_and_the_Arabian_Gulf.svg",
+        "sha256": "f727d537533081c6cfc906807677a5402b7627f4e33ca23ed7e34aa0e96ce003",
+        "format": "png",
+        "sanitized": false,
+        "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Logo_of_the_Popular_Front_for_the_Liberation_of_Oman_and_the_Arabian_Gulf.svg",
+        "author": "<p>Popular Front for the Liberation of the Occupied Arabian Gulf (<b>PFLOAG</b>)\n</p>\n<b>Vectorization: </b> <a href=\"//commons.wikimedia.org/wiki/User:Mrmw\" title=\"User:Mrmw\">Mrmw</a>",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "evidence": "Wikipedia or Wikimedia Commons file",
+        "acquiredAt": "2026-12-25T01:30:00.000Z"
+      },
+      {
+        "name": "Occupied Gulf front flag (1968–1971)",
+        "src": "/data/logos/bfc355998d38e0c683d9aed086c617ebd78b93b7ebc8f55211bcec68bbf2554f.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Popular_Front_for_the_Liberation_of_the_Occupied_Arabian_Gulf.svg",
+        "sha256": "bfc355998d38e0c683d9aed086c617ebd78b93b7ebc8f55211bcec68bbf2554f",
+        "format": "svg",
+        "sanitized": true,
+        "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Flag_of_the_Popular_Front_for_the_Liberation_of_the_Occupied_Arabian_Gulf.svg",
+        "author": "MrPenguin20",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "evidence": "Wikimedia Commons (PD-textlogo). Flag of the Popular Front for the Liberation of the Occupied Arabian Gulf, September 1968–1971.",
+        "acquiredAt": "2026-12-26T15:02:54.965Z",
+        "originalSha256": "dbe61960222052e0d8ca249eaeec63d16f0b0f579a5d7338d55209fb16deedf2"
+      },
+      {
+        "name": "Aden office seal (1971)",
+        "src": "/data/logos/a48e67981e69b4b6efb7e1247a21cb7a9d3ca14787b13226a71c90d7dbec7723.png",
+        "source": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/2762",
+        "sha256": "a48e67981e69b4b6efb7e1247a21cb7a9d3ca14787b13226a71c90d7dbec7723",
+        "format": "png",
+        "sanitized": false,
+        "assetUrl": "https://humanities-collections.exeter.ac.uk/dame/files/original/1fb2d4d2830072beab1e5244b701f6646075b851.pdf#page=1",
+        "author": "Popular Front for the Liberation of the Occupied Arabian Gulf, Aden office",
+        "license": "Historical document · no reuse license stated",
+        "licenseUrl": null,
+        "evidence": "Original circular seal bearing the pre-merger Arabic name and Aden office, stamped on the December 1971 founding conference statement of the united front. University of Exeter Digital Archive of the Middle East, page 1.",
+        "acquiredAt": "2026-12-26T15:09:56.430Z"
+      }
+    ],
+    "pinned": true
   },
   "pa-alianza": {
     "logo": "/data/logos/19d1c645432089929cc02c1dd3e5df9069031e29cdaa816e8028a9e272159dde.png",
@@ -214616,6 +214790,20 @@
     "evidence": "Official register or authority · published emblem",
     "acquiredAt": "2026-12-23T00:00:00.000Z",
     "logoVariants": []
+  },
+  "sa-cpsa": {
+    "logo": "/data/logos/0f2af7720ef3c00e886fbac32acbe55fa90f3f36ab26c804421c7686da9b57fc.png",
+    "sha256": "0f2af7720ef3c00e886fbac32acbe55fa90f3f36ab26c804421c7686da9b57fc",
+    "format": "png",
+    "sanitized": false,
+    "logoSource": "https://archive.org/details/20200608_20200608_0603/page/n2/mode/1up",
+    "author": "Tariq al-Kadihin, central newspaper of the Communist Party in Saudi Arabia",
+    "license": "Published artwork · no reuse license stated",
+    "licenseUrl": null,
+    "evidence": "Publisher’s mark of the party’s central newspaper, printed on page 3 of الحكم الملكي المطلق في السعودية. Also appears in the 1985 edition. No independent party emblem verified.",
+    "acquiredAt": "2026-12-26T15:09:41.145Z",
+    "logoVariants": [],
+    "pinned": true
   },
   "sa-hh": {
     "logo": "/data/logos/dfd2688da0a43925e6f469c188578ad39ee588ff06214c438388c8d238884cdf.png",

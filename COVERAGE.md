@@ -1,5 +1,19 @@
 # Party data coverage
 
+## Oman and the Arabian Gulf, 26 December 2026
+
+The [historical catalog](data/transnational-parties.json) has 19 choices for five movements. A choice can represent a political program even where a local branch has not been verified. None of the 19 qualifies for automatic fills.
+
+| Movement | Present-day map choices | Evidence and limits |
+| --- | --- | --- |
+| Popular Front for the Liberation of the Occupied Arabian Gulf (PFLOAG) | Oman, UAE, Bahrain, Kuwait, Qatar | The [December 1971 merger](https://humanities-collections.exeter.ac.uk/dame/s/en/item/2762) changed the name to the Popular Front for the Liberation of Oman and the Arabian Gulf. Kuwait belongs to the united front’s organization. [Takriti, pp. 277–279](https://academic.oup.com/book/26393) |
+| Popular Revolutionary Movement (PRM) | Oman, UAE, Bahrain, Kuwait, Qatar | [Gulf congress and branch history](https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=73) and [leadership account](https://taqadoom.com/9024/) supersede the earlier single-source note. The Saudi organization was separate. |
+| National Democratic Front (NDFLOAG) | Oman, UAE, Bahrain, Kuwait, Qatar | The [founding statement](https://humanities-collections.exeter.ac.uk/dame/files/original/ad0a637ca4b297b8ef7ebe99fe796bcdfea6680f.pdf#page=4) provides the wider program. [Documented cells](https://doi.org/10.1177/0095327X231182719) centered on northern Oman and the Trucial States. [New Left Review in 1971](https://newleftreview.org/issues/i66/articles/nlr-editors-introduction-to-interview-on-oman-and-dhofar) supports Marxism–Leninism alongside the previously recorded Ba’athist influence. |
+| Popular Front for the Liberation of Oman (PFLO) | Oman, UAE | The [1974 reorganization](https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=91) included the federation. The Kuwait office served Omanis abroad. The Bahraini front became independent. The final Omani name from 1992 remains searchable. No formal end date is known. |
+| Arab Action Party in Oman (AAP) | Oman, UAE | The [Greater Oman program](https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=143) distinguished it from the Gulf-wide movement. The reported 1969 founding precedes the [1970 congress](https://humanities-collections.exeter.ac.uk/dame/files/original/6d66c5c4ba166fefe311b9ad4a4ec52d5081cee6.pdf#page=18). No dissolution date was found. |
+
+The Dhofar Liberation Front stays in Oman. Kuwait’s [People’s Union Party](https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=56) has a historical choice linked to the [Kuwaiti Progressive Movement](https://www.taqadomi.com/en/about). Its end date is unknown. The [artwork index](data/logo-index.json) credits the united front emblem, flags, the Aden office seal, Kuwait’s historical emblem and the Bahraini National Liberation Front pin design. The National Democratic Front, Arab Action Party, Popular Front in Bahrain and Saudi communist newspaper are represented by period publication marks. Their status as official party emblems is unverified. Several archival images lack explicit reuse licenses. No authenticated PRM logo was found. A typeset signature in a later reprint was excluded.
+
 ## Optional organization hierarchy, 26 December 2026
 
 The [party picker](docs/editor.md#choose-a-party) and [Parliament](docs/party-database.md#explore-a-parliament) now offer a flat list alongside the default hierarchy. Checked that the unique organization IDs in each country’s Parliament tree match its flat list in the bundled catalog. A single row can still have multiple affiliations. Profiles retain those links, and the change leaves eligibility, historical status and gaps in membership evidence unchanged.

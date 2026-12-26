@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
+import { preferredLogo } from '../web/logo-style.js';
 import { visibleTerritories } from '../web/map.js';
-import { partyIsAvailable } from '../web/parties.js';
+import { partyCanBeAutofilled, partyIsAvailable, searchParty } from '../web/parties.js';
 import { crossBorderBoundaries } from '../web/region-boundaries.js';
 import { assignRegionalParty, mergeCatalog, normalizeMap } from '../web/state.js';
 import { transnationalPartyKey, transnationalRecords } from '../web/transnational.js';
@@ -63,12 +64,17 @@ test('bundled transnational entries resolve to the intended selectable ballot an
   assert.ok(groups.every(group => !group.id.startsWith('eu-')));
   for (const group of groups) {
     const key = `transnational:${group.id}`;
-    assert.ok(group.members.length && group.wikipedia && group.sources.length, key);
+    assert.ok(group.members.length && group.sources.length, key);
+    if (['prm', 'aap'].includes(group.id)) {
+      // Neither has a dedicated Wikipedia article. Check the historical source directly.
+      assert.ok(group.sources.some(s => s.url.startsWith('https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=')), key);
+    } else assert.ok(group.wikipedia, key);
     if (group.logoId) assert.ok(logos[group.logoId]?.logo, group.logoId);
     for (const member of group.members) {
       const id = typeof member === 'string' ? member : member.id;
       const party = lookup(id);
-      if (group.transnationalScope === 'Historical footprint' || id === 'sy-syrian-baath') assert.equal(party.status, 'defunct', id);
+      if (group.id === 'ndfloag') assert.equal(party.status, 'merged', id);
+      else if (group.transnationalScope === 'Historical footprint' || id === 'sy-syrian-baath') assert.equal(party.status, 'defunct', id);
       else assert.notEqual(party.status, 'defunct', id);
       assert.equal(transnationalPartyKey(party), key, id);
       assert.equal(party.color, group.color, id);
@@ -99,6 +105,46 @@ test('bundled transnational entries resolve to the intended selectable ballot an
   }
   assert.ok(!partyIsAvailable(lookup('fr-pnv'), { id: 'FR-NAQ', country: 'FR' }));
   assert.ok(!partyIsAvailable(lookup('epm-gb-aontu'), { id: 'GB-ENG', country: 'GB' }));
+});
+
+test('Gulf movements have one historical choice per documented country and share names and art', () => {
+  for (const [slug, scope, query] of [
+    ['pfloag', 'AE BH KW OM QA', 'الجبهة الشعبية لتحرير عمان والخليج العربي'],
+    ['prm', 'AE BH KW OM QA', 'Popular Revolutionary Movement in Oman and the Arab Gulf'],
+    ['ndfloag', 'AE BH KW OM QA', 'National Democratic Front for the Liberation of Oman and the Arab Gulf'],
+    ['pflo', 'AE OM', 'الجبهة الشعبية الديمقراطية العمانية'],
+    ['aap', 'AE OM', 'ALPO'],
+  ]) {
+    const home = lookup('om-' + slug);
+    const members = [...parties.values()].filter(p => transnationalPartyKey(p) === 'transnational:' + slug);
+    assert.deepEqual(members.map(p => p.country).sort(), scope.split(' '), slug);
+    for (const [code, territory] of countries) {
+      const expected = scope.split(' ').includes(code) ? [code.toLowerCase() + '-' + slug] : [];
+      assert.deepEqual(members.filter(p => partyIsAvailable(p, territory)).map(p => p.id), expected, slug + ' in ' + code);
+    }
+    for (const p of members) {
+      assert.deepEqual(p.relatedTerritories.slice().sort(), scope.split(' ').filter(code => code !== p.country));
+      assert.ok(!partyCanBeAutofilled(p) && p.manualSelectable, p.id);
+      assert.ok(searchParty(p, query) && searchParty(p, p.transliteration), p.id);
+      assert.ok(p.founded && p.leader && p.historicalEvents.length && p.sources.length, p.id);
+      assert.ok(p.ideologies.includes('Marxism–Leninism'), p.id);
+      if (slug !== 'prm') {
+        assert.match(preferredLogo(p), /^\/data\/logos\//);
+        assert.equal(preferredLogo(p), logos[home.id].logo);
+        assert.deepEqual(p.logoVariants, home.logoVariants);
+      }
+    }
+  }
+  assert.equal(lookup('om-pfloag').format, 'svg');
+  assert.equal(lookup('om-pflo').format, 'png');
+  const bahrain = lookup('bh-nlfb');
+  assert.notEqual(preferredLogo(bahrain), bahrain.previousArtwork.logo);
+  assert.ok(!bahrain.logoVariants.some(v => v.src === bahrain.previousArtwork.logo));
+  for (const id of ['om-fld', 'bh-popular-front-for-the-liberation-of-bahrain', 'kw-pup', 'sa-cpsa']) {
+    const p = lookup(id);
+    assert.ok(preferredLogo(p) && p.logoSource && p.license, id);
+    assert.deepEqual([...countries].filter(([, t]) => partyIsAvailable(p, t)).map(([code]) => code), [p.country]);
+  }
 });
 
 test('the Wikipedia country and area list is selectable for each covered organization', () => {

@@ -41761,14 +41761,20 @@
     "regions": [],
     "nativeName": "الجبهة الشعبية لتحرير البحرين",
     "englishName": "Popular Front for the Liberation of Bahrain",
-    "aliases": [],
+    "aliases": [
+      "PFB",
+      "Popular Front in Bahrain",
+      "Popular Front of Bahrain",
+      "الجبهة الشعبية في البحرين",
+      "الجبهة الشعبية البحرينية"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
-    "founded": "1974",
+    "founded": "1974-07",
     "dissolved": "2001",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Abdulrahman al-Nuaimi",
     "ideologies": [
       "Arab nationalism",
@@ -41781,7 +41787,8 @@
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "predecessors": [
-      "Popular Front for the Liberation of the Occupied Arabian Gulf"
+      "Popular Front for the Liberation of the Occupied Arabian Gulf",
+      "Popular Revolutionary Movement in Oman and the Arabian Gulf"
     ],
     "successors": [
       "National Democratic Action Society"
@@ -41801,8 +41808,33 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7229696?oldid=2549852867",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Abd al-Nabi al-Ikri · Leftist Organizations in the Arabian Peninsula and the Gulf (2003) · Bahrain section and separate front",
+        "url": "https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=148",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "MERIP · The Arabian Peninsula Opposition Movements (1985)",
+        "url": "https://www.merip.org/1985/02/the-arabian-peninsula-opposition-movements/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "University of Exeter · 5 March, April 1976",
+        "url": "https://humanities-collections.exeter.ac.uk/dame/files/original/de69733427411446856e5ed0089721121dc2d8ea.pdf",
+        "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "abbreviation": "PFLB",
+    "transliteration": "Al-Jabha al-Sha'biyya li-Tahrir al-Bahrayn",
+    "organizationType": "Liberation front",
+    "position": "left",
+    "color": "#C8102E",
+    "historicalEvents": [
+      "The Bahrain section organized within PFLOAG in 1972. It emerged as the independent Popular Front in Bahrain in July 1974.",
+      "It published the monthly 5 March. Members went on to establish the National Democratic Action Society (Waad) in 2001."
+    ],
+    "notes": "The displayed Arabic publisher’s mark comes from a 1976 pamphlet."
   },
   {
     "id": "bi-ab",
@@ -307917,14 +307949,18 @@
     "nativeName": "جبهة تحرير ظفار",
     "englishName": "Dhofar Liberation Front",
     "abbreviation": "FLD",
-    "aliases": [],
+    "aliases": [
+      "DLF",
+      "Dhufar Liberation Front",
+      "Front for the Liberation of Dhofar"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
     "founded": "1964-12-26",
-    "dissolved": "1968",
+    "dissolved": "1968-09",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "ideologies": [
       "Arab nationalism",
       "Scientific socialism",
@@ -307961,69 +307997,29 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · Frente para la Liberación de Dhofar · leader, position",
         "url": "https://es.wikipedia.org/w/index.php?oldid=156561868",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Abd al-Nabi al-Ikri · Leftist Organizations in the Arabian Peninsula and the Gulf (2003) · Dhofar and the 1968 congress",
+        "url": "https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=93",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "The Dhofar Revolution · archival study of the 1968 congress",
+        "url": "https://journals.umt.edu.pk/index.php/JITC/article/download/6066/2955?inline=1",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Musallam bin Nufl and Yusuf bin Alawi bin Abdullah",
-    "position": "left"
-  },
-  {
-    "id": "om-pfloag",
-    "country": "OM",
-    "regions": [],
-    "nativeName": "الجبهة الشعبية لتحرير الخليج العربي المحتل",
-    "englishName": "Popular Front for the Liberation of the Occupied Arabian Gulf",
-    "abbreviation": "PFLOAG",
-    "aliases": [
-      "(1968–1971)"
-    ],
-    "formerNames": [],
-    "status": "defunct",
-    "manualSelectable": true,
-    "founded": "1968",
-    "dissolved": "1974",
-    "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "headquarters": [
-      "Hawf"
-    ],
-    "ideologies": [
-      "Marxism–Leninism",
-      "Arab nationalism",
-      "Scientific socialism",
-      "Feminism",
-      "Communism",
-      "Marxism",
-      "Nationalism",
-      "Socialism"
-    ],
     "position": "left",
-    "internationalAffiliations": [],
-    "europeanAffiliations": [],
-    "predecessors": [
-      "Dhofar Liberation Front",
-      "National Democratic Front for the Liberation of Oman and the Arabian Gulf"
+    "englishAbbreviation": "DLF",
+    "transliteration": "Jabhat Tahrir Zufar",
+    "color": "#C8102E",
+    "organizationType": "Liberation front",
+    "historicalEvents": [
+      "The front began its armed campaign in Dhofar on 9 June 1965.",
+      "The September 1968 congress broadened its aims and adopted the name Popular Front for the Liberation of the Occupied Arabian Gulf."
     ],
-    "successors": [
-      "Popular Front for the Liberation of Oman",
-      "Popular Front for the Liberation of Bahrain"
-    ],
-    "qid": "Q3088468",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Popular_Front_for_the_Liberation_of_the_Occupied_Arabian_Gulf",
-      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9_%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A_%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%84"
-    ],
-    "sources": [
-      {
-        "label": "English Wikipedia contributors · profile (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1392247244",
-        "checkedAt": "2026-12-24"
-      },
-      {
-        "label": "Wikidata · identifier (CC0)",
-        "url": "https://www.wikidata.org/wiki/Q3088468?oldid=2468454794",
-        "checkedAt": "2026-12-24"
-      }
-    ]
+    "coverageNote": "The original movement focused on Dhofar. The Gulf-wide organization has a separate entry under PFLOAG."
   },
   {
     "id": "pa-labor-party",
@@ -348273,7 +348269,9 @@
     "regions": [],
     "nativeName": "منظمة الشيوعيين السعوديين",
     "englishName": "Organization of Saudi Communists",
-    "aliases": [],
+    "aliases": [
+      "Organisation of Saudi Communists"
+    ],
     "formerNames": [],
     "status": "defunct",
     "manualSelectable": true,
@@ -348315,6 +348313,18 @@
     ],
     "headquarters": [
       "Beirut"
+    ],
+    "abbreviation": "OSC",
+    "transliteration": "Munazzamat al-Shuyu'iyyin al-Su'udiyyin",
+    "formationPlaces": [
+      "Beirut"
+    ],
+    "founders": [
+      "Abdulaziz as-Sunaid"
+    ],
+    "organizationType": "Communist organization",
+    "historicalEvents": [
+      "The organization took shape in Beirut. It preceded the Communist Party in Saudi Arabia."
     ]
   },
   {

@@ -61097,6 +61097,16 @@
         "label": "Kuwaiti Progressive Movement · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389029630",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Kuwaiti Progressive Movement · origins and continuity",
+        "url": "https://www.taqadomi.com/en/about",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Kuwaiti Progressive Movement · historical and current emblems",
+        "url": "https://www.taqadomi.com/articles-ar/tlq-llwgw-ljdyd-llhrk-ltqdmy-lkwyty",
+        "checkedAt": "2026-12-26"
       }
     ],
     "leader": "Osamah Alabdulrahim",
@@ -61106,7 +61116,16 @@
     "splitFrom": [
       "Kuwait Democratic Forum"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "transliteration": "Al-Haraka al-Taqaddumiyya al-Kuwaytiyya",
+    "predecessors": [
+      "People’s Union Party in Kuwait"
+    ],
+    "historicalEvents": [
+      "The movement traces its origins to the People’s Union Party of 1975.",
+      "It used the earlier party’s emblem from 2011 through 2017."
+    ],
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "kw-pam",
@@ -61861,9 +61880,13 @@
     "nativeName": "جبهة التحرير الوطني - البحرين",
     "englishName": "National Liberation Front – Bahrain",
     "abbreviation": "NLFB",
-    "aliases": [],
+    "aliases": [
+      "National Liberation Front of Bahrain",
+      "NLF Bahrain",
+      "جبهة التحرير الوطني البحراني"
+    ],
     "formerNames": [],
-    "founded": "1955",
+    "founded": "1955-02-15",
     "status": "active",
     "position": "far-left",
     "ideologies": [
@@ -61898,10 +61921,35 @@
         "label": "民族解放陣線—巴林 · Wikipedia infobox",
         "url": "https://zh.wikipedia.org/w/index.php?oldid=89837207",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Abd al-Nabi al-Ikri · Leftist Organizations in the Arabian Peninsula and the Gulf (2003) · National Liberation Front in Bahrain",
+        "url": "https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=20",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "University of Exeter · joint Bahraini statement, 1976",
+        "url": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/21732",
+        "checkedAt": "2026-12-26"
       }
     ],
     "headquarters": [
       "Manama"
+    ],
+    "transliteration": "Jabhat al-Tahrir al-Watani al-Bahrani",
+    "organizationType": "political party",
+    "founders": [
+      "Hassan Nezam",
+      "Erik Mansoorian",
+      "Hassan M. Saleh",
+      "Ali Madan",
+      "Ahmed al-Thawadi",
+      "Ali Dawaigher"
+    ],
+    "historicalEvents": [
+      "The front organized underground in Bahrain from 1955.",
+      "In 1976 it issued a joint statement with the separate Popular Front in Bahrain.",
+      "Members helped establish the Progressive Democratic Tribune in 2001."
     ]
   },
   {
@@ -392437,187 +392485,17 @@
     ]
   },
   {
-    "id": "om-pflo",
-    "country": "OM",
-    "regions": [],
-    "nativeName": "الجبهة الشعبية لتحرير عمان",
-    "englishName": "Popular Front for the Liberation of Oman",
-    "abbreviation": "PFLO",
-    "aliases": [],
-    "formerNames": [],
-    "color": "#CE1126",
-    "status": "defunct",
-    "manualSelectable": true,
-    "founded": "1974",
-    "dissolved": "1994",
-    "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "ideologies": [
-      "Marxism–Leninism",
-      "Arab nationalism",
-      "Scientific socialism",
-      "Feminism",
-      "Communism",
-      "Marxism",
-      "Nationalism",
-      "Socialism"
-    ],
-    "position": "left",
-    "internationalAffiliations": [],
-    "europeanAffiliations": [],
-    "predecessors": [
-      "Popular Front for the Liberation of Oman and the Arabian Gulf"
-    ],
-    "relatedTerritories": [
-      "BH",
-      "QA",
-      "AE"
-    ],
-    "qid": "Q4918934",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/Popular_Front_for_the_Liberation_of_Oman",
-      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9_%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%B9%D9%85%D8%A7%D9%86"
-    ],
-    "results": [],
-    "sources": [
-      {
-        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1388986409",
-        "checkedAt": "2026-12-24"
-      },
-      {
-        "label": "Wikidata · identifier (CC0)",
-        "url": "https://www.wikidata.org/wiki/Q4918934?oldid=2350026615",
-        "checkedAt": "2026-12-24"
-      },
-      {
-        "label": "PFLO · Saut al-Thawra (September 1979), University of Exeter",
-        "url": "https://humanities-collections.exeter.ac.uk/dame/files/original/07977a327479d47232db2c5596041f006a449373.pdf",
-        "checkedAt": "2026-12-24"
-      }
-    ],
-    "historicalEvents": [
-      "Took its name in 1974, when the Bahraini branch became a separate organization.",
-      "The Dhofar rebellion ended by 1976. The front kept some activity afterwards.",
-      "Published the bulletin Saut al-Thawra from Aden."
-    ],
-    "notes": "The end date is unofficial: sources give 1992 or 1994.",
-    "transliteration": "Al-Jabha al-Sha'biyya li-Tahrir Uman",
-    "organizationType": "Liberation front",
-    "headquarters": [
-      "Aden"
-    ]
-  },
-  {
-    "id": "om-ndfloag",
-    "country": "OM",
-    "regions": [],
-    "nativeName": "الجبهة الوطنية الديمقراطية لتحرير عمان والخليج العربي",
-    "englishName": "National Democratic Front for the Liberation of Oman and the Arabian Gulf",
-    "abbreviation": "NDFLOAG",
-    "aliases": [],
-    "formerNames": [],
-    "color": "#C8102E",
-    "status": "merged",
-    "manualSelectable": true,
-    "founded": "1969",
-    "dissolved": "1971-12",
-    "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "ideologies": [
-      "Ba'athism",
-      "Arab nationalism",
-      "Pan-Arabism",
-      "Arab socialism",
-      "Nationalism",
-      "Socialism"
-    ],
-    "internationalAffiliations": [],
-    "europeanAffiliations": [],
-    "successors": [
-      "Popular Front for the Liberation of Oman and the Arabian Gulf"
-    ],
-    "qid": "Q6972220",
-    "wikipedia": [
-      "https://en.wikipedia.org/wiki/National_Democratic_Front_for_the_Liberation_of_Oman_and_the_Arabian_Gulf",
-      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9_%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1_%D8%B9%D9%85%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC"
-    ],
-    "results": [],
-    "sources": [
-      {
-        "label": "English Wikipedia contributors · history and metadata (CC BY-SA 4.0)",
-        "url": "https://en.wikipedia.org/w/index.php?oldid=1377622217",
-        "checkedAt": "2026-12-24"
-      },
-      {
-        "label": "Wikidata · identifier (CC0)",
-        "url": "https://www.wikidata.org/wiki/Q6972220?oldid=2454367757",
-        "checkedAt": "2026-12-24"
-      }
-    ],
-    "historicalEvents": [
-      "Formed in Iraq by Omani students and emigrants.",
-      "Attacked garrisons at Izki and Nizwa on 12 June 1970.",
-      "Merged in December 1971 into the Popular Front for the Liberation of Oman and the Arabian Gulf."
-    ],
-    "notes": "Sources call it Ba'ath-oriented, with members from left-wing groups. No source found calls it Marxist–Leninist.",
-    "transliteration": "Al-Jabha al-Wataniyya al-Dimuqratiyya li-Tahrir Uman wa-l-Khalij al-Arabi",
-    "organizationType": "Liberation front"
-  },
-  {
-    "id": "om-prm",
-    "country": "OM",
-    "regions": [],
-    "nativeName": "Popular Revolutionary Movement in Oman and the Arabian Gulf",
-    "englishName": "Popular Revolutionary Movement in Oman and the Arabian Gulf",
-    "abbreviation": "PRM",
-    "aliases": [],
-    "formerNames": [],
-    "color": "#C8102E",
-    "status": "defunct",
-    "manualSelectable": true,
-    "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
-    "ideologies": [
-      "Marxism–Leninism",
-      "Communism",
-      "Marxism",
-      "Socialism"
-    ],
-    "position": "far-left",
-    "internationalAffiliations": [],
-    "europeanAffiliations": [],
-    "predecessors": [
-      "Arab Nationalist Movement"
-    ],
-    "relatedTerritories": [
-      "BH",
-      "QA",
-      "KW",
-      "AE"
-    ],
-    "results": [],
-    "sources": [
-      {
-        "label": "New Left Review I/66 · introduction to interview on Oman and Dhofar",
-        "url": "https://newleftreview.org/issues/i66/articles/nlr-editors-introduction-to-interview-on-oman-and-dhofar",
-        "checkedAt": "2026-12-24"
-      }
-    ],
-    "historicalEvents": [
-      "Formed from Gulf branches of the Arab Nationalist Movement after 1968. It was active in the Trucial States, Bahrain, Qatar and Kuwait."
-    ],
-    "notes": "No source found gives founding and closing dates or the Arabic name.",
-    "organizationType": "Revolutionary organization"
-  },
-  {
     "id": "sa-cpsa",
     "country": "SA",
     "regions": [],
     "nativeName": "الحزب الشيوعي في السعودية",
     "englishName": "Communist Party in Saudi Arabia",
     "abbreviation": "CPSA",
-    "aliases": [],
+    "aliases": [
+      "Saudi Communist Party",
+      "Communist Party of Saudi Arabia",
+      "الحزب الشيوعي السعودي"
+    ],
     "formerNames": [],
     "color": "#C8102E",
     "status": "defunct",
@@ -392625,7 +392503,7 @@
     "founded": "1975-08-31",
     "dissolved": "1991",
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-26",
     "leader": "Mustafa Wahba",
     "ideologies": [
       "Communism",
@@ -392655,6 +392533,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2575731?oldid=2068552793",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Abd al-Nabi al-Ikri · Leftist Organizations in the Arabian Peninsula and the Gulf (2003) · Communist Party in Saudi Arabia",
+        "url": "https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=40",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Tariq al-Kadihin · party publication imprint, p. 3",
+        "url": "https://archive.org/details/20200608_20200608_0603/page/n2/mode/1up",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -392665,7 +392553,11 @@
     "organizationType": "political party",
     "headquarters": [
       "Qatif"
-    ]
+    ],
+    "successors": [
+      "National Democratic Assembly"
+    ],
+    "notes": "The historical publisher’s mark identifies Tariq al-Kadihin, the party’s central newspaper. No separate party emblem has been verified."
   },
   {
     "id": "sa-pdf",
@@ -397972,6 +397864,64 @@
     "founded": "2021",
     "founders": [
       "Ronny Svarto"
+    ]
+  },
+  {
+    "id": "kw-pup",
+    "country": "KW",
+    "regions": [],
+    "nativeName": "حزب اتحاد الشعب في الكويت",
+    "englishName": "People’s Union Party in Kuwait",
+    "abbreviation": "PUP",
+    "transliteration": "Hizb Ittihad al-Sha'b fi al-Kuwayt",
+    "aliases": [
+      "People's Union Party of Kuwait",
+      "Kuwaiti People's Union Party",
+      "حزب اتحاد الشعب الكويتي"
+    ],
+    "founded": "1975-03-14",
+    "status": "defunct",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "verifiedAt": "2026-12-26",
+    "organizationType": "political party",
+    "position": "far-left",
+    "color": "#A40F25",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "successors": [
+      "Kuwaiti Progressive Movement"
+    ],
+    "historicalEvents": [
+      "Former Popular Revolutionary Movement members helped organize the party in Kuwait. It announced its formation on 14 March 1975 and published Al-Ittihad.",
+      "In 1991 it helped establish the Kuwait Democratic Forum."
+    ],
+    "notes": "The Kuwaiti Progressive Movement identifies itself as the party’s historical continuation. The date on which the earlier organization ceased separate activity is uncertain.",
+    "sources": [
+      {
+        "label": "Abd al-Nabi al-Ikri · Leftist Organizations in the Arabian Peninsula and the Gulf (2003) · Kuwait People’s Union Party",
+        "url": "https://www.vob.org/wp-content/uploads/BOOKS/book_127.pdf#page=56",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Kuwaiti Progressive Movement · origins and continuity",
+        "url": "https://www.taqadomi.com/en/about",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Kuwaiti Progressive Movement · historical and current emblems",
+        "url": "https://www.taqadomi.com/articles-ar/tlq-llwgw-ljdyd-llhrk-ltqdmy-lkwyty",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Al-Qabas · formation of the Kuwait Democratic Forum",
+        "url": "https://d.alqabas.com/archive/1679254908645_awWVJ.pdf#page=5",
+        "checkedAt": "2026-12-26"
+      }
     ]
   }
 ]
