@@ -4353,3 +4353,9 @@ The catalog now includes 114 major-party US Senate results and 1,105 state legis
 Added 18 organizations and reviewed 28 earlier profiles, including two formerly unverified organizations. Republicans for National Renewal issued a dated Senate endorsement. The New Afrikan Black Panther Party merged into the Revolutionary Intercommunal Black Panther Party. Distinguished Alaska’s Veterans Party from the later national organization. Recorded 10 additional local images with source, creator and license metadata.
 
 Tests exercise Senate seat definitions, regional scope, statewide search, fusion ballots, separate rounds, missing counts, the national House ranking and historical identities. See COVERAGE.md for outstanding activity, vote and artwork gaps.
+
+## North American party profiles and artwork
+
+Updated 49 records, including Guatemalan abbreviations, organization sources, US platform evidence and Caribbean founding or leadership details. Added displayable local artwork to 30 records across Canada, the US, Mexico, Central America and the Caribbean. The audit in `scripts/audit-north-america.mjs` lists the remaining 1,077 artwork gaps and six missing links. Founding dates, ideologies and other fields also remain incomplete.
+
+Retained the ID `ms-plm` for saved maps and marked it unverified. The [2024 Montserrat returns](https://en.wikipedia.org/wiki/2024_Montserratian_general_election#Results) list Positive Progression for People at 0.19%. They do not support the previous 2.81% claim for Positive Leadership Movement. The two names have not been merged.

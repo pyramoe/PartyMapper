@@ -29911,18 +29911,17 @@
     "founded": "2024",
     "position": "centre",
     "internationalAffiliations": [],
-    "results": [
+    "results": [],
+    "sources": [
       {
-        "election": "2024 Montserratian general election",
-        "date": "2024-10-24",
-        "voteShare": 2.81,
-        "seats": 0
+        "url": "https://en.wikipedia.org/wiki/2024_Montserratian_general_election#Results",
+        "label": "2024 results · discrepancy check only",
+        "checkedAt": "2026-12-26"
       }
     ],
-    "sources": [],
-    "status": "active",
-    "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "status": "unverified",
+    "quality": "unverified",
+    "notes": "The published 2024 results do not list Positive Leadership Movement. Its identity and the earlier attribution of 2.81% remain unverified."
   },
   {
     "id": "aw-avp",
@@ -34097,7 +34096,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://www.libertarios.info/"
   },
   {
     "id": "mx-pirate",
@@ -34158,6 +34158,10 @@
       {
         "url": "https://www.iepcjalisco.org.mx/sites/default/files/sesiones-de-consejo/consejo%20general/2023-09-18/3actadesesion31-agosto-2023decimaprimeraextraordinaria.pdf#page=78",
         "label": "Jalisco IEPC — verified Hagamos membership roll, 31 August 2023"
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Hagamos",
+        "label": "Spanish Wikipedia · Hagamos in Jalisco, ideology and former website"
       }
     ],
     "status": "inactive",
@@ -34175,7 +34179,8 @@
     "membership": {
       "count": 22039,
       "date": "2023-08-31"
-    }
+    },
+    "website": "https://hagamosjalisco.mx/"
   },
   {
     "id": "mx-futuro",
@@ -53971,7 +53976,13 @@
     "englishName": "Spartacist League",
     "color": "#64748B",
     "founded": "1964",
-    "ideologies": [],
+    "ideologies": [
+      "Trotskyism",
+      "Marxism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Socialism"
+    ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Spartacist_League%2FU.S."
     ],
@@ -53994,6 +54005,11 @@
         "label": "Spartacist League/U.S. · national section and events",
         "url": "https://iclfi.org/usa",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · Trotskyist orientation",
+        "url": "https://en.wikipedia.org/wiki/Spartacist_League/U.S.",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -55485,7 +55501,10 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q7165716",
-    "colorSource": "Wikipedia · People's Progressive Alliance (Sint Maarten)"
+    "colorSource": "Wikipedia · People's Progressive Alliance (Sint Maarten)",
+    "founders": [
+      "Gracita R. Arrindell"
+    ]
   },
   {
     "id": "sx-social-reform-party",
@@ -56250,7 +56269,13 @@
     "sourceNotes": [
       "Fourth International official directory"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://fourth.international/en/organisations",
+        "checkedAt": "2026-12-26",
+        "label": "Fourth International · Listed organization"
+      }
+    ],
     "governmentRole": "extraparliamentary"
   },
   {
@@ -56343,8 +56368,15 @@
     "sourceNotes": [
       "São Paulo Forum (FSP) official membership directory"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/People's_Empowerment_Party_(Barbados)",
+        "label": "Party profile",
+        "checkedAt": "2026-12-26"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "leader": "David Comissiong"
   },
   {
     "id": "cw-ps",
@@ -56355,7 +56387,7 @@
     "founded": "2005",
     "position": "centre-left to left",
     "color": "#2563EB",
-    "website": "http://www.pueblosoberano.org/",
+    "website": "https://pueblosoberano.org/",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Sovereign_People"
     ],
@@ -56382,7 +56414,10 @@
         "url": "https://en.wikipedia.org/wiki/Sovereign_People"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "founders": [
+      "Helmin Wiels"
+    ]
   },
   {
     "id": "do-miu",
@@ -56611,7 +56646,8 @@
         "url": "https://en.wikipedia.org/wiki/Labour_Party_People%27s_Crusade"
       }
     ],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "leader": "Errol Goeloe"
   },
   {
     "id": "do-pal",
@@ -56913,7 +56949,13 @@
     "sourceNotes": [
       "International Socialist League (lis-isl.org)"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://lis-isl.org/en/onda-estamos/",
+        "checkedAt": "2026-12-26",
+        "label": "International Socialist League · Section"
+      }
+    ],
     "governmentRole": "extraparliamentary"
   },
   {
@@ -59268,7 +59310,10 @@
     "leader": "Peter Everett (chair)",
     "leaderAsOf": "2026-05-31",
     "ideologies": [
-      "Libertarianism"
+      "Libertarianism",
+      "Classical liberalism",
+      "Non-interventionism",
+      "Liberalism"
     ],
     "notes": "Retained its affiliation with Liberal Party USA when it changed its name in 2025.",
     "sources": [
@@ -59286,6 +59331,11 @@
         "url": "https://en.wikipedia.org/wiki/Libertarian_Party_of_Massachusetts",
         "label": "English Wikipedia contributors · Libertarian Party of Massachusetts (CC BY-SA 4.0)",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Liberty Alliance of Massachusetts · political principles",
+        "url": "https://www.lpmass.org/",
+        "checkedAt": "2026-12-27"
       }
     ]
   },
@@ -59882,13 +59932,19 @@
         "label": "Florida Division of Elections · registration dates, November 2024",
         "url": "https://files.floridados.gov/media/708531/party-list-pdf-11-08-24.pdf",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Coalition With A Purpose · Who We Are",
+        "url": "https://coalitionwithapurpose.com/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "leader": "Michael S. Torres",
     "leaderAsOf": "2026-12-26",
     "website": "https://coalitionwithapurpose.com/",
     "historicalEvents": [
-      "Florida registration took effect on 8 August 2022."
+      "Florida registration took effect on 8 August 2022.",
+      "The party describes 2023 as the start of its organized political activity in Florida."
     ]
   },
   {
@@ -60056,7 +60112,8 @@
     "manualSelectable": true,
     "color": "#64748B",
     "ideologies": [
-      "Constitutionalism"
+      "Constitutionalism",
+      "Decentralization"
     ],
     "organizationType": "political party",
     "internationalAffiliations": [],
@@ -60075,6 +60132,11 @@
         "label": "We the People Florida · constitutional government and registration",
         "url": "https://wtpfl.com/about",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "We the People Florida · Our Charge",
+        "url": "https://wtpfl.com/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "leader": "Maddie Garvia",

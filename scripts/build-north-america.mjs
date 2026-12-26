@@ -1233,12 +1233,6 @@ const NA_TERRITORY_PARTIES = [
     results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 27.68, seats: 1, source: 'https://en.wikipedia.org/w/index.php?oldid=1354489585' }],
     wikipedia: 'https://en.wikipedia.org/wiki/Movement_for_Change_and_Prosperity',
   },
-  {
-    id: 'ms-plm', country: 'MS', nativeName: 'Positive Leadership Movement', abbreviation: 'PLM',
-    color: '#EA580C', founded: '2024', position: 'centre', ideologies: ['Reformism'],
-    results: [{ election: '2024 Montserratian general election', date: '2024-10-24', voteShare: 2.81, seats: 0 }],
-  },
-
   // --- ARUBA (AW) ---
   {
     id: 'aw-avp', country: 'AW', nativeName: 'Arubaanse Volkspartij', englishName: "Aruban People's Party", abbreviation: 'AVP',
