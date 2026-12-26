@@ -16232,8 +16232,9 @@
       ],
       "organizationType": "political party in Catalonia",
       "membership": {
-        "date": "2025-11",
-        "count": 2000
+        "count": 2500,
+        "date": "2026",
+        "qualifier": "party-reported militants"
       },
       "aliases": [
         "Aliança.cat",
@@ -16245,7 +16246,14 @@
         "https://ca.wikipedia.org/wiki/Alian%C3%A7a_Catalana",
         "https://eu.wikipedia.org/wiki/Katalan_Aliantza"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://www.ara.cat/politica/dones-talo-d-aquil-d-alianca-catalana_1_5657176.html",
+        "label": "ARA · party responses to membership survey",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "epm-es-ahi": {
     "item": "Q5660112",
@@ -16314,8 +16322,20 @@
       "wikipedia": [
         "https://es.wikipedia.org/wiki/Andaluc%C3%ADa_Por_S%C3%AD",
         "https://ca.wikipedia.org/wiki/Andalusia_per_S%C3%AD_-_Andalusistes"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 1000,
+        "date": "2021-01",
+        "qualifier": "approximately, affiliates"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.sevillaactualidad.com/andalucia/169860-modesto-gonzalez-sera-el-nuevo-coordinador-nacional-de-andalucia-por-si/",
+        "label": "Sevilla Actualidad · overall membership at the third congress",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "epm-es-ar": {
     "item": "Q60646639",
@@ -16355,8 +16375,20 @@
         "https://es.wikipedia.org/wiki/Catalunya_en_Com%C3%BA",
         "https://ca.wikipedia.org/wiki/Catalunya_en_Com%C3%BA",
         "https://eu.wikipedia.org/wiki/Catalunya_en_Com%C3%BA"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 3638,
+        "date": "2024-10-06",
+        "qualifier": "militants excluding supporters, dues optional"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.infobae.com/espana/agencias/2024/10/06/radiografia-del-grupo-parlamentario-sumar/",
+        "label": "EFE via Infobae · Catalunya en Comú figures supplied by the organization",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "epm-es-cs": {
     "item": "Q1393123",
@@ -16524,8 +16556,20 @@
         "https://es.wikipedia.org/wiki/Frente_Obrero_(Espa%C3%B1a)",
         "https://ca.wikipedia.org/wiki/Front_Obrer_(Espanya)",
         "https://gl.wikipedia.org/wiki/Frente_Obrero_(Espa%C3%B1a)"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 2000,
+        "date": "2025-03-22",
+        "qualifier": "leader’s estimate"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.menorca.info/actualidad/nacional/2025/03/22/2351057/roberto-vaquero-muchos-lugares-espana-islamismo-principal-problema.html",
+        "label": "Menorca · Roberto Vaquero on Frente Obrero membership",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "epm-es-gb": {
     "item": "Q620781",
@@ -16608,8 +16652,20 @@
         "https://ca.wikipedia.org/wiki/Nova_Can%C3%A0ries",
         "https://eu.wikipedia.org/wiki/Kanaria_Berria",
         "https://gl.wikipedia.org/wiki/Nueva_Canarias"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 1400,
+        "date": "2025-04-27",
+        "qualifier": "party president’s figure"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://cadenaser.com/canarias/2025/04/27/hay-una-estrategia-para-eliminar-nueva-canarias-y-crear-la-marca-blanca-de-coalicion-canaria-en-gran-canaria-la-denuncia-de-roman-rodriguez-ser-las-palmas/",
+        "label": "Cadena SER · Román Rodríguez, membership ahead of the congress",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "epm-es-pa": {
     "item": "Q126959971",
@@ -23121,8 +23177,20 @@
         "https://es.wikipedia.org/wiki/Chunta_Aragonesista",
         "https://ca.wikipedia.org/wiki/Chunta_Aragonesista",
         "https://eu.wikipedia.org/wiki/Chunta_Aragonesista"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 1250,
+        "date": "2024-10-06",
+        "qualifier": "approximately, party-reported militants"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.infobae.com/espana/agencias/2024/10/06/radiografia-del-grupo-parlamentario-sumar/",
+        "label": "EFE via Infobae · Chunta Aragonesista figures supplied by the organization",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "es-ciu": {
     "item": "Q150398",
@@ -23876,8 +23944,9 @@
       ],
       "organizationType": "political party",
       "membership": {
-        "date": "2024-08-02",
-        "count": 8226
+        "count": 7904,
+        "date": "2025",
+        "qualifier": "reported membership"
       },
       "aliases": [
         "Esquerra Republicana",
@@ -23891,7 +23960,14 @@
         "https://eu.wikipedia.org/wiki/Kataluniako_Ezker_Errepublikanoa",
         "https://gl.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://efe.com/cataluna/2026-08-16/psc-dobla-dos-anos-aportaciones-cargos-publicos/",
+        "label": "EFE · ERC 2025 accounts",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "es-erc-catsi": {
     "item": "Q5840472",
@@ -24084,13 +24160,23 @@
   },
   "es-fe-jons": {
     "fields": {
-      "organizationType": "Political party"
+      "organizationType": "Political party",
+      "membership": {
+        "count": 500,
+        "date": "2025-10-08",
+        "qualifier": "reported affiliates"
+      }
     },
     "sources": [
       {
         "label": "Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Falange_Espa%C3%B1ola_de_las_JONS_%281976%29",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "url": "https://www.noticiasdealava.eus/gasteiz/2025/10/08/concentracion-falangista-12-octubre-centro-vitoria-gasteiz-falange-espanola-de-las-jones-10188579.html",
+        "label": "Noticias de Álava · FE de las JONS membership",
+        "checkedAt": "2026-12-26"
       }
     ]
   },
@@ -24555,8 +24641,9 @@
       "organizationType": "political party in Catalonia",
       "founded": "2020-07-25",
       "membership": {
-        "date": "2022-06-16",
-        "count": 6010
+        "count": 6400,
+        "date": "2025",
+        "qualifier": "approximately, militants"
       },
       "aliases": [
         "JxCat",
@@ -24567,7 +24654,14 @@
         "https://ca.wikipedia.org/wiki/Junts_per_Catalunya_(partit_pol%C3%ADtic)",
         "https://eu.wikipedia.org/wiki/Junts_per_Catalunya_(alderdi_politikoa)"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://www.3cat.cat/3catinfo/la-militancia-de-junts-cridada-a-la-consulta-per-ratificar-el-trencament-amb-el-psoe/noticia/3377454/",
+        "label": "3CatInfo · membership at the PSOE agreement consultation",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "es-la": {
     "item": "Q3326976",
@@ -25049,8 +25143,20 @@
         "https://es.wikipedia.org/wiki/N%C3%BAcleo_Nacional",
         "https://ca.wikipedia.org/wiki/N%C3%BAcleo_Nacional",
         "https://eu.wikipedia.org/wiki/N%C3%BAcleo_Nacional"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 2000,
+        "date": "2026",
+        "qualifier": "organization claim"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.publico.es/politica/nucleo-nacional-agita-odio-activistas-vivienda-aplaude-ultras-violentos-honor-huevos-chavales.html?action=change-size-modal",
+        "label": "Público · membership as stated by the leadership",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "es-nueva-izquierda-verde": {
     "fields": {
@@ -25246,8 +25352,20 @@
         "https://en.wikipedia.org/wiki/Animalist_Party_with_the_Environment",
         "https://es.wikipedia.org/wiki/Partido_Animalista_Con_el_Medio_Ambiente",
         "https://ca.wikipedia.org/wiki/Partit_Animalista_Amb_el_Medi_Ambient"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 6000,
+        "date": "2024-02-19",
+        "qualifier": "approximately, party-reported affiliates excluding supporters"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.huffingtonpost.es/politica/el-dia-pacma-superara-votos-el-animalismo-sigue-vivo.html?outputType=amp",
+        "label": "El HuffPost · PACMA internal figures",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "es-pad": {
     "item": "Q176727",
@@ -26359,8 +26477,20 @@
         "https://es.wikipedia.org/wiki/Se_Acab%C3%B3_la_Fiesta",
         "https://ca.wikipedia.org/wiki/S'ha_Acabat_la_Festa",
         "https://eu.wikipedia.org/wiki/Se_Acab%C3%B3_La_Fiesta"
-      ]
-    }
+      ],
+      "membership": {
+        "count": 10400,
+        "date": "2026-09-15",
+        "qualifier": "party-reported affiliates"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://theobjective.com/espana/politica/2026-09-15/dimite-comunicacion-salf-alvise/",
+        "label": "The Objective · party sources, September membership",
+        "checkedAt": "2026-12-26"
+      }
+    ]
   },
   "es-sc": {
     "item": "Q5798106",

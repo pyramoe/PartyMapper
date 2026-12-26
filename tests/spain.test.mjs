@@ -44,7 +44,14 @@ test('Spanish Congress histories preserve electoral alliances across elections',
 });
 
 test('Spanish regional elections cover each assembly without counting party components twice', () => {
-  const returns = results.filter(r => r.scope === 'regional' && r.votes != null && r.checkedAt === '2026-12-26');
+  const elections = new Set([
+    '2023 Canarian', '2023 Navarrese', '2023 Valencian', '2023 Balearic', '2023 Madrilenian',
+    '2023 Asturian', '2023 Riojan', '2023 Castilian-Manchegan', '2023 Murcian', '2023 Cantabrian',
+    '2024 Catalan', '2024 Galician', '2024 Basque', '2025 Extremaduran',
+    '2026 Aragonese', '2026 Andalusian', '2026 Castilian-Leonese',
+  ].map(name => name + ' regional election').concat('2023 Ceuta Assembly election', '2023 Melilla Assembly election'));
+  const returns = results.filter(r => r.scope === 'regional' && r.votes != null &&
+    elections.has(r.election.replace(' (island votes, total seats)', '')));
   const ballots = Map.groupBy(returns, r => r.source);
   assert.equal(ballots.size, 19);
   assert.equal(returns.length, 200);
@@ -71,4 +78,35 @@ test('European election histories use the original Spanish seat allocations', ()
     const lists = results.filter(r => r.date.startsWith(String(year)) && /European Parliament/i.test(r.election) && r.votes != null);
     assert.equal(lists.reduce((n, r) => n + r.seats, 0), total, String(year));
   }
+});
+
+test('Spanish electoral histories preserve dates, ballot scope and seat counts', () => {
+  for (const [id, date, votes, won, total] of [
+    ['es-ahora-madrid', '2015-05-24', 519721, 20, 57],
+    ['es-catalan-solidarity-for-independence', '2010-11-28', 102921, 4, 135],
+    ['es-existe-aragon', '2023-05-28', 33190, 3, 67],
+  ]) {
+    const row = lookup(id).results.find(r => r.date === date && r.scope === 'regional');
+    assert.deepEqual([row.votes, row.seats, row.totalSeats], [votes, won, total], id);
+    assert.ok(row.source);
+  }
+  assert.equal(lookup('es-existe-aragon').founded, '2023-02');
+  assert.equal(seats('es-popular-front', '1936-02-16'), 286);
+});
+
+test('Spanish profiles keep qualified membership, programme evidence and reusable artwork', () => {
+  const direct = lookup('es-mes-mallorca').membership;
+  assert.equal(direct.count, 148);
+  assert.match(direct.qualifier, /direct affiliates/);
+  const approx = lookup('es-soria-ya').membership;
+  assert.equal(approx.count, 115);
+  assert.match(approx.qualifier, /approximately/);
+  assert.ok(lookup('es-eguzkilore').ideologies.includes('Direct democracy'));
+  assert.ok(lookup('es-ep-iu-euia').ideologies.includes('Anti-racism'));
+  const logos = readData('logo-index');
+  for (const id of ['es-ep-pe', 'es-eifs', 'es-coalicion-democratica']) {
+    assert.match(logos[id].logoSource, /^https:\/\/commons\.wikimedia\.org\//);
+    assert.ok(logos[id].license && logos[id].author && logos[id].sha256);
+  }
+  assert.equal(logos['es-eifs'].previousArtwork.author, 'PartyMapper');
 });

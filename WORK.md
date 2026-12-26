@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Spain follow-up, 26 December 2026
+
+Rechecked all 559 resolved Spain profiles. Added 48 founding dates, 35 ideology entries on previously empty profiles, 35 displayable local images and 11 first membership figures. Updated six existing membership records. Preserved attribution for the earlier Eivissa i Formentera al Senat stand-in. Moved membership evidence for two roster-only profiles to their defining records.
+
+Reconciled historical election tables against existing records, retained conflicting earlier vote evidence and excluded withdrawn lists. Results rose from 1,111 to 2,919. Added regression checks for historical and municipal returns, coalition chronology, membership qualifiers, programme evidence and artwork attribution. The most recent 19 regional ballots are selected by election name so the same check date can also cover older ballots.
+
+Regenerated catalog coverage and compared the changed party records and artwork keys against the base revision. See the [Spain follow-up](COVERAGE.md#spain-follow-up-26-december-2026) for outstanding dates, ideologies, artwork, membership figures and election gaps.
+
 ## Germany, 26 December 2026
 
 Added 28 German profiles and reconciled party results for all ten European elections, the six Bundestag elections since 2005 and the latest election in each Land. Preserved previous references, dated membership claims and existing party IDs. Corrected state eligibility using party statutes and distinguished the two Gartenpartei records, the two climate lists in Baden-Württemberg and the historical NPD from the later party using that name.

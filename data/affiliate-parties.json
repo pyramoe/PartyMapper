@@ -7175,6 +7175,66 @@
         "label": "Wikidata (CC0) · headquarters",
         "url": "https://www.wikidata.org/wiki/Q3099344",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Wikipedia contributors · 2012 Catalan regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392971273",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2004 Andalusian regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393055721",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2008 Andalusian regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393055739",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2003 Aragonese regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392995538",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2007 Asturian regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393048091",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2003 Castilian-Leonese regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393000538",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2007 Castilian-Leonese regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393000552",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2003 Castilian-Manchegan regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391332644",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2007 Castilian-Manchegan regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391332648",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2003 Melilla Assembly election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1302602238",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · October 2003 Madrilenian regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393001727",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · May 2003 Madrilenian regional election · Republican Left (IR) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393001909",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -7183,6 +7243,17 @@
       "Madrid"
     ],
     "results": [
+      {
+        "election": "2012 Catalan regional election",
+        "date": "2012-11-25",
+        "scope": "regional",
+        "votes": 826,
+        "voteShare": 0.02,
+        "seats": 0,
+        "totalSeats": 135,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392971273",
+        "checkedAt": "2026-12-26"
+      },
       {
         "election": "2008 Spanish general election",
         "date": "2008-03-09",
@@ -7194,6 +7265,50 @@
         "voteShare": 0.01
       },
       {
+        "election": "2008 Andalusian regional election",
+        "date": "2008-03-09",
+        "scope": "regional",
+        "votes": 4815,
+        "voteShare": 0.11,
+        "seats": 0,
+        "totalSeats": 109,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393055739",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2007 Asturian regional election",
+        "date": "2007-05-27",
+        "scope": "regional",
+        "votes": 1707,
+        "voteShare": 0.28,
+        "seats": 0,
+        "totalSeats": 45,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393048091",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2007 Castilian-Leonese regional election",
+        "date": "2007-05-27",
+        "scope": "regional",
+        "votes": 2941,
+        "voteShare": 0.19,
+        "seats": 0,
+        "totalSeats": 83,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393000552",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2007 Castilian-Manchegan regional election",
+        "date": "2007-05-27",
+        "scope": "regional",
+        "votes": 410,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 47,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391332648",
+        "checkedAt": "2026-12-26"
+      },
+      {
         "election": "2004 Spanish general election",
         "date": "2004-03-14",
         "votes": 16993,
@@ -7202,6 +7317,83 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393053774",
         "checkedAt": "2026-12-25",
         "voteShare": 0.07
+      },
+      {
+        "election": "2004 Andalusian regional election",
+        "date": "2004-03-14",
+        "scope": "regional",
+        "votes": 3130,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 109,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393055721",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "October 2003 Madrilenian regional election",
+        "date": "2003-10-26",
+        "scope": "regional",
+        "votes": 1396,
+        "voteShare": 0.05,
+        "seats": 0,
+        "totalSeats": 111,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393001727",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2003 Aragonese regional election",
+        "date": "2003-05-25",
+        "scope": "regional",
+        "votes": 519,
+        "voteShare": 0.07,
+        "seats": 0,
+        "totalSeats": 67,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392995538",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2003 Castilian-Leonese regional election",
+        "date": "2003-05-25",
+        "scope": "regional",
+        "votes": 2420,
+        "voteShare": 0.15,
+        "seats": 0,
+        "totalSeats": 82,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393000538",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2003 Castilian-Manchegan regional election",
+        "date": "2003-05-25",
+        "scope": "regional",
+        "votes": 467,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 47,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1391332644",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2003 Melilla Assembly election",
+        "date": "2003-05-25",
+        "scope": "regional",
+        "votes": 139,
+        "voteShare": 0.5,
+        "seats": 0,
+        "totalSeats": 25,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1302602238",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "May 2003 Madrilenian regional election",
+        "date": "2003-05-25",
+        "scope": "regional",
+        "votes": 2342,
+        "voteShare": 0.08,
+        "seats": 0,
+        "totalSeats": 111,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1393001909",
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "1982 Spanish general election",
@@ -7283,12 +7475,62 @@
       {
         "url": "https://www.wikidata.org/wiki/Q18219058?oldid=2551205386",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "label": "Wikipedia contributors · 2019 Barcelona City Council election · Barcelona in Common–In Common We Win (BComú–ECG) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392972852",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2015 Barcelona City Council election · Barcelona in Common (Let's Win Barcelona)–Agreement (BComú–E) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392972849",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Wikipedia contributors · 2023 Barcelona City Council election · Barcelona in Common–Confluence (BComú–C) (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392972855",
+        "checkedAt": "2026-12-26"
       }
     ],
     "verifiedAt": "2026-12-25",
     "quality": "curated",
     "headquarters": [
       "Barcelona"
+    ],
+    "results": [
+      {
+        "election": "2023 Barcelona City Council election · Barcelona in Common–Confluence (BComú–C)",
+        "date": "2023-05-28",
+        "scope": "regional",
+        "votes": 131581,
+        "voteShare": 19.76,
+        "seats": 9,
+        "totalSeats": 41,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392972855",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2019 Barcelona City Council election · Barcelona in Common–In Common We Win (BComú–ECG)",
+        "date": "2019-05-26",
+        "scope": "regional",
+        "votes": 156493,
+        "voteShare": 20.74,
+        "seats": 10,
+        "totalSeats": 41,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392972852",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2015 Barcelona City Council election · Barcelona in Common (Let's Win Barcelona)–Agreement (BComú–E)",
+        "date": "2015-05-24",
+        "scope": "regional",
+        "votes": 176612,
+        "voteShare": 25.21,
+        "seats": 11,
+        "totalSeats": 41,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1392972849",
+        "checkedAt": "2026-12-26"
+      }
     ]
   },
   {

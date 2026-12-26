@@ -1,5 +1,23 @@
 # Party data coverage
 
+## Spain follow-up, 26 December 2026
+
+These figures supersede the first Spain audit below. They count 559 distinct profiles in the assembled editor, including historical organizations, alliances and non-electoral groups.
+
+| Field | Before | After | Still missing |
+| --- | ---: | ---: | ---: |
+| Founding year or more precise date | 473 | 521 | 38 |
+| At least one ideology | 515 | 550 | 9 |
+| Displayable artwork | 369 | 404 | 155 |
+| Dated membership | 25 | 36 | 523 |
+| At least one election result | 316 | 375 | 184 |
+
+The 2,919 observations include 1,808 net additions. The historical series now includes Second Republic elections, earlier regional and foral elections, selected Madrid and Barcelona council returns, and additional unsuccessful Congress and European lists. City councils use regional scope and name the city in the election field. The 1936 Popular Front seats reflect the May allocation. Compare returns within one election and level. Member parties, alliances and overlapping constituencies can otherwise double count seats.
+
+Historical returns remain partial, especially before 1931, for independent and joint lists and for the two Canarian ballots in 2019. An electoral appearance alone does not date a party's foundation. The [February 2023 Aragón agreement](https://www.europapress.es/aragon/noticia-aragon-existe-teruel-existe-acuerdan-concurrir-coalicion-elecciones-autonomicas-28-mayo-20230223140626.html) predates the 2026 election filing. The [Identidade Galega agreement](https://www.galiciadigital.com/nota.2185.php) documents Galeguismo. The nine remaining ideology gaps include Los Parados, United Ceuta and SOMOS España.
+
+Of the artwork gaps, 133 lack files and 22 have only stand-ins. New files carry Commons attribution and reuse terms in the logo index. Membership dates and qualifications matter. [Més per Mallorca](https://media.timtul.com/media/web_mespermallorca/G57910457_Memoria%202024_20250630122854.pdf#page=19) counts direct affiliates, while [Soria ¡Ya!](https://www.europapress.es/castilla-y-leon/noticia-soria-ya-presenta-cuatro-perfiles-elegir-primarias-cabezas-lista-congreso-senado-20261016131718.html) reports an approximate count. Missing membership and result fields do not imply zero.
+
 ## Germany, 26 December 2026
 
 The assembled catalog has 377 German profiles, up from 349, with 1,191 result rows. All 377 have sources. Of those profiles, 333 have founding dates, 334 have ideology labels, 104 have membership figures and 195 have election results. These counts include historical organizations, lists and caucuses. A missing result or membership figure does not mean zero.
