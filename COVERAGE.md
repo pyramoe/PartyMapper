@@ -1553,3 +1553,9 @@ All 25 records across the five organizations use publication initials after ICP.
 ## Regional coverage, 18 December 2026
 
 361 subdivisions and 57 overlapping parliament layers. US includes all 50 states and DC, Australia has six states and two mainland territories, Germany 16 states, Czechia 14 regions and Spain 17 communities plus Ceuta and Melilla. Metropolitan France retains four finer party areas and Italy retains separate Trentino and South Tyrol. Italian regional parties formerly assigned to the entire north and centre now use Tuscany, Friuli-Venezia Giulia or Emilia-Romagna as applicable. Romagna is approximated by Emilia-Romagna. Two-region countries are unchanged. Other grouped areas including Philippine and Ethiopian regions remain incomplete.
+
+## European artwork inventory, 26 December 2026
+
+The European picker includes the Europe view plus Åland, the Faroe Islands and Transnistria. Counting distinct loaded records after alias resolution, coalition additions and PPDB enrichment, **4,798 of 7,330** have display artwork. **2,532** still show initials, including historical organizations. Of **574** organizations directly linked to positive seat counts in the bundled chambers, **572** have artwork. The gaps are the UK Crossbenchers (154) and Corsica’s Un’Altra Strada (2). The count uses each organization's largest linked chamber count, without summing across chambers or attributing a coalition’s seats to its members.
+
+This search added 146 distinct images. Of those, 35 carry CC or public-domain evidence for the artwork. The other 111 need separate reuse review, including Wikipedia-specific non-free rationales and three emblems extracted from public-domain ballot scans. See the [logo index](data/logo-index.json) for file-level sources, authors where recorded and license details. The base catalog coverage report omits some runtime coalitions and uses a different denominator.

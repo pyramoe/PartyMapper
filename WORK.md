@@ -4157,3 +4157,9 @@ Restored CRLF line endings in 98 SVG logos that commit 0b2990c had stored as LF,
 - Rows are drawn in groups of 20 as they come near the screen, because the database with all countries lists over 23,000 parties. Row heights are remembered, so redrawing the list does not move it.
 - In a search, a party whose name or abbreviation was typed in full comes first, so the longer families do not push it down.
 - A party's details show all of its linked organizations instead of the first 14, and an organization shows every organization its members also belong to instead of 12.
+
+## European logo search, 26 December 2026
+
+Added 146 local images across 34 countries, starting with direct chamber links in descending seat order. The Romanian Chamber of Deputies publishes the [United for Romania mark](https://www.cdep.ro/ords/pls/parlam/structura2015.gp?cam=2&idg=9&idl=1&leg=2024). The broader search used party sites, parliamentary archives, multilingual infoboxes, Wikidata and election material. Examples include the [Federazione Laburista archive](https://archivio.camera.it/resources/pu01/allegati/Federazione%20Laburista%2C%201994-2000.pdf#page=1) and the [Contigo Más municipal ballot](https://commons.wikimedia.org/wiki/File:CNTG%2B_(elecciones_locales_2019_-_Madrid).jpg). Contigo Navarra retains separate artwork.
+
+The index preserves replaced artwork, records the source and reuse evidence for each image, and gives crop coordinates for the three ballot emblems. An image match establishes neither current activity nor current representation. The UK Crossbenchers and Corsica's Un’Altra Strada still need independently verifiable marks. A coat of arms shared by a chamber and a photograph of candidates were excluded.
