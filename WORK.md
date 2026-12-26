@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Danish directory cleanup, 26 December 2026
+
+Removed 132 directory-only Danish entries from the picker and their generic European profile extensions. Checked all retained records against the previous catalog and regenerated coverage. Election tables, other countries and personal workspaces were left unchanged.
+
 ## United Kingdom, Ireland and Crown Dependencies, 26 December 2026
 
 Checked the UK Parliament returns, devolved elections, Irish register and island election records. Added profiles for Scottish Common, Scottish Rural, Freedom Alliance, Open Party, Resume NI, IRB Home Affairs and the Guernsey Partnership of Independents. The new profiles use initials where licensed artwork is missing. Mebyon Kernow now has evidence of activity, reducing the count of manually selectable unverified profiles outside Egypt by one.

@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Danish directory cleanup, 26 December 2026
+
+The Danish picker omits 127 active-labelled entries and five historical entries supported only by the general party list (English Wikipedia revision 1392306984). Some had an organizer or a founding year. None had election results, policy information, a website or a separate party history. Ny Retning remains because it has separate artwork evidence. The earlier records remain in Git history if better sources emerge. This cleanup does not establish that the omitted groups ceased operating.
+
 ## United Kingdom, Ireland and Crown Dependencies, 26 December 2026
 
 - Great Britain. Added minor-party [2024 Commons returns](https://electionresults.parliament.uk/general-elections/6/political-parties) and checked all 129 [Holyrood](https://www.parliament.scot/msps/elections/2026-election-results) and 96 [Senedd](https://vote.wales/election-results/) seats won in 2026. Scottish list votes and constituency-only returns are marked separately. The Alliance to Liberate Scotland and Sovereignty joint vote is not assigned to either component. The UK register, historical results and local lists remain incomplete. New map colours are estimates.

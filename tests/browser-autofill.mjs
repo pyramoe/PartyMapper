@@ -6,7 +6,16 @@ import { profileRank } from '../web/parties.js';
 import { appCatalog } from './app-catalog.mjs';
 import { eventually, withPage } from './browser-harness.mjs';
 
-await withPage(async ({ run, query, click, button, change, persisted, current }) => {
+await withPage(async ({ run, query, click, button, change, persisted, current, reload }) => {
+  // Exercise an empty active profile without shipping a directory stub in Denmark.
+  const emptyParty = { id: 'dk-test-empty', country: 'DK', nativeName: 'Testliste', regions: [], status: 'active' };
+  await run(async party => {
+    const { openWorkspace } = await import('/web/state.js');
+    const workspace = await openWorkspace();
+    workspace.state.custom[party.id] = party;
+    await workspace.save(workspace.state);
+  }, emptyParty);
+  await reload('temporary Danish profile');
 
   await click('#map-canvas [data-territory="ES"]');
   await change('input[aria-label="Search parties"]', 'Partido Comunista de España', 'input');
@@ -216,8 +225,10 @@ await withPage(async ({ run, query, click, button, change, persisted, current })
   });
   const tied = ['dk-visions-partiet', 'dk-the-synthetic-party', 'dk-kaf', 'dk-social-balance'];
   assert.deepEqual(denmark.filter(id => tied.includes(id)), tied);
-  const empty = denmark.indexOf('dk-a-united-country');
-  const worldwide = denmark.findLastIndex(id => profileRank(lookup(id)).tier === 3);
+  assert.ok(!denmark.includes('dk-a-united-country'));
+  const empty = denmark.indexOf(emptyParty.id);
+  assert.ok(empty >= 0);
+  const worldwide = denmark.findLastIndex(id => profileRank(id === emptyParty.id ? emptyParty : lookup(id)).tier === 3);
   const three = denmark.indexOf('dk-green-liberals');
   assert.ok(three >= 0 && three < worldwide);
   for (const id of ['dk-climate-party', 'dk-conservative-socialists']) {
