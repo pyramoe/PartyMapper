@@ -23604,6 +23604,10 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/api/visor_html/2502620-1"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "status": "active",
@@ -23615,7 +23619,10 @@
       "count": 36293,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "headquarters": [
+      "Lima"
+    ]
   },
   {
     "id": "pe-demver",
@@ -23651,6 +23658,14 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503143-1"
+      },
+      {
+        "label": "Andina · registered parties, no. 18, founder",
+        "url": "https://andina.pe/ingles/noticia-elecciones-2026-estos-son-los-43-partidos-habilitados-para-participar-los-comicios-1017049.aspx"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "status": "active",
@@ -23664,7 +23679,13 @@
       "count": 41708,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "founders": [
+      "Alex Gonzales Castillo"
+    ],
+    "headquarters": [
+      "Lima"
+    ]
   },
   {
     "id": "pe-fep",
@@ -28491,6 +28512,10 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q109313311",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Ecuadorian National Electoral Council · RETO national domicile, p. 5",
+        "url": "https://delegaciones.cne.gob.ec/wp-content/uploads/2024/01/link-creado-plandetrabajo-Mov-RENOVACION-TOTAL-RETO.pdf.pdf#page=5"
       }
     ],
     "status": "active",
@@ -28513,6 +28538,9 @@
         "checkedAt": "2026-12-23",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392569901"
       }
+    ],
+    "headquarters": [
+      "Quito"
     ]
   },
   {
@@ -40249,6 +40277,10 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503571-1"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "status": "active",
@@ -40268,7 +40300,10 @@
       "count": 25686,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "headquarters": [
+      "Lima"
+    ]
   },
   {
     "id": "sr-pvf",
@@ -63388,9 +63423,15 @@
       {
         "label": "2026 Cape Verdean parliamentary election",
         "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+      },
+      {
+        "url": "https://inforpress.cv/pt/presidente-do-partido-popular-classifica-desempenho-de-jose-maria-neves-abaixo-das-expectativas",
+        "label": "Inforpress — interview with the president of Partido Popular"
       }
     ],
-    "verifiedAt": "2026-05-17"
+    "verifiedAt": "2026-05-17",
+    "leader": "Amândio Vicente (president)",
+    "leaderAsOf": "2026-09-17"
   },
   {
     "id": "cv-psd",
@@ -64424,9 +64465,15 @@
       {
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+      },
+      {
+        "url": "https://ecs.sc/registered-political-parties/",
+        "label": "Electoral Commission Seychelles — registered offices and party leaders"
       }
     ],
-    "verifiedAt": "2025-09-25"
+    "verifiedAt": "2025-09-25",
+    "leader": "Maarco Francis",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "sc-lns",
@@ -64458,9 +64505,16 @@
       {
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+      },
+      {
+        "url": "https://ecs.sc/registered-political-parties/",
+        "label": "Electoral Commission Seychelles — registered offices and party leaders"
       }
     ],
-    "verifiedAt": "2025-09-25"
+    "verifiedAt": "2025-09-25",
+    "headquarters": [
+      "Bel Ombre"
+    ]
   },
   {
     "id": "sc-mls",
@@ -64495,9 +64549,18 @@
       {
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+      },
+      {
+        "url": "https://ecs.sc/registered-political-parties/",
+        "label": "Electoral Commission Seychelles — registered offices and party leaders"
       }
     ],
-    "verifiedAt": "2025-09-25"
+    "verifiedAt": "2025-09-25",
+    "leader": "Keith Andre",
+    "leaderAsOf": "2026-12-26",
+    "headquarters": [
+      "Beau Vallon"
+    ]
   },
   {
     "id": "sc-spnm",
@@ -64529,9 +64592,18 @@
       {
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+      },
+      {
+        "url": "https://ecs.sc/registered-political-parties/",
+        "label": "Electoral Commission Seychelles — registered offices and party leaders"
       }
     ],
-    "verifiedAt": "2025-09-25"
+    "verifiedAt": "2025-09-25",
+    "leader": "Robert Moumou",
+    "leaderAsOf": "2026-12-26",
+    "headquarters": [
+      "Providence"
+    ]
   },
   {
     "id": "sc-laliberte",
@@ -64563,9 +64635,18 @@
       {
         "label": "2025 Seychellois general election",
         "url": "https://en.wikipedia.org/wiki/2025_Seychellois_general_election"
+      },
+      {
+        "url": "https://ecs.sc/registered-political-parties/",
+        "label": "Electoral Commission Seychelles — registered offices and party leaders"
       }
     ],
-    "verifiedAt": "2025-09-25"
+    "verifiedAt": "2025-09-25",
+    "leader": "Vincent Padayachy",
+    "leaderAsOf": "2026-12-26",
+    "headquarters": [
+      "Providence"
+    ]
   },
   {
     "id": "sc-snp",
@@ -66700,6 +66781,14 @@
         "label": "Membership · Sinar Harian · Hamzah Zainudin, approximately 200,000 registered members",
         "url": "https://www.sinarharian.com.my/article/809221/berita/politik/pihak-laungkan-sakau-mungkin-dikenakan-tindakan---hamzah",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://wawasannegara.my/",
+        "label": "Parti Wawasan Negara · official campaign and media site"
+      },
+      {
+        "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/08/09/wawasan-lulus-pindaan-perlembagaan-parti",
+        "label": "Free Malaysia Today · registered office under the amended party constitution, 9 August 2026"
       }
     ],
     "leader": "Hamzah Zainudin (president)",
@@ -66721,7 +66810,11 @@
       "date": "2026-12-18",
       "qualifier": "party claim"
     },
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://wawasannegara.my/",
+    "headquarters": [
+      "Kuala Lumpur"
+    ]
   },
   {
     "id": "my-muda",
@@ -74480,6 +74573,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q60786798?oldid=2576840851",
         "label": "Wikidata (CC0) · founded"
+      },
+      {
+        "url": "https://forgood.org.za/wp-content/uploads/2023/11/Good-Movement-Constitution-as-at-National-Conference-11-November-2023.pdf",
+        "label": "GOOD constitution — registered office and national office"
       }
     ],
     "leader": "Patricia de Lille",
@@ -74490,7 +74587,10 @@
       "Democratic Alliance"
     ],
     "leaderAsOf": "2026-12-01",
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-23",
+    "headquarters": [
+      "Cape Town"
+    ]
   },
   {
     "id": "za-mk",
@@ -74765,6 +74865,10 @@
         "label": "Membership · ActionSA, The Case for ActionSA",
         "url": "https://www.actionsa.org.za/the-case-for-actionsa/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.actionsa.org.za/wp-content/uploads/2023/11/ActionSA-PAIA-Manual-17.10.2023.pdf",
+        "label": "ActionSA — PAIA manual, national contact address"
       }
     ],
     "leader": "Herman Mashaba (president)",
@@ -74780,7 +74884,10 @@
       "count": 240000,
       "date": "2024",
       "qualifier": "minimum"
-    }
+    },
+    "headquarters": [
+      "Johannesburg"
+    ]
   },
   {
     "id": "za-acdp",
@@ -75356,8 +75463,14 @@
       {
         "label": "Electoral Commission of South Africa · national ballot votes, 2024",
         "url": "https://results.elections.org.za/home/NPEPublicReports/1334/National%20Ballot/Results%20Report/National.pdf#page=1"
+      },
+      {
+        "url": "https://hope4sa.org.za/leadership",
+        "label": "#Hope4SA — national leadership"
       }
-    ]
+    ],
+    "leader": "Gerrie Bester (chief servant leader)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "za-am4c",
@@ -75759,6 +75872,10 @@
         "label": "African Congress for Transformation · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390768617",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://actonline.org.za/press-kit/",
+        "label": "African Congress for Transformation — press kit and president-general"
       }
     ],
     "founders": [
@@ -75766,7 +75883,10 @@
     ],
     "splitFrom": [
       "African National Congress"
-    ]
+    ],
+    "website": "https://actonline.org.za/",
+    "leader": "Ace Magashule (president-general)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "za-cope",
@@ -155447,6 +155567,10 @@
       {
         "url": "https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=8",
         "label": "Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 76"
+      },
+      {
+        "url": "https://www.wsws.org/en/articles/2026/08/10/trhz-a10.html",
+        "label": "World Socialist Web Site · Sri Lankan SEP general secretary"
       }
     ],
     "status": "active",
@@ -155455,7 +155579,9 @@
     "qid": "Q972773",
     "headquarters": [
       "Ethul Kotte"
-    ]
+    ],
+    "leader": "Deepal Jayasekera (general secretary)",
+    "leaderAsOf": "2026-08-09"
   },
   {
     "id": "lk-usp",
@@ -160346,6 +160472,10 @@
       {
         "url": "https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=2",
         "label": "Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 16"
+      },
+      {
+        "url": "https://www.dailymirror.lk/breaking-news/Ranjan-and-T-M-Dilshan-announce-formation-of-New-Democratic-Voice/108-293391",
+        "label": "Daily Mirror · formation announcement and party leader"
       }
     ],
     "status": "active",
@@ -160353,7 +160483,10 @@
     "quality": "verified",
     "headquarters": [
       "Colombo 08"
-    ]
+    ],
+    "leader": "Ranjan Ramanayake",
+    "leaderAsOf": "2024-10-09",
+    "founded": "2024-10-09"
   },
   {
     "id": "lk-united-left-front",
@@ -160598,6 +160731,10 @@
       {
         "url": "https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=4",
         "label": "Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 35"
+      },
+      {
+        "url": "https://www.newswire.lk/2024/08/08/presidential-election-tamil-common-candidate-announced/",
+        "label": "NewsWire · Tamil People’s Alliance leadership at the presidential nomination"
       }
     ],
     "status": "active",
@@ -160609,7 +160746,9 @@
     ],
     "aliases": [
       "Thamizh Makkal Koottani"
-    ]
+    ],
+    "leader": "C. V. Wigneswaran",
+    "leaderAsOf": "2024-08-08"
   },
   {
     "id": "lk-devana-parapura",
@@ -161045,6 +161184,10 @@
       {
         "url": "https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=6",
         "label": "Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 49"
+      },
+      {
+        "url": "https://www.newswire.lk/2026/11/25/gammanpila-opposes-free-citizenship-and-overseas-voting-proposals/",
+        "label": "NewsWire · PHU leader"
       }
     ],
     "status": "active",
@@ -161053,7 +161196,9 @@
     "contextQid": "Q7876981",
     "headquarters": [
       "Pita Kotte"
-    ]
+    ],
+    "leader": "Udaya Gammanpila",
+    "leaderAsOf": "2026-11-25"
   },
   {
     "id": "lk-people-s-alliance",
@@ -161900,6 +162045,10 @@
         "label": "Freedom People's Congress · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389034919",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.newswire.lk/2025/05/22/julie-chung-visits-dullus-alahapperumas-house/",
+        "label": "NewsWire · Freedom People’s Congress leader"
       }
     ],
     "status": "active",
@@ -161917,7 +162066,9 @@
     ],
     "splitFrom": [
       "Sri Lanka Podujana Peramuna"
-    ]
+    ],
+    "leader": "Dullas Alahapperuma",
+    "leaderAsOf": "2025-05-22"
   },
   {
     "id": "lk-democratic-national-front",
@@ -177202,6 +177353,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q140001411?oldid=2571998455",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=49",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 727 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -177214,7 +177369,10 @@
       "Suresh Nautiyal"
     ],
     "leaderAsOf": "2026-09-26",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Delhi"
+    ]
   },
   {
     "id": "in-cpiml-rs",
@@ -177663,11 +177821,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Swarna_Bharat_Party",
         "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=121",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 1854 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
-    "quality": "verified"
+    "quality": "verified",
+    "headquarters": [
+      "Gurugram"
+    ]
   },
   {
     "id": "in-sp",
@@ -178088,6 +178253,10 @@
         "label": "NISHAD · Wikipedia infobox, founders",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392438418",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=84",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 1264 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -178101,6 +178270,9 @@
     ],
     "founders": [
       "Sanjay Nishad"
+    ],
+    "headquarters": [
+      "Gorakhpur"
     ]
   },
   {
@@ -178528,6 +178700,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
+      },
+      {
+        "url": "https://www.vckofficial.com/",
+        "label": "Viduthalai Chiruthaigal Katchi · official website, redesign notice"
       }
     ],
     "status": "active",
@@ -178543,7 +178719,8 @@
     "leaderAsOf": "2026-11-27",
     "headquarters": [
       "Chennai, Tamil Nadu"
-    ]
+    ],
+    "website": "https://www.vckofficial.com/"
   },
   {
     "id": "in-mdmk",
@@ -179668,6 +179845,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
+      },
+      {
+        "url": "https://ljpr.in/",
+        "label": "Lok Janshakti Party (Ramvilas) · official website"
       }
     ],
     "status": "active",
@@ -179683,7 +179864,8 @@
       "Chirag Paswan"
     ],
     "leaderAsOf": "2026-11-29",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://ljpr.in/"
   },
   {
     "id": "in-rjd",
@@ -180581,6 +180763,10 @@
         "label": "Swabhimani Paksha · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1314999350",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=120",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 1840 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -180589,7 +180775,10 @@
     "qid": "Q7652855",
     "colorSource": "Wikipedia · Swabhimani Paksha",
     "leader": "Raju Shetti (chairperson)",
-    "leaderAsOf": "2025-10-04"
+    "leaderAsOf": "2025-10-04",
+    "headquarters": [
+      "Jaysingpur"
+    ]
   },
   {
     "id": "in-iuml",
@@ -180862,6 +181051,10 @@
         "label": "Bharath Dharma Jana Sena · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1387669646",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=22",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 323 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -180869,7 +181062,10 @@
     "quality": "verified",
     "qid": "Q23941074",
     "leader": "Thushar Vellappally (president)",
-    "leaderAsOf": "2026-11-25"
+    "leaderAsOf": "2026-11-25",
+    "headquarters": [
+      "Mararikulam North, Kerala"
+    ]
   },
   {
     "id": "in-twenty20",
@@ -182189,6 +182385,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q96384170?oldid=2308649925",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=54",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 806 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -182199,7 +182399,10 @@
     "website": "https://jkapniparty.com/",
     "leader": "Altaf Bukhari (president)",
     "leaderAsOf": "2026-09-22",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Srinagar"
+    ]
   },
   {
     "id": "in-jkpc",
@@ -182285,6 +182488,10 @@
         "label": "Wikidata (CC0) · identity, website, aliases · organizationType, founded",
         "url": "https://www.wikidata.org/wiki/Q114235474?oldid=2469022830",
         "retrievedAt": "2026-12-17T13:45:03.601Z"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=39",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 584 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -182299,7 +182506,10 @@
     "founders": [
       "Ghulam Nabi Azad"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Srinagar"
+    ]
   },
   {
     "id": "in-aip",
@@ -182462,6 +182672,10 @@
         "label": "Goa Forward Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391114058",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.eci.gov.in/eci-backend/public/pdf/report/August/1785756283.pdf#page=2",
+        "label": "Election Commission of India · Goa Forward Party filing, registered office, pp. 2–3"
       }
     ],
     "status": "active",
@@ -182474,7 +182688,10 @@
       "Chaitanya Bhaje"
     ],
     "leaderAsOf": "2026-12-12",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Margao"
+    ]
   },
   {
     "id": "in-rgp",
@@ -183445,6 +183662,10 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election"
+      },
+      {
+        "url": "https://www.eci.gov.in/eci-backend/public/pdf/report/December/1734703843.pdf#page=1",
+        "label": "Election Commission of India · Voice of the People Party filing, Shillong"
       }
     ],
     "status": "active",
@@ -183463,6 +183684,9 @@
     "organizationType": "political party",
     "founders": [
       "Ardent Miller Basaiawmoit"
+    ],
+    "headquarters": [
+      "Shillong"
     ]
   },
   {
@@ -183618,6 +183842,10 @@
         "label": "2025 Khasi Hills Autonomous District Council election · Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2025_Khasi_Hills_Autonomous_District_Council_election",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://chandigarh.gov.in/cadmin/uploads/1793962773_471e991a6fe1f036a455.pdf#page=17",
+        "label": "Chandigarh Administration · state party addresses, Meghalaya, p. 17"
       }
     ],
     "status": "active",
@@ -183632,7 +183860,10 @@
     "founders": [
       "Hopingstone Lyngdoh"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Shillong"
+    ]
   },
   {
     "id": "in-ndpp",
@@ -183774,6 +184005,10 @@
         "label": "Kuki People's Alliance · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388020339",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=67",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 999 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -183786,7 +184021,10 @@
       "Tongmang Haokip",
       "WL Hangshing"
     ],
-    "leaderAsOf": "2026-11-26"
+    "leaderAsOf": "2026-11-26",
+    "headquarters": [
+      "Churachandpur"
+    ]
   },
   {
     "id": "in-tmp",
@@ -184467,6 +184705,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q63101542?oldid=2150658485",
         "label": "Wikidata (CC0) · organizationType, founded"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=19",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 273 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -184474,7 +184716,10 @@
     "quality": "verified",
     "qid": "Q63101542",
     "position": "centre-left",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Ghaziabad"
+    ]
   },
   {
     "id": "in-bmsm",
@@ -185617,6 +185862,10 @@
         "label": "Rashtriya Ulama Council · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389014239",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=106",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 1610 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
@@ -185625,7 +185874,10 @@
     "qid": "Q15980809",
     "position": "big tent",
     "leader": "Aamir Rashadi Madni (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Azamgarh"
+    ]
   },
   {
     "id": "in-samata",
@@ -187257,11 +187509,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Citizens'_Alliance_(The_Gambia)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
+        "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
+      },
+      {
+        "url": "https://www.citizensalliance.gm/contact",
+        "label": "Citizens’ Alliance — official contact office in Brikama"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Ismaila Ceesay",
+    "leaderAsOf": "2026-08-31",
+    "website": "https://www.citizensalliance.gm/",
+    "headquarters": [
+      "Brikama"
+    ]
   },
   {
     "id": "gm-gmc",
@@ -187284,12 +187550,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gambia_Moral_Congress",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
+        "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q1492930"
+    "qid": "Q1492930",
+    "leader": "Mai Ahmed Fatty",
+    "leaderAsOf": "2026-08-31"
   },
   {
     "id": "gm-ganu",
@@ -187327,11 +187599,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gambia_Alliance_for_National_Unity",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
+        "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Sheikh Tijan Hydara",
+    "leaderAsOf": "2026-08-31"
   },
   {
     "id": "gm-gdc",
@@ -187534,13 +187812,19 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1492939?oldid=2171640924",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
+        "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "qid": "Q1492939",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "leader": "Henry Gomez",
+    "leaderAsOf": "2026-08-31"
   },
   {
     "id": "gm-gfa",
@@ -187579,11 +187863,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gambia_For_All",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
+        "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Bakary Bunja Dabo",
+    "leaderAsOf": "2026-08-31"
   },
   {
     "id": "gm-app",
@@ -187600,11 +187890,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/All_People's_Party_(The_Gambia)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
+        "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Essa Mbye Faal",
+    "leaderAsOf": "2026-08-31"
   },
   {
     "id": "gm-nup",
@@ -187621,11 +187917,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Unity_Party_(The_Gambia)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://iec.gm/wp-content/uploads/2026/10/REGISTERED-POLITICAL-PARTIES.pdf",
+        "label": "Independent Electoral Commission of The Gambia — registered parties and leaders through August 2026"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Lamin J. Darboe",
+    "leaderAsOf": "2026-08-31"
   },
   {
     "id": "gm-gsp",
@@ -202468,12 +202770,22 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.ecn.na/political-parties/",
+        "label": "Electoral Commission of Namibia — registered political parties, offices and leadership"
+      },
+      {
+        "url": "https://nbcnews.na/node/106228",
+        "label": "NBC Namibia — Kanyetu launches Action Democratic Movement"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q84035613"
+    "qid": "Q84035613",
+    "leader": "Vincent Kanyetu (president)",
+    "leaderAsOf": "2026-12-26"
   },
   {
     "id": "na-cdv",
@@ -202526,6 +202838,14 @@
       {
         "label": "Wikipedia (CC BY-SA 4.0) · 2024 legislative election vote totals",
         "url": "https://en.wikipedia.org/wiki/2024_Namibian_general_election"
+      },
+      {
+        "url": "https://www.ecn.na/political-parties/",
+        "label": "Electoral Commission of Namibia — Christian Democratic Voice founder and registered contact office"
+      },
+      {
+        "url": "https://iol.co.za/news/africa/2014-12-26-swakopmund-land-occupants-claim-success/",
+        "label": "IOL — Christian Democratic Voice founder Gotthard Kandume"
       }
     ],
     "status": "active",
@@ -202534,7 +202854,13 @@
     "qid": "Q18620033",
     "colorSource": "Wikipedia · Christian Democratic Voice",
     "leader": "Gotthard Kandume (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Usakos"
+    ],
+    "founders": [
+      "Gotthard Kandume"
+    ]
   },
   {
     "id": "sz-house-of-dlamini",
@@ -204276,6 +204602,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/People's_Alliance_for_Change",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://zambianobserver.com/andyford-mayele-banda-and-pac-confirm-withdrawal-as-running-mate-and-exit-from-opp-pac-alliance-ahead-of-august-2026-elections/?amp=1",
+        "label": "The Zambian Observer — PAC statement on withdrawal from the OPP–PAC alliance"
       }
     ],
     "status": "active",
@@ -204283,7 +204613,9 @@
     "quality": "verified",
     "internationalAffiliations": [
       "ALN / Africa Liberal Network"
-    ]
+    ],
+    "leader": "Andyford Mayele Banda (president)",
+    "leaderAsOf": "2026-07-02"
   },
   {
     "id": "zm-eep",
@@ -204300,11 +204632,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Economic_and_Equity_Party",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.lusakatimes.com/2026/02/27/chilufya-tayali-says-president-hakainde-hichilema-deserves-continuity-calls-term-limits-a-setback/",
+        "label": "Lusaka Times — statement by the Economic and Equity Party leader"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "leader": "Chilufya Tayali",
+    "leaderAsOf": "2026-02-27"
   },
   {
     "id": "zm-narep",
@@ -204367,12 +204705,18 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/National_Democratic_Congress_(Zambia)",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://dailynationzambia.com/fresh-polls-wont-cure-electoral-banditry-imboela",
+        "label": "Daily Nation Zambia — interview with NDC president Saboi Imboela"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q60795731"
+    "qid": "Q60795731",
+    "leader": "Saboi Imboela (president)",
+    "leaderAsOf": "2026-11-09"
   },
   {
     "id": "zm-fdd",
@@ -204494,11 +204838,23 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Patriots_for_Economic_Progress",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.pepzm.org/",
+        "label": "Patriots for Economic Progress — official party history"
+      },
+      {
+        "url": "https://diggers.news/local/2026/08/21/sean-tembo-quits-politics/",
+        "label": "News Diggers — PeP founder Sean Tembo retires from active politics"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "website": "https://www.pepzm.org/",
+    "founders": [
+      "Sean Tembo"
+    ]
   },
   {
     "id": "zm-lm",
@@ -204817,13 +205173,22 @@
         "label": "Wikipedia — List of political parties in Namibia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Namibia",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.ecn.na/political-parties/",
+        "label": "Electoral Commission of Namibia — registered political parties, offices and leadership"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "qid": "Q6974830",
-    "colorSource": "Wikipedia · National Patriotic Front (Namibia)"
+    "colorSource": "Wikipedia · National Patriotic Front (Namibia)",
+    "leader": "Kasira Gustaf Hijamitambo (interim committee leader)",
+    "leaderAsOf": "2026-12-26",
+    "headquarters": [
+      "Windhoek"
+    ]
   },
   {
     "id": "na-monitor-action-group",
@@ -216096,6 +216461,10 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Ghana",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://mst.org.br/2021/09/29/ghanas-socialist-movement-a-revolutionary-experiment-in-communication/",
+        "label": "MST — report from the Socialist Movement of Ghana headquarters"
       }
     ],
     "status": "active",
@@ -216104,6 +216473,9 @@
     "internationalAffiliations": [
       "IPA / International Peoples' Assembly",
       "WAPO / West Africa Peoples' Organisation"
+    ],
+    "headquarters": [
+      "Accra"
     ]
   },
   {
@@ -246911,12 +247283,19 @@
         "label": "APGF · full member party",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1383363988",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=127",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 1955 (Sikkim Government Gazette No. 409)"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "founded": "2009"
+    "founded": "2009",
+    "headquarters": [
+      "Gairsain"
+    ]
   },
   {
     "id": "id-shi",
@@ -293150,6 +293529,10 @@
         "label": "Indian Gorkha Janshakti Front · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389568321",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://khabardarjeeling.in/article/time-to-think-as-gorkhas-bharat-tamang-backs-ajay-dahal-hunger-strike-hx8tcy27",
+        "label": "Khabar Darjeeling · IGJF central office, 22 December 2026"
       }
     ],
     "website": "https://www.facebook.com/p/Indian-Gorkha-Janshakti-Front-61571934976011/",
@@ -293157,7 +293540,10 @@
     "founders": [
       "Ajoy Edwards"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "headquarters": [
+      "Darjeeling"
+    ]
   },
   {
     "id": "in-bgpm",
@@ -293232,6 +293618,10 @@
         "label": "Bharatiya Gorkha Prajatantrik Morcha · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392438952",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.sikkim.gov.in/uploads/Gazette/409_20260212.pdf#page=24",
+        "label": "Election Commission of India · registered party headquarters, 10 October 2025, entry 351 (Sikkim Government Gazette No. 409)"
       }
     ],
     "website": "https://www.facebook.com/bgpm2021/",
@@ -293239,7 +293629,10 @@
     "founders": [
       "Anit Thapa"
     ],
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "headquarters": [
+      "Darjeeling"
+    ]
   },
   {
     "id": "in-gnc",

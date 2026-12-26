@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Parliamentary vote totals and party registers, 26 December 2026
+
+Updated 225 profiles across 34 countries and territories, including 75 linked directly to national seats and 122 with seats at any level. Added 142 new vote totals and made eight existing totals visible in the editor. German CSU, Greens, AfD and SPD observations still need list and total seats reconciled. Luxembourg needs separate treatment for its voting system.
+
+Added 36 dated leaders, 49 office locations, 16 websites, five founder lists, three founding dates, one Wikipedia link, ten aliases, eleven organization types and three abbreviations. Among 8,474 active base profiles, 1,250 still lack founding dates, 3,664 websites, 1,583 ideologies and 1,444 positions.
+
 ## Parliamentary records and profile research, 26 December 2026
 
 Updated 169 profiles in 28 countries and territories, including 122 linked directly to national seats and 144 with seats at any level. Added raw vote totals for 119 parties and vote shares for seven. Some elections appear in more than one source observation. The loaded catalog still takes eight results from a separate curated record and needs the same vote totals there.

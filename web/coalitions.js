@@ -374,6 +374,10 @@ export function coalitionCatalog(imported, curated) {
   for (const [id, language, revision, title, fields] of allianceDetails) {
     patch(id, fields, `https://${language}.wikipedia.org/w/index.php?oldid=${revision}`, title + ' · Wikipedia infobox');
   }
+  patch('lk-tamil-progressive-alliance', { leader: 'Mano Ganesan', leaderAsOf: '2026-08-06',
+    wikipedia: ['https://en.wikipedia.org/wiki/Tamil_Progressive_Alliance'] },
+    'https://www.newswire.lk/2026/08/06/mano-clarifies-concerns-over-new-constitution-during-talks-with-indian-foreign-secretary/',
+    'NewsWire · Tamil Progressive Alliance leader');
   patch('lk-tamil-progressive-alliance', { headquarters: ['Kohuwala'] },
     'https://elections.gov.lk/web/wp-content/uploads/2026/01/Party_List_2026_01_26_E_2.pdf#page=4',
     'Election Commission of Sri Lanka · registered party office, 26 January 2026, entry 36');

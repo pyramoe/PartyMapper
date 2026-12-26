@@ -1,5 +1,17 @@
 # PartyMapper work log
 
+## Parliamentary vote totals and party registers, 26 December 2026
+
+Matched totals to election and chamber, using German second votes, Lithuanian party lists, Malta first preferences and Romania's Chamber of Deputies. Restored all eight totals identified in the preceding batch in the curated records the editor reads. Checked the loaded catalog against the source rows and compared all 18,784 result observations for changes to seats and vote shares.
+
+Used dated leadership and locality evidence from party registers and other cited sources. Left disputed leadership and older office details for cv-psd and gh-lpg out. Kept the Tamil Progressive Alliance information with its coalition record.
+
+Next checks for seated parties
+
+- Match ar-justicia-social-federal against [Argentina’s Senate bloc roster](https://www.senado.gob.ar/senadores/listados/agrupados-por-bloques). Keep Independencia separate across the two chambers.
+- Check zm-national-reconciliation-party-for-unity- against [the party’s stated priorities](https://nrpup.org/about), lr-cpp against [the court record of the original alliance](https://judiciary.gov.lr/wp-content/uploads/2022/06/UP-ALP-vs.-CPP-NEC.pdf) and lr-ltp against [Liberia’s office inspection](https://www.necliberia.org/others.php?e49c7921cb156014099756961908d03f94e3584c=MTk2NQ%3D%3D). Compare sn-and-ci-koolute with [Senegal’s ballot names](https://dge.sn/wp-content/uploads/2025/05/Resultats-des-elections-legislatives-anticipees-2024.pdf#page=2).
+- Check ph-list-malasakit-bayanihan against [the organization’s mission](https://malasakitatbayanihan.com/) and sb-u4c against [the registration notice](https://solomons.gov.sb/wp-content/uploads/2023/12/ADVERTISEMENT-FOR-REGISTRATION.pdf#page=1). Review ph-list-lpgma for unrelated gambling content on the linked site. Distinguish the parliamentary wing from the presidency for [sb-kadere](https://www.solomonstarnews.com/consolidating-numbers/).
+
 ## Parliamentary records and profile research, 26 December 2026
 
 Matched votes to the same national election date, seat count and any recorded vote share. Kept Norwegian Sámi and European Parliament results separate. Ireland uses first preferences. Alliance and constituent results should not be added together. The eight totals hidden by curated records belong to fi-vas, no-sv, no-r, is-j, pt-be, be-pvda-ptb, nl-sp and at-kpo.

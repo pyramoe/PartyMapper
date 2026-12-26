@@ -165199,7 +165199,14 @@
         "label": "English Wikipedia contributors · List of political parties in the Gambia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389756991",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://thepoint.gm/africa/gambia/headlines/iec-registers-2-new-political-parties-gpap-and-apc",
+        "label": "The Point — IEC registration notices for GPAP and APC"
       }
+    ],
+    "headquarters": [
+      "Farato"
     ]
   },
   {
@@ -165358,7 +165365,14 @@
         "label": "English Wikipedia contributors · List of political parties in the Gambia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389756991",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://iec.gm/press-release-gambia-labour-party-officially-registered-as-a-political-party-in-the-gambia/",
+        "label": "Independent Electoral Commission of The Gambia — Gambia Labour Party registration and secretariat"
       }
+    ],
+    "headquarters": [
+      "Brufut"
     ]
   },
   {
@@ -165384,7 +165398,14 @@
         "label": "English Wikipedia contributors · List of political parties in the Gambia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389756991",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://thepoint.gm/africa/gambia/headlines/iec-registers-2-new-political-parties-gpap-and-apc",
+        "label": "The Point — IEC registration notices for GPAP and APC"
       }
+    ],
+    "headquarters": [
+      "Sinchu Alagie"
     ]
   },
   {
@@ -165524,7 +165545,14 @@
         "label": "English Wikipedia contributors · List of political parties in the Gambia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389756991",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://iec.gm/press-release-national-builders-party-officially-registered-as-a-political-party-in-the-gambia/",
+        "label": "Independent Electoral Commission of The Gambia — National Builders Party registration and secretariat"
       }
+    ],
+    "headquarters": [
+      "Salagi"
     ]
   },
   {
@@ -165594,7 +165622,14 @@
         "label": "English Wikipedia contributors · List of political parties in the Gambia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389756991",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://iec.gm/press-release-national-democratic-party-officially-registered-as-a-political-party-in-the-gambia/",
+        "label": "Independent Electoral Commission of The Gambia — National Democratic Party registration and secretariat"
       }
+    ],
+    "headquarters": [
+      "Farato"
     ]
   },
   {
@@ -304216,7 +304251,9 @@
     "regions": [],
     "nativeName": "ADP Political Party",
     "englishName": "ADP Political Party",
-    "aliases": [],
+    "aliases": [
+      "Partido Político ADP"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -304234,13 +304271,33 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503162-1"
+      },
+      {
+        "label": "Datos Perú · registered president of ADP",
+        "url": "https://www.datosperu.org/empresa-partido-politico-adp-20614415135.php"
+      },
+      {
+        "label": "ADP · membership form on the registered party domain",
+        "url": "https://adelanteperu.com/wp-content/uploads/2023/08/ficha-de-afiliacion-partido-politico-adp.pdf#page=1"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 26258,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "abbreviation": "ADP",
+    "leader": "Áureo Zegarra Pinedo (president)",
+    "leaderAsOf": "2025-06-17",
+    "website": "https://adelanteperu.com/",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-aepp",
@@ -304515,7 +304572,9 @@
     "regions": [],
     "nativeName": "Battle Peru",
     "englishName": "Battle Peru",
-    "aliases": [],
+    "aliases": [
+      "Batalla Perú"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -304533,13 +304592,39 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2502616-1"
+      },
+      {
+        "label": "Batalla Perú · founding meeting and original president, pp. 1 and 33",
+        "url": "https://www.batallaperu.pe/wp-content/uploads/2025/02/ACTA-DE-FUNDACION-BATALLA-PERU.pdf"
+      },
+      {
+        "label": "Andina · registered parties, no. 5",
+        "url": "https://andina.pe/ingles/noticia-elecciones-2026-estos-son-los-43-partidos-habilitados-para-participar-los-comicios-1017049.aspx"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 41156,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "website": "https://www.batallaperu.pe/",
+    "leader": "José Luis Rivera Barzola (president)",
+    "leaderAsOf": "2025-07-27",
+    "founded": "2023-12-29",
+    "formationPlaces": [
+      "Lima"
+    ],
+    "founders": [
+      "María Luz Pariona Ore"
+    ],
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-bmcn",
@@ -304798,7 +304883,9 @@
     "regions": [],
     "nativeName": "Citizens for Peru Party",
     "englishName": "Citizens for Peru Party",
-    "aliases": [],
+    "aliases": [
+      "Partido Ciudadanos por el Perú"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -304816,13 +304903,32 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503972-1"
+      },
+      {
+        "label": "Andina · registered parties, no. 13",
+        "url": "https://andina.pe/ingles/noticia-elecciones-2026-estos-son-los-43-partidos-habilitados-para-participar-los-comicios-1017049.aspx"
+      },
+      {
+        "label": "Ciudadanos por el Perú · party contact page",
+        "url": "https://www.ciudadanosporelperu.pe/contacto/"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 27051,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "website": "https://www.ciudadanosporelperu.pe/",
+    "leader": "Úrsula Isabel Quispe Fernández (president)",
+    "leaderAsOf": "2025-07-27",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-contigo",
@@ -305410,7 +305516,9 @@
     "regions": [],
     "nativeName": "Forward United People",
     "englishName": "Forward United People",
-    "aliases": [],
+    "aliases": [
+      "Adelante Pueblo Unido"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -305428,13 +305536,29 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/api/visor_html/2503557-1"
+      },
+      {
+        "label": "Adelante Pueblo Unido · party site and national committee president",
+        "url": "https://partidoapu.pe/"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 26241,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "website": "https://partidoapu.pe/",
+    "abbreviation": "APU",
+    "leader": "Miguel Concha (national committee president)",
+    "leaderAsOf": "2026-12-26",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-green-earth-transformative-coalition",
@@ -305442,7 +305566,9 @@
     "regions": [],
     "nativeName": "Green Earth Transformative Coalition",
     "englishName": "Green Earth Transformative Coalition",
-    "aliases": [],
+    "aliases": [
+      "Coalición Transformadora Tierra Verde"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -305456,8 +305582,27 @@
         "label": "English Wikipedia contributors · List of political parties in Peru (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1372234143",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "El RUC · registered president and office in Puente Piedra",
+        "url": "https://elruc.pe/ruc/20615442659-coalicion-transformadora-tierra-verde"
+      },
+      {
+        "label": "Tierra Verde · party contact page",
+        "url": "https://coaliciontransformadoratierraverde.com.pe/contactenos/"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
-    ]
+    ],
+    "website": "https://coaliciontransformadoratierraverde.com.pe/",
+    "leader": "Javier Fernando Arce Alvarado (president)",
+    "leaderAsOf": "2025-11-20",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-independent-civil-party",
@@ -305633,7 +305778,9 @@
     "regions": [],
     "nativeName": "Let's Save Peru",
     "englishName": "Let's Save Peru",
-    "aliases": [],
+    "aliases": [
+      "Salvemos al Perú"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -305651,13 +305798,32 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503543-1"
+      },
+      {
+        "label": "Andina · registered parties, no. 42",
+        "url": "https://andina.pe/ingles/noticia-elecciones-2026-estos-son-los-43-partidos-habilitados-para-participar-los-comicios-1017049.aspx"
+      },
+      {
+        "label": "Salvemos al Perú · contact page",
+        "url": "https://salvemosalperu.com.pe/contact.html"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 29308,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "website": "https://salvemosalperu.com.pe/",
+    "leader": "Guillermo Antenor Suárez Flores (president)",
+    "leaderAsOf": "2025-07-27",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-liberal-party",
@@ -306521,7 +306687,9 @@
     "regions": [],
     "nativeName": "Peruvians United",
     "englishName": "Peruvians United",
-    "aliases": [],
+    "aliases": [
+      "Peruanos Unidos: ¡Somos Libres!"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -306539,13 +306707,33 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503570-1"
+      },
+      {
+        "label": "Andina · registered parties, no. 31, foundation and president",
+        "url": "https://andina.pe/ingles/noticia-elecciones-2026-estos-son-los-43-partidos-habilitados-para-participar-los-comicios-1017049.aspx"
+      },
+      {
+        "label": "Peruanos Unidos · national executive committee",
+        "url": "https://www.peruanosunidossomoslibres.com/cen"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 30219,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "website": "https://www.peruanosunidossomoslibres.com/",
+    "leader": "Tomás Aladino Gálvez Villegas (president)",
+    "leaderAsOf": "2025-07-27",
+    "founded": "2022",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-pjn",
@@ -306647,7 +306835,9 @@
     "regions": [],
     "nativeName": "Popular Cooperation",
     "englishName": "Popular Cooperation",
-    "aliases": [],
+    "aliases": [
+      "Partido Político Cooperación Popular"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -306670,6 +306860,14 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://actualidadcivil.pe/normas-legales/resolucion-0728-2026-jne/7f8bd239-629f-4cbd-84b9-37df30b108cc"
+      },
+      {
+        "label": "Cooperación Popular · official website",
+        "url": "https://www.cooperacionpopular.com/"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "aliasIds": [
@@ -306683,7 +306881,12 @@
       "count": 33384,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "website": "https://www.cooperacionpopular.com/",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-pps",
@@ -306760,7 +306963,10 @@
     "regions": [],
     "nativeName": "PRIN Political Party",
     "englishName": "PRIN Political Party",
-    "aliases": [],
+    "aliases": [
+      "Partido Regionalista de Integración Nacional",
+      "Partido Político PRIN"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -306778,13 +306984,33 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503973-1"
+      },
+      {
+        "label": "Andina · registered parties, no. 33",
+        "url": "https://andina.pe/ingles/noticia-elecciones-2026-estos-son-los-43-partidos-habilitados-para-participar-los-comicios-1017049.aspx"
+      },
+      {
+        "label": "PRIN · party contact page",
+        "url": "https://prin.org.pe/contacto"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 30885,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "website": "https://prin.org.pe/",
+    "abbreviation": "PRIN",
+    "leader": "Walter Chirinos Purizaga (president)",
+    "leaderAsOf": "2025-07-27",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-project-country",
@@ -307146,7 +307372,9 @@
     "regions": [],
     "nativeName": "United Peru Democratic Party",
     "englishName": "United Peru Democratic Party",
-    "aliases": [],
+    "aliases": [
+      "Partido Demócrata Unido Perú"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -307164,13 +307392,27 @@
       {
         "label": "JNE · registered members on the 2026 regional and municipal primary roll, excluding members ineligible to vote",
         "url": "https://busquedas.elperuano.pe/dispositivo/NL/2503140-1"
+      },
+      {
+        "label": "Andina · registered parties, no. 17",
+        "url": "https://andina.pe/ingles/noticia-elecciones-2026-estos-son-los-43-partidos-habilitados-para-participar-los-comicios-1017049.aspx"
+      },
+      {
+        "label": "Politon · 2026 JNE party directory, registered headquarters and Spanish name",
+        "url": "https://politica.pe/elecciones-regionales-municipales-peru/"
       }
     ],
     "membership": {
       "count": 28074,
       "date": "2026",
       "qualifier": "minimum"
-    }
+    },
+    "leader": "Charlie Carrasco Salazar (president)",
+    "leaderAsOf": "2025-07-27",
+    "headquarters": [
+      "Lima"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "pe-uno",

@@ -59,14 +59,16 @@
         "election": "Parliamentary election",
         "voteShare": 2.39,
         "seats": 0,
-        "source": "https://www.atlaselections.com/explore/countries/austria/elections"
+        "source": "https://www.atlaselections.com/explore/countries/austria/elections",
+        "votes": 116891
       },
       {
         "date": "2024-09-29",
         "election": "2024 Austrian legislative election",
         "voteShare": 2.39,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Austrian_legislative_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Austrian_legislative_election",
+        "votes": 116891
       }
     ],
     "sources": [
@@ -86,6 +88,10 @@
         "label": "PEL · member party",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Austrian_legislative_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -224,14 +230,16 @@
         "election": "Parliamentary election",
         "voteShare": 9.86,
         "seats": 15,
-        "source": "https://www.atlaselections.com/explore/countries/belgium/elections"
+        "source": "https://www.atlaselections.com/explore/countries/belgium/elections",
+        "votes": 688369
       },
       {
         "date": "2024-06-09",
         "election": "2024 Belgian federal election",
         "voteShare": 9.86,
         "seats": 15,
-        "source": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election",
+        "votes": 688369
       },
       {
         "date": "2024-06-09",
@@ -253,6 +261,10 @@
       {
         "url": "https://www.ptb.be/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -928,7 +940,8 @@
         "election": "Parliamentary election",
         "voteShare": 8.77,
         "seats": 64,
-        "source": "https://www.atlaselections.com/explore/countries/germany/elections"
+        "source": "https://www.atlaselections.com/explore/countries/germany/elections",
+        "votes": 4356532
       },
       {
         "date": "2025-02-23",
@@ -950,6 +963,10 @@
       {
         "url": "https://www.die-linke.de/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_German_federal_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 second votes"
       }
     ],
     "quality": "verified",
@@ -1099,14 +1116,16 @@
         "election": "Parliamentary election",
         "voteShare": 17.83,
         "seats": 47,
-        "source": "https://www.atlaselections.com/explore/countries/greece/elections"
+        "source": "https://www.atlaselections.com/explore/countries/greece/elections",
+        "votes": 930013
       },
       {
         "date": "2023-06-25",
         "election": "June 2023 Greek parliamentary election",
         "voteShare": 17.83,
         "seats": 47,
-        "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
+        "votes": 930013
       },
       {
         "date": "2024-06-09",
@@ -1213,6 +1232,10 @@
         "label": "PEL · member party",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -2315,7 +2338,8 @@
         "election": "Parliamentary election",
         "voteShare": 23.86,
         "seats": 15,
-        "source": "https://www.atlaselections.com/explore/countries/cyprus/elections"
+        "source": "https://www.atlaselections.com/explore/countries/cyprus/elections",
+        "votes": 88777
       }
     ],
     "sources": [
@@ -2349,6 +2373,10 @@
       {
         "url": "https://www.politis.com.cy/politis-news/417242/akel-me-94-psifous-yper-kai-1-enantion-i-kentriki-epitropi-epikyrose-ypopsifiotita-mavrogianni-78-i-apodoxi-apo-ta-meli",
         "label": "Politis · AKEL membership total for the presidential nomination consultation"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2026 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -2685,7 +2713,8 @@
         "election": "Parliamentary election",
         "voteShare": 1.99,
         "seats": 1,
-        "source": "https://www.atlaselections.com/explore/countries/portugal/elections"
+        "source": "https://www.atlaselections.com/explore/countries/portugal/elections",
+        "votes": 125808
       }
     ],
     "sources": [
@@ -2700,6 +2729,10 @@
       {
         "url": "https://www.bloco.org/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Portuguese_legislative_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -3355,7 +3388,8 @@
         "election": "Parliamentary election",
         "voteShare": 1.89,
         "seats": 3,
-        "source": "https://www.atlaselections.com/explore/countries/netherlands/elections"
+        "source": "https://www.atlaselections.com/explore/countries/netherlands/elections",
+        "votes": 199585
       }
     ],
     "sources": [
@@ -3370,6 +3404,10 @@
       {
         "url": "https://www.sp.nl/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Dutch_general_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -3600,14 +3638,16 @@
         "election": "Parliamentary election",
         "voteShare": 7.06,
         "seats": 11,
-        "source": "https://www.atlaselections.com/explore/countries/finland/elections"
+        "source": "https://www.atlaselections.com/explore/countries/finland/elections",
+        "votes": 218430
       },
       {
         "date": "2023-04-02",
         "election": "2023 Finnish parliamentary election",
         "voteShare": 7.06,
         "seats": 11,
-        "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election",
+        "votes": 218430
       },
       {
         "date": "2024-06-09",
@@ -3629,6 +3669,10 @@
       {
         "url": "https://vasemmisto.fi/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -3848,14 +3892,16 @@
         "election": "Parliamentary election",
         "voteShare": 5.63,
         "seats": 9,
-        "source": "https://www.atlaselections.com/explore/countries/norway/elections"
+        "source": "https://www.atlaselections.com/explore/countries/norway/elections",
+        "votes": 181192
       },
       {
         "date": "2025-09-08",
         "election": "2025 Norwegian parliamentary election",
         "voteShare": 5.63,
         "seats": 9,
-        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "votes": 181192
       },
       {
         "election": "2017 Norwegian Sámi parliamentary election",
@@ -4011,6 +4057,10 @@
         "label": "Wikipedia (no, CC BY-SA 4.0) · founded",
         "url": "https://no.wikipedia.org/w/index.php?oldid=26010192",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -4359,14 +4409,16 @@
         "election": "Parliamentary election",
         "voteShare": 7.69,
         "seats": 21,
-        "source": "https://www.atlaselections.com/explore/countries/greece/elections"
+        "source": "https://www.atlaselections.com/explore/countries/greece/elections",
+        "votes": 401224
       },
       {
         "date": "2023-06-25",
         "election": "June 2023 Greek parliamentary election",
         "voteShare": 7.69,
         "seats": 21,
-        "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
+        "votes": 401224
       },
       {
         "date": "2024-06-09",
@@ -4412,6 +4464,10 @@
         "url": "https://www.wikidata.org/wiki/Q192406",
         "label": "Wikidata · identifier (CC0)",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2023 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -7541,14 +7597,16 @@
         "election": "Parliamentary election",
         "voteShare": 5.32,
         "seats": 9,
-        "source": "https://www.atlaselections.com/explore/countries/norway/elections"
+        "source": "https://www.atlaselections.com/explore/countries/norway/elections",
+        "votes": 171342
       },
       {
         "date": "2025-09-08",
         "election": "2025 Norwegian parliamentary election",
         "voteShare": 5.32,
         "seats": 9,
-        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "votes": 171342
       }
     ],
     "sources": [
@@ -7564,6 +7622,10 @@
         "label": "Storting · government role",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392686253",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2025 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -7633,14 +7695,16 @@
         "election": "Parliamentary election",
         "voteShare": 3.96,
         "seats": 0,
-        "source": "https://www.atlaselections.com/explore/countries/iceland/elections"
+        "source": "https://www.atlaselections.com/explore/countries/iceland/elections",
+        "votes": 8422
       },
       {
         "date": "2024-11-30",
         "election": "2024 Icelandic parliamentary election",
         "voteShare": 3.96,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election",
+        "votes": 8422
       }
     ],
     "sources": [
@@ -7655,6 +7719,10 @@
       {
         "url": "https://www.sosialistaflokkurinn.is/",
         "label": "Official website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 parliamentary vote totals"
       }
     ],
     "quality": "verified",
@@ -8266,14 +8334,16 @@
         "election": "Parliamentary election",
         "voteShare": 7.01,
         "seats": 6,
-        "source": "https://www.atlaselections.com/explore/countries/north-macedonia/elections"
+        "source": "https://www.atlaselections.com/explore/countries/north-macedonia/elections",
+        "votes": 68637
       },
       {
         "date": "2024-05-08",
         "election": "2024 North Macedonian parliamentary election",
         "voteShare": 7.01,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2024_North_Macedonian_parliamentary_election"
+        "source": "https://en.wikipedia.org/wiki/2024_North_Macedonian_parliamentary_election",
+        "votes": 68637
       },
       {
         "election": "2016 Macedonian parliamentary election",
@@ -8294,6 +8364,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/The_Left_(North_Macedonia)",
         "label": "Wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/2024_North_Macedonian_parliamentary_election",
+        "label": "Wikipedia (CC BY-SA 4.0) · 2024 parliamentary vote totals"
       }
     ],
     "quality": "verified",

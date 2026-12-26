@@ -16340,11 +16340,18 @@
         "label": "Organization website · ideology review",
         "url": "https://movimientovivamexico.org/",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "EWTN · founder of the original Movimiento Viva México, before the electoral registration drive",
+        "url": "https://ewtn-news.origin.ewtn.app/es/vida-y-familia/eduardo-verastegui-participara-en-congreso-internacional-online-sobre-matrimonio-y-familia"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "founders": [
+      "Eduardo Verástegui"
+    ]
   },
   {
     "id": "mx-mlm",
@@ -16411,11 +16418,25 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hagamos_(political_party)"
+      },
+      {
+        "label": "Jalisco electoral institute · 2024 party office inspection, p. 9",
+        "url": "https://www.iepcjalisco.org.mx/sites/default/files/transparencia/articulo-14/xiv/2023-2024/00171-HAGAMOS_version_publica.pdf#page=9"
+      },
+      {
+        "label": "Jalisco electoral institute · recognition of state executive officers",
+        "url": "https://www.iepcjalisco.org.mx/sites/default/files/sesiones-de-consejo/consejo%20general/2024-03-14/5acuerdoiepc-acg-037-2024.pdf#page=2"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "headquarters": [
+      "Guadalajara, Jalisco"
+    ],
+    "leader": "Ernesto Rafael Gutiérrez Guízar (state president)",
+    "leaderAsOf": "2023-07-26",
+    "organizationType": "political party"
   },
   {
     "id": "mx-futuro",
@@ -16473,6 +16494,10 @@
       {
         "url": "https://www.wikidata.org/wiki/Q15984892?oldid=2373837900",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "label": "Partido Sinaloense · official website",
+        "url": "https://www.partidosinaloense.mx/"
       }
     ],
     "status": "active",
@@ -16491,7 +16516,8 @@
       "count": 145977,
       "date": "2021"
     },
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://www.partidosinaloense.mx/"
   },
   {
     "id": "mx-uns",
@@ -17094,11 +17120,17 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Popular_Revolutionary_Front"
+      },
+      {
+        "label": "AMEXI · interview with the national president",
+        "url": "https://amexi.com.mx/voz-laboral/gobierno-administra-conflictos-frente-popular-revolucionario-arranca-jornada-de-lucha-video/"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "leader": "Florentino López (national president)",
+    "leaderAsOf": "2026-01-29"
   },
   {
     "id": "mx-mcm",
@@ -30869,6 +30901,10 @@
         "label": "Nicaraguan Party of the Christian Path · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388993195",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Nicaraguan Supreme Electoral Council · registered party office",
+        "url": "https://www.cse.gob.ni/sites/default/files/documentos/fichaccn.pdf#page=1"
       }
     ],
     "status": "active",
@@ -30881,7 +30917,10 @@
     "founders": [
       "Guillermo Osorno"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "headquarters": [
+      "Managua"
+    ]
   },
   {
     "id": "ni-yatama",
@@ -35496,6 +35535,10 @@
         "label": "Building Societies of Peace · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041302",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Instituto Nacional Electoral · registered address for electoral correspondence, p. 36",
+        "url": "https://repositoriodocumental.ine.mx/xmlui/bitstream/handle/123456789/188919/CG2ex202606-25-rp-1-1-Gaceta.pdf#page=36"
       }
     ],
     "status": "active",
@@ -35510,7 +35553,10 @@
     "predecessors": [
       "Solidarity Encounter Party"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "headquarters": [
+      "Mexico City"
+    ]
   },
   {
     "id": "mx-somos-2",
