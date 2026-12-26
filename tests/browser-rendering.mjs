@@ -235,6 +235,23 @@ await withPage(async ({ run, click, query }) => {
       // SPAP's gold field needs an edge, but the separate black wordmark
       // below it should cover the same area as the unfiltered lettering.
       const logos = await (await fetch('/data/logo-index.json')).json();
+      const nd = (await (await fetch('/data/ppdb.json')).json()).find(row => row.target === 'se-nd');
+      const flower = {...party, id:nd.target, country:'SE', color:'#FFA500', logo:nd.logo};
+      map.render({config:{mode:'national',selections:{SE:flower.id},settings:{...defaults,region:'europe'}},parties:new Map([[flower.id,flower]])});
+      await settleLogoTreatments(map.svg);
+      const flowerImage = new Image();
+      flowerImage.src = map.svg.querySelector('[data-map-label="SE"] image').getAttribute('href');
+      await flowerImage.decode();
+      const sample = document.createElement('canvas').getContext('2d');
+      sample.drawImage(flowerImage, 0, 0, 100, 100);
+      const pixels = sample.getImageData(0, 0, 100, 100).data;
+      let petals = 0, center = 0;
+      for (let i = 0; i < pixels.length; i += 4) {
+        if (pixels[i+3] < 200) continue;
+        if (Math.min(pixels[i], pixels[i+1], pixels[i+2]) > 235) petals++;
+        if (pixels[i] > 200 && pixels[i+1] > 100 && pixels[i+2] < 100) center++;
+      }
+      if (petals < 1000 || center < 100) throw new Error('Nationaldemokraterna lost its white petals or orange center');
       const spap = {...party, color:'#E1A95F', logo:logos['eg-spap'].logo};
       map.render({config:{mode:'national',selections:{DE:party.id},settings:{...defaults,region:'europe'}},parties:new Map([[party.id,spap]])});
       await settleLogoTreatments(map.svg);

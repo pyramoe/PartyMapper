@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Swedish map artwork, 26 December 2026
+
+Nationaldemokraterna (`se-nd`) uses the existing PPDB flower. The contrast fix changes map presentation only. Artwork sources and coverage counts are unchanged. Very small accents below the 3% threshold can still be recolored in automatic mode.
+
 ## Spain, 26 December 2026
 
 The editor resolves 559 Spanish profiles and 1,111 election observations, up from 499 and 551 after deduplicating aliases. Results include national lists and regional or member-party observations that can overlap. Sum only the returns for a single ballot at the same level.

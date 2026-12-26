@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Map logo contrast, 26 December 2026
+
+The map turned Nationaldemokraterna’s white petals, gray shading and orange center black on orange land. Automatic raster contrast now preserves substantial white and colored areas together after background removal. The rendering suite checks the bundled PPDB flower on Sweden.
+
 ## Spain, 26 December 2026
 
 Expanded Spanish Congress, European Parliament and regional results. Separated the 1980 Esquerda Galega from the later Esquerda de Galicia and distinguished the historical and modern Front Nacional de Catalunya. Corrected regional eligibility, electoral names and source-backed profile details. Retained the original record IDs and checked the assembled catalog for results lost across overlapping supplements.

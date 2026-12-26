@@ -326,18 +326,24 @@ export function mapRasterArtwork(pixels,width,height,background,mode='auto') {
   const tone = logoPixelTone(output,background);
   const ink = rgb(mode==='white'?'#ffffff':mode==='black'?'#000000':contrastingInk(background));
   let opaqueCount = 0, contrastingCount = 0;
+  let whiteCount = 0, colorCount = 0;
   if (mode === 'auto') {
     for (let i = 0; i < output.length; i += 4) {
       if (output[i + 3] < 24) continue;
       opaqueCount++;
       const pixel = [output[i], output[i + 1], output[i + 2]];
+      if (output[i + 3] >= 128) {
+        if (near(pixel, [255,255,255], 20)) whiteCount++;
+        else if (!isNeutral(pixel)) colorCount++;
+      }
       // White left inside a badge after flood fill can separate dark details.
       if (whiteBackground ? near(pixel, [255,255,255], 20) :
           near(pixel, ink, 40) || (tone === 'original' && !isAntiInkNeutral(pixel, ink) && ratio(pixel, key) >= 2.2)) contrastingCount++;
     }
   }
-  const preserveMulticolor = opaqueCount > 0 && (contrastingCount / opaqueCount) >= 0.03;
-  if (preserveMulticolor) return output;
+  // White and colored parts can contrast with each other even when neither
+  // contrasts with the land. Keep both and let the outline separate the edge.
+  if (opaqueCount && Math.max(contrastingCount, Math.min(whiteCount, colorCount)) >= opaqueCount * 0.03) return output;
   for(let i=0;i<output.length;i+=4) {
     if(!output[i+3])continue;
     const color=[...output.slice(i,i+3)];

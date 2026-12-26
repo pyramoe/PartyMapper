@@ -128,6 +128,20 @@ test('auto contrast preserves party-colored badge backgrounds when contrasting i
   assert.deepEqual([...multiResult.slice(16,20)], yellow);
 });
 
+test('auto preserves white petals and a colored center on light land while single-color marks still adapt', () => {
+  const clear = [0,0,0,0], white = [255,255,255,255], orange = [235,148,40,255];
+  const mark = (petal, center) => new Uint8ClampedArray([
+    ...clear, ...petal, ...clear,
+    ...petal, ...center, ...petal,
+    ...clear, ...petal, ...clear,
+  ]);
+  const flower = mark(white, orange);
+  const black = [0,0,0,255];
+  assert.deepEqual(mapRasterArtwork(flower, 3, 3, '#FFA500'), flower);
+  assert.deepEqual(mapRasterArtwork(mark(white, white), 3, 3, '#FFA500'), mark(black, black));
+  assert.deepEqual(mapRasterArtwork(flower, 3, 3, '#FFA500', 'black'), mark(black, black));
+});
+
 test('auto contrast recolors background-clashing logos paired with anti-ink neutral text (e.g. JCP)', () => {
   const clear=[0,0,0,0], jcpRed=[230,35,42,255], black=[0,0,0,255], white=[255,255,255,255];
   const pixels=new Uint8ClampedArray([...clear,...jcpRed,...clear,...jcpRed,...black,...jcpRed,...clear,...black,...clear]);
