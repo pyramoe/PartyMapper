@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## International directory, 26 December 2026
+
+Added a searchable **International affiliations** collection and organization counts in **Internationals**. The browser and `node scripts/international-coverage.mjs` count the same canonical pairs. Moved the December review to runtime data so unresolved records show why verification failed. Archived records stay outside the map menus and ideology inheritance.
+
+Added Islamic State, Al-Qaeda and four European Parliament group profiles. Added 461 aliases across 137 existing profiles, including 449 names from pinned Wikidata revisions (CC0), and two founding years. Extended alias search to researched relationships. The [coverage notes](COVERAGE.md#international-organizations-and-affiliations-26-december-2026) describe the remaining 869 unverified labels, missing profile fields and limits on branch and parliamentary coverage.
+
+Added regression checks for historical identities, evidence counts, branch status, split delegations and browser searches by international alias and party ID. All 355 unit tests and all nine isolated browser suites passed. The Pages build produced 21 data files and 16,455 referenced logos.
+
 ## Largest political parties, 26 December 2026
 
 Matched 190 entries in the active tables and 40 in the former-party table of [Wikipedia revision 1392520625](https://en.wikipedia.org/w/index.php?oldid=1392520625) to distinct catalog profiles. Added the historical German Nazi Party, Agricultural League and Czech National Partnership. Their aliases are in the European research file. Each profile carries the article slug, reported figure and measure in `listedMembership`. Party details show the list claim separately from the recent count used by sorting and auto-fill. The list includes voter registrations, automatic enrollment, ranges and some undated claims. Its grouping does not override documented mergers or dissolutions.
@@ -106,7 +114,7 @@ The Egypt tests check Arabic names, IDs, list membership, historical seats, unal
 
 ## International roster review, 26 December 2026
 
-Compared 3,060 previously unsupported labels across 124 internationals with available directories, archived rosters, congress records and party statements. The [review](docs/international-roster-review.json) indexes every pair by stable ID. It links 2,191 documented ties on 1,744 profiles to the dated records in [ideology evidence](data/ideology-evidence.json). The other 869 retain the source checked and the reason a relationship could not be verified. The [interview with the Uruguayan delegation](https://www.carasycaretas.com.uy/internacionales/el-foro-san-pablo-se-reunira-el-martes-y-miercoles-la-sede-del-frente-amplio-n101534/amp) identifies Chile’s Frente Amplio as an invited non-member. Removed that Forum label and kept the invitation on the profile.
+Compared 3,060 previously unsupported labels across 124 internationals with available directories, archived rosters, congress records and party statements. The [review](data/international-roster-review.json) indexes every pair by stable ID. It links 2,191 documented ties on 1,744 profiles to the dated records in [ideology evidence](data/ideology-evidence.json). The other 869 retain the source checked and the reason a relationship could not be verified. The [interview with the Uruguayan delegation](https://www.carasycaretas.com.uy/internacionales/el-foro-san-pablo-se-reunira-el-martes-y-miercoles-la-sede-del-frente-amplio-n101534/amp) identifies Chile’s Frente Amplio as an invited non-member. Removed that Forum label and kept the invitation on the profile.
 
 Party details show the sourced role and period and flag labels without roster or relationship evidence. A bare catalog label, informal contact or historical listing no longer supplies a current ideology. Explicit local affiliation edits still work. Regression tests check every pair in the review, the non-member correction and the distinction between historical and current doctrine.
 

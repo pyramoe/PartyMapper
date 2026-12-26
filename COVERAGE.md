@@ -1,5 +1,13 @@
 # Party data coverage
 
+## International organizations and affiliations, 26 December 2026
+
+The [directory](docs/party-database.md#check-an-international-affiliation) covers 207 registry profiles and 24 historical profiles. There are 5,520 distinct party–organization pairs, up from 5,133. Of these, 4,651 have roster, research or archival evidence. The remaining 869 show the source and reason from the [review](data/international-roster-review.json). Evidence can document a non-member or historical contact. Thirty organizations have no linked party profile, and 23 have no recorded founding year.
+
+- [NCTC](https://archive.dni.gov/nctc/terrorist_groups.html) and [UN monitoring](https://digitallibrary.un.org/record/4124567/files/S_2026_651-EN.pdf) support the Islamic State and Al-Qaeda profiles. Twelve territorial records cover nine branches. Five further ties are historical and one records public support. Eighteen additional observations describe core presence, branches and related networks outside the party catalog. Changes in recognition, splits and uncertain activity limit completeness.
+- The [European Parliament directory](https://www.europarl.europa.eu/meps/en/full-list/all) supplies 200 party–group observations for 196 parties or alliances across all eight groups. These cover 673 of 717 MEPs. The rest were 25 non-attached members, 15 independents, three without a national party label and one ambiguous Bulgarian listing. The older Bulgarian PP–DB label is historical. Parliamentary representation does not establish Europarty membership.
+- The [archive](data/international-history.json) holds 170 observations for 169 pairs, including 64 Comintern profiles and all nine founding Cominform parties. It reuses sourced historical records from revision `3f12dc39` and adds reviewed matches from the linked membership lists. It excludes a collective placeholder for several sectoral bodies. Coverage remains incomplete where predecessors, splits or territorial branches could not be matched reliably.
+
 ## Largest political parties, 26 December 2026
 
 The [December list revision](https://en.wikipedia.org/w/index.php?oldid=1392520625) covers 230 distinct parties and organizations. All have a Wikipedia link, Wikidata ID, founding information, leader, ideology and list figure. Of these, 188 are active in PartyMapper. The list also places Kazakhstan’s merged Amanat and Iraq’s former Ba’ath organization in its active tables. The current-membership field remains separate, with 166 recent counts across these records. The remaining list observations include old counts and registration figures that should not drive rankings.
@@ -152,7 +160,7 @@ Thirty-eight domestic records labeled active still lack a verification date. Act
 
 ## International affiliations, 26 December 2026
 
-The [December review](docs/international-roster-review.json) covers all 3,060 party–international pairs previously supported only by a label. Of these, 580 have current member or section records (570 from directories and 10 from the organizations themselves), 540 have other current roles, 1,071 have historical evidence only and 869 remain unresolved. The other current roles include 50 associates, 59 observers and three suspensions. A shared section or territorial profile does not mean a separate seat.
+The [December review](data/international-roster-review.json) covers all 3,060 party–international pairs previously supported only by a label. Of these, 580 have current member or section records (570 from directories and 10 from the organizations themselves), 540 have other current roles, 1,071 have historical evidence only and 869 remain unresolved. The other current roles include 50 associates, 59 observers and three suspensions. A shared section or territorial profile does not mean a separate seat.
 
 The 2,191 sourced records include 83 based on secondary Wikipedia lists, all historical. For ICAPP, 273 records cite delegate or speaker lists from assemblies held between 2006 and 2026. A tentative listing does not prove attendance. Among the 88 unresolved ICAPP labels, 54 have explicit item numbers in the [2018 eligibility register](http://www.theicapp.org/upload/icapp_new/content/15919265621.pdf). Eligibility alone does not establish participation. The [Global Greens directory](https://globalgreens.org/member-parties/) refers to regional federations. A regional entry alone leaves global membership open. Missing directory entries also cannot establish resignation or dissolution.
 

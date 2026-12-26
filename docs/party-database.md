@@ -13,7 +13,9 @@ Use the collection menu in the full-screen table. A row represents a different t
 | **Parties** | An assembled party or organization, plus any review candidate whose ID does not already resolve in the catalog |
 | **Election results**, **Representation**, **Party sources** | One result, chamber entry or source observation per row, linked by party ID |
 | **Parliaments**, **Legislators**, **Rosters**, **Organizations** | Chambers, people, membership lists and the structures linking groups to their hosts |
-| **Internationals**, **Ideology evidence** | Registered affiliations, relationships and the evidence behind ideological labels |
+| **Internationals** | An organization, its aliases, sources, status and counts of linked party profiles and unverified labels |
+| **International affiliations** | One party and one international, with the roles, periods and evidence recorded for that pair |
+| **Ideology evidence** | Research behind ideological labels and relationships |
 | **PPDB**, **European profiles**, **Ruling list** | Directory profiles, researched attributes and recorded government observations |
 | **Logo records** | Local artwork, variants and attribution where recorded |
 | **Imported parties**, **Curated parties**, **Review queue** | Separate inputs to catalog assembly. A row can supplement or redirect to another identity. |
@@ -21,6 +23,12 @@ Use the collection menu in the full-screen table. A row represents a different t
 | **Saved maps**, **Local parties**, **Local edits**, **Workspace** | The maps, custom records, changes and other state in this browser profile |
 
 Select a row to inspect the full record, including nested fields. In **Parties**, use **Open profile** to see the party detail view. **Manage parties** opens the editor and review controls.
+
+### Check an international affiliation
+
+In **International affiliations**, search for `Daesh af-isisk` to see the Khorasan connection. Open the row and inspect **Observations** for its source and date. Search for `Cominform fr-pcf` for an archived example. Filter **Evidence** by **Unverified label** to find cases where the source checked could not confirm the link. A blank period means the roster did not supply a separate period field. Check the original role for dates.
+
+**Linked parties** counts distinct catalog profiles with a recorded connection. It includes former members, parliamentary delegations, observers, disputed links and unverified labels. Several territorial profiles may describe the same organization. **Labels only** counts the subset without roster or relationship evidence. In **Internationals**, the Islamic State and Al-Qaeda records also list branches and networks outside the map catalog under **External branches**. These entries do not add selectable parties.
 
 ## Search, sort and filter
 

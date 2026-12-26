@@ -175,6 +175,15 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   await eventually(async () => (await databaseCount()).startsWith('0 matching parties'), 'empty database count');
   await click('#database .db-reset');
   assert.equal(await databaseCount(), filteredCount.split(' · ')[1].replace(' total', ' parties'));
+  await change('#database [aria-label="Collection"]', 'International affiliations');
+  for (const [terms, role] of [['Daesh af-isisk', 'Khorasan Province'], ['Cominform fr-pcf', 'Founding party in 1947']]) {
+    await change('#database [aria-label="Search database"]', terms, 'input');
+    await eventually(() => run(expected => {
+      const rows = document.querySelectorAll('#database tbody tr');
+      return rows.length === 1 && rows[0].textContent.includes(expected);
+    }, role), 'international evidence for ' + terms);
+  }
+  await change('#database [aria-label="Collection"]', 'Parties');
   await click('#database .db-manage');
   await change('select[name="databaseCountry"]', 'GE');
   await button('PPDB');

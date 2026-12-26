@@ -25,6 +25,8 @@ const runtimeFiles = [
   'europe-profiles.json',
   'transnational-parties.json',
   'internationals.json',
+  'international-history.json',
+  'international-roster-review.json',
   'ideology-evidence.json',
   'logo-index.json',
   'review.json',

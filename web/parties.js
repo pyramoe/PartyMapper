@@ -213,7 +213,7 @@ export function searchParty(party, query, regionNames = {}) {
     ...array(party.founders), party.leader, party.listLeader, party.submittedBy, ...array(party.historicalEvents),
     ...array(party.internationalAffiliations), ...array(party.europeanAffiliations),
     ...array(party.rosterLinks).map(link => link.international + " " + link.role),
-    ...array(party.internationalTies).flatMap(({ international }) => [international.name, international.abbreviation]),
+    ...array(party.internationalTies).flatMap(({ international }) => [international.name, international.abbreviation, ...array(internationalForLabel(international.id)?.aliases)]),
     ...array(party.internationalProfiles).flatMap(entry => [entry.category, entry.tendency]),
     ...[...array(party.internationalAffiliations), ...array(party.europeanAffiliations)]
       .flatMap(label => array(internationalForLabel(label)?.aliases)),

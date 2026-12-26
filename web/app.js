@@ -18,7 +18,7 @@ import { coalitionCatalog } from './coalitions.js';
 import { linkOrganizations, linkAlliances, applyRepresentation, createAffiliations } from './affiliations.js';
 import { createParliament } from './parliament.js';
 import { applyIdeologies, ideologiesOf } from './ideologies.js';
-import { applyInternationals } from './internationals.js';
+import { applyInternationals, internationalDirectory } from './internationals.js';
 import { createGames } from './games.js';
 import { createMapGame } from './map-game.js';
 import { timelineAt } from './game-rules.js';
@@ -33,7 +33,7 @@ const territories = new Map();
 const ppdb = new Map();
 let rulingList;
 let europeanProfiles;
-let internationals = [];
+let internationals = [], internationalHistory, internationalReview;
 let ideologyEvidence = {};
 const sortNames = new Intl.Collator('en', { sensitivity: 'base' });
 let geography, store, state, map, partyPanel, catalog, imported, curated, review, logos;
@@ -50,12 +50,15 @@ function databaseParties() {
 function browseDatabase() {
   toggleFinder(false);
   const parties = databaseParties();
+  let directory;
+  const internationalData = () => directory ??= internationalDirectory(catalog.parties.values(), internationals, internationalHistory, internationalReview);
   const collections = {
     'Election results': () => parties.flatMap(p => (p.results ?? []).map(r => ({ party: p.id, country: p.country, ...r }))),
     'Representation': () => parties.flatMap(p => (p.parliamentaryRepresentation ?? []).map(r => ({ party: p.id, country: p.country, ...r }))),
     'Party sources': () => parties.flatMap(p => (p.sources ?? []).map(r => ({ party: p.id, country: p.country, ...(typeof r === 'string' ? { url: r } : r) }))),
     Parliaments: seatData.chambers, Legislators: seatData.legislators.people, Rosters: seatData.legislators.rosters,
-    Organizations: seatData.organizations, Internationals: internationals, 'Ideology evidence': ideologyEvidence,
+    Organizations: seatData.organizations,
+    'Ideology evidence': ideologyEvidence,
     'European profiles': europeanProfiles,
     'Ruling list': () => Object.entries(rulingList?.profiles ?? {}).map(([party, profile]) =>
       ({ party, ...profile, listSource: rulingList.source, listCheckedAt: rulingList.checkedAt })),
@@ -69,6 +72,14 @@ function browseDatabase() {
     Parties: () => partyTable(parties, { territories, chambers: seatData.chambers, favorites: new Set(state.favorites),
       canonical: id => catalog.aliases.get(id) ?? id }),
     PPDB: () => records(ppdbProfiles),
+    Internationals: () => ({
+      ...records(internationalData().organizations),
+      defaults: ['name', 'abbreviation', 'status', 'category', 'linkedParties', 'labelsOnly', 'founded'],
+    }),
+    'International affiliations': () => ({
+      ...records(internationalData().links),
+      defaults: ['international', 'partyName', 'country', 'role', 'period', 'evidence', 'party'],
+    }),
     ...Object.fromEntries(Object.entries(collections).map(([name, data]) =>
       [name, () => records(typeof data === 'function' ? data() : data)])),
   }, party => {
@@ -2377,9 +2388,12 @@ async function start() {
     localData('/data/europe-profiles.json', {}), localData('/data/internationals.json', []),
     localData('/data/parliaments.json', []), localData('/data/affiliates.json', []), localData('/data/legislators.json', {}),
     localData('/data/affiliate-parties.json', []), localData('/data/ideology-evidence.json', {}),
-    localData('/data/listed-parties.json', []),
+    localData('/data/listed-parties.json', []), localData('/data/international-history.json', {}),
+    localData('/data/international-roster-review.json', {}),
   ]);
-  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators, affiliateParties, evidence, listedParties] = values;
+  const [geo, database, seed, left, localLogos, candidates, localTerritories, northAmerica, worldParties, transnational, profiles, roster, research, registry, chambers, organizations, legislators, affiliateParties, evidence, listedParties, history, rosterReview] = values;
+  internationalReview = rosterReview;
+  internationalHistory = history;
   seatData = { chambers, organizations, legislators };
   internationals = Array.isArray(registry) ? registry : [];
   ideologyEvidence = evidence;

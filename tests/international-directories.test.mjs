@@ -30,7 +30,7 @@ test('international directory evidence retains membership grades and historical 
 });
 
 test('every pair in the December roster review has one documented outcome', () => {
-  const review = JSON.parse(readFileSync(new URL('../docs/international-roster-review.json', import.meta.url), 'utf8'));
+  const review = JSON.parse(readFileSync(new URL('../data/international-roster-review.json', import.meta.url), 'utf8'));
   const index = internationalIndex(readData('internationals'));
   const pairs = new Set();
   for (const { international, documented, unresolved } of review.groups) {

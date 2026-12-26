@@ -141,8 +141,9 @@ export function withInternationalProfile(party, byLabel, evidence, edited) {
   const ties = (evidence?.relationships ?? []).filter(tie => byLabel.has(tie.international))
     .map(tie => ({ ...tie, international: source(byLabel.get(tie.international)) }));
   const next = { ...withIdeologies(ties.length ? { ...party, internationalTies: ties } : party, byLabel, evidence, edited) };
-  if (!links.length) return next;
-  next.internationalProfiles = [...new Map(links.map(link => byLabel.get(link.international)).filter(Boolean)
+  const entries = [...links.map(link => byLabel.get(link.international)), ...ties.map(tie => byLabel.get(tie.international.id))];
+  if (!entries.length) return next;
+  next.internationalProfiles = [...new Map(entries.filter(Boolean)
     .map(entry => [entry.id, { ...source(entry), category: entry.category, tendency: entry.tendency }])).values()];
   if (party.position) return next;
   const best = positionSource(party, byLabel);
@@ -164,4 +165,53 @@ export function applyInternationals(parties, list, evidence = {}, edited = {}) {
     }
   }
   return parties;
+}
+
+// One row per canonical pair. Keep every observation alongside the searchable
+// columns, so a historical role never disappears behind a newer listing.
+export function internationalDirectory(parties, registry, history = {}, review = {}) {
+  const organizations = [...registry, ...history.organizations ?? []].map(entry => ({
+    ...entry, linkedParties: 0, labelsOnly: 0,
+  }));
+  const index = internationalIndex(organizations);
+  const links = [];
+  const unresolved = new Map();
+  for (const group of review.groups ?? []) {
+    for (const { parties, reason, url } of group.unresolved) {
+      for (const id of parties) unresolved.set(group.international + '/' + id, { reason, url, checkedAt: review.checkedAt });
+    }
+  }
+  const archive = new Map();
+  for (const record of history.relationships ?? []) {
+    if (!archive.has(record.party)) archive.set(record.party, []);
+    archive.get(record.party).push(record);
+  }
+  for (const party of new Set(parties)) {
+    const pairs = new Map();
+    function add(label, evidence, observation) {
+      const org = index.get(label);
+      if (!org) return;
+      if (!pairs.has(org)) pairs.set(org, []);
+      pairs.get(org).push({ ...observation, evidence });
+    }
+    for (const tie of party.internationalTies ?? []) add(tie.international.id, 'Research', tie);
+    for (const link of party.rosterLinks ?? []) add(link.international, 'Roster', link);
+    for (const past of archive.get(party.id) ?? []) add(past.international, 'Archive', { ...past, period: 'historical' });
+    for (const label of [...party.internationalAffiliations ?? [], ...party.europeanAffiliations ?? []]) {
+      const org = index.get(label);
+      if (org && !pairs.has(org)) add(label, 'Unverified label', { label, ...unresolved.get(org.id + '/' + party.id) });
+    }
+    for (const [org, observations] of pairs) {
+      org.linkedParties++;
+      if (observations[0].evidence === 'Unverified label') org.labelsOnly++;
+      const values = key => [...new Set(observations.map(row => row[key]).filter(Boolean))];
+      links.push({
+        international: org.name, internationalId: org.id, abbreviation: org.abbreviation, aliases: org.aliases,
+        party: party.id, partyName: party.englishName || party.nativeName, nativeName: party.nativeName,
+        country: party.country, role: values('role'), relationship: values('relationship'),
+        period: values('period'), evidence: values('evidence'), observations,
+      });
+    }
+  }
+  return { organizations, links };
 }

@@ -18,6 +18,7 @@ For a correction visible only in your own browser, use [Manage parties](party-da
 | [`data/review.json`](../data/review.json) | Candidates available for database review and reviewed redirects used to resolve old IDs |
 | [`data/ruling-list.json`](../data/ruling-list.json), [`data/europe-profiles.json`](../data/europe-profiles.json) and [`data/ppdb.json`](../data/ppdb.json) | Roster observations, researched fields and directory profiles |
 | [`data/internationals.json`](../data/internationals.json) and [`data/ideology-evidence.json`](../data/ideology-evidence.json) | International memberships, inheritance rules, dated claims and relationships |
+| [`data/international-history.json`](../data/international-history.json) and [`data/international-roster-review.json`](../data/international-roster-review.json) | Database-only historical organizations and ties, plus the December review of label-only pairs. Run `node scripts/international-coverage.mjs` to recount links and inspect outstanding labels. |
 | [`data/parliaments.json`](../data/parliaments.json), [`data/affiliates.json`](../data/affiliates.json), [`data/affiliate-parties.json`](../data/affiliate-parties.json) and [`data/legislators.json`](../data/legislators.json) | Seat charts, organizations, their party records and member lists |
 | [`data/logo-index.json`](../data/logo-index.json) and `data/logos/` | Local artwork, variants, and source and license information |
 
