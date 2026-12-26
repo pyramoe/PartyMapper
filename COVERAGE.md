@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Founding dates, locations and party histories, 26 December 2026
+
+Updated 91 profiles across 46 countries, all with recorded seats and 82 directly linked to nonregional chambers. Added four previously missing founding dates, refined 60 dates and corrected three years. Added 45 formation locations, four founder lists or additions, three French Wikipedia links and predecessor, successor and name information. No election totals, seat counts or geographic restrictions changed.
+
+The loaded catalog has 1,650 active organizations directly linked to positive seat counts in nonregional chambers. Among these, 72 lack founding dates, 335 websites, 76 ideologies, 136 positions, 88 Wikipedia links, 65 leaders, 15 logos and 1,079 membership counts. This count includes parliamentary groups and electoral alliances. Some fields do not apply to all of them. The 8,471 active base profiles still have 1,246 missing founding dates.
+
 ## Parliamentary platforms and membership, 26 December 2026
 
 Enriched 70 profiles across 27 countries, including 63 linked directly to national seats and 69 with seats at any level. Expanded 35 ideology and issue lists, 26 founder lists, eight dated membership records, five official websites, three office locations, three founding locations, two alias lists and one predecessor list. Some founder lists are partial.

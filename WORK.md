@@ -1,5 +1,18 @@
 # PartyMapper work log
 
+## Founding dates, locations and party histories, 26 December 2026
+
+Verified all new fields in the loaded catalog, including the curated Spanish IU record that otherwise masks the date in the base file. Checked every changed field against the previous revision. The first joint lists of Progressief Nederland and Repubblica Futura predate their constituent assemblies. Ecolo’s two founding meetings are recorded by location without choosing a single day.
+
+Three previously recorded years changed. Lithuania’s National Alliance adopted its statutes in March 2020 after organizing in 2019. The Thai New Dimension Party received establishment approval in 2021. Papua New Guinea’s People’s Progress Party dates its founding caucus to November 1969. The alternative 1970 account is retained in its notes. PHILRECA’s date refers to the federation. The date for Malaysia’s PAS reflects adoption of the party name.
+
+BDC is marked merged into Gabon’s UDB in 2026. The UPR merger is contested, so its status remains unchanged. Used only the corroborated year for UPR. The French UPR article for Romania supplies a link only. The Chamber’s chronology remains authoritative. Left BBB’s October launch and November incorporation distinct, and avoided assigning a predecessor congress date to Italy’s Lega.
+
+Next directory checks
+
+- Record full and observer categories from Liberal International’s [Asia](https://liberal-international.org/our-members/regions/asia/), [Africa](https://liberal-international.org/our-members/regions/africa/) and [Latin America](https://liberal-international.org/our-members/regions/latin-america/) directories. Review the [Socialist International roster](https://www.socialistinternational.org/about-us/members/) for consultative and observer roles.
+- Check [COPPPAL](https://www.copppal.org/partidos-miembros/) for do-phd and [IDU](https://idu.org/members/) for ec-creo. The [ODCA list](https://www.odca.org.mx/organismos/) naming tt-unc needs newer corroboration. Do not transfer the [IPA entry](https://ipa-aip.org/members/) for Unified Socialist to np-ncp without evidence. Check jp-cdp’s regional source and [CALD observer status](https://cald.org/news-articles/japans-main-opposition-party-joins-cald-as-observer/).
+
 ## Parliamentary platforms and membership, 26 December 2026
 
 Compared all altered records with the prior revision. Kept existing tags, aliases and founders and checked the additions in the loaded catalog. Platform tags describe stated principles or policy priorities from party statutes, reports and election programs. No left–right placement was inferred. The founding organizations of coalitions are distinct from their current membership.
