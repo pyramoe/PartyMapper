@@ -16,6 +16,7 @@ Use the collection menu in the full-screen table. A row represents a different t
 | **Internationals** | An organization, its aliases, sources, status and counts of linked party profiles and unverified labels |
 | **International affiliations** | One party and one international, with the roles, periods and evidence recorded for that pair |
 | **Other international affiliates** | Youth organizations, institutes, regional federations and other directory entries without a separate party profile |
+| **International roster audit** | Source entries for 79 reviewed internationals, including names, roles, references and the destination of each entry |
 | **Ideology evidence** | Research behind ideological labels and relationships |
 | **PPDB**, **European profiles**, **Ruling list** | Directory profiles, researched attributes and recorded government observations |
 | **Logo records** | Local artwork, variants and attribution where recorded |
@@ -30,6 +31,8 @@ Select a row to inspect the full record, including nested fields. In **Parties**
 In **International affiliations**, search for `Daesh af-isisk` to see the Khorasan connection. Open the row and inspect **Observations** for its source and date. Search for `Cominform fr-pcf` for an archived example. Filter **Evidence** by **Unverified label** to find cases where the source checked could not confirm the link. Choose **Uncertain** for reports that still need confirmation or **Indirect** for a link through another organization or person. Where available, **Earlier review** preserves the previous reason and source. A blank period means the roster did not supply a separate period field. Check the original role for dates.
 
 Search **Other international affiliates** for a name such as `Alliance Youth`. Inspect the role and source to distinguish membership from a directory contact. These entries do not create ballot choices. For a full roster comparison, check both affiliation tables. A group with its own party profile appears in **International affiliations**.
+
+In **International roster audit**, search for `AFF-03512` to see the historical Australian party, `AFF-02042` for a Canadian assembly delegation or `AFF-03721` for a source limitation. The [review notes](international-roster-review.md) explain the scope and counts for each organization.
 
 **Linked parties** counts distinct catalog profiles with a recorded connection. It includes former members, parliamentary delegations, observers, disputed links and unverified labels. Several territorial profiles may describe the same organization. **Labels only** counts the subset without roster or relationship evidence. A sourced observation can still leave membership uncertain. Check **Founding note** in **Internationals** for date qualifications. In **Internationals**, the Islamic State and Al-Qaeda records also list branches and networks outside the map catalog under **External branches**. These entries do not add selectable parties.
 

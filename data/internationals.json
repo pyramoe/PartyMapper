@@ -326,6 +326,32 @@
     "url": "https://www.wikidata.org/w/index.php?title=Q123631784&oldid=2583146945",
     "checkedAt": "2026-12-26"
    }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "int-pat",
+    "name": "PAT",
+    "country": "INT",
+    "relationship": "attendance",
+    "role": "Nairobi conference participant, 2026",
+    "url": "https://wap21.org/?p=7509",
+    "organizationType": "Pan-African organization",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-27"
+   },
+   {
+    "id": "fr-lp-u",
+    "name": "Ligue Panafricaine Umoja",
+    "country": "FR",
+    "relationship": "attendance",
+    "role": "Nairobi conference participant, 2026",
+    "url": "https://wap21.org/?p=7273",
+    "organizationType": "Diaspora organization",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-27"
+   }
   ]
  },
  {
@@ -1393,6 +1419,20 @@
     "label": "Workbook register source",
     "url": "https://www.thecommunists.net/"
    }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "us-rwc-rcit",
+    "name": "Revolutionary Workers Collective",
+    "country": "US",
+    "relationship": "lineage",
+    "role": "Early national organization in the regroupment",
+    "url": "https://www.thecommunists.net/publications/revcom-1-10/",
+    "organizationType": "Political organization",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-27"
+   }
   ]
  },
  {
@@ -2398,6 +2438,20 @@
     "url": "https://www.wikidata.org/w/index.php?title=Q3413640&oldid=2575808237",
     "checkedAt": "2026-12-26"
    }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "gr-ekk-posadistes",
+    "name": "Epanastatiko Kommounistiko Komma-Posadistes",
+    "country": "GR",
+    "relationship": "former",
+    "role": "Historical Posadist section",
+    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+    "organizationType": "Political party",
+    "sourceType": "wikipedia",
+    "period": "historical",
+    "checkedAt": "2026-12-27"
+   }
   ]
  },
  {
@@ -2500,6 +2554,32 @@
    {
     "label": "Wikipedia · list of Trotskyist internationals",
     "url": "https://en.wikipedia.org/wiki/List_of_Trotskyist_internationals"
+   }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "ly-flti-mmr",
+    "name": "Movimiento de las Milicias Revolucionarias – Comité de Voluntarios Obreros Internacionalistas",
+    "country": "LY",
+    "relationship": "former",
+    "role": "Organization on FLTI historical roster",
+    "url": "https://flti-ci.org/campana/declayfirmas.html",
+    "organizationType": "Political organization",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-27"
+   },
+   {
+    "id": "jp-zengakuren-flti",
+    "name": "Zengakuren (JRCL-RMF delegation)",
+    "country": "JP",
+    "relationship": "attendance",
+    "role": "Historical campaign participant",
+    "url": "https://flti-ci.org/campana/declayfirmas.html",
+    "organizationType": "Student federation",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-27"
    }
   ]
  },
@@ -2892,6 +2972,20 @@
    {
     "label": "Workbook register source",
     "url": "https://lafuria.noblogs.org/2026/05/09/por-que-nos-alejamos-de-la-marx-internacional/"
+   }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "int-editorial-casa-la-marx",
+    "name": "Editorial Casa La Marx",
+    "country": "INT",
+    "relationship": "related",
+    "role": "Associated publisher",
+    "url": "https://lamarxinternacional.org/",
+    "organizationType": "Publisher",
+    "sourceType": "directory",
+    "period": "historical",
+    "checkedAt": "2026-12-27"
    }
   ]
  },
@@ -3543,6 +3637,38 @@
     "label": "Workbook register source",
     "url": "https://imhojournal.org/articles/help-continue-the-work-of-the-international-marxist-humanist-organization-8/"
    }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "us-imho-los-angeles",
+    "name": "IMHO Los Angeles Chapter",
+    "country": "US",
+    "regions": [
+     "US-CA"
+    ],
+    "organizationType": "Local chapter",
+    "relationship": "listed",
+    "period": "historical",
+    "role": "Chapter named as event sponsor",
+    "url": "https://imhojournal.org/events/developing-marxist-humanism-at-a-critical-juncture-political-theoretical-and-organizational-perspectives/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27"
+   },
+   {
+    "id": "us-imho-chicago",
+    "name": "IMHO Chicago Chapter",
+    "country": "US",
+    "regions": [
+     "US-IL"
+    ],
+    "organizationType": "Local chapter",
+    "relationship": "listed",
+    "period": "historical",
+    "role": "Chapter named as event sponsor",
+    "url": "https://imhojournal.org/events/brazil-after-its-presidential-election-beyond-neo-fascism-and-neo-liberalism/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27"
+   }
   ]
  },
  {
@@ -4088,6 +4214,20 @@
     "label": "NPA-Révolutionnaires · series began in Milan in July 2023 and first met in Paris in May 2025",
     "url": "https://www.npa-revolutionnaires.org/articles/appel-rencontres-internationalistes-2025",
     "checkedAt": "2026-12-26"
+   }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "ru-novij-prometei",
+    "country": "RU",
+    "name": "Novij Prometei",
+    "organizationType": "Political organization",
+    "relationship": "contribution",
+    "role": "Written contribution at the 2026 Paris meeting",
+    "period": "historical",
+    "url": "https://beta.npa-revolutionnaires.org/articles/rencontres-internationalistes-de-paris-a-la-veille-de-bouleversements-imminents-discussions-sur-lorientation-des-revolutionnaires",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27"
    }
   ]
  },
@@ -5588,6 +5728,20 @@
     "label": "Workbook register source",
     "url": "https://www.prismm.net/2022/10/14/launch-ipf/"
    }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "relationship": "listed",
+    "role": "Organization listed by IPF",
+    "period": "current",
+    "url": "https://internationalsolidarity.org/about/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "id": "ps-masar-badil",
+    "name": "Palestinian Alternative Revolutionary Path Movement",
+    "country": "PS",
+    "organizationType": "Political movement"
+   }
   ]
  },
  {
@@ -5904,6 +6058,164 @@
     "url": "https://www.wikidata.org/w/index.php?title=Q748999&oldid=2574127459",
     "checkedAt": "2026-12-26"
    }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "in-wftu-aiutuc",
+    "name": "All India United Trade Union Centre",
+    "country": "IN",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/wp-content/uploads/2023/08/WFTU-APRO-Circular-No-28-date-24-08-2023.pdf#page=1",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "AIUTUC"
+   },
+   {
+    "id": "in-wftu-utuc",
+    "name": "United Trade Union Congress",
+    "country": "IN",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/wp-content/uploads/2023/08/WFTU-APRO-Circular-No-28-date-24-08-2023.pdf#page=1",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "UTUC"
+   },
+   {
+    "id": "in-wftu-tucc",
+    "name": "Trade Union Coordination Centre",
+    "country": "IN",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/wp-content/uploads/2023/08/WFTU-APRO-Circular-No-28-date-24-08-2023.pdf#page=1",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "TUCC"
+   },
+   {
+    "id": "za-wftu-ceppwawu",
+    "name": "Chemical, Energy, Paper, Printing, Wood and Allied Workers Union",
+    "country": "ZA",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/the-wftu-and-its-affiliates-in-south-africa-militantly-greeted-the-2018-international-action-day/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "CEPPWAWU"
+   },
+   {
+    "id": "za-wftu-popcru",
+    "name": "Police and Prisons Civil Rights Union",
+    "country": "ZA",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/the-wftu-and-its-affiliates-in-south-africa-militantly-greeted-the-2018-international-action-day/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "POPCRU"
+   },
+   {
+    "id": "za-wftu-num",
+    "name": "National Union of Mineworkers",
+    "country": "ZA",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/the-wftu-and-its-affiliates-in-south-africa-militantly-greeted-the-2018-international-action-day/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "NUM"
+   },
+   {
+    "id": "za-wftu-nehawu",
+    "name": "National Education, Health and Allied Workers’ Union",
+    "country": "ZA",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/seminar-on-the-80th-anniversary-of-the-wftu-in-south-africa/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "NEHAWU"
+   },
+   {
+    "id": "za-wftu-numsa",
+    "name": "National Union of Metalworkers of South Africa",
+    "country": "ZA",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/speech-of-general-secretary-of-wftu-in-the-international-meeting-of-communist-and-labor-parties/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "NUMSA"
+   },
+   {
+    "id": "ao-wftu-fsa-cs",
+    "name": "Força Sindical Angolana-Central Sindical",
+    "country": "AO",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/angola-the-wftu-supports-the-granting-of-legal-status-to-the-trade-union-sictia/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "FSA-CS"
+   },
+   {
+    "id": "co-wftu-sintraemsdes",
+    "name": "SINTRAEMSDES",
+    "country": "CO",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/colombia-another-atrocious-assassination-of-a-trade-union-leader-in-colombia/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "SINTRAEMSDES"
+   },
+   {
+    "id": "sd-wftu-swtuf",
+    "name": "Sudanese Workers’ Trade Union Federation",
+    "country": "SD",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/the-wftu-on-the-situation-in-sudan/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "SWTUF"
+   },
+   {
+    "id": "np-wftu-conep",
+    "name": "Confederation of Nepalese Professionals",
+    "country": "NP",
+    "relationship": "affiliate",
+    "role": "Affiliate at the time of the report",
+    "period": "historical",
+    "url": "https://www.wftucentral.org/interview-with-the-president-of-the-confederation-of-nepalese-professionals-conep-cde-biswa-nath-pyakurel-2/",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Trade union or federation",
+    "abbreviation": "CONEP"
+   }
   ]
  },
  {
@@ -5960,6 +6272,419 @@
     "label": "Wikidata · alternative names (CC0)",
     "url": "https://www.wikidata.org/w/index.php?title=Q453851&oldid=2573640057",
     "checkedAt": "2026-12-26"
+   }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "ma-widf-usfp",
+    "name": "Section féminine de l’Union socialiste des forces populaires",
+    "country": "MA",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "mz-widf-omm",
+    "name": "Organização da Mulher Moçambicana",
+    "country": "MZ",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "na-widf-swapo",
+    "name": "SWAPO Women’s Section",
+    "country": "NA",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "np-widf-nwo",
+    "name": "Nepal Women’s Organization",
+    "country": "NP",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "nl-widf-nvb",
+    "name": "Nederlandse Vrouwenbeweging",
+    "country": "NL",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "nz-widf-unzw",
+    "name": "Union of New Zealand Women",
+    "country": "NZ",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ni-widf-amnlae",
+    "name": "Asociación de Mujeres Nicaragüenses Luisa Amanda Espinoza",
+    "country": "NI",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ni-widf-odmn",
+    "name": "Democratic Women’s Organization of Nicaragua",
+    "country": "NI",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ni-widf-fmn",
+    "name": "Nicaraguan Women’s Federation",
+    "country": "NI",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ng-widf-fnwo",
+    "name": "Federation of Nigerian Women’s Organizations",
+    "country": "NG",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "gb-widf-niwrm",
+    "name": "Northern Ireland Women’s Rights Movement",
+    "country": "GB",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization",
+    "regions": [
+     "GB-NIR"
+    ]
+   },
+   {
+    "id": "kp-widf-kdwl",
+    "name": "Korean Democratic Women’s League",
+    "country": "KP",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "no-widf-nkf",
+    "name": "Norsk Kvinneforbund",
+    "country": "NO",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "om-widf-oow",
+    "name": "Organization of Omani Women",
+    "country": "OM",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pk-widf-dwa",
+    "name": "Democratic Women’s Association",
+    "country": "PK",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ps-widf-gupw",
+    "name": "General Union of Palestinian Women",
+    "country": "PS",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ps-widf-puwwc",
+    "name": "Palestinian Union of Women Workers’ Committees",
+    "country": "PS",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pa-widf-fnmd",
+    "name": "Federación Nacional de Mujeres Democráticas",
+    "country": "PA",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pa-widf-wcd",
+    "name": "Women’s Commission for the Defense of the Rights of Women and Children",
+    "country": "PA",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "py-widf-wup",
+    "name": "Women’s Union of Paraguay",
+    "country": "PY",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pe-widf-pupw",
+    "name": "Popular Union of Peruvian Women",
+    "country": "PE",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ph-widf-knbp",
+    "name": "Katipunan ng Bagong Pilipina",
+    "country": "PH",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pl-widf-lpw",
+    "name": "League of Polish Women",
+    "country": "PL",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pl-widf-ncpw",
+    "name": "National Council of Polish Women",
+    "country": "PL",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pt-widf-cnmp",
+    "name": "Conselho Nacional das Mulheres Portuguesas",
+    "country": "PT",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pt-widf-mdm",
+    "name": "Movimento Democrático de Mulheres",
+    "country": "PT",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "pr-widf-fprw",
+    "name": "Federation of Puerto Rican Women",
+    "country": "PR",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "cg-widf-rwuc",
+    "name": "Revolutionary Women’s Union of Congo",
+    "country": "CG",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "re-widf-ufr",
+    "name": "Union des femmes de La Réunion",
+    "country": "RE",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "ro-widf-ncw",
+    "name": "National Council of Women",
+    "country": "RO",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "st-widf-wostp",
+    "name": "Women’s Organization of São Tomé and Príncipe",
+    "country": "ST",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "sn-widf-duws",
+    "name": "Democratic Union of the Women of Senegal",
+    "country": "SN",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "sc-widf-swc",
+    "name": "Seychelles Women’s Council",
+    "country": "SC",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
+   },
+   {
+    "id": "sl-widf-apc",
+    "name": "All People’s Congress Women’s Organization",
+    "country": "SL",
+    "relationship": "listed",
+    "role": "Historical or current affiliate, period unspecified",
+    "period": "unspecified",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_International_Democratic_Federation#Affiliates_(historical_and_present)",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Women’s organization"
    }
   ]
  },
@@ -6068,6 +6793,99 @@
     "url": "https://www.wikidata.org/w/index.php?title=Q8035719&oldid=2573462893",
     "checkedAt": "2026-12-26"
    }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "ca-wfsw-fppu",
+    "name": "Fédération du personnel professionnel des universités et de la recherche",
+    "country": "CA",
+    "relationship": "affiliate",
+    "role": "Affiliated organization",
+    "period": "current",
+    "url": "https://fmts-wfsw.org/organisations-affiliees/?lang=en",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Scientific workers’ organization",
+    "abbreviation": "FPPU"
+   },
+   {
+    "id": "cg-wfsw-synesup",
+    "name": "Syndicat des Enseignants du Supérieur",
+    "country": "CG",
+    "relationship": "affiliate",
+    "role": "Affiliated organization",
+    "period": "current",
+    "url": "https://fmts-wfsw.org/organisations-affiliees/?lang=en",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Scientific workers’ organization",
+    "abbreviation": "SYNESUP"
+   },
+   {
+    "id": "ci-wfsw-cnec",
+    "name": "Coordination Nationale des Enseignants du Supérieur et Chercheurs",
+    "country": "CI",
+    "relationship": "affiliate",
+    "role": "Affiliated organization",
+    "period": "current",
+    "url": "https://fmts-wfsw.org/organisations-affiliees/?lang=en",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Scientific workers’ organization",
+    "abbreviation": "CNEC"
+   },
+   {
+    "id": "fr-wfsw-ugict-cgt",
+    "name": "Union générale des ingénieurs cadres et techniciens CGT",
+    "country": "FR",
+    "relationship": "affiliate",
+    "role": "Affiliated organization",
+    "period": "current",
+    "url": "https://fmts-wfsw.org/organisations-affiliees/?lang=en",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Scientific workers’ organization",
+    "abbreviation": "UGICT-CGT"
+   },
+   {
+    "id": "mn-wfsw-mncs",
+    "name": "Mongolian National Council of Scientists",
+    "country": "MN",
+    "relationship": "affiliate",
+    "role": "Affiliated organization",
+    "period": "current",
+    "url": "https://fmts-wfsw.org/organisations-affiliees/?lang=en",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Scientific workers’ organization",
+    "abbreviation": "MNCS"
+   },
+   {
+    "id": "ne-wfsw-snecs",
+    "name": "Syndicat National des Enseignants Chercheurs du Supérieur",
+    "country": "NE",
+    "relationship": "affiliate",
+    "role": "Affiliated organization",
+    "period": "current",
+    "url": "https://fmts-wfsw.org/organisations-affiliees/?lang=en",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Scientific workers’ organization",
+    "abbreviation": "SNECS"
+   },
+   {
+    "id": "sn-wfsw-afstech",
+    "name": "Association des Femmes pour la promotion des Sciences et de la Technologie au Sénégal",
+    "country": "SN",
+    "relationship": "affiliate",
+    "role": "Affiliated organization",
+    "period": "current",
+    "url": "https://fmts-wfsw.org/organisations-affiliees/?lang=en",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Scientific workers’ organization",
+    "abbreviation": "AFSTech"
+   }
   ]
  },
  {
@@ -6171,6 +6989,216 @@
     "label": "Wikidata · alternative names (CC0)",
     "url": "https://www.wikidata.org/w/index.php?title=Q1281302&oldid=2578843837",
     "checkedAt": "2026-12-26"
+   }
+  ],
+  "affiliatedOrganizations": [
+   {
+    "id": "be-fir-auschwitz-foundation",
+    "name": "Auschwitz Foundation",
+    "country": "BE",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "be-fir-cnppa-ncpgr",
+    "name": "Confédération nationale des prisonniers politiques (CNPPA-NCPGR)",
+    "country": "BE",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "be-fir-ami-entends-tu",
+    "name": "Ami entends-tu?",
+    "country": "BE",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "be-fir-paint-it-red",
+    "name": "Paint it red",
+    "country": "BE",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "ba-fir-subnor-rs",
+    "name": "Savez udruženja boraca NOR-a Republika Srpska",
+    "country": "BA",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization",
+    "area": "Republika Srpska"
+   },
+   {
+    "id": "bg-fir-dimitrov-foundation",
+    "name": "International Foundation Georgi Dimitrov",
+    "country": "BG",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "cl-fir-unexpp",
+    "name": "Unión de Exprisioneros Políticos de Chile",
+    "country": "CL",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "de-fir-buchenwald-dora",
+    "name": "Lagergemeinschaft Buchenwald-Dora / Freundeskreis",
+    "country": "DE",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "de-fir-kinder-des-widerstands",
+    "name": "Kinder des Widerstands",
+    "country": "DE",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "it-fir-aned",
+    "name": "Associazione Nazionale Ex Deportati nei Campi Nazisti",
+    "country": "IT",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "it-fir-anfim",
+    "name": "Associazione nazionale famiglie italiane martiri caduti per la libertà della patria",
+    "country": "IT",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "it-fir-anppia",
+    "name": "Associazione Nazionale Perseguitati Politici Italiani Antifascisti",
+    "country": "IT",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "it-fir-aicvas",
+    "name": "Associazione Italiana Combattenti Volontari Antifascisti di Spagna",
+    "country": "IT",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "at-fir-kaerntner-partisanen",
+    "name": "Verband der Kärntner Partisanen",
+    "country": "AT",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization",
+    "area": "Carinthia"
+   },
+   {
+    "id": "ru-fir-russian-union-of-veterans",
+    "name": "Российский союз ветеранов",
+    "country": "RU",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization"
+   },
+   {
+    "id": "es-fir-abic",
+    "name": "Amical de les Brigades Internacionals de Catalunya",
+    "country": "ES",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization",
+    "area": "Catalonia"
+   },
+   {
+    "id": "es-fir-antics-guerrillers",
+    "name": "Amical Antics Guerrillers de Catalunya",
+    "country": "ES",
+    "relationship": "member",
+    "role": "Member organization",
+    "period": "current",
+    "url": "https://www.fir.at/liste-der-verbande/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "organizationType": "Anti-fascist or remembrance organization",
+    "area": "Catalonia"
    }
   ]
  },

@@ -413248,5 +413248,374 @@
       }
     ],
     "manualSelectable": true
+  },
+  {
+    "id": "au-cpa-1920",
+    "nativeName": "Communist Party of Australia",
+    "englishName": "Communist Party of Australia (1920)",
+    "abbreviation": "CPA",
+    "country": "AU",
+    "aliases": [],
+    "founded": "1920",
+    "dissolved": "1991",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-27",
+    "quality": "source-checked",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Australia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Australia",
+        "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://archivescollection.anu.edu.au/index.php/the-socialist-sydney-2",
+        "label": "Australian National University Archives · namesake parties and dissolution",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "ir-cp-persia",
+    "nativeName": "حزب کمونیست ایران",
+    "englishName": "Communist Party of Persia",
+    "abbreviation": "HKI",
+    "country": "IR",
+    "aliases": [],
+    "founded": "1920",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-27",
+    "quality": "source-checked",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Persia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Persia",
+        "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "ee-ekp-1920",
+    "nativeName": "Eestimaa Kommunistlik Partei",
+    "englishName": "Communist Party of Estonia (1920)",
+    "abbreviation": "EKP",
+    "country": "EE",
+    "aliases": [],
+    "founded": "1920",
+    "dissolved": "1990",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-27",
+    "quality": "source-checked",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Estonia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Estonia",
+        "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "tm-cpt-1924",
+    "nativeName": "Türkmenistanyň Kommunistik Partiýasy",
+    "englishName": "Communist Party of Turkmenistan (1924)",
+    "abbreviation": "KPT",
+    "country": "TM",
+    "aliases": [],
+    "founded": "1924",
+    "dissolved": "1991",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-27",
+    "quality": "source-checked",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Turkmenistan"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Turkmenistan",
+        "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "us-cp-opposition",
+    "nativeName": "Communist Party of the USA (Opposition)",
+    "englishName": "Communist Party of the USA (Opposition)",
+    "abbreviation": "CPUSA (O)",
+    "country": "US",
+    "aliases": [
+      "Lovestoneites",
+      "Independent Labor League of America",
+      "ILLA"
+    ],
+    "founded": "1929",
+    "dissolved": "1941",
+    "status": "defunct",
+    "manualSelectable": true,
+    "distinctOrganization": true,
+    "verifiedAt": "2026-12-27",
+    "quality": "source-checked",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Independent_Labor_League_of_America"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Independent_Labor_League_of_America",
+        "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "bo-por-posadista",
+    "country": "BO",
+    "nativeName": "Partido Obrero Revolucionario (Trotskista-Posadista)",
+    "englishName": "Revolutionary Workers’ Party (Trotskyist–Posadist)",
+    "abbreviation": "POR-TP",
+    "status": "uncertain",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+        "label": "French Wikipedia contributors · Posadist sections (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "cu-por-t",
+    "country": "CU",
+    "nativeName": "Partido Obrero Revolucionario (Trotskista)",
+    "englishName": "Revolutionary Workers’ Party (Trotskyist)",
+    "abbreviation": "POR(T)",
+    "status": "defunct",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+        "label": "French Wikipedia contributors · Posadist sections (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "mx-por-t",
+    "country": "MX",
+    "nativeName": "Partido Obrero Revolucionario (Trotskista)",
+    "englishName": "Revolutionary Workers’ Party (Trotskyist)",
+    "abbreviation": "POR(T)",
+    "status": "uncertain",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://repositorio.colmex.mx/downloads/bk128b20t?locale=en#page=103",
+        "label": "El Colegio de México · historical survey of the Mexican POR",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "pe-por-posadista",
+    "country": "PE",
+    "nativeName": "Partido Obrero Revolucionario (Trotskista) Posadista",
+    "englishName": "Revolutionary Workers’ Party (Trotskyist) – Posadist",
+    "abbreviation": "POR(T)",
+    "status": "uncertain",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://cedoc.sisbib.unmsm.edu.pe/public/pdf/grfa/4.9.pdf#page=77",
+        "label": "Universidad Nacional Mayor de San Marcos archive · El trotskismo peruano, section 7",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "cl-por-posadista",
+    "country": "CL",
+    "nativeName": "Partido Obrero Revolucionario (Posadista)",
+    "englishName": "Revolutionary Workers’ Party (Posadist)",
+    "abbreviation": "POR-P",
+    "status": "uncertain",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+        "label": "French Wikipedia contributors · Posadist sections (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "co-potp",
+    "country": "CO",
+    "nativeName": "Partido Obrero Trotskista Posadista",
+    "englishName": "Posadist Trotskyist Workers’ Party",
+    "abbreviation": "POTP",
+    "status": "uncertain",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+        "label": "French Wikipedia contributors · Posadist sections (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "us-rwp-posadist",
+    "country": "US",
+    "nativeName": "Revolutionary Workers Party (Trotskyist-Posadist)",
+    "englishName": "Revolutionary Workers Party (Trotskyist-Posadist)",
+    "abbreviation": "RWP-TP",
+    "status": "uncertain",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "organizationType": "political party",
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+        "label": "French Wikipedia contributors · Posadist sections (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "fr-oci-lambert",
+    "country": "FR",
+    "nativeName": "Organisation communiste internationaliste",
+    "englishName": "Internationalist Communist Organisation",
+    "abbreviation": "OCI",
+    "status": "merged",
+    "distinctOrganization": true,
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Internationalist_Communist_Organisation",
+        "label": "English Wikipedia contributors · history of the Lambertist PCI and OCI (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "aliases": [
+      "Parti communiste internationaliste (Lambert)"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Internationalist_Communist_Organisation"
+    ],
+    "dissolved": "1991"
+  },
+  {
+    "id": "mm-absdf",
+    "country": "MM",
+    "nativeName": "မြန်မာနိုင်ငံလုံးဆိုင်ရာ ကျောင်းသားများ ဒီမိုကရက်တစ်တပ်ဦး",
+    "englishName": "All Burma Students’ Democratic Front",
+    "abbreviation": "ABSDF",
+    "founded": "1988-11",
+    "website": "https://absdf.org/",
+    "organizationType": "Political and military organization",
+    "status": "uncertain",
+    "manualSelectable": true,
+    "quality": "source-checked",
+    "sources": [
+      {
+        "url": "https://absdf.org/about-us/",
+        "label": "ABSDF · official names",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://ucdp.uu.se/actor/185",
+        "label": "Uppsala Conflict Data Program · origin and organization",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "in-crc-cpiml",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "Central Reorganisation Committee, Communist Party of India (Marxist–Leninist)",
+    "englishName": "Central Reorganisation Committee, Communist Party of India (Marxist–Leninist)",
+    "abbreviation": "CRC, CPI(ML)",
+    "status": "defunct",
+    "founded": "1979",
+    "dissolved": "1991",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Central_Reorganisation_Committee,_Communist_Party_of_India_(Marxist%E2%80%93Leninist)"
+    ],
+    "organizationType": "political organization",
+    "quality": "source-checked",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://www.bannedthought.net/International/RIM/AWTW/1985-1/AWTW-01-DeclarationAdAndMembers.pdf#page=1",
+        "label": "A World to Win · RIM participants (1985)",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Central_Reorganisation_Committee,_Communist_Party_of_India_(Marxist%E2%80%93Leninist)",
+        "label": "English Wikipedia contributors · CRC history (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "id": "in-lc-rcp",
+    "country": "IN",
+    "regions": [],
+    "nativeName": "Leading Committee, Revolutionary Communist Party, India",
+    "englishName": "Leading Committee, Revolutionary Communist Party, India",
+    "abbreviation": "LC, RCP",
+    "status": "uncertain",
+    "historicalEvents": [
+      "1985 · A World to Win reported the merger of the Organising Committee of the Revolutionary Communist Party, India and the Leading Committee of the Unity Centre of Communist Revolutionaries of India."
+    ],
+    "organizationType": "political organization",
+    "quality": "source-checked",
+    "manualSelectable": true,
+    "verifiedAt": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://www.bannedthought.net/International/RIM/AWTW/1985-3/AWTW-03-PCP-SalutesRIM.pdf#page=2",
+        "label": "A World to Win · merger and participation in RIM (1985)",
+        "checkedAt": "2026-12-27"
+      }
+    ]
   }
 ]

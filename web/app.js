@@ -85,6 +85,10 @@ function browseDatabase() {
       ...records(internationalData().affiliates),
       defaults: ['international', 'name', 'country', 'role', 'period', 'url'],
     }),
+    'International roster audit': () => ({
+      ...records(internationalData().register),
+      defaults: ['international', 'name', 'country', 'role', 'period', 'destination', 'reference'],
+    }),
     ...Object.fromEntries(Object.entries(collections).map(([name, data]) =>
       [name, () => records(typeof data === 'function' ? data() : data)])),
   }, party => {

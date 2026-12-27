@@ -7,7 +7,7 @@ import { appCatalog } from './app-catalog.mjs';
 const history = readData('international-history');
 const catalog = appCatalog();
 const registry = readData('internationals');
-const { links, organizations, affiliates } = internationalDirectory(catalog.parties.values(), registry, history, readData('international-roster-review'));
+const { links, organizations, affiliates, register } = internationalDirectory(catalog.parties.values(), registry, history, readData('international-roster-review'));
 
 test('the archive has sourced records and no current tags or inheritance', () => {
   const ids = new Set(organizations.map(org => org.id));
@@ -254,4 +254,57 @@ test('roster links distinguish observers, contact listings and historical affili
     assert.ok(observations.some(tie => tie.relationship === relationship && tie.period === period && tie.url),
       international + '/' + party);
   }
+});
+
+test('all 79 audited directories account for every source row and named organization ID', () => {
+  const groups = Map.groupBy(register, row => row.internationalId);
+  assert.equal(groups.size, 79);
+  assert.equal(register.length, 2925);
+  assert.equal(new Set(register.map(row => row.reference)).size, register.length);
+  assert.equal(register.filter(row => row.organization).length, 2846);
+  assert.equal(new Set(register.filter(row => row.organization)
+    .map(row => row.internationalId + '/' + row.organization)).size, 2543);
+  assert.equal(register.filter(row => row.party).length, 1326);
+  assert.equal(register.filter(row => row.affiliate).length, 1422);
+  assert.equal(register.filter(row => row.reviewNote).length, 177);
+  const parties = new Set(links.map(row => row.internationalId + '/' + row.party));
+  const others = new Set(affiliates.map(row => row.internationalId + '/' + row.id));
+  const countries = new Set(['INT', ...catalog.geography.countries.map(c => c.id)]);
+  for (const [id, rows] of groups) {
+    const org = organizations.find(item => item.id === id);
+    const named = new Set(rows.map(row => row.organization).filter(Boolean));
+    assert.equal(named.size, org.namedOrganizations, id);
+    for (const row of rows) {
+      const key = id + '/' + row.reference;
+      assert.match(row.reference, /^AFF-\d{5}$/, key);
+      assert.ok(row.name && row.role && row.relationship && row.period && row.sourceLine, key);
+      assert.ok(countries.has(row.country), key + ' ' + row.country);
+      assert.match(row.url, /^https?:\/\/\S+$/, key);
+      assert.equal([row.party, row.affiliate, row.reviewNote].filter(Boolean).length, 1, key);
+      if (row.party) assert.ok(parties.has(id + '/' + row.party), key + ' ' + row.party);
+      if (row.affiliate) assert.ok(others.has(id + '/' + row.affiliate), key);
+      if (org.status === 'dissolved' || org.status === 'historical') {
+        assert.equal(row.period, 'historical', key);
+      }
+    }
+  }
+});
+
+test('roster notes, namesakes and youth organizations keep their distinct identities', () => {
+  const get = reference => register.find(row => row.reference === reference);
+  assert.equal(get('AFF-03512').party, 'au-cpa-1920');
+  assert.equal(get('AFF-03585').party, 'tm-cpt-1924');
+  assert.equal(get('AFF-03617').relationship, 'observer');
+  assert.ok(get('AFF-03610').reviewNote);
+  assert.ok(get('AFF-03721').reviewNote);
+  assert.ok(get('AFF-02461').affiliate);
+  assert.equal(get('AFF-02042').country, 'CA');
+  assert.equal(get('AFF-02042').period, 'historical');
+  assert.ok(get('AFF-02042').affiliate);
+  assert.equal(register.filter(row => row.internationalId === 'wpc' && row.relationship === 'member').length, 99);
+  assert.equal(register.filter(row => row.internationalId === 'iadl' && row.relationship === 'member').length, 49);
+  assert.equal(get('AFF-03017').relationship, 'partner');
+  assert.equal(get('AFF-03018').relationship, 'partner');
+  assert.equal(affiliates.filter(row => row.internationalId === 'widf').length, 128);
+  assert.equal(affiliates.filter(row => row.internationalId === 'wfsw' && row.relationship === 'affiliate').length, 24);
 });

@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Reconciliation of 79 international rosters, 27 December 2026
+
+All 2,925 source rows have a recorded outcome in the [roster audit](docs/international-roster-review.md). The database now contains 5,768 party–international pairs and 1,653 other organization–international pairs. Of the party pairs, 5,581 have a roster or research source. The other 187 labels still need party-specific evidence. These figures count documented connections, including historical participation and negative findings.
+
+The [World Peace Council](https://www.wpc-in.org/members-wpc) distinguishes full, friendly and associate relationships. The [lawyers’ association](https://iadllaw.org/member-organizations/) lists 49 members and two regional partners. We also checked the [scientific workers](https://fmts-wfsw.org/organisations-affiliees/?lang=en), [resistance veterans](https://www.fir.at/liste-der-verbande/) and [sectoral unions](https://www.wftucentral.org/trade-union-internationals/) against their own directories.
+
+In 37 cases the workbook still counts more named IDs than the catalog has distinct linked profiles. For example, 34 ECI names resolve to 32 party profiles. The register also assigned IDs to statements about unidentified organizations. A complete match to the workbook cannot establish complete current membership. [ILPS](https://peoplesstruggle.org/en/organizations/) expressly limits its list to assembly participation. The [United Front](https://www.united-front.info/) does not identify every member in a public roll. Historical and undated records retain their qualifications.
+
 ## European artwork and profile review, 27 December 2026
 
 Of the 424 active European records previously showing initials, 42 now display published artwork. Four of these came from the concurrent review at 68c38a69, including Waltham Forest Independent Socialists. The editor selects local artwork for 3,022 of 3,404 active records and 5,276 of 7,798 across all statuses. This scope includes Åland, the Faroe Islands and Transnistria. The 382 remaining active gaps span 39 territories, led by Georgia (52), the UK (47) and Serbia (38). Among those 382, 332 lack websites, 263 lack political positions, 194 lack founding dates and 130 lack ideologies. Counts overlap. Active is a catalog classification, including organizations and alliances. Reports of dissolution or a future closure need separate status review.

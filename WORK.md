@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Reconciliation of 79 international rosters, 27 December 2026
+
+Compared all 2,925 affiliation rows with canonical IDs, historical profiles and non-party records. Added 16 party or political organization profiles, 56 party–international pairs and 1,464 other organization–international pairs. The [review](docs/international-roster-review.md) explains the outcome for each international. The 177 source notes preserve anonymous delegations, aggregate claims and other qualifications without creating artificial organizations.
+
+Added the searchable **International roster audit** collection and a per-roster breakdown in the coverage script. Tests check each reference, the workbook counts, valid destinations and distinctions between namesakes, historical sections, nonmembers and individual contacts. The browser workflow searches all three destination types.
+
 ## European active records, 27 December 2026
 
 Reviewed the 424 active European artwork gaps in four parallel groups. Updated 118 distinct IDs with 38 artwork matches in 16 territories and 113 profile updates in 27 territories. Retained previous artwork, stable IDs, scope and status. Added 44 UK registered leaders, 12 websites, 12 headquarters entries, founder details and election history. The [UK register](https://search.electoralcommission.org.uk/api/pdf/Registrations/PP18365) identifies legal roles. The [Georgian election protocol](https://matsne.gov.ge/ka/document/view/6309474) supports seven historical vote counts. The 2018 start of Desperta Laurèdia’s civic group is recorded in its history only.

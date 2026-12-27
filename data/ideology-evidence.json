@@ -11657,7 +11657,19 @@
     "sourceType": "wikipedia"
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "plp",
+    "relationship": "identity",
+    "role": "PLP local organization",
+    "period": "current",
+    "url": "https://www.plp.org/home/challenge-newspaper/14106-brazil-may-day-we-deserve-better-than-this-system",
+    "sourceType": "official",
+    "note": "PLP reports its own local activity in Brazil.",
+    "checkedAt": "2026-12-27"
+   }
+  ]
  },
  "br-prtb": {
   "checkedAt": "2026-12-24",
@@ -19715,7 +19727,20 @@
     "sourceType": "wikipedia"
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "plp",
+    "relationship": "identity",
+    "period": "current",
+    "role": "PLP local organization",
+    "note": "PLP comrades · PLP local organization",
+    "url": "https://plp.org/home/challenge-newspaper/14023-61-year-anniversary-long-live-progressive-labor-party",
+    "sourceType": "register",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-01726"
+   }
+  ]
  },
  "co-ptc": {
   "checkedAt": "2026-12-24",
@@ -49412,7 +49437,20 @@
     "sourceType": "wikipedia"
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "plp",
+    "relationship": "identity",
+    "period": "current",
+    "role": "PLP local organization",
+    "note": "PLP organizing and convention contribution · PLP local organization",
+    "url": "https://plp.org/home/challenge-newspaper/9901-pls-50-year-convention-onward-to-a-lifetime-of-revolution",
+    "sourceType": "register",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-01729"
+   }
+  ]
  },
  "ht-pun": {
   "checkedAt": "2026-12-24",
@@ -56756,6 +56794,18 @@
     "url": "https://ar.wikipedia.org/w/index.php?oldid=76560568",
     "sourceType": "wikipedia"
    }
+  ],
+  "relationships": [
+   {
+    "international": "ipf",
+    "relationship": "listed",
+    "role": "Organization listed by IPF",
+    "period": "current",
+    "url": "https://internationalsolidarity.org/about/",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "note": "IPF names the Kurdistan National Congress on its organizations page."
+   }
   ]
  },
  "iq-ktp": {
@@ -58398,6 +58448,19 @@
     "confidence": "medium",
     "url": "https://fa.wikipedia.org/w/index.php?oldid=43836043",
     "sourceType": "wikipedia"
+   }
+  ],
+  "relationships": [
+   {
+    "international": "wftu",
+    "relationship": "affiliate",
+    "period": "current",
+    "role": "National affiliate",
+    "url": "https://en.wikipedia.org/wiki/Worker_House",
+    "note": "The national trade union centre also operates as a political organization in Iran. The WFTU link applies to Workers’ House itself.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-02836"
    }
   ]
  },
@@ -77984,7 +78047,20 @@
     "sourceType": "wikipedia"
    }
   ],
-  "outcome": "classified"
+  "outcome": "classified",
+  "relationships": [
+   {
+    "international": "plp",
+    "relationship": "identity",
+    "period": "current",
+    "role": "PLP local organization",
+    "note": "PLP comrades · PLP local organization",
+    "url": "https://plp.org/home/challenge-newspaper/14023-61-year-anniversary-long-live-progressive-labor-party",
+    "sourceType": "register",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-01725"
+   }
+  ]
  },
  "mx-pt": {
   "checkedAt": "2026-12-24",
@@ -120655,6 +120731,16 @@
     "url": "https://bolsheviktendency.org/",
     "sourceType": "self-declared",
     "checkedAt": "2026-12-26"
+   },
+   {
+    "international": "ibt",
+    "relationship": "lineage",
+    "period": "historical",
+    "role": "Separate organization after the 2018 split",
+    "url": "https://bolsheviktendency.org/who-we-are/",
+    "note": "The post-2018 Bolshevik Tendency is organizationally separate from the IBT.",
+    "sourceType": "organization",
+    "checkedAt": "2026-12-27"
    }
   ]
  },
@@ -137869,6 +137955,374 @@
     "url": "https://progressive.international/members/a3f995a1-7d76-46f9-a871-d1354a6fbb1b-women-democratic-front/en/",
     "sourceType": "directory",
     "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "bo-por-posadista": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "fi-posadist",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Historical Posadist section",
+    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+    "note": "The source identifies the Posadist organization. Its present activity and continuity are unconfirmed.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "cu-por-t": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "fi-posadist",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Historical Posadist section",
+    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+    "note": "The historical account records the suppression of the Cuban POR(T).",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "mx-por-t": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "fi-posadist",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Historical Posadist section",
+    "url": "https://repositorio.colmex.mx/downloads/bk128b20t?locale=en#page=103",
+    "note": "The source identifies the Posadist organization. Its present activity and continuity are unconfirmed.",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "pe-por-posadista": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "fi-posadist",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Historical Posadist section",
+    "url": "https://cedoc.sisbib.unmsm.edu.pe/public/pdf/grfa/4.9.pdf#page=77",
+    "note": "The source identifies the Posadist organization. Its present activity and continuity are unconfirmed.",
+    "sourceType": "independent",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "cl-por-posadista": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "fi-posadist",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Historical Posadist section",
+    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+    "note": "The source identifies the Posadist organization. Its present activity and continuity are unconfirmed.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "co-potp": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "fi-posadist",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Historical Posadist section",
+    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+    "note": "The source identifies the Posadist organization. Its present activity and continuity are unconfirmed.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "us-rwp-posadist": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "fi-posadist",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Historical Posadist section",
+    "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_Internationale_posadiste",
+    "note": "The source identifies the Posadist organization. Its present activity and continuity are unconfirmed.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "fr-oci-lambert": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "icfi",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Founding organization under the PCI name",
+    "url": "https://en.wikipedia.org/wiki/Internationalist_Communist_Organisation",
+    "note": "The Lambertist PCI joined the ICFI in 1953. Its later name was OCI. The separate post-1985 News Line claimant was not involved.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "lk-revolutionary-workers-party": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "icl-fi",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Fraternal delegation at the 1979 conference",
+    "url": "https://en.wikipedia.org/wiki/International_Communist_League_(Fourth_Internationalist)",
+    "note": "The Ceylonese delegates attended but did not join the tendency.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "us-org-1010": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "icl-fi",
+    "relationship": "lineage",
+    "period": "historical",
+    "role": "Organization formed by expelled members",
+    "url": "https://www.internationalist.org/welcome.html",
+    "note": "The Internationalist Group traces its founding to the US expulsions of 1996. It was never itself an ICL section.",
+    "sourceType": "organization",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "at-wsm": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "wsm",
+    "relationship": "former",
+    "period": "historical",
+    "role": "Former Austrian affiliate",
+    "url": "https://en.wikipedia.org/wiki/League_of_Democratic_Socialists",
+    "note": "The Austrian Bund Demokratischer Sozialisten was a World Socialist Movement affiliate.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "jp-kakumaru": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "flti",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Historical campaign participation",
+    "url": "https://flti-ci.org/campana/declayfirmas.html",
+    "note": "The FLTI list records support for a campaign. It does not show continuing affiliation.",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "us-org-1051": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "flti",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Historical campaign participation",
+    "url": "https://flti-ci.org/campana/declayfirmas.html",
+    "note": "The FLTI list records support for a campaign. It does not show continuing affiliation.",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "nz-cwg": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "flti",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Historical campaign participation",
+    "url": "https://flti-ci.org/campana/declayfirmas.html",
+    "note": "The FLTI list records support for a campaign. It does not show continuing affiliation.",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "zw-org-1052": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "flti",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Historical campaign participation",
+    "url": "https://flti-ci.org/campana/declayfirmas.html",
+    "note": "The FLTI list records support for a campaign. It does not show continuing affiliation.",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "zw-iso": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "flti",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Historical campaign participation",
+    "url": "https://flti-ci.org/campana/declayfirmas.html",
+    "note": "The FLTI list records support for a campaign. It does not show continuing affiliation.",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27"
+   }
+  ]
+ },
+ "za-cosatu": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "wftu",
+    "relationship": "member",
+    "period": "current",
+    "role": "Full member",
+    "url": "https://www.wftucentral.org/we-welcome-cosatu-home/",
+    "note": "The WFTU welcomed COSATU as a full member after its 13th national congress.",
+    "sourceType": "official",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-02821"
+   }
+  ]
+ },
+ "epm-rs-sloga": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "wftu",
+    "relationship": "affiliate",
+    "period": "current",
+    "role": "National affiliate",
+    "url": "https://en.wikipedia.org/wiki/World_Federation_of_Trade_Unions#National_Affiliates",
+    "note": "The directory names Serbia’s United Trade Unions Sloga among the national affiliates.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-02839"
+   }
+  ]
+ },
+ "cl-pcr": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "rim",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Historical participant",
+    "url": "https://en.wikipedia.org/wiki/Revolutionary_Internationalist_Movement",
+    "note": "The retrospective list includes Chile’s Revolutionary Communist Party. The 1985 declaration list does not name it.",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-03305"
+   }
+  ]
+ },
+ "in-crc-cpiml": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "rim",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Participating organization",
+    "url": "https://www.bannedthought.net/International/RIM/AWTW/1985-1/AWTW-01-DeclarationAdAndMembers.pdf#page=1",
+    "note": "The 1985 declaration lists the Central Reorganisation Committee, distinct from the Provisional Central Committee.",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-03310"
+   }
+  ]
+ },
+ "in-lc-rcp": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "rim",
+    "relationship": "attendance",
+    "period": "historical",
+    "role": "Participating organization",
+    "url": "https://www.bannedthought.net/International/RIM/AWTW/1985-3/AWTW-03-PCP-SalutesRIM.pdf#page=2",
+    "note": "A note to the 1985 participant list identifies the newly merged Leading Committee by name.",
+    "sourceType": "directory",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-03311"
+   }
+  ]
+ },
+ "gb-org-1397": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "paris-meetings",
+    "relationship": "contribution",
+    "period": "historical",
+    "role": "Written contribution at the 2026 Paris meeting",
+    "note": "Workers International Network · Written contribution at the 2026 Paris meeting · Contributor delegations",
+    "url": "https://beta.npa-revolutionnaires.org/articles/rencontres-internationalistes-de-paris-a-la-veille-de-bouleversements-imminents-discussions-sur-lorientation-des-revolutionnaires",
+    "sourceType": "register",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-01684"
+   }
+  ]
+ },
+ "hk-hkctu": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "ilps",
+    "relationship": "observer",
+    "period": "historical",
+    "role": "Sixth International Assembly observer",
+    "note": "Hong Kong Confederation of Trade Unions · Sixth International Assembly observer · Observer organizations participating",
+    "url": "https://peoplesstruggle.org/en/organizations/",
+    "sourceType": "register",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-02259"
+   }
+  ]
+ },
+ "mm-absdf": {
+  "checkedAt": "2026-12-27",
+  "relationships": [
+   {
+    "international": "wfdy",
+    "relationship": "listed",
+    "period": "current",
+    "role": "Reported member in secondary directory",
+    "note": "All Burma Students' Democratic Front · Reported member in secondary directory · Reported member organizations (152 names)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384748900",
+    "sourceType": "wikipedia",
+    "checkedAt": "2026-12-27",
+    "reference": "AFF-02395"
    }
   ]
  }

@@ -223,5 +223,27 @@ export function internationalDirectory(parties, registry, history = {}, review =
   const affiliates = organizations.flatMap(org => (org.affiliatedOrganizations ?? []).map(row => ({
     international: org.name, internationalId: org.id, ...row,
   })));
-  return { organizations, links, affiliates };
+  // Source rows and identities have different cardinalities. For example, a
+  // conference series can record the same organization at several meetings.
+  const register = [];
+  const byAffiliate = new Map(affiliates.map(row => [row.internationalId + '/' + row.id, row]));
+  for (const [internationalId, entries] of Object.entries(review.register ?? {})) {
+    const international = index.get(internationalId).name;
+    for (const [reference, entry] of Object.entries(entries)) {
+      const { affiliate, party } = entry;
+      const destination = party ? 'Party profile' : affiliate ? 'Other organization' : 'Source note';
+      const row = { internationalId, international, reference, destination, ...entry };
+      register.push(row);
+      if (!affiliate) continue;
+      const key = internationalId + '/' + affiliate;
+      let record = byAffiliate.get(key);
+      if (!record) {
+        record = { internationalId, international, id: affiliate, checkedAt: review.registerDate, ...entry };
+        byAffiliate.set(key, record);
+        affiliates.push(record);
+      }
+      (record.references ??= []).push(reference);
+    }
+  }
+  return { organizations, links, affiliates, register };
 }

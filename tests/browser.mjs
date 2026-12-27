@@ -183,6 +183,14 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
       return rows.length === 1 && rows[0].textContent.includes(expected);
     }, role), 'international evidence for ' + terms);
   }
+  await change('#database [aria-label="Collection"]', 'International roster audit');
+  for (const [reference, destination] of [['AFF-03512', 'Party profile'], ['AFF-02042', 'Other organization'], ['AFF-03721', 'Source note']]) {
+    await change('#database [aria-label="Search database"]', reference, 'input');
+    await eventually(() => run((ref, expected) => {
+      const rows = document.querySelectorAll('#database tbody tr');
+      return rows.length === 1 && rows[0].textContent.includes(ref) && rows[0].textContent.includes(expected);
+    }, reference, destination), 'roster destination for ' + reference);
+  }
   await change('#database [aria-label="Collection"]', 'Parties');
   await click('#database .db-manage');
   await change('select[name="databaseCountry"]', 'GE');
