@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Israel party profiles, ballot symbols and artwork, 27 December 2026
+
+Reviewed 213 listed and 75 world catalog entries. Updated 215 profiles and added 147 election results. Used election-specific Hebrew list names, ballot letters and recorded list heads. Kept the two 2019 elections separate. The Central Elections Committee records 580 votes for Hakahal despite the reported withdrawal and zero for the Ahi Movement.
+
+Corrected mismatched identity links for Shavim, Or Movement and The Hope. Moved the unrelated artwork on the 1992 Hope list and 1975 Ya’ad faction into previousArtwork. Added 46 Commons records with attribution and hashes. The editor uses recorded ballot letters as text when no abbreviation or artwork is available. Tests cover precedence, election evidence and the two artwork corrections. See [coverage](COVERAGE.md#israel-27-december-2026) for the remaining gaps.
+
 ## Active European artwork follow-up, 27 December 2026
 
 Matched 227 UK profiles to 316 Electoral Commission ballot emblems. Preserved alternate designs, decoded 36 static GIFs to PNG, reduced four oversized images and used file signatures for four mislabeled responses. Added 44 website marks, including all eight remaining active Swedish entries. The UK register test checks the displayed artwork, registration identity, approval date, source and file digest for each bundled emblem. The details panel now reads fielding permissions from existing registrations.

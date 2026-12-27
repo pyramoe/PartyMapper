@@ -18,7 +18,7 @@ PartyMapper implements that presentation independently: map artwork has no defau
 
 ## Parties without a logo
 
-A party whose logo was not found shows its initials in its color, everywhere in the editor. The index keeps a drawn stand-in for these records (a monogram or a name card with evidence beginning "Generated" or "Unofficial", credited to PartyMapper), but `isStandInLogo` in `web/logo-style.js` holds it back from the map, party list and quiz. Published PPDB artwork replaces a stand-in. A record that once held another organization's image keeps it under `previousArtwork` and has no logo.
+For a party without artwork the editor uses its abbreviation, then documented ballot letters, then initials. Israeli ballot letters refer to a particular election recorded in the profile. They are text and do not count as artwork. The index keeps a drawn stand-in for these records (a monogram or a name card with evidence beginning "Generated" or "Unofficial", credited to PartyMapper), but `isStandInLogo` in `web/logo-style.js` holds it back from the map, party list and quiz. Published PPDB artwork replaces a stand-in. A record that once held another organization's image keeps it under `previousArtwork` and has no logo.
 
 ## Index format
 

@@ -29,7 +29,7 @@ export function preferredLogo(party) {
 }
 
 export function logoLabel(party) {
-  const abbreviation = party.abbreviation || party.englishAbbreviation;
+  const abbreviation = party.abbreviation || party.englishAbbreviation || party.ballotLetters;
   if (abbreviation) return abbreviation;
   const name = party.nativeName || party.englishName || party.name || party.id || '';
   const words = name.match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];

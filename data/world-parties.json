@@ -81350,9 +81350,12 @@
       {
         "election": "2026 Israeli legislative election (RZP–Zehut)",
         "date": "2026-10-27",
-        "voteShare": 5.1,
+        "voteShare": 5.11,
         "seats": 6,
-        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        "source": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "votes": 290549,
+        "totalSeats": 120,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2021 Israeli legislative election",
@@ -81392,6 +81395,11 @@
         "label": "Membership · Arutz Sheva · Religious Zionist Party national membership drive, closing total",
         "url": "https://www.inn.co.il/news/572527",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Central Elections Committee · national results for the 26th Knesset",
+        "url": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "checkedAt": "2026-12-26"
       }
     ],
     "notes": "Led by Bezalel Smotrich. Won 6 seats on the RZP–Zehut list on 27 October 2026 and entered opposition following the 10 December 2026 investiture of the 38th government.",
@@ -81471,7 +81479,8 @@
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Zehut"
+        "url": "https://en.wikipedia.org/wiki/Zehut",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "Official website",
@@ -81510,7 +81519,10 @@
       "Likud"
     ],
     "leaderAsOf": "2026-12-14",
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2026-12-23",
+    "founders": [
+      "Moshe Feiglin"
+    ]
   },
   {
     "id": "il-yashar",
@@ -82292,6 +82304,11 @@
         "label": "Израел наш дом · Wikipedia infobox",
         "url": "https://sr.wikipedia.org/w/index.php?oldid=31717676",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Official party website",
+        "url": "https://beytenu.org.il/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "notes": "Led by Avigdor Lieberman (Defense Minister and Acting Prime Minister in the 38th government, sworn in 10 December 2026). Won 7 seats in the 27 October 2026 election.",
@@ -82306,7 +82323,8 @@
     "leaderAsOf": "2026-12-14",
     "founders": [
       "Avigdor Lieberman"
-    ]
+    ],
+    "website": "https://beytenu.org.il/"
   },
   {
     "id": "il-jointlist",
@@ -82489,6 +82507,86 @@
         "voteShare": null,
         "seats": 5,
         "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      },
+      {
+        "election": "2013 Israeli legislative election",
+        "date": "2013-01-22",
+        "votes": 113439,
+        "voteShare": 3,
+        "seats": 4,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 Israeli legislative election",
+        "date": "2009-02-10",
+        "votes": 112130,
+        "voteShare": 3.3,
+        "seats": 4,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2006 Israeli legislative election",
+        "date": "2006-03-28",
+        "votes": 86092,
+        "voteShare": 2.7,
+        "seats": 3,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1992 Israeli legislative election",
+        "date": "1992-06-23",
+        "votes": 62546,
+        "voteShare": 2.4,
+        "seats": 3,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1988 Israeli legislative election",
+        "date": "1988-11-01",
+        "votes": 84032,
+        "voteShare": 3.7,
+        "seats": 4,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1984 Israeli legislative election",
+        "date": "1984-07-23",
+        "votes": 69815,
+        "voteShare": 3.7,
+        "seats": 4,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1981 Israeli legislative election",
+        "date": "1981-06-30",
+        "votes": 64918,
+        "voteShare": 3.4,
+        "seats": 4,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1977 Israeli legislative election",
+        "date": "1977-05-17",
+        "votes": 80118,
+        "voteShare": 4.6,
+        "seats": 5,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -82518,6 +82616,11 @@
         "label": "Hadash · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389456051",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Israel Democracy Institute · Hadash profile",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/hadash/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "notes": "Component of the 11-seat Joint List (5 seats); facilitated investiture of the 38th government via abstention on 10 December 2026 while remaining outside the coalition.",
@@ -82776,8 +82879,12 @@
     "englishName": "Communist Party of Israel (Maki)",
     "abbreviation": "Maki",
     "aliases": [],
-    "formerNames": [],
-    "founded": "1948",
+    "formerNames": [
+      "Rakah",
+      "New Communist List",
+      "רק״ח"
+    ],
+    "founded": "1965-09-01",
     "status": "active",
     "position": "far-left",
     "ideologies": [
@@ -82800,11 +82907,43 @@
       "https://en.wikipedia.org/wiki/Maki_(political_party)"
     ],
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "1973 Israeli legislative election (Rakah)",
+        "date": "1973-12-31",
+        "votes": 53353,
+        "voteShare": 3.4,
+        "seats": 4,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/rakah/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1969 Israeli legislative election (Rakah)",
+        "date": "1969-10-28",
+        "votes": 38827,
+        "voteShare": 2.8,
+        "seats": 3,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/rakah/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1965 Israeli legislative election (Rakah)",
+        "date": "1965-11-02",
+        "votes": 27413,
+        "voteShare": 2.3,
+        "seats": 3,
+        "totalSeats": 120,
+        "source": "https://en.idi.org.il/israeli-elections-and-parties/parties/rakah/",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Maki_(political_party)"
+        "url": "https://en.wikipedia.org/wiki/Maki_(political_party)",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "Official website",
@@ -82823,20 +82962,29 @@
         "label": "Коммунистическая партия Израиля · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=153427742",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Israel Democracy Institute · Rakah profile",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/rakah/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
     "leader": "Adel Amer (general secretary)",
     "headquarters": [
+      "Nazareth",
       "Tel Aviv"
     ],
     "splitFrom": [
-      "Maki"
+      "Maki (1948)"
     ],
     "leaderAsOf": "2026-12-18",
     "founders": [
-      "Samuel Mikunis"
-    ]
+      "Meir Vilner",
+      "Tawfik Toubi",
+      "Emile Habibi"
+    ],
+    "notes": "Formed as Rakah in a split from the original Maki. It helped establish Hadash in 1977 and adopted the Maki name in 1989."
   },
   {
     "id": "il-bw",
@@ -82953,7 +83101,10 @@
         "date": "2026-10-27",
         "voteShare": 2.73,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        "source": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "votes": 155199,
+        "totalSeats": 120,
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -82973,6 +83124,11 @@
         "label": "The Reservists (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391886592",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Central Elections Committee · national results for the 26th Knesset",
+        "url": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -83047,7 +83203,8 @@
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/New_Economic_Party"
+        "url": "https://en.wikipedia.org/wiki/New_Economic_Party",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "2026 Israeli legislative election",
@@ -83073,7 +83230,10 @@
     "website": "https://www.hakalkalit.org/",
     "leader": "Yaron Zelekha",
     "leaderAsOf": "2026-12-22",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Yaron Zelekha"
+    ]
   },
   {
     "id": "il-amcha",
@@ -83218,6 +83378,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q65553954?oldid=2569251119",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "label": "Official party website",
+        "url": "https://www.noamlisrael.org.il/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -83226,7 +83391,8 @@
     "founders": [
       "Avi Maoz"
     ],
-    "verifiedAt": "2026-10-27"
+    "verifiedAt": "2026-10-27",
+    "website": "https://www.noamlisrael.org.il/"
   },
   {
     "id": "il-tzomet",
@@ -83259,11 +83425,14 @@
     "parliamentaryRepresentation": [],
     "results": [
       {
-        "election": "2026 Israeli legislative election",
+        "election": "2026 Israeli legislative election (Tzomet–Beit Yisrael)",
         "date": "2026-10-27",
         "voteShare": 0.1,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        "source": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "votes": 5713,
+        "totalSeats": 120,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2022 Israeli legislative election",
@@ -83387,6 +83556,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q2679208",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Central Elections Committee · national results for the 26th Knesset",
+        "url": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -83432,7 +83606,10 @@
         "date": "2026-10-27",
         "voteShare": 0.02,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        "source": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "votes": 1049,
+        "totalSeats": 120,
+        "checkedAt": "2026-12-26"
       },
       {
         "election": "2022 Israeli legislative election",
@@ -83522,6 +83699,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · founded",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176687307",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Central Elections Committee · national results for the 26th Knesset",
+        "url": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -83655,7 +83837,9 @@
     "englishName": "Da'am Workers Party",
     "abbreviation": "Da'am",
     "aliases": [
-      "Daam Party"
+      "Daam Party",
+      "דעם מפלגת פועלים",
+      "حزب دعم العمالي"
     ],
     "formerNames": [],
     "founded": "1995",
@@ -83679,11 +83863,113 @@
       "https://he.wikipedia.org/wiki/%D7%93%D7%A2%D7%9D"
     ],
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2021 Israeli legislative election",
+        "date": "2021-03-23",
+        "votes": 385,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2020 Israeli legislative election",
+        "date": "2020-03-02",
+        "votes": 612,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "September 2019 Israeli legislative election",
+        "date": "2019-09-17",
+        "votes": 592,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "April 2019 Israeli legislative election",
+        "date": "2019-04-09",
+        "votes": 556,
+        "voteShare": 0.01,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2013 Israeli legislative election",
+        "date": "2013-01-22",
+        "votes": 3546,
+        "voteShare": 0.09,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2009 Israeli legislative election",
+        "date": "2009-02-10",
+        "votes": 2645,
+        "voteShare": 0.08,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2006 Israeli legislative election",
+        "date": "2006-03-28",
+        "votes": 3692,
+        "voteShare": 0.12,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "2003 Israeli legislative election",
+        "date": "2003-01-28",
+        "votes": 1925,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1999 Israeli general election",
+        "date": "1999-05-17",
+        "votes": 2151,
+        "voteShare": 0.06,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "election": "1996 Israeli general election",
+        "date": "1996-05-29",
+        "votes": 1351,
+        "voteShare": 0.04,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party"
+        "url": "https://en.wikipedia.org/wiki/Da%27am_Workers_Party",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "2026 Israeli legislative election",
@@ -83698,6 +83984,11 @@
         "label": "Da'am Workers Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388987958",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Israel Democracy Institute · Daam profile",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/daam/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -83723,8 +84014,11 @@
       "The Green Movement",
       "Miflega HaYeruka"
     ],
-    "formerNames": [],
-    "founded": "2019",
+    "formerNames": [
+      "Green Movement",
+      "התנועה הירוקה"
+    ],
+    "founded": "2008",
     "status": "active",
     "position": "centre-left",
     "ideologies": [
@@ -83746,11 +84040,23 @@
       "https://en.wikipedia.org/wiki/Green_Party_(Israel)"
     ],
     "parliamentaryRepresentation": [],
-    "results": [],
+    "results": [
+      {
+        "election": "2009 Israeli legislative election (Green Movement–Meimad)",
+        "date": "2009-02-10",
+        "votes": 27737,
+        "voteShare": 0.82,
+        "seats": 0,
+        "totalSeats": 120,
+        "source": "https://en.wikipedia.org/wiki/Green_Party_(Israel)",
+        "checkedAt": "2026-12-26"
+      }
+    ],
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Green_Party_(Israel)"
+        "url": "https://en.wikipedia.org/wiki/Green_Party_(Israel)",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "2026 Israeli legislative election",
@@ -83773,7 +84079,8 @@
       "Eran Ben-Yemini",
       "Alon Tal"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "notes": "The Green Movement ran a joint list with Meimad in 2009 and later adopted the Green Party name."
   },
   {
     "id": "il-jewishhome",
@@ -87999,14 +88306,25 @@
   {
     "id": "il-dor",
     "country": "IL",
-    "nativeName": "Dor",
+    "nativeName": "דור בונה הארץ",
     "englishName": "Generation who Built the Land",
     "abbreviation": "Dor",
-    "aliases": [],
-    "formerNames": [],
+    "aliases": [
+      "דור",
+      "Gil",
+      "Pensioners' Party",
+      "זך"
+    ],
+    "formerNames": [
+      "Pensioners of Israel",
+      "גימלאי ישראל",
+      "Pensioners of Israel to the Knesset",
+      "גימלאי ישראל לכנסת"
+    ],
     "status": "active",
     "position": "centre",
     "ideologies": [
+      "Pensioners' interests",
       "Centrism"
     ],
     "europeanAffiliations": [],
@@ -88063,12 +88381,23 @@
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Dor_(political_party)"
+        "url": "https://en.wikipedia.org/wiki/Dor_(political_party)",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "Dor (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388988711",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Israel Democracy Institute · Gil profile",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/gil/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Hebrew Wikipedia contributors · 2013 Knesset results (CC BY-SA 4.0)",
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%AA%D7%A9%D7%A2_%D7%A2%D7%A9%D7%A8%D7%94",
+        "checkedAt": "2026-12-27"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -88076,12 +88405,22 @@
     "headquarters": [
       "Tel Aviv"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founded": "1996",
+    "founders": [
+      "Nava Arad",
+      "Moshe Sharoni"
+    ],
+    "ballotLetters": "זך",
+    "historicalEvents": [
+      "2013 Knesset election · ballot זך."
+    ],
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "il-haredipublic",
     "country": "IL",
-    "nativeName": "Haredi Public",
+    "nativeName": "הציבור החרדי",
     "englishName": "Haredi Public",
     "abbreviation": "HP",
     "aliases": [
@@ -88091,7 +88430,7 @@
       "HaTzibur HaHaredi"
     ],
     "formerNames": [],
-    "founded": "2026",
+    "founded": "2026-07",
     "status": "active",
     "position": "right",
     "ideologies": [
@@ -88124,7 +88463,8 @@
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Haredi_Public"
+        "url": "https://en.wikipedia.org/wiki/Haredi_Public",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "Wikidata (CC0) · aliases",
@@ -88150,10 +88490,11 @@
   {
     "id": "il-israelfirst",
     "country": "IL",
-    "nativeName": "Israel First",
+    "nativeName": "ישראל תחילה",
     "englishName": "Israel First",
     "abbreviation": "IF",
     "aliases": [
+      "Yisrael Tachila",
       "ישראל תחילה"
     ],
     "formerNames": [],
@@ -88162,7 +88503,8 @@
     "position": "centre-right",
     "ideologies": [
       "Zionism",
-      "Conservatism"
+      "Conservatism",
+      "Economic liberalism"
     ],
     "europeanAffiliations": [],
     "internationalAffiliations": [],
@@ -88181,7 +88523,10 @@
         "date": "2026-10-27",
         "voteShare": 0.02,
         "seats": 0,
-        "source": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        "source": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "votes": 933,
+        "totalSeats": 120,
+        "checkedAt": "2026-12-26"
       }
     ],
     "sources": [
@@ -88197,6 +88542,16 @@
         "label": "Israel First (political party) · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391302087",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Central Elections Committee · national results for the 26th Knesset",
+        "url": "https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Sharren_Haskel",
+        "checkedAt": "2026-12-26"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -88213,15 +88568,16 @@
   {
     "id": "il-meimad",
     "country": "IL",
-    "nativeName": "Meimad",
+    "nativeName": "מימד",
     "englishName": "Jewish State, Democratic State (Meimad)",
     "abbreviation": "Meimad",
     "aliases": [
       "Medina Yehudit, Medina Demokratit",
-      "Jewish State, Democratic State"
+      "Jewish State, Democratic State",
+      "מדינה יהודית, מדינה דמוקרטית"
     ],
     "formerNames": [],
-    "founded": "1988",
+    "founded": "1988-06-01",
     "status": "active",
     "position": "centre-left",
     "ideologies": [
@@ -88256,7 +88612,8 @@
     "sources": [
       {
         "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Meimad"
+        "url": "https://en.wikipedia.org/wiki/Meimad",
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "Wikidata (CC0) · aliases · wikipedia",
@@ -88272,7 +88629,11 @@
     "governmentRole": "extraparliamentary",
     "colorSource": "Wikipedia · Meimad",
     "leader": "Yehuda Amital, Michael Melchior",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Yehuda Amital"
+    ],
+    "notes": "The movement began in 1988 and established a party in 1999. It ran with the Green Movement in 2009."
   },
   {
     "id": "ye-gpc",
@@ -106902,7 +107263,9 @@
     "nativeName": "ישראל חופשית ודמוקרטית",
     "englishName": "Free Democratic Israel",
     "abbreviation": "FDI",
-    "aliases": [],
+    "aliases": [
+      "י"
+    ],
     "formerNames": [],
     "founded": "2022-08-29",
     "status": "active",
@@ -106948,6 +107311,11 @@
         "url": "https://www.wikidata.org/wiki/Q113481708?oldid=2556231181",
         "label": "Wikidata (CC0) · sitelink",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Central Elections Committee · 2022 national results and ballot letters",
+        "url": "https://votes25.bechirot.gov.il/nationalresults",
+        "checkedAt": "2026-12-27"
       }
     ],
     "leader": "Eli Avidar",
@@ -106958,7 +107326,12 @@
     "qid": "Q113481708",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Free_Democratic_Israel"
-    ]
+    ],
+    "ballotLetters": "י",
+    "historicalEvents": [
+      "2022 Knesset election · ballot י."
+    ],
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "kw-ht",
@@ -304931,7 +305304,7 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Homat_Torat_Yisrael",
-        "checkedAt": "2026-12-23"
+        "checkedAt": "2026-12-26"
       },
       {
         "label": "Wikipedia",
@@ -304961,7 +305334,7 @@
     ],
     "results": [
       {
-        "election": "2026 Israeli legislative election",
+        "election": "2026 Israeli legislative election (United Torah Judaism)",
         "date": "2026-10-27",
         "scope": "national",
         "seats": 2,
@@ -304974,7 +305347,10 @@
     ],
     "leader": "Meir Porush",
     "leaderAsOf": "2026-12-05",
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "splitFrom": [
+      "United Torah Judaism"
+    ]
   },
   {
     "id": "jp-yukoku",
@@ -347206,12 +347582,20 @@
         "label": "Wikipedia (fr, CC BY-SA 4.0) · website",
         "url": "https://fr.wikipedia.org/w/index.php?oldid=239569972",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Hatnua",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "ppdb-ilHatnua"
     ],
-    "website": "https://www.hatnua.org.il/"
+    "website": "https://www.hatnua.org.il/",
+    "founders": [
+      "Tzipi Livni"
+    ]
   },
   {
     "id": "es-herri-batasuna",
@@ -347592,7 +347976,10 @@
     "nativeName": "חרות – התנועה הלאומית",
     "englishName": "Herut – The National Movement",
     "abbreviation": "Herut",
-    "aliases": [],
+    "aliases": [
+      "New Herut",
+      "Herut – HaTnu'a HaLeumit"
+    ],
     "formerNames": [],
     "color": "#0077B9",
     "status": "merged",
@@ -347651,6 +348038,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2916522?oldid=2555340255",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Herut_%E2%80%93_The_National_Movement",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -347658,6 +348050,15 @@
     ],
     "aliasIds": [
       "ppdb-ilHerutNM"
+    ],
+    "founders": [
+      "Benny Begin",
+      "Michael Kleiner",
+      "David Re'em"
+    ],
+    "ideologies": [
+      "Revisionist Zionism",
+      "Zionism"
     ]
   },
   {
@@ -348185,7 +348586,10 @@
     "nativeName": "סיעת העצמאות",
     "englishName": "Independence",
     "abbreviation": "IP",
-    "aliases": [],
+    "aliases": [
+      "Ha'Atzma'ut",
+      "העצמאות"
+    ],
     "formerNames": [],
     "color": "#013068",
     "status": "defunct",
@@ -348230,6 +348634,11 @@
         "label": "Wikidata (CC0) · founders",
         "url": "https://www.wikidata.org/wiki/Q2915102",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Independence_(Israeli_political_party)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
@@ -348237,7 +348646,8 @@
     ],
     "founders": [
       "Ehud Barak"
-    ]
+    ],
+    "notes": "Five Labor lawmakers formed Independence in the Knesset. It did not contest the 2013 election."
   },
   {
     "id": "jp-independent-association",
@@ -360583,6 +360993,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1780708?oldid=2555340201",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Moledet",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -360590,6 +361005,9 @@
     ],
     "aliasIds": [
       "ppdb-ilMoledet"
+    ],
+    "founders": [
+      "Rehavam Ze'evi"
     ]
   },
   {
@@ -365100,7 +365518,9 @@
     "nativeName": "מפד״ל",
     "englishName": "National Religious Party",
     "abbreviation": "Mafdal",
-    "aliases": [],
+    "aliases": [
+      "NRP"
+    ],
     "formerNames": [],
     "color": "#583759",
     "status": "merged",
@@ -365109,7 +365529,7 @@
     "dissolved": "2008-11-18",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
-    "leader": "Zevulun Orlev .",
+    "leader": "Zevulun Orlev",
     "headquarters": [
       "Jerusalem"
     ],
@@ -365285,6 +365705,11 @@
         "label": "Wikipedia (de, CC BY-SA 4.0) · founded",
         "url": "https://de.wikipedia.org/w/index.php?oldid=262126179",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Israel Democracy Institute · National Religious Party profile",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/national-religious-party/",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -365292,7 +365717,9 @@
     ],
     "aliasIds": [
       "ppdb-ilMafdal"
-    ]
+    ],
+    "position": "right",
+    "notes": "The party moved closer to the right on security and territorial issues after the Six-Day War."
   },
   {
     "id": "pe-rn",
@@ -369334,6 +369761,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q451237?oldid=2556231064",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/One_Nation_(Israel)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -369341,6 +369773,11 @@
     ],
     "aliasIds": [
       "ppdb-ilON"
+    ],
+    "founders": [
+      "Amir Peretz",
+      "Rafik Haj Yahia",
+      "Adisu Massala"
     ]
   },
   {
@@ -376348,7 +376785,11 @@
     "nativeName": "פועלי אגודת ישראל",
     "englishName": "Poalei Agudat Yisrael",
     "abbreviation": "PAGI",
-    "aliases": [],
+    "aliases": [
+      "PAI",
+      "פאג״י",
+      "פא״י"
+    ],
     "formerNames": [],
     "color": "#000000",
     "status": "merged",
@@ -376442,6 +376883,16 @@
         "label": "Wikipedia (he, CC BY-SA 4.0) · leader",
         "url": "https://he.wikipedia.org/w/index.php?oldid=44159281",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Israel Democracy Institute · Poalei Agudat Yisrael profile",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/poalei-agudat-yisrael/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Poalei_Agudat_Yisrael",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -376450,7 +376901,13 @@
     "aliasIds": [
       "ppdb-ilPAGI"
     ],
-    "leader": "Abraham Verdiger"
+    "leader": "Abraham Verdiger",
+    "ideologies": [
+      "Religious socialism",
+      "Haredi Judaism",
+      "Socialism"
+    ],
+    "notes": "The party advocated workers’ rights on religious grounds. Its territorial policy shifted from a dovish approach to support for settlements in the 1970s."
   },
   {
     "id": "pl-poland-comes-first",
@@ -390739,7 +391196,10 @@
     "regions": [],
     "nativeName": "תנועת מסורת ישראל",
     "englishName": "Tami",
-    "aliases": [],
+    "aliases": [
+      "תמ״י",
+      "Movement for the Heritage of Israel"
+    ],
     "formerNames": [],
     "color": "#5294AE",
     "status": "merged",
@@ -390794,6 +391254,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2917030?oldid=2556230814",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "Israel Democracy Institute · Tami profile",
+        "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/tami/",
+        "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Tami_(political_party)",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -390801,7 +391271,17 @@
     ],
     "aliasIds": [
       "ppdb-ilTami"
-    ]
+    ],
+    "founders": [
+      "Aharon Abuhatzira"
+    ],
+    "abbreviation": "Tami",
+    "ideologies": [
+      "Religious Zionism",
+      "Mizrahi interests",
+      "Zionism"
+    ],
+    "notes": "Tami advocated equal opportunities across religious, ethnic and national lines, with a particular focus on Sephardic Jews."
   },
   {
     "id": "lk-tna",
@@ -399436,6 +399916,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2453578?oldid=2556231040",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Yisrael_BaAliyah",
+        "checkedAt": "2026-12-26"
       }
     ],
     "historicalEvents": [
@@ -399443,6 +399928,10 @@
     ],
     "aliasIds": [
       "ppdb-ilYBA"
+    ],
+    "founders": [
+      "Natan Sharansky",
+      "Yuli Edelstein"
     ]
   },
   {
@@ -399451,7 +399940,9 @@
     "regions": [],
     "nativeName": "יעוד",
     "englishName": "Yiud",
-    "aliases": [],
+    "aliases": [
+      "Mission"
+    ],
     "formerNames": [],
     "color": "#49A1D8",
     "status": "defunct",
@@ -399486,14 +399977,22 @@
         "label": "Wikipedia (he, CC BY-SA 4.0) · founders",
         "url": "https://he.wikipedia.org/w/index.php?oldid=43788385",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "English Wikipedia contributors · party history (CC BY-SA 4.0)",
+        "url": "https://en.wikipedia.org/wiki/Yiud",
+        "checkedAt": "2026-12-26"
       }
     ],
     "aliasIds": [
       "ppdb-ilYiud"
     ],
     "founders": [
-      "Gonen Segev"
-    ]
+      "Gonen Segev",
+      "Alex Goldfarb",
+      "Esther Salmovitz"
+    ],
+    "notes": "Three Tzomet lawmakers founded Yiud during the 13th Knesset. The faction joined Yitzhak Rabin’s government. In November 1995 two members left to form Atid."
   },
   {
     "id": "fi-young-finns",

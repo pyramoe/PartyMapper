@@ -1,5 +1,19 @@
 # Party data coverage
 
+## Israel, 27 December 2026
+
+The two party catalogs contain 288 Israeli entries, including historical lists and parliamentary factions. This count excludes additional organization and affiliation records. Among these entries, 280 have a leader or list head, 256 have election results, 184 have a founding date, 160 have a color, 154 have ideology tags and 124 have a political position. A recorded list head describes the cited election. Election dates do not establish founding dates.
+
+| Catalog status | Entries | Offline artwork | Ballot letters only | Neither |
+| --- | ---: | ---: | ---: | ---: |
+| Active | 60 | 35 | 25 | 0 |
+| Other | 228 | 98 | 110 | 20 |
+| Total | 288 | 133 | 135 | 20 |
+
+Artwork counts use the catalog report after PPDB enrichment. The 46 new Wikimedia Commons records overlap existing PPDB coverage. Two unrelated images were removed from display. Ballot letters are searchable text, can recur across elections and are excluded from artwork counts. Where several symbols are documented the fallback uses the latest recorded one. Explicit abbreviations take precedence. Twenty historical entries still use ordinary name or initials fallbacks.
+
+Sources include the [2026 Central Elections Committee results](https://cdn-votes26.bechirot.gov.il/nationalresults?lang=he), [2022 results](https://votes25.bechirot.gov.il/nationalresults), [Israel Democracy Institute](https://en.idi.org.il/israeli-elections-and-parties/) and the election tables and article revisions linked on individual records. Source and license metadata for artwork are in the logo index.
+
 ## Active European artwork follow-up, 27 December 2026
 
 Of the 743 active European records that previously showed initials, 271 now display sourced artwork offline. The editor shows local marks for **2,936 of 3,408 active records** and **5,190 of 7,790 across all statuses**. These figures supersede the review below. The largest remaining active gaps are the UK (55), Georgia (53), Serbia (39), Denmark (29), Spain (27), Italy (23) and Germany (21). The 472 active gaps and 2,128 gaps in other statuses retain initials.
