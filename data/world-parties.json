@@ -254406,11 +254406,19 @@
         "label": "Socialist International",
         "url": "https://www.socialistinternational.org/about-us/members/",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "label": "Politik Peyi · registration and recognition dates for Rassemblement Social -Démocrate pour le Progrès d’Haïti",
+        "url": "https://politikpeyi.org/partis-politique/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "historicalEvents": [
+      "Politik Peyi records registration on 26 November 2018 and official recognition on 21 April 2020."
+    ]
   },
   {
     "id": "ke-lpk",
@@ -255259,6 +255267,11 @@
         "label": "Green Party of Quebec · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389582204",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://donnees.electionsquebec.qc.ca/production/provincial/repaq/partis-politiques/pp_autorises.json",
+        "label": "Élections Québec · register of authorized provincial parties",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -255275,7 +255288,10 @@
     "headquarters": [
       "Montreal"
     ],
-    "leaderAsOf": "2026-12-04"
+    "leaderAsOf": "2026-12-04",
+    "historicalEvents": [
+      "Élections Québec lists 2001-11-14 as the provincial authorization date (registration 00061)."
+    ]
   },
   {
     "id": "gf-verts",
@@ -259515,7 +259531,13 @@
     "internationalAffiliations": [
       "IHP / International Humanist Party"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://www.internationalhumanistparty.org/en/candidatura/equipo-de-coordinacion-mexico",
+        "label": "International Humanist Party · Mexican coordination candidacies, distinct from electoral registration",
+        "checkedAt": "2026-12-27"
+      }
+    ],
     "logoUrl": "/data/logos/5d9006660b84aefc01007f388c3113c081dd57035073a4fa95900822a1eb3e05.svg",
     "nativeName": "Partido Humanista",
     "reportedStatus": "active",
@@ -349811,6 +349833,15 @@
         "seats": 14,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1383922087",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1966 Guatemalan general election · Congress",
+        "date": "1966-03-06",
+        "votes": 138873,
+        "voteShare": 31.81,
+        "seats": 21,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383921452",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sources": [
@@ -349823,6 +349854,11 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q6041139?oldid=2245067255",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383921452",
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 1966 Guatemalan general election · Congress",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -364424,6 +364460,15 @@
         "seats": 16,
         "source": "https://en.wikipedia.org/w/index.php?oldid=1383922087",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "election": "1966 Guatemalan general election · Congress",
+        "date": "1966-03-06",
+        "votes": 105306,
+        "voteShare": 24.12,
+        "seats": 5,
+        "source": "https://en.wikipedia.org/w/index.php?oldid=1383921452",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sources": [
@@ -364441,6 +364486,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · Movimiento de Liberación Nacional (Guatemala) · abbreviation",
         "url": "https://es.wikipedia.org/w/index.php?oldid=175785362",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383921452",
+        "label": "English Wikipedia contributors (CC BY-SA 4.0) · 1966 Guatemalan general election · Congress",
+        "checkedAt": "2026-12-27"
       }
     ],
     "abbreviation": "MLN",

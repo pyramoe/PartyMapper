@@ -1,4 +1,5 @@
-// Run from the repository root. Pass --details for a list of IDs to research.
+// Run from the repository root. --details lists artwork and citation gaps.
+// --profiles adds a field inventory for every organization, including ended ones.
 import { existsSync } from 'node:fs';
 import { directory } from './catalog-coverage.mjs';
 import { readData } from './shared.mjs';
@@ -11,6 +12,8 @@ const totals = Object.fromEntries(countries.map(c => [c.id, {
   records: 0, missingSource: 0, missingArtwork: 0, missingBoth: 0,
 }]));
 const gaps = [];
+const inventory = [];
+const fields = ['abbreviation', 'founded', 'website', 'leader', 'ideologies', 'position', 'results'];
 for (const record of directory.parties.values()) {
   const counts = totals[record.country];
   if (!counts) continue;
@@ -18,6 +21,13 @@ for (const record of directory.parties.values()) {
   const logo = preferredLogo(party);
   const missingArtwork = !logo?.startsWith('/data/logos/') || !existsSync('.' + logo);
   const missingSource = !party.sources?.some(s => /^https?:\/\//i.test(s.url ?? s));
+  if (process.argv.includes('--profiles')) {
+    inventory.push({
+      country: party.country, id: party.id, name: party.nativeName || party.englishName,
+      status: party.status, missingArtwork, missingSource,
+      absent: fields.filter(field => !party[field]?.length),
+    });
+  }
   counts.records++;
   if (missingSource) counts.missingSource++;
   if (missingArtwork) counts.missingArtwork++;
@@ -29,4 +39,6 @@ for (const record of directory.parties.values()) {
 const all = Object.values(totals);
 totals.total = Object.fromEntries(Object.keys(all[0]).map(field =>
   [field, all.reduce((sum, row) => sum + row[field], 0)]));
-console.log(JSON.stringify(process.argv.includes('--details') ? { totals, gaps } : totals, null, 2));
+const report = inventory.length ? { totals, inventory }
+  : process.argv.includes('--details') ? { totals, gaps } : totals;
+console.log(JSON.stringify(report, null, 2));

@@ -4369,3 +4369,11 @@ Tests exercise Senate seat definitions, regional scope, statewide search, fusion
 Updated 49 records, including Guatemalan abbreviations, organization sources, US platform evidence and Caribbean founding or leadership details. Added displayable local artwork to 30 records across Canada, the US, Mexico, Central America and the Caribbean. The audit in `scripts/audit-north-america.mjs` lists the remaining 1,077 artwork gaps and six missing links. Founding dates, ideologies and other fields also remain incomplete.
 
 Retained the ID `ms-plm` for saved maps and marked it unverified. The [2024 Montserrat returns](https://en.wikipedia.org/wiki/2024_Montserratian_general_election#Results) list Positive Progression for People at 0.19%. They do not support the previous 2.81% claim for Positive Leadership Movement. The two names have not been merged.
+
+### Second North America review
+
+Updated 229 profiles and added 228 results, including 171 Central American legislative observations, 55 US presidential results and two New York gubernatorial results. State elections retain their regional scope. Canadian registration history, Haitian recognition dates and Trinidad and Tobago ballot symbol assignments are separate from evidence of current activity.
+
+Added artwork for 60 more records across Canada (17), the Caribbean (25), Mexico and Central America (14) and the United States (4). Historical campaign material is identified in the index. The former Workers Party of the United States has a proposed design on file, but adoption could not be established. Its profile links to the proposal without displaying it as an adopted mark.
+
+The expanded profile audit still finds 1,017 missing images and five missing source links. Namesakes, low-quality scans and images carrying only a Wikipedia-specific reuse rationale remain research leads. See the [directory audit](COVERAGE.md#north-american-directory-audit) for the field inventory and limitations.
