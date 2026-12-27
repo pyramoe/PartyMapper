@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Worldwide organizations in the sidebar
+
+Added an unchecked **Show worldwide organizations** option under Filters. The choice carries across territories until reload. Browser coverage checks the German section of Hizb ut-Tahrir and toggles worldwide rows before testing sort order.
+
 ## European profile and artwork review, 27 December 2026
 
 Checked the assembled catalog against the Europe picker scope. Added 18 founding dates from revisioned articles, refined five dates and added language links, organizational history and website references using pinned Wikidata items. Kept 15 older membership figures in historical notes so they cannot affect recent membership rankings. Added context for four records previously lacking links, including the unresolved Azerbaijani submission.

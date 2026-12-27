@@ -84,7 +84,9 @@ For more control, open **Auto-fill**.
 | **Oldest party**, **Newest party**, founding period | Depend on recorded founding dates. Registration and founding dates can differ. |
 | EP group, affiliation, ideology, position, role or color family | Match the chosen category. Use **Pick randomly among matches** for a different scenario where more than one candidate qualifies. |
 
-The manual picker includes choices that broad automatic rules leave out, such as historical and worldwide organizations. A missing match leaves an area without a new assignment. The EP group **color mode** is specific to Europe. The group criteria in Auto-fill and the statistics are separate controls.
+The manual picker includes historical parties and country-specific sections of international organizations. To include worldwide organizations too, open **Sort & filter** and check **Show worldwide organizations**. This choice lasts until you reload the editor.
+
+A missing match leaves an area without a new assignment. The EP group **color mode** is specific to Europe. The group criteria in Auto-fill and the statistics are separate controls.
 
 ### Paint only the areas you click
 

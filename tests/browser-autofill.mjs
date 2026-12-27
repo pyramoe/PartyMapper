@@ -189,6 +189,20 @@ await withPage(async ({ run, query, click, button, change, persisted, current, r
   const { lookup } = appCatalog();
   await click('#map-canvas [data-territory="DE"]');
   if (!await query('select[name="sort"]')) await click('.pm-filter-toggle');
+  const pickerIds = () => run(() => {
+    window.drawWholeList();
+    return [...document.querySelectorAll('[data-party-choice]')].map(choice => choice.dataset.partyChoice);
+  });
+  const worldwideToggle = '.pm-party-panel input[name="showWorldwide"]';
+  assert.equal(await query(worldwideToggle + ':checked'), false);
+  const localIds = await pickerIds();
+  assert.ok(localIds.includes('de-ht'));
+  assert.ok(localIds.every(id => profileRank(lookup(id)).tier !== 3));
+  await click(worldwideToggle);
+  assert.ok((await pickerIds()).some(id => profileRank(lookup(id)).tier === 3));
+  await click(worldwideToggle);
+  assert.deepEqual(await pickerIds(), localIds);
+  await click(worldwideToggle);
   const hasHierarchy = () => run(() => ({
     nested: Boolean(document.querySelector('.pm-party-results .is-part')),
     foldable: Boolean(document.querySelector('[data-fold]:not([hidden])')),

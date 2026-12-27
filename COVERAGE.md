@@ -1,5 +1,9 @@
 # Party data coverage
 
+## Worldwide organizations in the sidebar
+
+Country sections remain visible by default. The checkbox adds eligible worldwide records and respects existing country exclusions. It leaves the database, saved picks and auto-fill unchanged. No catalog records changed.
+
 ## European profiles and artwork, 27 December 2026
 
 The assembled editor catalog contains 7,790 European records, including historical organizations, coalition additions, Åland, the Faroe Islands and Transnistria. This count uses each canonical ID once. It supersedes the December 21 artwork count, which predated the expanded lists and included unofficial wordmarks.

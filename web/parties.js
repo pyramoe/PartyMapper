@@ -1314,6 +1314,12 @@ export function createPartyPanel(root, actions) {
   const hierarchyInput = el("input", { type: "checkbox", name: "showHierarchy", checked: hierarchy.enabled });
   hierarchyInput.addEventListener("change", () => hierarchy.set(hierarchyInput.checked));
   const hierarchyLabel = el("label", { className: "check compact", title: "Group member parties under alliances and caucuses under parties" }, hierarchyInput, "Show hierarchy");
+  const worldwideInput = el("input", { type: "checkbox", name: "showWorldwide" });
+  const worldwideLabel = el("label", { className: "check compact" }, worldwideInput, "Show worldwide organizations");
+  worldwideInput.addEventListener("change", () => {
+    list.scrollTop = 0;
+    refreshList();
+  });
   let state = null;
   let databaseOpen = false;
   let editor = null;
@@ -1380,6 +1386,7 @@ export function createPartyPanel(root, actions) {
   const role = (party) => roleIn(party, databaseOpen ? null : state.territory);
   const searchMatches = (party) => searchParty(party, filters.query, state.regionNames) && passesFilters(party);
   function passesFilters(party) {
+    if (!databaseOpen && !worldwideInput.checked && partyIsWorldwide(party)) return false;
     if (filters.jointLists && !party.coalition?.jointList) return false;
     if (filters.factions && !(party.partOf ?? party.factionOf)) return false;
     if (filters.left && !isCommunistOrSocialist(party)) return false;
@@ -1425,6 +1432,7 @@ export function createPartyPanel(root, actions) {
         make("affiliation", "Filter by affiliation", [["", "Any affiliation"], ...options(formatAffiliation)]),
       ),
       hierarchyLabel,
+      ...(!databaseOpen && eligible.some(partyIsWorldwide) ? [worldwideLabel] : []),
     );
   }
 
@@ -2038,6 +2046,7 @@ export function createPartyPanel(root, actions) {
   /** Show one record and its details, such as a search result from outside the panel. */
   function reveal(party) {
     if (!state || (!databaseOpen && !state.territory)) return;
+    if (!databaseOpen && partyIsWorldwide(party)) worldwideInput.checked = true;
     editor = null;
     filters = { ...emptyFilters(), query: partyName(party), databaseCountry: databaseOpen ? party.country : "" };
     foundFamilies.clear();
