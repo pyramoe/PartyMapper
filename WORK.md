@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## International profile and artwork review, 27 December 2026
+
+Reviewed the linked records still missing artwork at b54731e6. Integrated the new fields from 2b50a80b before recounting. Linked 97 records to 93 distinct offline files, including 90 new files and three already in the catalog. The 28 party records include 20 of the 115 initially active parties and three territorial listings of the same historical General Jewish Labour Bund. Nine internationals and 60 affiliate relationships also gained artwork. Source pages, image URLs, credits, reuse notes and prior artwork are retained where available. Non-free files and images with unverified reuse rights require review before redistribution.
+
+The sources include the Valencia PST ballot from 1989, the 1924 Krestintern letterhead and a 1947 issue of Cominform’s newspaper. Publication mastheads and campaign artwork are identified in the evidence. The RSM Nigeria image is a low-resolution newspaper detail. The reviewed data also include 42 affiliate websites and 21 affiliate founding years. Corrected PNEA’s status using Angola’s 2009 dissolution ruling and removed a deceased leader from Madagascar’s MFM current leadership field. No missing field by itself establishes current activity.
+
+The international profile audit and the artwork-only report still identify unresolved records. See [coverage](COVERAGE.md). The offline image check decoded all 93 files and verified the review filters against the original cohort.
+
 ## Active party review, round six, 27 December 2026
 
 Compared the 1,464 one-field records in the round-five report with the editor catalog at `b54731e6`. Filled 94 fields across 90 active profiles in 39 territories. The changes include 33 web links, 15 positions, 14 artwork references, 14 approximate colors, eight ideology lists, seven founding years and three activity checks. No existing gap reopened. See [coverage](COVERAGE.md) for the remaining work and artwork licenses.

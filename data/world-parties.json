@@ -7202,11 +7202,27 @@
       {
         "label": "Official website",
         "url": "https://redrave.blogspot.com/"
+      },
+      {
+        "label": "Class Struggle 148 · Autumn 2024, front cover and publication directory",
+        "url": "https://www.cwgusa.org/wp-content/uploads/2024/03/Class-Struggle-148-Fall-Mar-May-2024.pdf",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "CWG-USA · New Zealand section and its paper",
+        "url": "https://www.cwgusa.org/?page_id=1296",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "publication": "Class Struggle",
+    "aliases": [
+      "CWG-NZ",
+      "CWG-ANZ"
+    ],
+    "organizationType": "Political organization"
   },
   {
     "id": "nz-fightback",
@@ -199264,11 +199280,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Federation_of_Ecologists_of_Senegal",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.assisesnationales.org/index.php?ans=org&org=231187",
+        "label": "Assises nationales du Sénégal · participating organizations and representatives",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "historicalEvents": [
+      "The Senegalese national consultations listed Ali Haïdar as the FEDES representative."
+    ]
   },
   {
     "id": "sn-ucs",
@@ -205475,13 +205499,24 @@
         "label": "AGF · listed member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://globalgreens.org/news_statement/17797/",
+        "label": "Global Greens · 22 July 2026 statement identifying the party president",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "contextQid": "Q3084828",
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "leader": "Badono Daigou",
+    "leaderAsOf": "2026-07-22",
+    "organizationType": "political party",
+    "aliases": [
+      "Green Party of Chad"
+    ]
   },
   {
     "id": "td-al-wassat",
@@ -205986,6 +206021,21 @@
         "label": "PA · participating party",
         "url": "https://progressive-alliance.info/network/parties-and-organisations/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://ppc.gov.ss/list-of-registered-political-parties/?print=print",
+        "label": "South Sudan Political Parties Council · NDM leader and physical address",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.splm.ss/news-splm-and-ndm-leadership-emphasize-inter-party-dialogue-for-national-progress",
+        "label": "SPLM · meeting with NDM in Juba",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://sudantribune.com/article/58599",
+        "label": "Sudan Tribune · Lam Akol’s announcement of the NDM in 2016",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -205993,6 +206043,15 @@
     "quality": "verified",
     "internationalAffiliations": [
       "PA / Progressive Alliance"
+    ],
+    "leader": "Lam Akol Ajawin",
+    "leaderAsOf": "2026-12-27",
+    "headquarters": [
+      "Hai Seminary, Juba"
+    ],
+    "organizationType": "political party",
+    "founders": [
+      "Lam Akol Ajawin"
     ]
   },
   {
@@ -206631,12 +206690,20 @@
         "label": "Wikipedia — List of political parties in Senegal",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Senegal",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://africangreens.org/eulogy-for-prof-papa-meissa-dieng-hommage-a-prof-papa-meissa-dieng/",
+        "label": "African Greens Federation · obituary of CES president Papa Meissa Dieng",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "qid": "Q3419898"
+    "qid": "Q3419898",
+    "historicalEvents": [
+      "The federation recorded the death of CES president Papa Meissa Dieng on 20 August 2021."
+    ]
   },
   {
     "id": "sn-senegalese-democratic-party-renewal",
@@ -215400,6 +215467,11 @@
       {
         "url": "https://zambianobserver.com/andyford-mayele-banda-and-pac-confirm-withdrawal-as-running-mate-and-exit-from-opp-pac-alliance-ahead-of-august-2026-elections/?amp=1",
         "label": "The Zambian Observer — PAC statement on withdrawal from the OPP–PAC alliance"
+      },
+      {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "label": "Electoral Commission of Zambia · 2021 presidential nominations, PAC and symbol",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -215409,7 +215481,11 @@
       "ALN / Africa Liberal Network"
     ],
     "leader": "Andyford Mayele Banda (president)",
-    "leaderAsOf": "2026-07-02"
+    "leaderAsOf": "2026-07-02",
+    "organizationType": "political party",
+    "historicalEvents": [
+      "Andyford M. Banda was the party’s presidential candidate in 2021. The Electoral Commission listed a flag as the party symbol."
+    ]
   },
   {
     "id": "zm-eep",
@@ -216754,7 +216830,7 @@
     "englishName": "United Liberal Party",
     "abbreviation": "ULP",
     "color": "#EA580C",
-    "founded": "2006",
+    "founded": "2006-07",
     "position": "centre",
     "ideologies": [
       "Liberalism"
@@ -216783,6 +216859,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q2495238?oldid=1384967200",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Liberal_Party_%28Zambia%29",
+        "label": "United Liberal Party (Zambia) · history, foundation month and parliamentary results",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -216795,7 +216876,13 @@
     ],
     "leader": "Sakwiba Sikota",
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Sakwiba Sikota"
+    ],
+    "historicalEvents": [
+      "The ULP won three National Assembly seats in the September 2006 election."
+    ]
   },
   {
     "id": "zm-zambia-republican-party",
@@ -217496,16 +217583,25 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Angola",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://v2.tribunalconstitucional.ao/itens/acordaos/ac%C3%B3rd%C3%A3o-n%C2%BA-972009/",
+        "label": "Tribunal Constitucional de Angola · Acórdão 97/2009, decision and date",
+        "checkedAt": "2026-12-27"
       }
     ],
-    "status": "active",
+    "status": "defunct",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "contextQid": "Q3271432",
     "sourceNotes": [
       "The linked article is a background reference and does not identify this party."
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "dissolved": "2009-01-19",
+    "historicalEvents": [
+      "Angola’s Constitutional Court ordered dissolution of the PNEA and cancellation of its registration on 19 January 2009 following its electoral coalition’s 2008 result."
+    ]
   },
   {
     "id": "ao-pajoca",
@@ -219650,7 +219746,7 @@
     "englishName": "Movement for the Progress of Madagascar",
     "abbreviation": "MFM",
     "color": "#7C3AED",
-    "founded": "1972",
+    "founded": "1972-12-27",
     "position": "centre",
     "ideologies": [
       "Liberalism",
@@ -219683,13 +219779,22 @@
         "label": "Movement for the Progress of Madagascar · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388998068",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://newsmada.com/2022/12/28/vie-dun-parti-le-mfm-fete-son-50e-anniversaire/",
+        "label": "Newsmada · fiftieth anniversary, foundation and name change",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.moov.mg/article/45957-disparition-manandafy-rakotonirina-finit-sa-marche",
+        "label": "Moov Madagascar · obituary of Manandafy Rakotonirina",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "qid": "Q936970",
-    "leader": "Manandafy Rakotonirina",
     "headquarters": [
       "Antananarivo"
     ],
@@ -219697,8 +219802,14 @@
       "Manandafy Rakotonirina",
       "Rakotonirainy Germain"
     ],
-    "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "formerNames": [
+      "Mpitolona ho an’ny Fanjakan’ny Madinika"
+    ],
+    "historicalEvents": [
+      "MFM adopted its present name during the 1991 movement for a Third Republic.",
+      "Founding leader Manandafy Rakotonirina died in March 2019."
+    ]
   },
   {
     "id": "mg-akfm",
@@ -221982,6 +222093,11 @@
         "label": "Movement for Democratic Renewal and Development · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388972543",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.ofpra.gouv.fr/sites/default/files/ofpra_flora/2308_dji_mrd_160330_web.pdf",
+        "label": "OFPRA · Djibouti, MRD origins and USN coalition, sections 1–2",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -222000,7 +222116,11 @@
       "Mohamed Djame Elabe"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "predecessor": "Parti pour le renouveau démocratique (PRD)",
+    "historicalEvents": [
+      "In 2013 the MRD helped establish the Union pour le salut national ahead of the legislative elections."
+    ]
   },
   {
     "id": "dj-model",
@@ -222871,12 +222991,20 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Somali_Green_Party",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://eastafricangreens.org/about",
+        "label": "Eastern Africa Greens Federation · founding parties and current membership",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "aliases": [
+      "Somalia Green Party"
+    ]
   },
   {
     "id": "so-slp",
@@ -226870,11 +226998,17 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Nigeria",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://xekinima.org/introducing-socialist-voice-a-new-working-class-newspaper-in-nigeria/",
+        "label": "Xekinima · launch of the RSM newspaper Socialist Voice",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "publication": "Socialist Voice"
   },
   {
     "id": "ng-wa",
@@ -233618,12 +233752,34 @@
         "label": "AGF · listed member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://media.ulii.org/media/legislation/18564/source_file/bdf9bccb5b56759e/national-information-technology-authority-uganda-act-2009.pdf#page=1",
+        "label": "Uganda Gazette · Electoral Commission notice of the proposed party name change",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://africangreens.org/african-greens-report-to-global-greens-coordination/",
+        "label": "African Greens Federation · implementation of the NAPO and UGM memorandum",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://eastafricangreens.org/about",
+        "label": "Eastern Africa Greens Federation · founding parties and current membership",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "formerNames": [
+      "National People’s Organisation"
+    ],
+    "historicalEvents": [
+      "A 2009 electoral notice announced the intended change of name from NAPO to EPU. In April 2010 the African Greens reported implementation of the agreement between NAPO and Uganda Green Movement.",
+      "EPU helped found the Eastern Africa Greens Federation in Kigali in November 2013."
+    ]
   },
   {
     "id": "ug-fil",
@@ -234855,12 +235011,20 @@
         "label": "AGF · associate member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://eastafricangreens.org/about",
+        "label": "Eastern Africa Greens Federation · founding parties and current membership",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "notes": "AGF · associate member."
+    "notes": "AGF · associate member.",
+    "historicalEvents": [
+      "The Burundi Green Movement helped found the Eastern Africa Greens Federation at its November 2013 congress in Kigali."
+    ]
   },
   {
     "id": "ke-dcp",
@@ -251156,12 +251320,17 @@
         "label": "Gabonese Progress Party · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388986228",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://gabonactu.com/blog/2024/12/31/le-pgp-soutient-la-transition-mais-denonce-les-anti-valeurs-et-les-bavures-policieres/",
+        "label": "Gabonactu · party leadership and creation for the 1990 conference",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "founded": "1990",
+    "founded": "1990-03-10",
     "qid": "Q3366469",
     "internationalAffiliations": [
       "SI / Socialist International"
@@ -251169,7 +251338,12 @@
     "headquarters": [
       "Libreville"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "leader": "Benoît-Joseph Mouity-Nzamba",
+    "leaderAsOf": "2024-12-31",
+    "historicalEvents": [
+      "The PGP formed as a political association to participate in Gabon’s 1990 national conference."
+    ]
   },
   {
     "id": "ga-psg",
@@ -260076,12 +260250,26 @@
         "label": "AGF · associate member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://www.joradp.dz/FTP/jo-francais/2012/F2012048.pdf#page=22",
+        "label": "Journal officiel de la République algérienne 48, p. 22 · founding congress, registered seat and approval",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "notes": "AGF · associate member."
+    "notes": "AGF · associate member.",
+    "organizationType": "political party",
+    "founded": "2012-03-22",
+    "formationPlace": "Boumerdès",
+    "headquarters": [
+      "Bab Ezzouar, Algiers"
+    ],
+    "historicalEvents": [
+      "Algeria’s Ministry of the Interior approved the party on 13 August 2012."
+    ]
   },
   {
     "id": "bf-rdebf",
@@ -260516,12 +260704,21 @@
         "label": "AGF · listed member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://www.cipmoz.org/wp-content/uploads/2023/eleicoes/18E%29%20Edital%20Simbolos%20dos%20Concorrentes%20as%206as%20Eleicoes%20Autarquicas.pdf#page=15",
+        "label": "Comissão Nacional de Eleições · Boletim da República, 28 July 2023, p. 1679, symbol 1",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
-    "founded": "1999"
+    "founded": "1999",
+    "organizationType": "political party",
+    "historicalEvents": [
+      "The 2023 municipal election notice records a change of electoral symbol from a sunflower over a map of Mozambique to a sunflower, fist and sun rays."
+    ]
   },
   {
     "id": "sn-ces",
@@ -260702,11 +260899,20 @@
         "label": "Global Greens",
         "url": "https://globalgreens.org/member-parties/",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://eastafricangreens.org/about",
+        "label": "Eastern Africa Greens Federation · founding parties and current membership",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "aliases": [
+      "GF"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "zm-nrgp",
@@ -260763,11 +260969,20 @@
         "label": "AGF · listed member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://globalyounggreens.org/wp-content/uploads/2020/05/Online-Voting-tutorial-english.pdf#page=5",
+        "label": "Global Young Greens · 2020 voting directory pairs Green Party of Zimbabwe with United Crusade for Democracy",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "aliases": [
+      "Green Party of Zimbabwe",
+      "UCAD"
+    ]
   },
   {
     "id": "by-bpf",
@@ -260907,6 +261122,11 @@
         "url": "https://www.wikidata.org/wiki/Q5192011",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5192011?oldid=2570503529",
+        "label": "Wikidata (CC0) · headquarters",
+        "checkedAt": "2026-12-27"
       }
     ],
     "logoUrl": "/data/logos/59270a6e66d36125f93484dea5f875f4b967e00eb28cb1615cad7a7639a8b7bb.svg",
@@ -260928,7 +261148,10 @@
       "Centrist Democrat International",
       "Wikipedia"
     ],
-    "qid": "Q5192011"
+    "qid": "Q5192011",
+    "headquarters": [
+      "Miami"
+    ]
   },
   {
     "id": "cu-pdc-proj",
@@ -269274,7 +269497,18 @@
       "AIL / International Anti-Imperialist League"
     ],
     "logoUrl": "/data/logos/738622a842b889baff23495bac327e3fe79c711d308d518ba70648b8c4808d09.svg",
-    "sources": [],
+    "sources": [
+      {
+        "label": "Servir al Pueblo · CRV public event poster, 30 September 2026",
+        "url": "https://serviralpueblo.com/2026/09/30/valencia-comite-revolucionario-organiza-charla-sobrel-a-guerra-popular-en-la-india/",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Servir al Pueblo · bilingual CRV declaration, November 2024",
+        "url": "https://serviralpueblo.com/2024/11/12/comunicado-del-crv-contra-la-represion-en-la-manifestacion-mazon-dimision-del-10n/",
+        "checkedAt": "2026-12-27"
+      }
+    ],
     "regions": [
       "ES-VC"
     ],
@@ -269288,7 +269522,8 @@
       "#FFFFFF"
     ],
     "aliases": [
-      "Comité Revolucionario de Valencia"
+      "Comité Revolucionario de Valencia",
+      "Comité Revolucionari de València"
     ],
     "sourceNotes": [
       "International Anti-Imperialist League"
@@ -284964,8 +285199,21 @@
         "label": "Archives Autonomies / Communist Left documentation",
         "url": "https://archivesautonomies.org/",
         "retrievedAt": "2026-12-16T01:30:00.000Z"
+      },
+      {
+        "label": "Archives Autonomies · GCI presentation and index of French-language publications",
+        "url": "https://archivesautonomies.org/spip.php?rubrique440=",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Groupe Communiste Internationaliste · Communisme no. 57, 2005",
+        "url": "https://archivesautonomies.org/IMG/pdf/gauchecommuniste/gauchescommunistes-ap1952/gci/lecommuniste/communisme-n57.pdf",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "publication": "Communisme",
+    "organizationType": "International communist organization",
+    "splitFrom": "International Communist Current"
   },
   {
     "id": "int-internationalist-voice",
@@ -417377,13 +417625,33 @@
         "url": "https://www.wikidata.org/wiki/Q3366230",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389002098",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3366230?oldid=2587397416",
+        "label": "Wikidata (CC0) · founders",
+        "checkedAt": "2026-12-27"
       }
     ],
     "position": "far-left",
     "splitFrom": [
       "Communist Party of the Netherlands"
     ],
-    "qid": "Q3366230"
+    "qid": "Q3366230",
+    "ideologies": [
+      "Council communism",
+      "Left communism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "founders": [
+      "Herman Gorter"
+    ]
   },
   {
     "id": "bg-krpb",
@@ -417415,6 +417683,11 @@
         "url": "https://www.wikidata.org/wiki/Q5154516",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392284455",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
       }
     ],
     "headquarters": [
@@ -417424,7 +417697,14 @@
     "splitFrom": [
       "Bulgarian Communist Party"
     ],
-    "qid": "Q5154516"
+    "qid": "Q5154516",
+    "ideologies": [
+      "Left communism",
+      "Council communism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ]
   },
   {
     "id": "fr-psop",
@@ -417479,13 +417759,27 @@
         "url": "https://www.wikidata.org/wiki/Q12879231",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026033",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389026033",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · leader",
+        "checkedAt": "2026-12-27"
       }
     ],
     "position": "left",
     "splitFrom": [
       "Communist Bolshevik–Leninist Organization of Greece"
     ],
-    "qid": "Q12879231"
+    "qid": "Q12879231",
+    "ideologies": [
+      "Archeio-Marxism"
+    ],
+    "leader": "Dimitris Giotopoulos"
   },
   {
     "id": "pl-nspp",
@@ -417493,7 +417787,7 @@
     "nativeName": "Niezależna Socjalistyczna Partia Pracy",
     "englishName": "Independent Socialist Labour Party",
     "abbreviation": "NSPP",
-    "founded": "1922",
+    "founded": "1922-03-12",
     "dissolved": "1937",
     "status": "defunct",
     "manualSelectable": true,
@@ -417512,9 +417806,32 @@
         "url": "https://www.wikidata.org/wiki/Q6017227",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391245817",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · founded, leader, formerNames",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://pl.wikipedia.org/w/index.php?oldid=80243966",
+        "label": "Wikipedia (pl, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6017227?oldid=2347132701",
+        "label": "Wikidata (CC0) · position",
+        "checkedAt": "2026-12-27"
       }
     ],
-    "qid": "Q6017227"
+    "qid": "Q6017227",
+    "leader": "Bolesław Drobner",
+    "formerNames": [
+      "Partia Niezależnych Socjalistów"
+    ],
+    "ideologies": [
+      "Socialism"
+    ],
+    "position": "left"
   },
   {
     "id": "ro-psir",
@@ -417536,7 +417853,16 @@
         "label": "English Wikipedia contributors · organization history (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Socialist_Workers_Party_of_Romania",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389018806",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
       }
+    ],
+    "ideologies": [
+      "Socialism",
+      "Marxism"
     ]
   },
   {
@@ -417591,9 +417917,17 @@
         "url": "https://www.wikidata.org/wiki/Q1540354",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1540354?oldid=2539732495",
+        "label": "Wikidata (CC0) · founders",
+        "checkedAt": "2026-12-27"
       }
     ],
-    "qid": "Q1540354"
+    "qid": "Q1540354",
+    "founders": [
+      "Erling Falk"
+    ]
   },
   {
     "id": "de-leninbund",
@@ -417619,13 +417953,25 @@
         "url": "https://www.wikidata.org/wiki/Q571010",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392472565",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
       }
     ],
     "qid": "Q571010",
     "publication": "Volkswille",
     "predecessor": "Left Communists",
     "splitFrom": "Communist Party of Germany",
-    "position": "far-left"
+    "position": "far-left",
+    "ideologies": [
+      "Left communism",
+      "Leninism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ]
   },
   {
     "id": "us-lrwp",
@@ -417815,11 +418161,20 @@
         "url": "https://www.wikidata.org/wiki/Q1780624",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388987218",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
       }
     ],
     "position": "far-left",
     "organizationType": "political party",
-    "qid": "Q1780624"
+    "qid": "Q1780624",
+    "ideologies": [
+      "Communism",
+      "Socialism"
+    ]
   },
   {
     "id": "ee-ekp-1920",
@@ -417848,12 +418203,31 @@
         "url": "https://www.wikidata.org/wiki/Q1633891",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388990044",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1633891?oldid=2579029525",
+        "label": "Wikidata (CC0) · founders",
+        "checkedAt": "2026-12-27"
       }
     ],
     "qid": "Q1633891",
     "youthWing": "ELKNÜ",
     "successor": "Estonian Democratic Labour Party",
-    "position": "far-left"
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ],
+    "founders": [
+      "Viktor Kingissepp"
+    ]
   },
   {
     "id": "tm-cpt-1924",
@@ -417877,10 +418251,21 @@
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Turkmenistan",
         "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388968755",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · ideologies",
+        "checkedAt": "2026-12-27"
       }
     ],
     "organizationType": "political party",
-    "position": "far-left"
+    "position": "far-left",
+    "ideologies": [
+      "Communism",
+      "Marxism–Leninism",
+      "Socialism",
+      "Marxism"
+    ]
   },
   {
     "id": "us-cp-opposition",
@@ -418064,6 +418449,11 @@
         "url": "https://www.wikidata.org/wiki/Q1828329",
         "label": "Wikidata · article identity",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1828329?oldid=2582134824",
+        "label": "Wikidata (CC0) · position, ideologies, verifiedAt",
+        "checkedAt": "2026-12-27"
       }
     ],
     "aliases": [
@@ -418073,7 +418463,16 @@
       "https://en.wikipedia.org/wiki/Internationalist_Communist_Organisation"
     ],
     "dissolved": "1991",
-    "qid": "Q1828329"
+    "qid": "Q1828329",
+    "position": "far-left",
+    "ideologies": [
+      "Trotskyism",
+      "Revolutionary Marxism",
+      "Communism",
+      "Marxism",
+      "Socialism"
+    ],
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "mm-absdf",

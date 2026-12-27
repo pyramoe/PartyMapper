@@ -2987,7 +2987,7 @@
     "status": "uncertain",
     "quality": "curated",
     "transnationalScope": "Historical footprint",
-    "founded": "1897",
+    "founded": "1897-10-07",
     "ideologies": [
       "Socialism",
       "Jewish autonomism",
@@ -3001,6 +3001,11 @@
       {
         "label": "Transnational party list",
         "url": "https://en.wikipedia.org/w/index.php?title=Transnational_political_party&oldid=1381656283#Former"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392809537",
+        "label": "Wikipedia (en, CC BY-SA 4.0) · position, verifiedAt, founded, dissolved",
+        "checkedAt": "2026-12-27"
       }
     ],
     "members": [
@@ -3022,7 +3027,10 @@
         "status": "defunct",
         "mapSelectable": true
       }
-    ]
+    ],
+    "position": "left",
+    "verifiedAt": "2026-12-27",
+    "dissolved": "1921-04-19"
   },
   {
     "id": "prtc",

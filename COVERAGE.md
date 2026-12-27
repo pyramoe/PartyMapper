@@ -1,5 +1,19 @@
 # Party data coverage
 
+## International profile and artwork review, 27 December 2026
+
+The international profile audit counts a record as complete when its audited fields and local artwork are present. This is a presence check. It cannot certify current affiliation, activity or reuse rights. Affiliate counts are relationships and may count one organization more than once.
+
+| Linked records | Total | Complete before | Complete now | Artwork added | Still missing artwork |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Parties | 3,574 | 2,051 | 2,058 | 28 | 470 |
+| Internationals | 232 | 140 | 143 | 9 | 60 |
+| Affiliates | 1,653 | 129 | 145 | 60 | 1,145 |
+
+Of the 115 parties initially active and missing artwork, 20 gained artwork. Angola’s PNEA was dissolved in 2009 and still lacks artwork, leaving 94 currently active and 376 other party records to research. Those totals include historical groups for which a website or a separate emblem may never have existed. Published flags, ballot symbols, campaign graphics and publication mastheads are counted and identified in the evidence. Generated stand-ins do not count.
+
+The audit still finds 996 linked parties, 67 internationals and 1,269 affiliate relationships without websites. Founding dates are absent on 513, 15 and 1,392 records respectively. Run `node scripts/international-profile-coverage.mjs --artwork` for the remaining artwork records or omit the option to see all audited gaps.
+
 ## Active party review, round six, 27 December 2026
 
 Of the 1,464 profiles missing one field after round five, 50 now pass the full check. Three profiles that needed two fields also passed. Another 18 now need just one field, bringing the current one-field queue to 1,432. The editor counts 4,621 complete and 4,288 incomplete profiles across 8,909 active parties.
