@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Follow-up on 2,001 international artwork gaps, 27 December 2026
+
+Compared all previously missing entries against the editor catalog at 23806351, starting with 143 active parties. Located artwork for 23 of those records and nine other parties. The concurrent review at 664ce55d independently matched two of these images and added three others, bringing the priority group to 26. Reviewed profile data for 156 parties, including 45 in the priority group, and added the Argentine OST's native name, source and website. Its French roster name remains an alias. Thailand’s [Commoners’ Party](https://www.ect.go.th/ect_th/th/db_119_ect_th_cms_1/6849) remains available as a defunct party after the [2 October 2024 dissolution](https://www.matichon.co.th/politics/news_4824707).
+
+Updated 45 international profiles and 300 other affiliate entries. Removed the 1962 Cuban youth profile from the historical section’s details and disconnected a French namesake’s Q106543547 and 2010 date from Brazil’s CCR. Corrected the Jordanian and Dominican websites against the organizations’ own histories. See [coverage](COVERAGE.md) for counts and remaining gaps. The new `--artwork` option on the international profile report returns names and missing fields with active parties first.
+
 ## Active party review, round four, 27 December 2026
 
 Started with the 1,707 one-field gaps from round three, then checked the editor catalog on `23806351`. Filled 198 fields on 190 profiles across 56 territories. Of the 178 newly complete profiles, 174 came from the original priority list. No status changes or new gaps were needed. See [coverage](COVERAGE.md) for the remaining counts.

@@ -56580,7 +56580,7 @@
     "englishName": "Dominican Popular Movement",
     "abbreviation": "MPD",
     "color": "#991B1B",
-    "founded": "1956",
+    "founded": "1956-02-20",
     "position": "far-left",
     "ideologies": [
       "Communism",
@@ -56595,6 +56595,11 @@
         "label": "Lucha · MPD anniversary",
         "url": "https://lucha.com.do/70-anos-del-mpd-felicitamos-a-los-dirigentes-y-militantes-de-esta-combativa-organizacion-revolucionaria/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.periodicolibertad.com/app/nosotros.asp",
+        "label": "Libertad · party history and founding date",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -56602,7 +56607,11 @@
     "quality": "curated",
     "internationalAffiliations": [
       "FSP / São Paulo Forum"
-    ]
+    ],
+    "website": "https://www.periodicolibertad.com/",
+    "websiteEvidence": "Party publication",
+    "publication": "Libertad",
+    "organizationType": "political party"
   },
   {
     "id": "do-ppt",
@@ -56628,7 +56637,8 @@
       "Partido Patria para Todos y Todas"
     ],
     "leader": "Fulgencio Marcelo Severino Cruz (president)",
-    "leaderAsOf": "2024-12-18"
+    "leaderAsOf": "2024-12-18",
+    "organizationType": "political party"
   },
   {
     "id": "do-pacoredo",
@@ -58021,7 +58031,8 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "organizationType": "political party"
   },
   {
     "id": "ht-batay-ouvriye",
@@ -61592,7 +61603,8 @@
     "sources": [],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "organizationType": "political party"
   },
   {
     "id": "pa-pst",
@@ -65553,7 +65565,8 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q5333271",
-    "website": "http://www.verdesenalianza.org/"
+    "website": "http://www.verdesenalianza.org/",
+    "organizationType": "political party"
   },
   {
     "id": "ni-pcn",
@@ -73569,6 +73582,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1368509663",
         "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2010 Curaçao general election",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2485229",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "aliases": [
@@ -73597,7 +73615,9 @@
     ],
     "headquarters": [
       "Willemstad"
-    ]
+    ],
+    "qid": "Q2485229",
+    "slogan": "Sin Miedu (Without Fear)"
   },
   {
     "id": "cw-plkp",
@@ -73634,6 +73654,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1368509663",
         "label": "English Wikipedia contributors (CC BY-SA 4.0) · 2010 Curaçao general election",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2455126",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "governmentRole": "extraparliamentary",
@@ -73648,7 +73673,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1368509663",
         "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "qid": "Q2455126"
   },
   {
     "id": "do-pal",

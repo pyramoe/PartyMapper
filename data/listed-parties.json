@@ -12311,7 +12311,9 @@
     "qid": "Q692131",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Christian_Social_Party_(Austria)",
-      "https://de.wikipedia.org/wiki/Christlichsoziale_Partei_(%C3%96sterreich)"
+      "https://de.wikipedia.org/wiki/Christlichsoziale_Partei_(%C3%96sterreich)",
+      "https://es.wikipedia.org/wiki/Partido_Socialcristiano_(Austria)",
+      "https://nl.wikipedia.org/wiki/Christelijk-Sociale_Partij_(Oostenrijk)"
     ],
     "sources": [
       {
@@ -12393,7 +12395,8 @@
     "europeanAffiliations": [],
     "qid": "Q5201856",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Czechoslovak_Social_Democratic_Workers_Party_in_the_Republic_of_Austria"
+      "https://en.wikipedia.org/wiki/Czechoslovak_Social_Democratic_Workers_Party_in_the_Republic_of_Austria",
+      "https://es.wikipedia.org/wiki/Partido_Socialdem%C3%B3crata_de_los_Trabajadores_Checoslovacos_de_la_Rep%C3%BAblica_de_Austria"
     ],
     "sources": [
       {
@@ -12410,6 +12413,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · leader, position, color",
         "url": "https://es.wikipedia.org/w/index.php?oldid=170147454",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Czechoslovak_Social_Democratic_Workers_Party_in_the_Republic_of_Austria",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -12419,7 +12427,8 @@
     ],
     "leader": "Čeněk Sahanek",
     "position": "centre-left",
-    "color": "#FF0000"
+    "color": "#FF0000",
+    "publication": "Vídeňské dělnické listy"
   },
   {
     "id": "at-dpo",
@@ -13568,7 +13577,8 @@
     "qid": "Q1005152",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/League_of_Democratic_Socialists",
-      "https://de.wikipedia.org/wiki/Bund_demokratischer_Sozialisten"
+      "https://de.wikipedia.org/wiki/Bund_demokratischer_Sozialisten",
+      "https://es.wikipedia.org/wiki/Liga_de_Socialistas_Democr%C3%A1ticos"
     ],
     "sources": [
       {
@@ -27716,7 +27726,9 @@
     "qid": "Q7300885",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Real_Democracy",
-      "https://fr.wikipedia.org/wiki/D%C3%A9mocratie_r%C3%A9elle_(Aruba)"
+      "https://fr.wikipedia.org/wiki/D%C3%A9mocratie_r%C3%A9elle_(Aruba)",
+      "https://es.wikipedia.org/wiki/Democracia_Real",
+      "https://nl.wikipedia.org/wiki/Partido_Democracia_Real"
     ],
     "sources": [
       {
@@ -30732,7 +30744,10 @@
     "qid": "Q1566536",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Social_Democratic_Union_of_Bosnia_and_Herzegovina",
-      "https://bs.wikipedia.org/wiki/Socijaldemokratska_unija_Bosne_i_Hercegovine"
+      "https://bs.wikipedia.org/wiki/Socijaldemokratska_unija_Bosne_i_Hercegovine",
+      "https://hr.wikipedia.org/wiki/Socijaldemokratska_unija_Bosne_i_Hercegovine",
+      "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D0%B8%D1%98%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%81%D0%BA%D0%B0_%D1%83%D0%BD%D0%B8%D1%98%D0%B0_%D0%91%D0%BE%D1%81%D0%BD%D0%B5_%D0%B8_%D0%A5%D0%B5%D1%80%D1%86%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D0%BD%D0%B5",
+      "https://it.wikipedia.org/wiki/Unione_Socialdemocratica_di_Bosnia_ed_Erzegovina"
     ],
     "sources": [
       {
@@ -30744,8 +30759,15 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1566536?oldid=2538436565",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Union_of_Bosnia_and_Herzegovina",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "youthWing": "Organization of Youth SDU BiH",
+    "reportedMembership": "10,000"
   },
   {
     "id": "ba-spp",
@@ -32911,7 +32933,10 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Catholic_Party_(Belgium)",
       "https://nl.wikipedia.org/wiki/Federatie_van_Katholieke_Kringen_en_Conservatieve_Verenigingen",
-      "https://fr.wikipedia.org/wiki/Parti_catholique"
+      "https://fr.wikipedia.org/wiki/Parti_catholique",
+      "https://de.wikipedia.org/wiki/Katholische_Partei",
+      "https://es.wikipedia.org/wiki/Partido_Cat%C3%B3lico_(B%C3%A9lgica)",
+      "https://cs.wikipedia.org/wiki/Katolick%C3%A1_strana_(Belgie)"
     ],
     "sources": [
       {
@@ -40193,7 +40218,8 @@
     "qid": "Q4090673",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bulgarian_Social_Democratic_Workers'_Party_(Broad_Socialists)",
-      "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_(%D0%BE%D0%B1%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B0)"
+      "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_(%D0%BE%D0%B1%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B0)",
+      "https://fr.wikipedia.org/wiki/Parti_ouvrier_social-d%C3%A9mocrate_bulgare_(socialistes_larges)"
     ],
     "sources": [
       {
@@ -40210,6 +40236,11 @@
         "label": "Wikidata (CC0) · dissolved",
         "url": "https://www.wikidata.org/wiki/Q4090673",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bulgarian_Social_Democratic_Workers'_Party_(Broad_Socialists)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -40310,7 +40341,9 @@
       "Merged into BCP in 1948.",
       "International affiliation: Labour and Socialist International.",
       "National affiliation: Fatherland Front (1943-1948)."
-    ]
+    ],
+    "publication": "Narod · Epoha",
+    "youthWing": "Bulgarian Socialist Youth Union"
   },
   {
     "id": "bg-bulgarian-union-for-direct-democracy",
@@ -44528,7 +44561,8 @@
     "qid": "Q3098498",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/The_Greens_(Benin)",
-      "https://fr.wikipedia.org/wiki/Les_Verts_du_B%C3%A9nin"
+      "https://fr.wikipedia.org/wiki/Les_Verts_du_B%C3%A9nin",
+      "https://ca.wikipedia.org/wiki/Els_Verds_(Ben%C3%ADn)"
     ],
     "sources": [
       {
@@ -61748,6 +61782,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6508968?oldid=2572219330",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/League_for_Socialist_Action_(Canada)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -61755,7 +61794,8 @@
       "International affiliation: International Left Opposition."
     ],
     "leader": "Maurice Spector",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "youthWing": "Young Socialists / Ligue des Jeunes Socialistes"
   },
   {
     "id": "ca-manitoba-first",
@@ -85104,7 +85144,8 @@
     "qid": "Q2881637",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Liberal_Party_of_Cuba",
-      "https://es.wikipedia.org/wiki/Partido_Liberal_de_Cuba"
+      "https://es.wikipedia.org/wiki/Partido_Liberal_de_Cuba",
+      "https://ca.wikipedia.org/wiki/Partit_Liberal_de_Cuba"
     ],
     "sources": [
       {
@@ -88107,6 +88148,11 @@
         "label": "Komunistická strana Československa (leninovci) · Wikipedia infobox",
         "url": "https://cs.wikipedia.org/w/index.php?oldid=26435510",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Czechoslovakia_(Opposition)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "relatedTerritories": [
@@ -88119,7 +88165,8 @@
     "founders": [
       "Alois Muna"
     ],
-    "abbreviation": "KSČ"
+    "abbreviation": "KSČ",
+    "publication": "Komunista, Obrana Svobody, Arbeiterpolitik, Reichenberger Vorwärts"
   },
   {
     "id": "cz-csak",
@@ -88630,7 +88677,8 @@
     "qid": "Q1202282",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/German_Christian_Social_People's_Party",
-      "https://cs.wikipedia.org/wiki/N%C4%9Bmeck%C3%A1_k%C5%99es%C5%A5ansko_soci%C3%A1ln%C3%AD_strana_lidov%C3%A1"
+      "https://cs.wikipedia.org/wiki/N%C4%9Bmeck%C3%A1_k%C5%99es%C5%A5ansko_soci%C3%A1ln%C3%AD_strana_lidov%C3%A1",
+      "https://es.wikipedia.org/wiki/Partido_Popular_Socialcristiano_Alem%C3%A1n"
     ],
     "sources": [
       {
@@ -88652,6 +88700,11 @@
         "label": "Wikipedia (nl, CC BY-SA 4.0) · headquarters",
         "url": "https://nl.wikipedia.org/w/index.php?oldid=70741962",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/German_Christian_Social_People's_Party",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "relatedTerritories": [
@@ -88700,7 +88753,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390791249",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "publication": "Deutsche Presse"
   },
   {
     "id": "cz-ddfp",
@@ -89803,6 +89857,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6189815?oldid=1948969057",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jewish_Economic_Party",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "relatedTerritories": [
@@ -89822,7 +89881,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1298491690",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "mergerOf": "Jewish Conservative Party"
   },
   {
     "id": "cz-jewish-party",
@@ -92054,6 +92114,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7551526?oldid=2171626516",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Association",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "relatedTerritories": [
@@ -92061,7 +92126,8 @@
     ],
     "historicalEvents": [
       "International affiliation: Labour and Socialist International."
-    ]
+    ],
+    "publication": "Socialista"
   },
   {
     "id": "cz-socialist-party-of-the-czechoslovak-working",
@@ -94354,7 +94420,8 @@
     "qid": "Q302884",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Bavarian_People's_Party",
-      "https://de.wikipedia.org/wiki/Bayerische_Volkspartei"
+      "https://de.wikipedia.org/wiki/Bayerische_Volkspartei",
+      "https://es.wikipedia.org/wiki/Partido_Popular_B%C3%A1varo"
     ],
     "sources": [
       {
@@ -94371,6 +94438,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
         "url": "https://es.wikipedia.org/w/index.php?oldid=173155544",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q302884?oldid=2588848710",
+        "label": "Wikidata · language editions checked against article item IDs",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -101610,7 +101682,8 @@
     "qid": "Q617603",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Workers'_Party_of_Germany",
-      "https://de.wikipedia.org/wiki/Kommunistische_Arbeiterpartei_Deutschlands"
+      "https://de.wikipedia.org/wiki/Kommunistische_Arbeiterpartei_Deutschlands",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_Obrero_de_Alemania"
     ],
     "sources": [
       {
@@ -101622,12 +101695,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q617603?oldid=2544578081",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Workers'_Party_of_Germany",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "Merged into Communist Workers' Union of Germany in 1933.",
       "International affiliation: Communist Workers' International."
-    ]
+    ],
+    "publication": "Kommunistische Arbeiter-Zeitung"
   },
   {
     "id": "de-kbw",
@@ -101804,7 +101883,8 @@
     "qid": "Q487129",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Germany_(Opposition)",
-      "https://de.wikipedia.org/wiki/Kommunistische_Partei-Opposition"
+      "https://de.wikipedia.org/wiki/Kommunistische_Partei-Opposition",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_Alemania_(Oposici%C3%B3n)"
     ],
     "sources": [
       {
@@ -101816,11 +101896,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q487129?oldid=2510687834",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Germany_(Opposition)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "International affiliation: International Communist Opposition."
-    ]
+    ],
+    "publication": "Gegen den Strom",
+    "youthWing": "Young Communist League of Germany (Opposition)"
   },
   {
     "id": "de-kreuzberg-patriotic-democrats-realistic",
@@ -105005,7 +105092,9 @@
     "qid": "Q565429",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Social_Democratic_Workers'_Party_of_Germany",
-      "https://de.wikipedia.org/wiki/Sozialdemokratische_Arbeiterpartei_(Deutschland)"
+      "https://de.wikipedia.org/wiki/Sozialdemokratische_Arbeiterpartei_(Deutschland)",
+      "https://fr.wikipedia.org/wiki/Parti_ouvrier_social-d%C3%A9mocrate_(Allemagne)",
+      "https://es.wikipedia.org/wiki/Partido_Socialdem%C3%B3crata_Obrero_de_Alemania"
     ],
     "sources": [
       {
@@ -105017,12 +105106,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q565429?oldid=2582184597",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Workers'_Party_of_Germany",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "Merged into Social Democratic Party of Germany in 1875."
     ],
-    "leader": "August Bebel"
+    "leader": "August Bebel",
+    "publication": "Demokratisches Wochenblatt · Der Volksstaat"
   },
   {
     "id": "de-sew",
@@ -112221,7 +112316,8 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391482502",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "do-red-party",
@@ -116969,6 +117065,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391604451",
         "label": "English Wikipedia contributors · 1931 Chamber of Deputies · Khatib results table (CC BY-SA 4.0)",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ittihad_Party",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "distinctOrganization": true,
@@ -117017,7 +117118,8 @@
         "checkedAt": "2026-12-26"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "publication": "Al-Ittihad · Al-Shab al-Masri"
   },
   {
     "id": "eg-jewish-anti-zionist-league",
@@ -122819,7 +122921,10 @@
     "qid": "Q522505",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Workers'_and_Peasants'_Bloc",
-      "https://es.wikipedia.org/wiki/Bloque_Obrero_y_Campesino"
+      "https://es.wikipedia.org/wiki/Bloque_Obrero_y_Campesino",
+      "https://ca.wikipedia.org/wiki/Bloc_Obrer_i_Camperol",
+      "https://fr.wikipedia.org/wiki/Bloc_ouvrier_et_paysan",
+      "https://it.wikipedia.org/wiki/Blocco_Operaio_e_Contadino"
     ],
     "sources": [
       {
@@ -122841,6 +122946,11 @@
         "label": "Wikipedia contributors · 1933 Spanish general election (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391304671",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Workers'_and_Peasants'_Bloc",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -122863,7 +122973,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392675291",
         "checkedAt": "2026-12-26"
       }
-    ]
+    ],
+    "mergerOf": "Catalan-Balearic Communist Federation (FCCB) · Catalan Communist Party (PCC)"
   },
   {
     "id": "es-canarian-assembly",
@@ -140023,7 +140134,11 @@
     "qid": "Q3326660",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People's_Socialist_Party_(Spain)",
-      "https://es.wikipedia.org/wiki/Partido_Socialista_Popular_(Espa%C3%B1a)"
+      "https://es.wikipedia.org/wiki/Partido_Socialista_Popular_(Espa%C3%B1a)",
+      "https://ca.wikipedia.org/wiki/Partido_Socialista_Popular",
+      "https://gl.wikipedia.org/wiki/Partido_Socialista_Popular_(Espa%C3%B1a)",
+      "https://ast.wikipedia.org/wiki/Part%C3%ADu_Socialista_Popular",
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_populaire_(Espagne)"
     ],
     "sources": [
       {
@@ -140387,6 +140502,11 @@
         "label": "Wikipedia contributors · 1983 Valencian regional election · Workers' Socialist Party (PST) (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392876390",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Workers'_Socialist_Party_(Spain)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -140672,7 +140792,9 @@
     "historicalEvents": [
       "Merged into Workers' Revolutionary Party in 1993."
     ],
-    "leader": "Enrique del Olmo"
+    "leader": "Enrique del Olmo",
+    "publication": "La Verdad Socialista",
+    "mergerOf": "Socialist Revolutionary League and a sector of the LCR"
   },
   {
     "id": "es-ptc",
@@ -147176,7 +147298,10 @@
     "qid": "Q1628434",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/People's_Party_of_Finland_(1951)",
-      "https://fi.wikipedia.org/wiki/Suomen_Kansanpuolue"
+      "https://fi.wikipedia.org/wiki/Suomen_Kansanpuolue",
+      "https://sv.wikipedia.org/wiki/Finska_folkpartiet",
+      "https://fr.wikipedia.org/wiki/Parti_populaire_de_Finlande",
+      "https://es.wikipedia.org/wiki/Partido_Popular_de_Finlandia"
     ],
     "sources": [
       {
@@ -147193,6 +147318,11 @@
         "label": "Wikipedia (fi, CC BY-SA 4.0) · founded, position",
         "url": "https://fi.wikipedia.org/w/index.php?oldid=23531773",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/People's_Party_of_Finland_(1951)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -147235,7 +147365,8 @@
     "historicalEvents": [
       "Merged into Liberals in 1965."
     ],
-    "position": "centre-right"
+    "position": "centre-right",
+    "youthWing": "Liberaalinen Nuorisoliitto"
   },
   {
     "id": "fi-ksj",
@@ -147542,7 +147673,9 @@
     "qid": "Q1191102",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/National_Progressive_Party_(Finland)",
-      "https://fi.wikipedia.org/wiki/Kansallinen_Edistyspuolue"
+      "https://fi.wikipedia.org/wiki/Kansallinen_Edistyspuolue",
+      "https://sv.wikipedia.org/wiki/Framstegspartiet_(Finland)",
+      "https://es.wikipedia.org/wiki/Partido_Progresista_Nacional_(Finlandia)"
     ],
     "sources": [
       {
@@ -155961,7 +156094,8 @@
     "qid": "Q2697626",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Popular_Democratic_Party_(France)",
-      "https://fr.wikipedia.org/wiki/Parti_d%C3%A9mocrate_populaire_(France)"
+      "https://fr.wikipedia.org/wiki/Parti_d%C3%A9mocrate_populaire_(France)",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A_(%D9%81%D8%B1%D9%86%D8%B3%D8%A7)"
     ],
     "sources": [
       {
@@ -156902,7 +157036,9 @@
     "qid": "Q534291",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Proletarian_Unity_Party_(France)",
-      "https://fr.wikipedia.org/wiki/Parti_d'unit%C3%A9_prol%C3%A9tarienne"
+      "https://fr.wikipedia.org/wiki/Parti_d'unit%C3%A9_prol%C3%A9tarienne",
+      "https://es.wikipedia.org/wiki/Partido_de_Unidad_Proletaria",
+      "https://it.wikipedia.org/wiki/Partito_di_Unit%C3%A0_Proletaria_(Francia)"
     ],
     "sources": [
       {
@@ -156914,6 +157050,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q534291?oldid=2518307112",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Proletarian_Unity_Party_(France)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -156932,7 +157073,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1317847501",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "mergerOf": "POP · US-C"
   },
   {
     "id": "fr-rd",
@@ -158422,7 +158564,8 @@
     "qid": "Q2164587",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Democratic_and_Socialist_Union_of_the_Resistance",
-      "https://fr.wikipedia.org/wiki/Union_d%C3%A9mocratique_et_socialiste_de_la_R%C3%A9sistance"
+      "https://fr.wikipedia.org/wiki/Union_d%C3%A9mocratique_et_socialiste_de_la_R%C3%A9sistance",
+      "https://it.wikipedia.org/wiki/Unione_Democratica_e_Socialista_della_Resistenza"
     ],
     "sources": [
       {
@@ -167983,8 +168126,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q17012087?oldid=2548848369",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Socialist_Movement_(UK,_1962)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "studentWing": "National Student Front"
   },
   {
     "id": "gb-nupa",
@@ -169024,9 +169173,16 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q4391772?oldid=2453989686",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Communist_Party_(UK,_1944)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "reportedMembership": "300-500 (1946)",
+    "mergerOf": "Workers' International League · Revolutionary Socialist League"
   },
   {
     "id": "gb-revolutionary-socialist-party",
@@ -169080,12 +169236,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7318856?oldid=2130517581",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Socialist_Party_(UK)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "Merged into Revolutionary Socialist League in 1938.",
       "International affiliation: International Revolutionary Marxist Centre."
-    ]
+    ],
+    "publication": "The Proletariat"
   },
   {
     "id": "gb-revolutionary-workers-party",
@@ -169132,8 +169294,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7318892?oldid=1384950046",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Revolutionary_Workers'_Party_(Trotskyist)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "publication": "Red Flag"
   },
   {
     "id": "gb-rise-scotland-s-left-alliance",
@@ -174518,7 +174686,8 @@
     ],
     "qid": "Q8034744",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Workers'_Socialist_Federation"
+      "https://en.wikipedia.org/wiki/Workers'_Socialist_Federation",
+      "https://es.wikipedia.org/wiki/Workers%27_Socialist_Federation"
     ],
     "sources": [
       {
@@ -174530,11 +174699,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q8034744?oldid=2549853893",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Workers'_Socialist_Federation",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "International affiliation: Communist Workers' International."
-    ]
+    ],
+    "publication": "Workers' Dreadnought"
   },
   {
     "id": "gb-world-socialist-party",
@@ -174581,8 +174756,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q18159627?oldid=2472529919",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/World_Socialist_Party_(Ireland)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "publication": "Socialist View"
   },
   {
     "id": "gb-wppe",
@@ -177865,7 +178046,9 @@
     "qid": "Q2700617",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Georgia",
-      "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%A1%E1%83%9D%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A-%E1%83%93%E1%83%94%E1%83%9B%E1%83%9D%E1%83%99%E1%83%A0%E1%83%90%E1%83%A2%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%90%E1%83%A0%E1%83%A2%E1%83%98%E1%83%90"
+      "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%A1%E1%83%9D%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A-%E1%83%93%E1%83%94%E1%83%9B%E1%83%9D%E1%83%99%E1%83%A0%E1%83%90%E1%83%A2%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%90%E1%83%A0%E1%83%A2%E1%83%98%E1%83%90",
+      "https://fr.wikipedia.org/wiki/Parti_ouvrier_social-d%C3%A9mocrate_g%C3%A9orgien",
+      "https://es.wikipedia.org/wiki/Partido_Socialdem%C3%B3crata_de_Georgia"
     ],
     "sources": [
       {
@@ -177877,6 +178060,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2700617?oldid=2555343878",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Georgia",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -177888,7 +178076,8 @@
       "Silibistro Jibladze",
       "Egnate Ninoshvili",
       "Noe Zhordania"
-    ]
+    ],
+    "publication": "Ertoba"
   },
   {
     "id": "ge-social-democratic-party-of-south-ossetia",
@@ -181518,7 +181707,8 @@
     ],
     "qid": "Q7307404",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Reform_Party_(Gibraltar)"
+      "https://en.wikipedia.org/wiki/Reform_Party_(Gibraltar)",
+      "https://no.wikipedia.org/wiki/Gibraltar_Reform_Party"
     ],
     "sources": [
       {
@@ -181543,7 +181733,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1388971922",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "website": "https://web.archive.org/web/20070906165112/http://www.gibnet.gi/~emery/",
+    "websiteEvidence": "Archived website listed by Wikidata"
   },
   {
     "id": "gl-cooperation-party",
@@ -205146,6 +205338,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q25303183?oldid=2572314649",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Green_Alternative_(Hungary)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -205167,7 +205364,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389022053",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "publication": "Zöld Alternatíva"
   },
   {
     "id": "hu-zb",
@@ -256446,7 +256644,8 @@
     "qid": "Q11698121",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Unitary_Socialist_Party_(Italy,_1949)",
-      "https://it.wikipedia.org/wiki/Partito_Socialista_Unitario_(1949)"
+      "https://it.wikipedia.org/wiki/Partito_Socialista_Unitario_(1949)",
+      "https://es.wikipedia.org/wiki/Partido_Socialista_Unitario_(1949)"
     ],
     "sources": [
       {
@@ -256463,13 +256662,19 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · color",
         "url": "https://es.wikipedia.org/w/index.php?oldid=166331240",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unitary_Socialist_Party_(Italy,_1949)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "distinctOrganization": true,
     "historicalEvents": [
       "Merged into Socialist Party in 1951."
     ],
-    "color": "#F34723"
+    "color": "#F34723",
+    "mergerOf": "Right-wing of the PSI · Part of Union of Socialists · Left-wing of the PSLI"
   },
   {
     "id": "it-unite-the-left",
@@ -257432,7 +257637,9 @@
     "qid": "Q941434",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Valdostan_Renewal",
-      "https://it.wikipedia.org/wiki/Renouveau_Vald%C3%B4tain"
+      "https://it.wikipedia.org/wiki/Renouveau_Vald%C3%B4tain",
+      "https://fr.wikipedia.org/wiki/Renouveau_vald%C3%B4tain",
+      "https://es.wikipedia.org/wiki/Renovaci%C3%B3n_Valdostana"
     ],
     "sources": [
       {
@@ -257444,11 +257651,17 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q941434?oldid=2580905464",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Valdostan_Renewal",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "Merged into Autonomy Liberty Participation Ecology in 2010."
-    ]
+    ],
+    "publication": "Renouveau Valdôtain"
   },
   {
     "id": "it-vdav",
@@ -269032,7 +269245,8 @@
     "qid": "Q495459",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Korea",
-      "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EA%B3%B5%EC%82%B0%EB%8B%B9"
+      "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EA%B3%B5%EC%82%B0%EB%8B%B9",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_Corea"
     ],
     "sources": [
       {
@@ -274055,12 +274269,18 @@
         "label": "Wikipedia (ko, CC BY-SA 4.0) · headquarters",
         "url": "https://ko.wikipedia.org/w/index.php?oldid=39532039",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/United_Socialist_Party_of_Korea",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "headquarters": [
       "Seoul"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "publication": "Minjok Ilbo"
   },
   {
     "id": "kr-workers-party-of-south-korea",
@@ -277487,9 +277707,15 @@
         "label": "Wikidata · identifier (CC0) · organizationType",
         "url": "https://www.wikidata.org/wiki/Q6487164?oldid=2469027045",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lanka_Sama_Samaja_Party_(Revolutionary)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "publication": "Fight, Samasamajist"
   },
   {
     "id": "lk-left-liberation-front",
@@ -281078,7 +281304,8 @@
     "qid": "Q3079974",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Republican_League_(Lithuania)",
-      "https://lt.wikipedia.org/wiki/Respublikon%C5%B3_lyga"
+      "https://lt.wikipedia.org/wiki/Respublikon%C5%B3_lyga",
+      "https://fr.wikipedia.org/wiki/Parti_populaire_des_Polonais_de_Lituanie"
     ],
     "sources": [
       {
@@ -283116,12 +283343,18 @@
         "label": "Wikipedia (lv, CC BY-SA 4.0) · founders",
         "url": "https://lv.wikipedia.org/w/index.php?oldid=4544626",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Workers_and_Peasants_Party_of_Latvia",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "founders": [
       "Klāvs Lorencs",
       "Ansis Buševics"
-    ]
+    ],
+    "youthWing": "Workers' Youth League of Latvia"
   },
   {
     "id": "lv-lt",
@@ -315721,7 +315954,10 @@
     "qid": "Q2673126",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Roman_Catholic_State_Party",
-      "https://nl.wikipedia.org/wiki/Roomsch-Katholieke_Staatspartij"
+      "https://nl.wikipedia.org/wiki/Roomsch-Katholieke_Staatspartij",
+      "https://fy.wikipedia.org/wiki/RKSP",
+      "https://fr.wikipedia.org/wiki/Roomsch-Katholieke_Staatspartij",
+      "https://it.wikipedia.org/wiki/Partito_Romano-Cattolico_di_Stato"
     ],
     "sources": [
       {
@@ -315733,6 +315969,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2673126?oldid=2569983865",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2673126?oldid=2587397829",
+        "label": "Wikidata · language editions checked against article item IDs",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -319602,7 +319843,9 @@
     "qid": "Q6515662",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Social_Democratic_Labour_Party_of_Norway",
-      "https://no.wikipedia.org/wiki/Norges_Socialdemokratiske_Arbeiderparti"
+      "https://no.wikipedia.org/wiki/Norges_Socialdemokratiske_Arbeiderparti",
+      "https://nn.wikipedia.org/wiki/Norges_Socialdemokratiske_Arbeiderparti",
+      "https://fr.wikipedia.org/wiki/Parti_travailliste_social-d%C3%A9mocrate_de_Norv%C3%A8ge"
     ],
     "sources": [
       {
@@ -342888,11 +343131,19 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q5551248?oldid=2510696284",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/German_Socialist_Labour_Party_of_Poland",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "International affiliation: Labour and Socialist International."
-    ]
+    ],
+    "publication": "Kattowitzer Volkswille, Lodzer Volkszeitung",
+    "youthWing": "German Labour Youth in Poland (Deutsche Arbeiterjugend in Polen)",
+    "mergerOf": "German Social Democratic Party · German Labour Party of Poland"
   },
   {
     "id": "pl-falanga",
@@ -347539,6 +347790,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q2305302?oldid=2320331938",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_the_Free_City_of_Danzig",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -347600,7 +347856,9 @@
     "historicalEvents": [
       "Banned in 1936.",
       "International affiliation: Labour and Socialist International."
-    ]
+    ],
+    "publication": "Danziger Volksstimme",
+    "youthWing": "Arbeiterjugend"
   },
   {
     "id": "pl-spr",
@@ -356585,7 +356843,8 @@
     "qid": "Q18390996",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Romanian_Social_Democratic_Party_(1927%E2%80%931948)",
-      "https://ro.wikipedia.org/wiki/Partidul_Social_Democrat_Rom%C3%A2n_(1927-1948)"
+      "https://ro.wikipedia.org/wiki/Partidul_Social_Democrat_Rom%C3%A2n_(1927-1948)",
+      "https://it.wikipedia.org/wiki/Partito_Social_Democratico_Romeno_(storico)"
     ],
     "sources": [
       {
@@ -360091,6 +360350,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7551718?oldid=2548176337",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Party_of_Yugoslavia",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "relatedTerritories": [
@@ -360103,7 +360367,10 @@
     ],
     "historicalEvents": [
       "International affiliation: Labour and Socialist International."
-    ]
+    ],
+    "publication": "Radničke novine",
+    "youthWing": "Socialist Youth League of Yugoslavia (1921)",
+    "mergerOf": "Socialist Workers Party of Yugoslavia · Yugoslav Social-Democratic Party · Social Democratic Party of Yugoslavia"
   },
   {
     "id": "rs-socialist-people-s-party",
@@ -361455,7 +361722,8 @@
     ],
     "qid": "Q3267919",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Civil_United_Green_Alternative"
+      "https://en.wikipedia.org/wiki/Civil_United_Green_Alternative",
+      "https://cs.wikipedia.org/wiki/Zelen%C3%A1_alternativa"
     ],
     "sources": [
       {
@@ -364055,7 +364323,8 @@
     "qid": "Q919883",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Left_Socialist-Revolutionaries",
-      "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%BB%D0%B5%D0%B2%D1%8B%D1%85_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2-%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D0%BE%D0%B2"
+      "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%BB%D0%B5%D0%B2%D1%8B%D1%85_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2-%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D0%BE%D0%B2",
+      "https://es.wikipedia.org/wiki/Partido_Socialrrevolucionario_de_Izquierda"
     ],
     "sources": [
       {
@@ -367831,6 +368100,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q7382128?oldid=2455826697",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Russian_Social_Democratic_Labour_Party_(Mensheviks)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -367847,7 +368121,8 @@
     "historicalEvents": [
       "International affiliation: International Working Union of Socialist Parties, Labour and Socialist International."
     ],
-    "leader": "Fyodor Dan"
+    "leader": "Fyodor Dan",
+    "publication": "Socialist Courier · Рабочая газета (Workers' Gazette)"
   },
   {
     "id": "ru-russian-social-democratic-labour-party-1917",
@@ -369825,12 +370100,18 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q16876176?oldid=2578073627",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Workers_Group_of_the_Russian_Communist_Party",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
       "International affiliation: Communist Workers' International.",
       "National affiliation: Communist Party of the Soviet Union."
-    ]
+    ],
+    "publication": "The Workers' Way to Power"
   },
   {
     "id": "ru-workers-opposition",
@@ -376310,7 +376591,8 @@
     "qid": "Q1276547",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Slovene_People's_Party_(historical)",
-      "https://sl.wikipedia.org/wiki/Slovenska_ljudska_stranka_(zgodovinska)"
+      "https://sl.wikipedia.org/wiki/Slovenska_ljudska_stranka_(zgodovinska)",
+      "https://es.wikipedia.org/wiki/Partido_Popular_Esloveno"
     ],
     "sources": [
       {
@@ -377509,6 +377791,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q285694?oldid=2517462174",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hungarian-German_Social_Democratic_Party",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -377527,7 +377814,8 @@
     "historicalEvents": [
       "Merged into Czechoslovak Social Democratic Workers Party in 1927.",
       "International affiliation: Labour and Socialist International."
-    ]
+    ],
+    "publication": "Volksstimme, Népszava"
   },
   {
     "id": "sk-initiative-of-minorities",
@@ -389989,6 +390277,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1232615?oldid=2582137604",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socialist_Destourian_Party",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "results": [
@@ -390033,7 +390326,8 @@
       }
     ],
     "distinctOrganization": true,
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "publication": "L'Action Tunisienne"
   },
   {
     "id": "tn-tunisian-communist-party",
@@ -390119,7 +390413,8 @@
     ],
     "headquarters": [
       "Tunis"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "tn-union-for-tunisia",
@@ -416552,7 +416847,8 @@
     "qid": "Q973179",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Islamic_Movement_of_Uzbekistan",
-      "https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_islomiy_harakati"
+      "https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_islomiy_harakati",
+      "https://es.wikipedia.org/wiki/Movimiento_Isl%C3%A1mico_de_Uzbekist%C3%A1n"
     ],
     "sources": [
       {
@@ -416564,6 +416860,11 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q973179?oldid=2552780441",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Islamic_Movement_of_Uzbekistan",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -416573,7 +416874,10 @@
       "Tohir Yuldashev",
       "Juma Namangani"
     ],
-    "leader": "Usman Ghazi"
+    "leader": "Usman Ghazi",
+    "headquarters": [
+      "Afghanistan (until 2023)"
+    ]
   },
   {
     "id": "uz-odp",
@@ -421212,7 +421516,9 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Socialist_Party_of_Vietnam",
       "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A3ng_X%C3%A3_h%E1%BB%99i_Vi%E1%BB%87t_Nam",
-      "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%92%D1%8C%D0%B5%D1%82%D0%BD%D0%B0%D0%BC%D0%B0"
+      "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%92%D1%8C%D0%B5%D1%82%D0%BD%D0%B0%D0%BC%D0%B0",
+      "https://es.wikipedia.org/wiki/Partido_Socialista_de_Vietnam",
+      "https://it.wikipedia.org/wiki/Partito_Socialista_del_Vietnam"
     ],
     "sources": [
       {
@@ -422682,7 +422988,8 @@
     "qid": "Q7139007",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Parliamentary_Party_of_Kosovo",
-      "https://sq.wikipedia.org/wiki/Partia_Parlamentare_e_Kosov%C3%ABs"
+      "https://sq.wikipedia.org/wiki/Partia_Parlamentare_e_Kosov%C3%ABs",
+      "https://es.wikipedia.org/wiki/Partido_Parlamentario_de_Kosovo"
     ],
     "sources": [
       {
@@ -440346,6 +440653,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389038597",
         "label": "Communist Party of Ireland (1933) · English Wikipedia infobox (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q131106692",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "founded": "1933-06",
@@ -440355,7 +440667,10 @@
     ],
     "predecessors": [
       "Revolutionary Workers' Groups"
-    ]
+    ],
+    "qid": "Q131106692",
+    "publication": "The Irish Workers' Voice",
+    "successor": "Communist Party of Northern Ireland"
   },
   {
     "id": "ie-repeal-association",

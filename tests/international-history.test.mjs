@@ -334,3 +334,17 @@ test('directory profiles resolve to existing records and offline artwork with pr
   assert.ok(organizations.find(row => row.id === 'imcwp').logo);
   assert.ok(affiliates.filter(row => row.internationalId === 'lymec').every(row => row.logo));
 });
+
+test('international research distinguishes namesakes, predecessors and dissolved parties', () => {
+  const other = (internationalId, id) => affiliates.find(row => row.internationalId === internationalId && row.id === id);
+  const jordan = other('widf', 'register-org-2542');
+  assert.equal(new URL(jordan.website).hostname, 'awo.org.jo');
+  assert.equal(jordan.founded, '1970');
+  const university = other('ilps', 'register-org-1685');
+  assert.equal(new URL(university.website).hostname, 'uasd.edu.do');
+  assert.equal(university.founded, '1538');
+  assert.notEqual(other('kim', 'register-org-2081').founded, '1962');
+  assert.notEqual(catalog.lookup('br-org-894').qid, 'Q106543547');
+  assert.equal(catalog.lookup('th-comm').status, 'defunct');
+  for (const id of ['th-comm', 'ma-mgp', 'ar-org-1338']) assert.equal(artworkGap(catalog.lookup(id)), undefined, id);
+});

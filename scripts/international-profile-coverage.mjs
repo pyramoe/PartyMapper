@@ -9,16 +9,26 @@ const { organizations, affiliates, links } = internationalDirectory(parties.valu
 const linked = [...new Set(links.map(link => parties.get(link.party)))];
 
 function audit(rows, fields, key = row => row.id) {
-  const gaps = {}, totals = {};
+  const gaps = {}, totals = {}, missingArtwork = [];
   for (const row of rows) {
     const missing = fields.filter(field => !String(row[field] ?? '').trim());
     if (!row.url && !row.sources?.some(source => /^https?:\/\//i.test(source.url ?? source))) missing.push('sourceLink');
     const artwork = artworkGap(row);
-    if (artwork) missing.push(artwork);
+    if (artwork) {
+      missing.push(artwork);
+      if (process.argv.includes('--artwork')) missingArtwork.push({
+        id: key(row), name: row.englishName || row.name || row.nativeName, country: row.country,
+        status: row.status, international: row.international, period: row.period, missing,
+      });
+    }
     if (missing.length) gaps[key(row)] = missing;
     for (const field of missing) totals[field] = (totals[field] ?? 0) + 1;
   }
   if (totals.brokenLogo || totals.unexpectedLogoPath) process.exitCode = 1;
+  if (process.argv.includes('--artwork')) {
+    // Prioritize active parties without losing former or unverified records.
+    return missingArtwork.sort((a, b) => Number(b.status === 'active') - Number(a.status === 'active'));
+  }
   return { records: rows.length, complete: rows.length - Object.keys(gaps).length, totals, gaps };
 }
 

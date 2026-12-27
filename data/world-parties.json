@@ -10130,7 +10130,8 @@
     "europeanAffiliations": [
       "PPEU / European Pirate Party"
     ],
-    "notes": "Observer member of the European Pirate Party (PPEU) since 2015."
+    "notes": "Observer member of the European Pirate Party (PPEU) since 2015.",
+    "organizationType": "political party"
   },
   {
     "id": "jp-saisei",
@@ -25621,7 +25622,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
-    "quality": "curated"
+    "quality": "curated",
+    "organizationType": "political party"
   },
   {
     "id": "pe-pirata",
@@ -56699,7 +56701,8 @@
     "qid": "Q1096175",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Vanuatu_Republican_Party",
-      "https://fr.wikipedia.org/wiki/Parti_r%C3%A9publicain_de_Vanuatu"
+      "https://fr.wikipedia.org/wiki/Parti_r%C3%A9publicain_de_Vanuatu",
+      "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%92%D0%B0%D0%BD%D1%83%D0%B0%D1%82%D1%83"
     ],
     "parliamentaryRepresentation": [],
     "sources": [
@@ -56734,7 +56737,8 @@
     "founders": [
       "Maxime Carlot Korman"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "splitFrom": "Union of Moderate Parties"
   },
   {
     "id": "vu-vpp",
@@ -65391,7 +65395,8 @@
     "qid": "Q20982223",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Union_for_the_Development_of_the_Comoros",
-      "https://de.wikipedia.org/wiki/Union_pour_le_d%C3%A9veloppement_des_Comores"
+      "https://de.wikipedia.org/wiki/Union_pour_le_d%C3%A9veloppement_des_Comores",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9_%D8%AC%D8%B2%D8%B1_%D8%A7%D9%84%D9%82%D9%85%D8%B1"
     ],
     "parliamentaryRepresentation": [],
     "results": [],
@@ -77931,8 +77936,8 @@
     "abbreviation": "COMM",
     "aliases": [],
     "formerNames": [],
-    "founded": "2018",
-    "status": "active",
+    "founded": "2018-03-02",
+    "status": "defunct",
     "position": "left",
     "ideologies": [
       "Social democracy",
@@ -77949,8 +77954,37 @@
       {
         "label": "2026 Thai general election",
         "url": "https://en.wikipedia.org/wiki/2026_Thai_general_election"
+      },
+      {
+        "url": "https://www.matichon.co.th/politics/news_4824707",
+        "label": "Matichon · Election Commission notice effective on publication in the Royal Gazette, 2 October 2024",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.ect.go.th/ect_th/th/db_119_ect_th_cms_1/6849",
+        "label": "Election Commission of Thailand · final accounts of three dissolved parties",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Commoners%27_Party_%28Thailand%29",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "dissolved": "2024-10-02",
+    "verifiedAt": "2026-12-27",
+    "notes": "The Election Commission reported completion of liquidation by 8 May 2025.",
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Commoners%27_Party_%28Thailand%29"
+    ],
+    "headquarters": [
+      "Bangkok"
+    ],
+    "founders": [
+      "Kittichai Ngamchaipisit",
+      "Por Gun Tee"
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "za-anc",
@@ -91313,7 +91347,8 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Yemen"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "ye-yrfp",
@@ -109419,7 +109454,8 @@
     "qid": "Q5603004",
     "website": "https://iraqigreens.net/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Green_Party_of_Iraq"
+      "https://en.wikipedia.org/wiki/Green_Party_of_Iraq",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%AE%D8%B6%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A"
     ],
     "governmentRole": "extraparliamentary",
     "parliamentaryRepresentation": [],
@@ -109432,8 +109468,14 @@
       {
         "label": "English Wikipedia (CC BY-SA 4.0) · website",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388989294"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5603004?oldid=2006742950",
+        "label": "Wikidata · language editions checked against article item IDs",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "iq-risaliyun",
@@ -119123,7 +119165,8 @@
     "headquarters": [
       "Giza"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "slogan": "\"Freedom, Justice, Responsibility\""
   },
   {
     "id": "eg-ahrar",
@@ -130170,6 +130213,11 @@
         "label": "Коммунистическая партия Кыргызстана · Wikipedia infobox",
         "url": "https://ru.wikipedia.org/w/index.php?oldid=153402425",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://reestr.kg/companies/01309199910097",
+        "label": "Kyrgyz organization register · active legal registration and party chair",
+        "checkedAt": "2026-12-27"
       }
     ],
     "leader": "Klara Ajybekova (secretary)",
@@ -130183,7 +130231,8 @@
     "founders": [
       "Klara Ajibekova"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "kg-el-umutu",
@@ -133654,7 +133703,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-09",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "ma-pedd",
@@ -145060,7 +145110,8 @@
     "status": "active",
     "verifiedAt": "2026-12-09",
     "quality": "verified",
-    "notes": "SI · observer party."
+    "notes": "SI · observer party.",
+    "organizationType": "political party"
   },
   {
     "id": "ly-center",
@@ -159162,7 +159213,8 @@
     "parliamentaryRepresentation": [],
     "results": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Islamic_Dawah_Organisation_of_Afghanistan"
+      "https://en.wikipedia.org/wiki/Islamic_Dawah_Organisation_of_Afghanistan",
+      "https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%B8%D9%8A%D9%85_%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86"
     ],
     "qid": "Q840809",
     "country": "AF",
@@ -159187,6 +159239,11 @@
         "label": "Wikipedia (en, CC BY-SA 4.0) · Islamic Dawah Organisation of Afghanistan · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392761891",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q840809?oldid=2585249729",
+        "label": "Wikidata · language editions checked against article item IDs",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "banned",
@@ -165777,7 +165834,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-14",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "np-cpn-biplav",
@@ -172374,6 +172432,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q3366559?oldid=2419828257",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=457655",
+        "label": "Immigration and Refugee Board of Canada · Nepal Family Party research response, 21 November 2018",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -172386,7 +172449,8 @@
       "Kathmandu"
     ],
     "leaderAsOf": "2026-12-01",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founded": "2008"
   },
   {
     "id": "np-khambuwan-rashtriya-morcha-nepal",
@@ -198502,6 +198566,11 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Centrist_Union_of_Senegal",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://unioncs.org/",
+        "label": "UCS-Mbooloo · principles and presidential address, 15 June 2026",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -198510,6 +198579,13 @@
     "internationalAffiliations": [
       "CDI / Centrist Democrat International",
       "IDC.Africa / Centrist Democrat International Africa"
+    ],
+    "website": "https://unioncs.org/",
+    "leader": "Abdoulaye Baldé",
+    "leaderAsOf": "2026-06-15",
+    "organizationType": "political movement",
+    "ideologies": [
+      "Republicanism"
     ]
   },
   {
@@ -206733,7 +206809,8 @@
     "country": "BF",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Ecologist_Party_for_the_Development_of_Burkina"
+      "https://en.wikipedia.org/wiki/Ecologist_Party_for_the_Development_of_Burkina",
+      "https://ca.wikipedia.org/wiki/Partit_Ecologista_pel_Desenvolupament_de_Burkina"
     ],
     "sources": [
       {
@@ -206760,6 +206837,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388987837",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5333272?oldid=1489255625",
+        "label": "Wikidata · language editions checked against article item IDs",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "defunct",
@@ -208881,7 +208963,10 @@
     "country": "SS",
     "regions": [],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/South_Sudan_Liberal_Party"
+      "https://en.wikipedia.org/wiki/South_Sudan_Liberal_Party",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D8%B1%D8%A7%D9%84%D9%8A_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8_%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A",
+      "https://no.wikipedia.org/wiki/Det_liberale_parti_(S%C3%B8r-Sudan)",
+      "https://sr.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B1%D0%B5%D1%80%D0%B0%D0%BB%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%98%D0%B0_%D0%88%D1%83%D0%B6%D0%BD%D0%BE%D0%B3_%D0%A1%D1%83%D0%B4%D0%B0%D0%BD%D0%B0"
     ],
     "sources": [
       {
@@ -214812,7 +214897,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "zm-pep",
@@ -216698,7 +216784,8 @@
     "contextQid": "Q3271432",
     "sourceNotes": [
       "The linked article is a background reference and does not identify this party."
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "ao-pajoca",
@@ -218204,7 +218291,7 @@
     "englishName": "Party for Peace, Democracy and Development",
     "abbreviation": "PDD",
     "color": "#16A34A",
-    "founded": "2003",
+    "founded": "2003-10-04",
     "position": "centre",
     "country": "MZ",
     "regions": [],
@@ -218222,6 +218309,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q1685523?oldid=2171587018",
         "label": "Wikidata (CC0) · organizationType"
+      },
+      {
+        "url": "https://www.kas.de/documents/252038/253252/7_dokument_dok_pdf_4347_2.pdf/f193b838-5a20-d582-4e45-154e3c916405?t=1539674112853&version=1.0#page=34",
+        "label": "Konrad-Adenauer-Stiftung · foundation of PDD on the peace agreement anniversary",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -218232,9 +218324,13 @@
     ],
     "qid": "Q1685523",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Party_for_Peace,_Democracy,_and_Development"
+      "https://en.wikipedia.org/wiki/Party_for_Peace,_Democracy,_and_Development",
+      "https://ca.wikipedia.org/wiki/Partit_per_la_Pau%2C_Democr%C3%A0cia_i_Desenvolupament"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "founders": [
+      "Raúl Domingos"
+    ]
   },
   {
     "id": "mz-pt",
@@ -218844,7 +218940,8 @@
     "regions": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Movement_for_the_Progress_of_Madagascar",
-      "https://de.wikipedia.org/wiki/Mpitolona_ho_an'ny_Fandrosoan'i_Madagasikara"
+      "https://de.wikipedia.org/wiki/Mpitolona_ho_an'ny_Fandrosoan'i_Madagasikara",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%83%D8%A9_%D8%AA%D9%82%D8%AF%D9%85_%D9%85%D8%AF%D8%BA%D8%B4%D9%82%D8%B1"
     ],
     "sources": [
       {
@@ -219074,7 +219171,7 @@
     "englishName": "Madagascar for the Malagasy",
     "abbreviation": "MONIMA",
     "color": "#E11D48",
-    "founded": "1958",
+    "founded": "1958-07",
     "position": "left",
     "ideologies": [
       "Socialism",
@@ -219100,6 +219197,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q6726154?oldid=2473680930",
         "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://midi-madagasikara.mg/monima-monja-roindefo-mobilise-autour-de-lavenir-de-madagascar/",
+        "label": "Midi Madagasikara · MONIMA national presidency, October 2026",
         "checkedAt": "2026-12-27"
       }
     ],
@@ -220396,6 +220498,11 @@
         "label": "PA · participating party",
         "url": "https://progressive-alliance.info/network/parties-and-organisations/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://harnnet.org/about-us/faq",
+        "label": "EPDP · predecessor organizations",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -220403,7 +220510,10 @@
     "quality": "verified",
     "internationalAffiliations": [
       "PA / Progressive Alliance"
-    ]
+    ],
+    "website": "https://harnnet.org/",
+    "mergerOf": "Eritrean People’s Party · Eritrean Democratic Party · Eritrean People’s Movement",
+    "organizationType": "political party"
   },
   {
     "id": "er-eda",
@@ -221117,7 +221227,9 @@
     "regions": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Movement_for_Democratic_Renewal_and_Development",
-      "https://fr.wikipedia.org/wiki/Mouvement_pour_le_renouveau_d%C3%A9mocratique_et_le_d%C3%A9veloppement"
+      "https://fr.wikipedia.org/wiki/Mouvement_pour_le_renouveau_d%C3%A9mocratique_et_le_d%C3%A9veloppement",
+      "https://es.wikipedia.org/wiki/Movimiento_para_la_Renovaci%C3%B3n_Democr%C3%A1tica_y_el_Desarrollo",
+      "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A_%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9"
     ],
     "sources": [
       {
@@ -222031,7 +222143,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "so-slp",
@@ -226140,11 +226253,19 @@
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Nigeria",
         "checkedAt": "2026-12-15"
+      },
+      {
+        "url": "https://www.inecnigeria.org/wp-content/uploads/2024/04/GPN-CONSTITUTION.pdf#page=2",
+        "label": "Independent National Electoral Commission · Green Party of Nigeria constitution, articles 1–4",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "slogan": "GPN!!! Progress!!!",
+    "motto": "Security, Equity and Prosperity",
+    "organizationType": "political party"
   },
   {
     "id": "gh-ndc",
@@ -231665,7 +231786,9 @@
       "Democracy"
     ],
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/United_Democratic_Party_(Tanzania)"
+      "https://en.wikipedia.org/wiki/United_Democratic_Party_(Tanzania)",
+      "https://it.wikipedia.org/wiki/Partito_Democratico_Unito_(Tanzania)",
+      "https://ca.wikipedia.org/wiki/Partit_Democr%C3%A0tic_Unit"
     ],
     "qid": "Q3357902",
     "regions": [],
@@ -232725,7 +232848,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "ug-fil",
@@ -236024,7 +236148,8 @@
     "quality": "verified",
     "internationalAffiliations": [
       "ALN / Africa Liberal Network"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "ug-npp",
@@ -237989,7 +238114,8 @@
     "quality": "verified",
     "internationalAffiliations": [
       "WAP / World Anti-Imperialist Platform"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "cd-ptc",
@@ -242605,7 +242731,8 @@
     "founded": "2009-03-18",
     "position": "centre",
     "ideologies": [
-      "Development"
+      "Development",
+      "Economic liberalism"
     ],
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Parti_de_l%27espoir_pour_le_d%C3%A9veloppement_national"
@@ -242621,6 +242748,11 @@
         "url": "https://www.wikidata.org/wiki/Q123936042?oldid=2033383985",
         "label": "Wikidata (CC0) · P159 · organizationType, founded",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.pedn-espoir.org/",
+        "label": "PEDN · party presidency, centrist orientation and economic liberalism",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -242634,7 +242766,10 @@
     "headquarters": [
       "Conakry"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://www.pedn-espoir.org/",
+    "leader": "Lansana Kouyaté",
+    "leaderAsOf": "2025"
   },
   {
     "id": "gn-pup",
@@ -250193,7 +250328,9 @@
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Gabonese_Progress_Party",
-      "https://fr.wikipedia.org/wiki/Parti_gabonais_du_progr%C3%A8s"
+      "https://fr.wikipedia.org/wiki/Parti_gabonais_du_progr%C3%A8s",
+      "https://es.wikipedia.org/wiki/Partido_Gabon%C3%A9s_del_Progreso",
+      "https://cs.wikipedia.org/wiki/Gabonsk%C3%A1_pokrokov%C3%A1_strana"
     ],
     "regions": [],
     "sources": [
@@ -257316,13 +257453,20 @@
         "url": "https://www.wikidata.org/wiki/Q137641880?oldid=2506020853",
         "label": "Wikidata (CC0) · organization type",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://saharauisporlapaz.org/quienes-somos/",
+        "label": "Movimiento Saharauis por la Paz · organization and objectives",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
     "quality": "verified",
     "notes": "SI · observer party.",
-    "organizationType": "political organization"
+    "organizationType": "political organization",
+    "website": "https://saharauisporlapaz.org/",
+    "leader": "Hach Ahmed"
   },
   {
     "id": "ht-rsd",
@@ -258155,7 +258299,8 @@
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Green_Party_of_Bolivia",
-      "https://es.wikipedia.org/wiki/Partido_Verde_de_Bolivia"
+      "https://es.wikipedia.org/wiki/Partido_Verde_de_Bolivia",
+      "https://fr.wikipedia.org/wiki/Parti_vert_de_Bolivie"
     ],
     "regions": [],
     "sources": [
@@ -259262,7 +259407,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "cd-rec",
@@ -259351,7 +259497,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "gn-peg",
@@ -259476,11 +259623,24 @@
         "label": "AGF · listed member",
         "url": "https://africangreens.org/african-greens-federation-members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "label": "Moroccan government · Parti des Verts Marocains (PVM), created in 2016",
+        "url": "https://maroc.ma/fr/le-maroc/les-partis-politiques-et-syndicats",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Moroccan Greens Party · official site",
+        "url": "https://moroccangreensparty.ma/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "founded": "2016",
+    "website": "https://moroccangreensparty.ma/",
+    "organizationType": "political party"
   },
   {
     "id": "ma-glp",
@@ -259609,7 +259769,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "so-dgps",
@@ -259637,7 +259798,8 @@
     ],
     "status": "active",
     "verifiedAt": "2026-12-15",
-    "quality": "verified"
+    "quality": "verified",
+    "organizationType": "political party"
   },
   {
     "id": "za-saga",
@@ -259922,6 +260084,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cuban_Democratic_Directorate"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5192011",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "logoUrl": "/data/logos/59270a6e66d36125f93484dea5f875f4b967e00eb28cb1615cad7a7639a8b7bb.svg",
@@ -259942,7 +260109,8 @@
     "sourceNotes": [
       "Centrist Democrat International",
       "Wikipedia"
-    ]
+    ],
+    "qid": "Q5192011"
   },
   {
     "id": "cu-pdc-proj",
@@ -260204,6 +260372,11 @@
       {
         "label": "Wikipedia",
         "url": "https://fr.wikipedia.org/wiki/Bloc_des_centristes_Ga%C3%AFnd%C3%A9"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2906737",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "logoUrl": "/data/logos/3b26208b81375d68ae23bab6cfbe225a1ab89e7bbfa569add63c5e6800027f53.svg",
@@ -260223,7 +260396,8 @@
     "sourceNotes": [
       "Centrist Democrat International",
       "Wikipedia"
-    ]
+    ],
+    "qid": "Q2906737"
   },
   {
     "id": "sr-psv",
@@ -260301,6 +260475,11 @@
         "label": "IDU · full member",
         "url": "https://idu.org/members/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q104872186",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "nativeName": "Asamblea de la Resistencia Cubana",
@@ -260321,7 +260500,8 @@
       "International Democracy Union",
       "UPLA",
       "Wikipedia"
-    ]
+    ],
+    "qid": "Q104872186"
   },
   {
     "id": "al-pal",
@@ -262228,6 +262408,11 @@
       {
         "label": "Wikipedia",
         "url": "https://es.wikipedia.org/wiki/Partido_Humanista_de_Bolivia"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6064072",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "logoUrl": "/data/logos/5d9006660b84aefc01007f388c3113c081dd57035073a4fa95900822a1eb3e05.svg",
@@ -262251,7 +262436,8 @@
     "sourceNotes": [
       "International Humanist Party",
       "Wikipedia"
-    ]
+    ],
+    "qid": "Q6064072"
   },
   {
     "id": "br-ph",
@@ -270619,6 +270805,11 @@
         "url": "https://www.wikidata.org/wiki/Q55628576?oldid=1879203950",
         "label": "Wikidata (CC0) · organization type",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Paraguayan_Communist_Party_(independent)",
+        "label": "Wikipedia contributors · article and infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "nativeName": "Partido Comunista Paraguayo (Independiente)",
@@ -270643,7 +270834,8 @@
     "splitFrom": [
       "Paraguayan Communist Party"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "publication": "Unidad Paraguaya"
   },
   {
     "id": "pe-bdp",
@@ -270757,7 +270949,7 @@
     "englishName": "Revolutionary Socialist Party",
     "fullName": "Partido Socialista Revolucionario",
     "abbreviation": "PSR",
-    "founded": "1976",
+    "founded": "1976-11",
     "color": "#C8102E",
     "status": "unverified",
     "governmentRole": "extraparliamentary",
@@ -270770,6 +270962,11 @@
       {
         "label": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Revolutionary_Socialist_Party_(Peru)"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q17086663",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "nativeName": "Partido Socialista Revolucionario",
@@ -270790,6 +270987,12 @@
     "sourceNotes": [
       "ICOR",
       "Wikipedia"
+    ],
+    "organizationType": "political party",
+    "qid": "Q17086663",
+    "publication": "El Socialista",
+    "headquarters": [
+      "Lima"
     ]
   },
   {
@@ -274426,7 +274629,7 @@
     "abbreviation": "Súmate",
     "position": "far-left",
     "color": "#DC2626",
-    "website": "https://fourth.international/en/organisations",
+    "website": "https://www.sumate.pe",
     "internationalAffiliations": [
       "FI / Fourth International"
     ],
@@ -274441,7 +274644,8 @@
       "Fourth International directory"
     ],
     "sources": [],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "websiteEvidence": "Fourth International directory contact"
   },
   {
     "id": "ph-rpm-m",
@@ -274512,7 +274716,7 @@
     "abbreviation": "RFE",
     "position": "far-left",
     "color": "#BE185D",
-    "website": "https://fourth.international/en/organisations",
+    "website": "https://www.facebook.com/RedFemEcos/",
     "internationalAffiliations": [
       "FI / Fourth International"
     ],
@@ -274529,7 +274733,8 @@
       "Fourth International directory"
     ],
     "sources": [],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "websiteEvidence": "Fourth International directory · Facebook page"
   },
   {
     "id": "ar-ds",
@@ -274539,7 +274744,7 @@
     "abbreviation": "DS",
     "position": "far-left",
     "color": "#DC2626",
-    "website": "https://fourth.international/en/organisations",
+    "website": "https://poderpopular.com.ar",
     "internationalAffiliations": [
       "FI / Fourth International"
     ],
@@ -274558,8 +274763,15 @@
     "sourceNotes": [
       "Fourth International directory"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "url": "https://fourth.international/en/organisations",
+        "label": "Fourth International · organizations and contacts",
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "websiteEvidence": "Fourth International directory contact"
   },
   {
     "id": "br-insurgencia",
@@ -277002,7 +277214,8 @@
       "Africa Liberal Network (ALN) membership directory and annual reports"
     ],
     "sources": [],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "organizationType": "political party"
   },
   {
     "id": "cd-psn",
@@ -277100,7 +277313,8 @@
       "Africa Liberal Network (ALN) membership directory and annual reports"
     ],
     "sources": [],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "organizationType": "political party"
   },
   {
     "id": "mw-fdd",
@@ -277220,7 +277434,8 @@
       "Africa Liberal Network (ALN) membership directory and annual reports"
     ],
     "sources": [],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "organizationType": "political party"
   },
   {
     "id": "tg-pt",
@@ -277243,7 +277458,8 @@
       "Africa Liberal Network (ALN) membership directory and annual reports"
     ],
     "sources": [],
-    "governmentRole": "extraparliamentary"
+    "governmentRole": "extraparliamentary",
+    "organizationType": "political party"
   },
   {
     "id": "bg-pbs",
@@ -277260,7 +277476,11 @@
     "color": "#DC2626",
     "website": "http://www.pbs-d.bg/",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Party_of_Bulgarian_Social_Democrats"
+      "https://en.wikipedia.org/wiki/Party_of_Bulgarian_Social_Democrats",
+      "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8",
+      "https://es.wikipedia.org/wiki/Partido_de_los_Socialdem%C3%B3cratas_B%C3%BAlgaros",
+      "https://ca.wikipedia.org/wiki/Partit_dels_Socialdem%C3%B2crates_B%C3%BAlgars",
+      "https://it.wikipedia.org/wiki/Partito_dei_Socialdemocratici_Bulgari"
     ],
     "wikidataId": "Q127790",
     "europeanAffiliations": [
@@ -277454,8 +277674,15 @@
     "sourceNotes": [
       "CIPOML official directory"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "url": "https://revolutionarydemocracy.org/archive/TufailAbbasMemoirs.pdf#page=148",
+        "label": "Tufail Abbas · memoir of the founding meeting and original officers",
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "formationPlace": "Lahore"
   },
   {
     "id": "rs-rsrs",
@@ -282605,7 +282832,7 @@
     ],
     "position": "far-left",
     "color": "#111827",
-    "website": "https://i-f-a.org/members/",
+    "website": "http://anarkio.net/",
     "internationalAffiliations": [
       "IFA / International of Anarchist Federations"
     ],
@@ -282626,8 +282853,15 @@
     "sourceNotes": [
       "International of Anarchist Federations (i-f-a.org/members); 13th Congress Athens (April 2026)"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "url": "https://www.i-f-a.org/members/",
+        "label": "IFA member directory",
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "websiteEvidence": "IFA directory contact"
   },
   {
     "id": "bg-fakb",
@@ -282935,7 +283169,7 @@
     ],
     "position": "far-left",
     "color": "#111827",
-    "website": "https://i-f-a.org/members/",
+    "website": "https://anarkistan.net/",
     "internationalAffiliations": [
       "IFA / International of Anarchist Federations"
     ],
@@ -282961,8 +283195,15 @@
     "sourceNotes": [
       "International of Anarchist Federations (i-f-a.org/members); 13th Congress Athens (April 2026)"
     ],
-    "sources": [],
-    "governmentRole": "extraparliamentary"
+    "sources": [
+      {
+        "url": "https://www.i-f-a.org/members/",
+        "label": "IFA member directory",
+        "checkedAt": "2026-12-27"
+      }
+    ],
+    "governmentRole": "extraparliamentary",
+    "websiteEvidence": "IFA directory contact"
   },
   {
     "id": "rs-klasna-solidarnost",
@@ -293329,7 +293570,8 @@
     "ideologies": [
       "Pirate politics"
     ],
-    "website": "https://nypirates.org/"
+    "website": "https://nypirates.org/",
+    "organizationType": "political party"
   },
   {
     "id": "zw-mdc-alliance",
@@ -300882,7 +301124,11 @@
     "qid": "Q1552951",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Alliance_of_the_New_Citizen",
-      "https://sk.wikipedia.org/wiki/IDEA"
+      "https://sk.wikipedia.org/wiki/IDEA",
+      "https://fr.wikipedia.org/wiki/Alliance_du_nouveau_citoyen",
+      "https://it.wikipedia.org/wiki/Alleanza_del_Nuovo_Cittadino",
+      "https://cs.wikipedia.org/wiki/IDEA_(politick%C3%A1_strana)",
+      "https://ca.wikipedia.org/wiki/Alian%C3%A7a_del_Nou_Ciutad%C3%A0"
     ],
     "ideologies": [
       "Liberalism",
@@ -302893,7 +303139,9 @@
     ],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Estonia_(CPSU)",
-      "https://et.wikipedia.org/wiki/%C3%96%C3%B6partei"
+      "https://et.wikipedia.org/wiki/%C3%96%C3%B6partei",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_Estonia_(1990)",
+      "https://it.wikipedia.org/wiki/Partito_Comunista_dell%27Estonia_(1990)"
     ],
     "historicalEvents": [
       "Ban or restriction in Estonia (1991). Former members organized clandestinely after the 1991 ban. The linked article reports a change of affiliation in 2001."
@@ -302918,6 +303166,11 @@
         "label": "Partido Comunista de Estonia (1990) · Wikipedia infobox",
         "url": "https://es.wikipedia.org/w/index.php?oldid=176796243",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3735405?oldid=2499600633",
+        "label": "Wikidata · language editions checked against article item IDs",
+        "checkedAt": "2026-12-27"
       }
     ],
     "restrictionHistory": {
@@ -302927,7 +303180,8 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391829092"
     },
     "positionSource": "PartyMapper classification based on Marxist–Leninist ideology",
-    "leader": "Pavel Panfilov"
+    "leader": "Pavel Panfilov",
+    "splitFrom": "Communist Party of Estonia"
   },
   {
     "id": "ge-centrists",
@@ -335264,7 +335518,10 @@
     ],
     "qid": "Q2446368",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Communist_Party_of_Georgia_(Soviet_Union)"
+      "https://en.wikipedia.org/wiki/Communist_Party_of_Georgia_(Soviet_Union)",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_la_Rep%C3%BAblica_Socialista_Sovi%C3%A9tica_de_Georgia",
+      "https://nl.wikipedia.org/wiki/Georgische_Communistische_Partij",
+      "https://it.wikipedia.org/wiki/Partito_Comunista_della_Georgia"
     ],
     "results": [
       {
@@ -335329,7 +335586,12 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Kazakhstan_(Soviet_Union)",
       "https://kk.wikipedia.org/wiki/%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD_%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D1%96%D0%BA_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F%D1%81%D1%8B_(%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B_%D0%9A%D0%A1%D0%A0)",
-      "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0_(%D0%A1%D0%A1%D0%A1%D0%A0)"
+      "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0_(%D0%A1%D0%A1%D0%A1%D0%A0)",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_la_Rep%C3%BAblica_Socialista_Sovi%C3%A9tica_de_Kazajist%C3%A1n",
+      "https://nl.wikipedia.org/wiki/Communistische_Partij_van_Kazachstan",
+      "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%98%D0%B0_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%B9%D9%8A_%D9%81%D9%8A_%D9%83%D8%A7%D8%B2%D8%A7%D8%AE%D8%B3%D8%AA%D8%A7%D9%86",
+      "https://tr.wikipedia.org/wiki/Kazakistan_Kom%C3%BCnist_Partisi"
     ],
     "results": [
       {
@@ -335397,7 +335659,11 @@
     "qid": "Q5154410",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Kirghizia",
-      "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D0%B8%D0%B8_(%D0%A1%D0%A1%D0%A1%D0%A0)"
+      "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%8F_%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D0%B8%D0%B8_(%D0%A1%D0%A1%D0%A1%D0%A0)",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_la_Rep%C3%BAblica_Socialista_Sovi%C3%A9tica_de_Kirguist%C3%A1n",
+      "https://it.wikipedia.org/wiki/Partito_Comunista_del_Kirghizistan",
+      "https://ca.wikipedia.org/wiki/Partit_Comunista_de_Kirgu%C3%ADzia",
+      "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D1%96%D1%97_(%D0%A1%D0%A0%D0%A1%D0%A0)"
     ],
     "sources": [
       {
@@ -335411,7 +335677,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "organizationType": "political party"
   },
   {
     "id": "md-communist-party-of-moldavia",
@@ -335828,7 +336095,12 @@
     "qid": "Q3218145",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Communist_Party_of_Uzbekistan",
-      "https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_Kommunistik_partiyasi"
+      "https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_Kommunistik_partiyasi",
+      "https://es.wikipedia.org/wiki/Partido_Comunista_de_la_Rep%C3%BAblica_Socialista_Sovi%C3%A9tica_de_Uzbekist%C3%A1n",
+      "https://it.wikipedia.org/wiki/Partito_Comunista_dell%27Uzbekistan",
+      "https://nl.wikipedia.org/wiki/Communistische_Partij_van_Oezbekistan",
+      "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%BA%E3%83%99%E3%82%AD%E3%82%B9%E3%82%BF%E3%83%B3%E5%85%B1%E7%94%A3%E5%85%9A",
+      "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D1%83%D0%BD%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%83_(%D0%A1%D0%A0%D0%A1%D0%A0)"
     ],
     "sources": [
       {
@@ -335856,7 +336128,8 @@
     "leader": "Islam Karimov",
     "headquarters": [
       "Tashkent"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "nl-communist-party-of-the-netherlands",
@@ -376706,7 +376979,10 @@
     "qid": "Q1568624",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Party_of_Liberal_Democrats",
-      "https://hr.wikipedia.org/wiki/LIBRA_%E2%80%93_Stranka_liberalnih_demokrata"
+      "https://hr.wikipedia.org/wiki/LIBRA_%E2%80%93_Stranka_liberalnih_demokrata",
+      "https://it.wikipedia.org/wiki/Partito_dei_Liberal_Democratici",
+      "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%A4%D7%9C%D7%92%D7%94_%D7%94%D7%9C%D7%99%D7%91%D7%A8%D7%9C%D7%99%D7%AA_%D7%93%D7%9E%D7%95%D7%A7%D7%A8%D7%98%D7%99%D7%AA_%D7%A9%D7%9C_%D7%A7%D7%A8%D7%95%D7%90%D7%98%D7%99%D7%94",
+      "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%BB%D1%96%D0%B1%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D1%85_%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D1%96%D0%B2"
     ],
     "results": [
       {
@@ -391894,7 +392170,11 @@
     "qid": "Q3111644",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Slovakia",
-      "https://sk.wikipedia.org/wiki/Soci%C3%A1lnodemokratick%C3%A1_strana_Slovenska"
+      "https://sk.wikipedia.org/wiki/Soci%C3%A1lnodemokratick%C3%A1_strana_Slovenska",
+      "https://fr.wikipedia.org/wiki/Parti_social-d%C3%A9mocrate_slovaque",
+      "https://cs.wikipedia.org/wiki/Soci%C3%A1lnodemokratick%C3%A1_strana_Slovenska",
+      "https://ca.wikipedia.org/wiki/Partit_Socialdem%C3%B2crata_d%27Eslov%C3%A0quia",
+      "https://uk.wikipedia.org/wiki/%D0%A1%D0%BE%D1%86%D1%96%D0%B0%D0%BB-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D1%96%D1%8F_%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D1%87%D0%B8%D0%BD%D0%B8"
     ],
     "results": [
       {
@@ -416244,12 +416524,18 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389002098",
         "label": "Communist Workers' Party of the Netherlands · English Wikipedia infobox (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q3366230",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "position": "far-left",
     "splitFrom": [
       "Communist Party of the Netherlands"
-    ]
+    ],
+    "qid": "Q3366230"
   },
   {
     "id": "bg-krpb",
@@ -416276,6 +416562,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392284455",
         "label": "Communist Workers' Party of Bulgaria · English Wikipedia infobox (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5154516",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "headquarters": [
@@ -416284,7 +416575,8 @@
     "position": "far-left",
     "splitFrom": [
       "Bulgarian Communist Party"
-    ]
+    ],
+    "qid": "Q5154516"
   },
   {
     "id": "fr-psop",
@@ -416334,12 +416626,18 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389026033",
         "label": "Communist Archio-Marxist Party of Greece · English Wikipedia infobox (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q12879231",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "position": "left",
     "splitFrom": [
       "Communist Bolshevik–Leninist Organization of Greece"
-    ]
+    ],
+    "qid": "Q12879231"
   },
   {
     "id": "pl-nspp",
@@ -416361,8 +416659,14 @@
         "label": "English Wikipedia contributors · organization history (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Independent_Socialist_Labour_Party",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q6017227",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "qid": "Q6017227"
   },
   {
     "id": "ro-psir",
@@ -416406,8 +416710,14 @@
         "label": "English Wikipedia contributors · organization history (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Unitary_Socialist_Party_(Romania)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q113269040",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "qid": "Q113269040"
   },
   {
     "id": "no-mot-dag",
@@ -416428,15 +416738,21 @@
         "label": "English Wikipedia contributors · organization history (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Mot_Dag",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1540354",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "qid": "Q1540354"
   },
   {
     "id": "de-leninbund",
     "country": "DE",
     "nativeName": "Leninbund",
     "englishName": "Lenin League",
-    "founded": "1928",
+    "founded": "1928-04",
     "dissolved": "1939",
     "status": "defunct",
     "manualSelectable": true,
@@ -416450,8 +416766,18 @@
         "label": "English Wikipedia contributors · organization history (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Leninbund",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q571010",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "qid": "Q571010",
+    "publication": "Volkswille",
+    "predecessor": "Left Communists",
+    "splitFrom": "Communist Party of Germany",
+    "position": "far-left"
   },
   {
     "id": "us-lrwp",
@@ -416636,9 +416962,16 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388987218",
         "label": "Communist Party of Persia · English Wikipedia infobox (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1780624",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
-    "position": "far-left"
+    "position": "far-left",
+    "organizationType": "political party",
+    "qid": "Q1780624"
   },
   {
     "id": "ee-ekp-1920",
@@ -416647,7 +416980,7 @@
     "abbreviation": "EKP",
     "country": "EE",
     "aliases": [],
-    "founded": "1920",
+    "founded": "1920-11-05",
     "dissolved": "1990",
     "status": "defunct",
     "manualSelectable": true,
@@ -416662,8 +416995,17 @@
         "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Estonia",
         "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1633891",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "qid": "Q1633891",
+    "youthWing": "ELKNÜ",
+    "successor": "Estonian Democratic Labour Party",
+    "position": "far-left"
   },
   {
     "id": "tm-cpt-1924",
@@ -416672,7 +417014,7 @@
     "abbreviation": "KPT",
     "country": "TM",
     "aliases": [],
-    "founded": "1924",
+    "founded": "1924-11-19",
     "dissolved": "1991",
     "status": "defunct",
     "manualSelectable": true,
@@ -416688,7 +417030,9 @@
         "label": "English Wikipedia contributors · historical organization (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "organizationType": "political party",
+    "position": "far-left"
   },
   {
     "id": "us-cp-opposition",
@@ -416867,6 +417211,11 @@
         "url": "https://en.wikipedia.org/wiki/Internationalist_Communist_Organisation",
         "label": "English Wikipedia contributors · history of the Lambertist PCI and OCI (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1828329",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "aliases": [
@@ -416875,7 +417224,8 @@
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Internationalist_Communist_Organisation"
     ],
-    "dissolved": "1991"
+    "dissolved": "1991",
+    "qid": "Q1828329"
   },
   {
     "id": "mm-absdf",
@@ -416929,8 +417279,14 @@
         "url": "https://en.wikipedia.org/wiki/Central_Reorganisation_Committee,_Communist_Party_of_India_(Marxist%E2%80%93Leninist)",
         "label": "English Wikipedia contributors · CRC history (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5061767",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "qid": "Q5061767"
   },
   {
     "id": "in-lc-rcp",

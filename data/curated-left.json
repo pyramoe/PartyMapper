@@ -48161,7 +48161,7 @@
     "id": "ar-org-1338",
     "country": "AR",
     "regions": [],
-    "nativeName": "Organisation socialiste des Travailleurs",
+    "nativeName": "Organización Socialista de los Trabajadores",
     "organizationType": "Organization / network",
     "status": "active",
     "mapSelectable": true,
@@ -48191,12 +48191,22 @@
         "url": "https://bresciaanticapitalista.com/2026/05/19/conferenza-internazionalista-di-parigi-si-poteva-osare-di-piu/",
         "label": "Brescia Anticapitalista · participant list, 19 May 2026",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "OST · report on its participation at the Paris conference",
+        "url": "https://ostsocialista.com/2025/06/08/conferencia-de-paris-balance-y-debates-de-un-mundo-en-crisis/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
       "Socialism"
     ],
-    "verifiedAt": "2026-12-24"
+    "verifiedAt": "2026-12-24",
+    "aliases": [
+      "Organisation socialiste des Travailleurs"
+    ],
+    "abbreviation": "OST",
+    "website": "https://ostsocialista.com/"
   },
   {
     "id": "ar-org-1254",
@@ -49635,16 +49645,6 @@
         "url": "https://elmundosocialista.blogspot.com/2026/10/provavel-e-indesejada-vitoria-de-flavio.html",
         "label": "Brazilian presidential election analysis, 7 October 2026",
         "checkedAt": "2026-12-21"
-      },
-      {
-        "label": "Wikidata · profile and language links (CC0)",
-        "url": "https://www.wikidata.org/wiki/Q106543547",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "label": "Corrente Comunista Revolucionária · Wikipedia infobox",
-        "url": "https://pt.wikipedia.org/w/index.php?oldid=60134022",
-        "checkedAt": "2026-12-25"
       }
     ],
     "internationalAffiliations": [
@@ -49652,12 +49652,7 @@
     ],
     "position": "far-left",
     "website": "https://elmundosocialista.blogspot.com/",
-    "verifiedAt": "2026-12-21",
-    "qid": "Q106543547",
-    "wikipedia": [
-      "https://pt.wikipedia.org/wiki/Corrente_Comunista_Revolucion%C3%A1ria"
-    ],
-    "founded": "2010"
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "br-org-2923",
@@ -55511,7 +55506,8 @@
       "https://en.wikipedia.org/wiki/Irish_Workers%27_Group_%281976%29",
       "https://zh.wikipedia.org/wiki/%E5%B7%A5%E4%BA%BA%E5%8A%9B%E9%87%8F_(%E7%88%B1%E5%B0%94%E5%85%B0)"
     ],
-    "qid": "Q8034807"
+    "qid": "Q8034807",
+    "splitFrom": "Socialist Workers' Movement"
   },
   {
     "id": "ie-org-944",
@@ -55815,6 +55811,11 @@
         "label": "English Wikipedia contributors · Countercurrent (Italy, 2006) (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Countercurrent_(Italy,_2006)",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5176950",
+        "label": "Wikidata · article identity",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -55833,7 +55834,9 @@
     "position": "far-left",
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Countercurrent_(Italy,_2006)"
-    ]
+    ],
+    "qid": "Q5176950",
+    "publication": "Resistenze · (Resistance)"
   },
   {
     "id": "it-org-818",
@@ -57179,7 +57182,10 @@
     "distinctOrganization": true,
     "ideologies": [
       "Communism",
-      "Socialism"
+      "Socialism",
+      "Maoism",
+      "Marxism–Leninism",
+      "Marxism"
     ],
     "rosterLinks": [
       {
@@ -57200,6 +57206,11 @@
         "url": "https://www.ratopati.com/story/588877/a-group-of-the-ncp-majority-announced-the-dismissal-of-dharmendra-bastola",
         "label": "Ratopati · internal leadership dispute, 31 August 2026",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://en.setopati.com/political/158458",
+        "label": "Setopati · CPN (Majority) launch and announced program, 9 May 2022",
+        "checkedAt": "2026-12-27"
       }
     ],
     "aliases": [
@@ -57207,7 +57218,10 @@
     ],
     "englishName": "Communist Party of Nepal (Bahumat)",
     "verifiedAt": "2026-12-21",
-    "notes": "The Nepali report documents competing leadership claims. No faction is designated as the sole successor."
+    "notes": "The Nepali report documents competing leadership claims. No faction is designated as the sole successor.",
+    "founded": "2022-05-09",
+    "formationPlace": "Kathmandu",
+    "splitFrom": "Communist Party of Nepal led by Netra Bikram Chand"
   },
   {
     "id": "np-org-2969",
@@ -86572,7 +86586,8 @@
     "distinctOrganization": true,
     "quality": "needs-review",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Civic_Party_of_Kazakhstan"
+      "https://en.wikipedia.org/wiki/Civic_Party_of_Kazakhstan",
+      "https://es.wikipedia.org/wiki/Partido_C%C3%ADvico_de_Kazajist%C3%A1n"
     ],
     "internationalAffiliations": [
       "ICAPP / International Conference of Asian Political Parties"
@@ -86592,6 +86607,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, abbreviation, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388985413",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5124327?oldid=2555344606",
+        "label": "Wikidata · language editions checked against article item IDs",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -87548,7 +87568,8 @@
     "distinctOrganization": true,
     "quality": "needs-review",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/People%27s_Alliance_%28Maldives%29"
+      "https://en.wikipedia.org/wiki/People%27s_Alliance_%28Maldives%29",
+      "https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D8%A7%D9%84%D9%81_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8_(%D8%A7%D9%84%D9%85%D8%A7%D9%84%D8%AF%D9%8A%D9%81)"
     ],
     "internationalAffiliations": [
       "ICAPP / International Conference of Asian Political Parties"
@@ -87596,7 +87617,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "youthWing": "Young PA"
   },
   {
     "id": "cy-famagusta",
@@ -88257,7 +88279,8 @@
     "sourceNotes": [
       "Listed on a member page last changed in August 2020. Current activity was not confirmed."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "organizationType": "political party"
   },
   {
     "id": "cd-debout",
@@ -90151,7 +90174,8 @@
     "sourceNotes": [
       "Led by Snyder Rini at the 2010 election. No later activity was confirmed."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "organizationType": "political party"
   },
   {
     "id": "affiliation-add-capp-zw-zanupf",
@@ -98336,7 +98360,10 @@
     "europeanAffiliations": [],
     "qid": "Q5348395",
     "wikipedia": [
-      "https://en.wikipedia.org/wiki/Egyptian_Communist_Party_(1921)"
+      "https://en.wikipedia.org/wiki/Egyptian_Communist_Party_(1921)",
+      "https://fr.wikipedia.org/wiki/Parti_communiste_%C3%A9gyptien",
+      "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8_%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_(1921)",
+      "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E5%85%B1%E4%BA%A7%E5%85%9A_(1922%E5%B9%B4)"
     ],
     "sources": [
       {

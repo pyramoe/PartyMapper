@@ -1,5 +1,22 @@
 # Party data coverage
 
+## International artwork follow-up, 27 December 2026
+
+Run `node scripts/international-profile-coverage.mjs --artwork` to see which profiles still lack published images. Omit the option for all field gaps. The audit uses the editor’s preferred image and checks the local file hash. Initials and generated wordmarks are excluded.
+
+| Records missing artwork at 23806351 | Starting count | Gained artwork | Still missing | Now have every checked field |
+| --- | ---: | ---: | ---: | ---: |
+| Initially active parties | 143 | 26 | 117 | 7 |
+| Other parties | 392 | 9 | 383 | 0 |
+| International organizations | 101 | 32 | 69 | 23 |
+| Affiliate relationships | 1,365 | 160 | 1,205 | 74 |
+
+The rows describe the original group, so the Thai dissolution does not count as filling a gap. The combined directory has published images for 3,074 of 3,574 linked parties, 163 of 232 internationals and 448 of 1,653 other affiliate relationships. Seven parties in this review now meet the full check. Across all linked parties, 1,020 websites, 632 verification dates, 522 founding dates, 227 colors, 158 positions, 135 ideology lists and six source links remain missing. Counts overlap. Meetings and some historical groups have no documented independent emblem or website.
+
+The [artwork index](data/logo-index.json) and [directory profiles](data/international-roster-review.json) identify the source for each image. Including the concurrent 664ce55d update, the 227 additional references include flags, electoral marks, publication mastheads, site artwork and historical emblems. Sources include [Morocco’s government party directory](https://maroc.ma/fr/le-maroc/les-partis-politiques-et-syndicats), [Liberal International](https://liberal-international.org/members/aafd/), [IDU](https://idu.org/members/), [WFTU](https://www.wftucentral.org/trade-union-internationals/), Wikidata (CC0), and Wikipedia contributors (CC BY-SA 4.0 for text). Image licenses vary. Some Wikipedia files have non-free notices, trademarks can apply, and many reuse rights are unverified. The restricted MFM flag and an ambiguous Brazilian namesake were excluded.
+
+The [Jordanian organization](https://awo.org.jo/en/about-us/) reports 1970 as its founding year. The [Dominican university](https://uasd.edu.do/) dates its origins to 1538. Both entries retain the earlier date discrepancy in their notes.
+
 ## Active party review, round four, 27 December 2026
 
 Of the 1,707 parties missing one field in round three, 13 were complete on arrival at `23806351` and 174 more passed all checks this round. The original list still has 1,520 open profiles. Across all 8,910 active parties, 4,426 pass every field and artwork check and 4,484 have at least one gap. The 1,548 current one-field profiles include records that previously needed more than one field.
