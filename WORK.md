@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## Active party review, round three, 27 December 2026
+
+Compared the round-two gap report with main at `8f897789`. Intervening updates had already added artwork for 71 active parties and completed 11 profiles. This pass filled 228 fields on 207 profiles across 58 territories. Another 79 profiles now pass the full check. No active records changed status or acquired new gaps.
+
+The changes cover 56 dated activity checks, 36 founding dates, 28 websites, five ideology lists, five positions, 68 approximate map colors and 30 artwork references. The 23 new local assets include seven from [Jordan’s election commission](https://iec.jo/index.php/party-registry/political). The logo index retains previous artwork and identifies shared publication marks. See [coverage](COVERAGE.md) for missing fields, licensing uncertainty and website concerns.
+
+The Scottish Unionist Party uses the original 1986 formation with its 2022 re-establishment recorded in the source. The Economic Emancipation Forum uses the 2017 political launch following its earlier movement. Where committee dates, namesakes or conflicting accounts left the founding year uncertain, the gap remains open.
+
+Verification passed for all 374 unit tests, all nine offline browser suites and the Cloudflare Pages build. The built bundle includes all 30 newly linked images. Of the 4,675 incomplete profiles, 1,707 lack one field, including 79 missing only artwork.
+
 ## Reconciliation of 79 international rosters, 27 December 2026
 
 Compared all 2,925 affiliation rows with canonical IDs, historical profiles and non-party records. Added 16 party or political organization profiles, 56 party–international pairs and 1,464 other organization–international pairs. The [review](docs/international-roster-review.md) explains the outcome for each international. The 177 source notes preserve anonymous delegations, aggregate claims and other qualifications without creating artificial organizations.

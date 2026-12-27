@@ -1,5 +1,24 @@
 # Party data coverage
 
+## Active party review, round three, 27 December 2026
+
+The editor has 8,910 active parties. Of these, 4,235 pass the field and local artwork checks and 4,675 still have gaps. Run `node scripts/active-coverage.mjs` to list missing fields by ID. The editor includes coalition and other runtime records beyond the base catalog.
+
+| Missing field | Active parties |
+| --- | ---: |
+| Website | 3,584 |
+| Artwork | 2,009 |
+| Position | 1,661 |
+| Ideologies | 1,455 |
+| Founding date | 1,370 |
+| Color | 754 |
+| Activity check | 536 |
+| Source link | 6 |
+
+Counts overlap. All 6,602 distinct preferred artwork files referenced by active parties passed the local path and hash checks. Artwork includes shared organizational marks and publication mastheads. For example, five records share the [El Comunista masthead](https://www.pcielcomunista.org/attachments/article/1279/El%20comunista%20n%C2%BA77%20%28castellano%29.pdf). Individual branch usage remains unconfirmed. Reuse permissions remain unverified for newly acquired marks. Colors sampled from artwork are map estimates.
+
+Six records still lack a matching source link (`mx-sep`, `mx-nci`, `mx-ls`, `mx-pcr`, `cu-pro`, `py-pnr`). Similar names in other countries, periods or political currents make attribution uncertain. The website check measures field presence. Eight existing links appeared parked or unrelated during review and need replacements or further checks (`za-blf`, `za-agang`, `lb-green`, `lb-ldp`, `ir-ecp`, `sy-snda`, `lb-mourabitoun`, `sy-ncc`).
+
 ## Reconciliation of 79 international rosters, 27 December 2026
 
 All 2,925 source rows have a recorded outcome in the [roster audit](docs/international-roster-review.md). The database now contains 5,768 party–international pairs and 1,653 other organization–international pairs. Of the party pairs, 5,581 have a roster or research source. The other 187 labels still need party-specific evidence. These figures count documented connections, including historical participation and negative findings.

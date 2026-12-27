@@ -49112,7 +49112,9 @@
     "qid": "Q6054316",
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Ligue_communiste_des_travailleurs_(Belgique)"
-    ]
+    ],
+    "color": "#903137",
+    "colorSource": "Approximate map color sampled from local artwork · afdb63e7916a24ad0bef6845cb143cb5b0f6e7bc7f9dad6ffc685d0b49af35a6.jpg"
   },
   {
     "id": "be-org-951",
@@ -50600,6 +50602,11 @@
         "url": "https://web.archive.org/web/20240307231601/https://iclfi.org/can/en",
         "label": "Wayback Machine · indexed capture 2024-03-07 · contents unverified",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "label": "Spartacist Canada · founding in August 1975",
+        "url": "https://www.marxists.org/history/etol/newspape/spartacist-canada/076_1989_Fall-SpartCan.pdf#page=14",
+        "checkedAt": "2026-12-27"
       }
     ],
     "internationalAffiliations": [
@@ -50611,7 +50618,8 @@
     "aliases": [
       "Trotskyist League",
       "Ligue trotskyste"
-    ]
+    ],
+    "founded": "1975"
   },
   {
     "id": "cl-org-1056",
@@ -67045,7 +67053,9 @@
     ],
     "verifiedAt": "2026-12-22",
     "quality": "curated",
-    "notes": "The committee says some sections work independently but does not name them, so the record is worldwide."
+    "notes": "The committee says some sections work independently but does not name them, so the record is worldwide.",
+    "color": "#DD0000",
+    "colorSource": "Approximate map color sampled from local artwork · 6f5f338f29f8393dcff5c4a90d5487aa98b618e48817544c90d2cfab2b096c63.png"
   },
   {
     "id": "affiliation-add-ar-nmas",
@@ -84835,10 +84845,20 @@
         "label": "Iran Human Rights · interview with the secretary-general",
         "url": "https://iranhr.net/en/print/5/8352/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "Ostomaan · party history on the seventeenth anniversary",
+        "url": "https://ostomaan.org/%D9%87%D9%81%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D8%B3%D8%A7%D9%84%D8%B1%D9%88%D8%B2-%D8%AA%D8%A3%D8%B3%DB%8C%D8%B3-%D8%AD%D8%B2%D8%A8-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7/",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Official party website",
+        "url": "https://ostomaan.org/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceNotes": [
-      "Exiled party of the Baloch in Iran, separate from Pakistan’s Balochistan Awami Party. The founding year is not confirmed."
+      "Exiled party of the Baloch in Iran, separate from Pakistan’s Balochistan Awami Party."
     ],
     "internationalAffiliations": [
       "UNPO / Unrepresented Nations and Peoples Organization"
@@ -84847,7 +84867,9 @@
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "founded": "2003",
+    "website": "https://ostomaan.org/"
   },
   {
     "abbreviation": "DSPA",
@@ -84880,10 +84902,20 @@
         "label": "Iran Human Rights · interview with the secretary-general",
         "url": "https://iranhr.net/en/print/5/8351/",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "label": "IranWire · founding in London",
+        "url": "https://iranwire.com/en/features/65552/",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Official party website",
+        "url": "https://farsi.alahwaz.info/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceNotes": [
-      "Exiled party of the Arabs of Khuzestan. The founding year is not confirmed."
+      "Exiled party of the Arabs of Khuzestan."
     ],
     "internationalAffiliations": [
       "UNPO / Unrepresented Nations and Peoples Organization"
@@ -84892,7 +84924,9 @@
     "mapSelectable": true,
     "quality": "needs-review",
     "distinctOrganization": true,
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "founded": "2003",
+    "website": "https://farsi.alahwaz.info/"
   },
   {
     "id": "affiliation-add-icapp-mv-mda",
@@ -87865,7 +87899,9 @@
       "Polish nationalism",
       "Economic nationalism",
       "Nationalism"
-    ]
+    ],
+    "color": "#E81027",
+    "colorSource": "Approximate map color sampled from local artwork · 1dd836ae59331f967b5e61cee9752d8a63cd17650d158668a96040756454d225.png"
   },
   {
     "id": "be-vli",
@@ -91471,7 +91507,9 @@
       "Anti-corruption",
       "Patriotism",
       "Good governance"
-    ]
+    ],
+    "color": "#0908E0",
+    "colorSource": "Approximate map color sampled from local artwork · 0d009f1379acb10a9aa4b6d1d90cb03d32c3fd4ed7805f1818d7abc7588d9d35.png"
   },
   {
     "id": "cg-car",
