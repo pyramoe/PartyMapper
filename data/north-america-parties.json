@@ -28633,13 +28633,19 @@
         "label": "Martinique la 1ère, June 2021 · leader",
         "url": "https://la1ere.franceinfo.fr/martinique/territoriales-2021-en-martinique-les-4-listes-se-maintiennent-en-vue-du-second-tour-1040674.html",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Organization website · La Martinique Ensemble",
+        "url": "https://www.martinique-ensemble.com/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "leader": "Catherine Conconne",
-    "leaderAsOf": "2021-06-22"
+    "leaderAsOf": "2021-06-22",
+    "website": "https://www.martinique-ensemble.com/"
   },
   {
     "id": "mq-fsm",
@@ -37288,8 +37294,10 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q7402287",
-    "website": "http://www.svggreenparty.org/",
-    "colorSource": "Wikipedia · Saint Vincent and the Grenadines Green Party"
+    "colorSource": "Wikipedia · Saint Vincent and the Grenadines Green Party",
+    "sourceNotes": [
+      "Website checked 27 December 2026. The former domain now hosts unrelated gambling content."
+    ]
   },
   {
     "id": "vc-drp",
@@ -44417,7 +44425,9 @@
     "verifiedAt": "2026-12-03",
     "quality": "curated",
     "qid": "Q810731",
-    "website": "http://www.batayouvriye.org/"
+    "sourceNotes": [
+      "Website checked 27 December 2026. The former domain now hosts unrelated gambling content."
+    ]
   },
   {
     "id": "cr-ppso",
@@ -62125,7 +62135,9 @@
         "url": "https://www.lpmass.org/",
         "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "color": "#003366",
+    "colorSource": "Approximate map color sampled from local artwork · 66febd1a8b17829f5207b47206b93e788d64d4e1e2c44864f1cc638bbc2b4098.png"
   },
   {
     "id": "us-ma-pirate",
@@ -62181,7 +62193,9 @@
         "checkedAt": "2026-12-26",
         "sourceName": "English Wikipedia contributors · state and district election returns (CC BY-SA 4.0)"
       }
-    ]
+    ],
+    "color": "#FF8800",
+    "colorSource": "Approximate map color sampled from local artwork · a16485eda52928c7f4e884425e00eaccdd78ede2e6e68a8ef54253586e44f945.png"
   },
   {
     "id": "us-modern-whig",

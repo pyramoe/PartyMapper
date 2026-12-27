@@ -1,5 +1,17 @@
 # Party data coverage
 
+## Follow-up on active party gaps, 27 December 2026
+
+The [editor audit](scripts/active-coverage.mjs) started with 4,880 incomplete active records at ae8e355c. Of those, 531 gained at least one field and 114 now have every checked field. The 590 additions comprise 312 map colors, 76 websites, 72 verification dates, 57 images, 37 founding dates, 26 ideology fields and 10 positions. The [Jordanian election commission](https://www.iec.jo/ar/archive/news/المستقلة-للانتخاب-حل-حزب-الغد-الأردني) reported the judicial dissolution of Al-Ghad on 30 September 2026. Its ID remains in history. This accounts for one fewer active entry and is excluded from the additions.
+
+Of 8,910 active records, 4,145 have all audited fields and 4,765 have gaps. Missing counts overlap. They include 3,629 websites, 2,110 images, 1,666 positions, 1,463 ideology fields, 1,410 founding dates, 822 map colors, 592 verification dates and six source links. Website gaps include four withdrawn addresses. The former domains of vc-gp, ht-batay-ouvriye and iq-idu carry gambling content, and ng-ann linked to a different campaign. Earlier links remain in Git history.
+
+The 57 offline images come from 26 organization sites, [Kenya's registrar](https://orpp.or.ke/wp-content/uploads/2025/08/Fully-registered-political-parties-November-2026.pdf), [Sierra Leone's Electoral Commission](https://ec.gov.sl/registered-parties/), [Liberia's National Elections Commission](https://www.nec.gov.lr/political-parties-list/) and [South Africa's PAdRe directory](https://padre.org.za/parties). Some are ballot symbols, flags, publication marks or site icons. The index identifies their sources. Reuse permissions remain unverified. All 6,511 distinct preferred images passed the offline file and hash check.
+
+Map colors include 117 reference swatches from [Wikipedia contributors' Political party module](https://en.wikipedia.org/wiki/Module:Political_party) (CC BY-SA 4.0, snapshot of 2 December 2026), matched by article or reviewed party name. Another 195 are estimates sampled from the named artwork files. Raster estimates use the most frequent color in the largest group of similar non-gray pixels. SVG estimates use colors found in the drawing. These are display colors, with no claim to official brand specifications.
+
+Activity evidence includes the [South African municipal results](https://esp.info/elections/local/2026), official party communications and dated observations of representation and membership. Verification dates refer to source checks. Localism reflects explicit programs for local decision-making. Positions on cross-border branches follow the cited organization-wide profiles. A missing field can reflect an inapplicable category or unavailable evidence.
+
 ## Active profiles and offline artwork, 27 December 2026
 
 With an empty personal workspace, 4,031 of 8,911 canonical active entries have all the fields checked by [the active profile audit](scripts/active-coverage.mjs). These include organizations and alliances. Of the 4,880 entries with gaps, 3,702 lack a website, 2,168 lack artwork, 1,676 lack position, 1,489 lack ideology, 1,447 lack a founding date, 1,134 lack a color, 665 lack a verification date and six lack a source link. Counts overlap. Field presence does not establish accuracy, recent activity or applicability. The base catalog report counts a different stage of merging.

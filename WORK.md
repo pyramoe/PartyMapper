@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Second active profile review, 27 December 2026
+
+Compared the 4,880 IDs in the previous gap report with the current editor catalog. Preserved IDs, geographic scope, existing colors and personal overrides. Added fields to 531 active records, corrected Al-Ghad's status and removed four repurposed website links. The [coverage notes](COVERAGE.md) distinguish those corrections from filled fields and document the outstanding gaps and artwork limitations.
+
+The importer preview found no changes to published records. Regenerated the base report with `node scripts/catalog-coverage.mjs` and compared `node scripts/active-coverage.mjs` results by canonical ID, excluding the dissolved party from the gain count. All 372 unit tests and all nine browser suites passed with isolated browser profiles and remote requests blocked. The Pages build included 16,988 referenced logo files.
+
 ## Active party profiles and artwork, 27 December 2026
 
 Added sourced profile fields across 29 UK entries, 26 Americas and world entries and five additional profiles. Added 19 new PNG files and linked 23 Sri Lankan records to 22 distinct election symbols, including three files already on disk. No statuses or IDs changed. Regenerated the base catalog coverage report. The import preview preserved all existing IDs. All 372 unit tests, all nine isolated offline browser suites and the Pages build passed. Earlier Chromium startup and desktop reload timeouts cleared in standalone checks and complete runs.
