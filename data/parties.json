@@ -23049,6 +23049,10 @@
         "label": "ARES (Czechia) · party register",
         "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=27039145",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.hpp11.cz/",
+        "label": "Organization website"
       }
     ],
     "aliases": [],
@@ -23059,7 +23063,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "formerNames": [],
-    "founded": "2006-08-10"
+    "founded": "2006-08-10",
+    "website": "https://www.hpp11.cz/"
   },
   {
     "id": "cz-kdu-csl",
@@ -60047,6 +60052,14 @@
       {
         "url": "https://be.wikipedia.org/wiki/%D0%95%D1%9E%D1%80%D0%B0%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D1%96_%D0%B2%D1%8B%D0%B1%D0%B0%D1%80",
         "label": "Wikipedia reference linked by EuropePartyMap"
+      },
+      {
+        "url": "https://coordinationcouncil.org/vybary-2026/pragramy",
+        "label": "Coordination Council · 2026 electoral programmes"
+      },
+      {
+        "url": "https://reform.news/be/vybarchaja-kamisija-pravjala-zharab-jo-ku-spisa-na-vybarah-u-kr/",
+        "label": "Reform.news · ballot draw, 9 April 2026"
       }
     ],
     "sourceRecords": [
@@ -60059,7 +60072,10 @@
       "https://be.wikipedia.org/wiki/%D0%95%D1%9E%D1%80%D0%B0%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D1%96_%D0%B2%D1%8B%D0%B1%D0%B0%D1%80"
     ],
     "internationalAffiliations": [],
-    "formerNames": []
+    "formerNames": [],
+    "historicalEvents": [
+      "The 2026 Belarusian Coordination Council ballot draw assigned number 2 to this list of 17 candidates."
+    ]
   },
   {
     "id": "epm-by-latushka",
@@ -274728,6 +274744,10 @@
         "label": "United Republican Party of Cyprus · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389037494",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 22"
       }
     ],
     "status": "active",
@@ -274736,7 +274756,13 @@
     "qid": "Q126284804",
     "founded": "2021-01-19",
     "leader": "Ioulia Khovrina Komninos (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "historicalEvents": [
+      "Cyprus issued a registration certificate on 19 January 2021. The register lists the party under entry 22."
+    ],
+    "aliases": [
+      "Ε.Ρ.Κ.Κ."
+    ]
   },
   {
     "id": "cz-alliance-for-the-future",

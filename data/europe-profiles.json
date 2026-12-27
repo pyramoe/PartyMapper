@@ -700,8 +700,21 @@
   "al-pd-aleanca-per-shqiperine-madheshtore": {
     "fields": {
       "englishName": "Democratic Party – Alliance for a Greater Albania",
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "aliases": [
+        "Partia Demokratike-Aleanca për Shqipërinë Madhështore"
+      ],
+      "abbreviation": "PD-ASHM",
+      "historicalEvents": [
+        "The Albanian State Election Commissioner registered this coalition on 4 March 2025 for the parliamentary election of 11 May 2025."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://kqz.gov.al/media/documents/Vendim-KSHZ_2025_275.pdf",
+        "label": "Albanian Central Election Commission · decision 275, 2025"
+      }
+    ]
   },
   "al-pdiu": {
     "item": "Q3301730",
@@ -7841,8 +7854,17 @@
   },
   "cy-act-movement": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 8 April 2024. The register lists the party under entry 30."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 30"
+      }
+    ]
   },
   "cy-adk": {
     "item": "Q138026801",
@@ -7863,8 +7885,20 @@
   },
   "cy-agronomos-agricultural-labour-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 23 January 2026. The register lists the party under entry 38."
+      ],
+      "aliases": [
+        "Αγρονόμος Αγροτικό Εργατικό Κόμμα"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 38"
+      }
+    ]
   },
   "cy-akel": {
     "item": "Q212158",
@@ -7964,8 +7998,21 @@
   },
   "cy-democratic-change": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 25 July 2025. The register lists the party under entry 36.",
+        "The Ministry of the Interior records deregistration on 30 October 2026."
+      ],
+      "aliases": [
+        "Δημοκρατική Αλλαγή"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 36"
+      }
+    ]
   },
   "cy-diko": {
     "item": "Q816863",
@@ -8136,8 +8183,21 @@
   },
   "cy-free-citizens-strong-alliance": {
     "fields": {
-      "organizationType": "political alliance"
-    }
+      "organizationType": "political alliance",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 11 April 2024. The register lists the party under entry 31.",
+        "The Ministry of the Interior records deregistration on 3 January 2025."
+      ],
+      "aliases": [
+        "ΕΛ.Π.Ι.Σ."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 31"
+      }
+    ]
   },
   "cy-generation-change": {
     "item": "Q106585863",
@@ -8204,8 +8264,17 @@
   },
   "cy-movement-justification-support-return": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 29 April 2021. The register lists the party under entry 27."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 27"
+      }
+    ]
   },
   "cy-movement-of-independent-free-citizens": {
     "fields": {
@@ -8214,8 +8283,17 @@
   },
   "cy-national-action-movement": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 18 April 2024. The register lists the party under entry 33."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 33"
+      }
+    ]
   },
   "cy-neda": {
     "item": "Q3556347",
@@ -8241,8 +8319,17 @@
   },
   "cy-new-horizontal-power": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 5 April 2021. The register lists the party under entry 25."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 25"
+      }
+    ]
   },
   "cy-new-wave-the-other-cyprus": {
     "item": "Q110923230",
@@ -8280,13 +8367,34 @@
   },
   "cy-patriotic-front": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 7 November 2022. The register lists the party under entry 29."
+      ],
+      "aliases": [
+        "Πατριωτικό Μέτωπο «Λακεδαιμόνιοι»"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 29"
+      }
+    ]
   },
   "cy-people-s-breath": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 22 March 2016. The register lists the party under entry 14."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 14"
+      }
+    ]
   },
   "cy-pirate-party-cyprus": {
     "fields": {
@@ -8305,8 +8413,20 @@
   },
   "cy-stand-up": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "historicalEvents": [
+        "Cyprus issued a registration certificate on 3 March 2026. The register lists the party under entry 40."
+      ],
+      "aliases": [
+        "Σήκου Πάνω"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.cy/moi-elections/documents/mitroo-politikon-kommaton/",
+        "label": "Cyprus Ministry of the Interior · Register of Political Parties, entry 40"
+      }
+    ]
   },
   "cy-the-liberal-party": {
     "fields": {
@@ -8790,13 +8910,7 @@
       "aliases": [
         "Chodovské hnutí pro Prahu"
       ]
-    },
-    "sources": [
-      {
-        "url": "https://www.hpp11.cz/",
-        "label": "Hnutí pro Prahu 11 · organization website"
-      }
-    ]
+    }
   },
   "cz-independent-communist-party": {
     "fields": {
@@ -9816,7 +9930,14 @@
   },
   "de-agsd": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "founded": "2019-05-25",
+      "historicalEvents": [
+        "Germany’s Federal Returning Officer removed the organization’s documents from the collection on 22 July 2024, citing dissolution."
+      ],
+      "aliases": [
+        "Germans Originating from all of Germany"
+      ]
     }
   },
   "de-alliance-90": {
@@ -9851,8 +9972,15 @@
   },
   "de-alphahhp": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "abbreviation": "AlphaHHP"
+    },
+    "sources": [
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/e8c9cd1c-291f-494a-a476-74840d032da8/alphahhp.PDF#page=3",
+        "label": "AlphaHHP statutes · section 1"
+      }
+    ]
   },
   "de-anarchist-pogo-party-of-germany": {
     "item": "Q486312",
@@ -10149,7 +10277,11 @@
   },
   "de-bwunion": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "founded": "2020-02-29",
+      "historicalEvents": [
+        "Germany’s Federal Returning Officer removed the organization’s documents from the collection on 19 March 2024, citing dissolution."
+      ]
     }
   },
   "de-by-piraten": {
@@ -10382,7 +10514,11 @@
   },
   "de-dhd": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "founded": "2017-07-16",
+      "historicalEvents": [
+        "Germany’s Federal Returning Officer removed the organization’s documents from the collection on 3 June 2024, citing dissolution."
+      ]
     }
   },
   "de-dib": {
@@ -10847,8 +10983,15 @@
   },
   "de-future": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "founded": "2017-01-15"
+    },
+    "sources": [
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 666"
+      }
+    ]
   },
   "de-fvg": {
     "item": "Q633731",
@@ -11306,8 +11449,18 @@
   },
   "de-liga": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "founded": "2017-04-29",
+      "historicalEvents": [
+        "Germany’s Federal Returning Officer removed the organization’s documents from the collection on 24 June 2024, citing section 2(2), first sentence, of the Political Parties Act."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 145"
+      }
+    ]
   },
   "de-linke": {
     "item": "Q49764",
@@ -11410,8 +11563,18 @@
   },
   "de-msp": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "founded": "2019-06-06",
+      "historicalEvents": [
+        "Germany’s Federal Returning Officer removed the organization’s documents from the collection on 7 September 2023, citing the organization’s declaration that it no longer considered itself a political party."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 452"
+      }
+    ]
   },
   "de-mud": {
     "fields": {
@@ -12063,8 +12226,18 @@
   },
   "de-sgv": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://sgv-partei.de/",
+      "headquarters": [
+        "Dortmund"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/85af1cbf-1681-4d50-80f8-d1a22cc00383/sgv.pdf",
+        "label": "SGV statutes · logo and party office, August 2024"
+      }
+    ]
   },
   "de-social-democratic-party-in-the-gdr": {
     "item": "Q563535",
@@ -12212,8 +12385,17 @@
   },
   "de-tesla": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "T*E*S*L*A"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://bundeswahlleiterin.de/dam/jcr/679f1b1f-0b07-42ea-946e-e0fc387253a7/t_e_s_l_a.pdf",
+        "label": "TESLA statutes · party name and abbreviation"
+      }
+    ]
   },
   "de-the-blue-party": {
     "item": "Q41877670",
@@ -12260,8 +12442,18 @@
   },
   "de-the-modernity": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "founded": "2017-03-04",
+      "historicalEvents": [
+        "Germany’s Federal Returning Officer removed the organization’s documents from the collection on 24 June 2024, citing section 2(2), first sentence, of the Political Parties Act."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 278"
+      }
+    ]
   },
   "de-the-new-democrats": {
     "fields": {
@@ -12669,8 +12861,17 @@
   },
   "dk-climate-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2022-02-10 to 2025-02-10."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-common-course": {
     "item": "Q3355611",
@@ -12693,13 +12894,31 @@
   },
   "dk-conservative-socialists": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2021-11-04 to 2024-11-04."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/webtilgaengelig-kronologisk-oversigt",
+        "label": "Danish election authority · party names, 26 April 2022"
+      }
+    ]
   },
   "dk-danish-liberals": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2021-08-30 to 2024-08-30."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/webtilgaengelig-kronologisk-oversigt",
+        "label": "Danish election authority · party names, 26 April 2022"
+      }
+    ]
   },
   "dk-danish-people-s-party": {
     "item": "Q1164882",
@@ -12733,18 +12952,45 @@
   },
   "dk-democratic-people-s-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2022-02-10 to 2025-02-10."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=2",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-denmark-s-national-conservative-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2021-11-04 to 2024-11-04."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/webtilgaengelig-kronologisk-oversigt",
+        "label": "Danish election authority · party names, 26 April 2022"
+      }
+    ]
   },
   "dk-denmark-s-social-liberal-party-free": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2023-06-13 to 2026-06-13."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=1",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-df": {
     "item": "Q507170",
@@ -12975,13 +13221,31 @@
   },
   "dk-green-future": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2023-09-07 to 2026-09-07."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-green-liberals": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2022-02-10 to 2025-02-10."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-gronne-demokrater": {
     "fields": {
@@ -13068,8 +13332,17 @@
   },
   "dk-international-socialists-of-the-climate": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2022-08-31 to 2025-08-31."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-is": {
     "item": "Q4288325",
@@ -13153,8 +13426,17 @@
   },
   "dk-labor-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2022-08-31 to 2025-08-31."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=1",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-lc": {
     "item": "Q12324373",
@@ -13165,13 +13447,31 @@
   },
   "dk-legalized-abuse-of-power": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2023-04-19 to 2026-04-19."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-legally-liberal-society": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2022-06-21 to 2025-06-21."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=4",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-libertarian-party": {
     "fields": {
@@ -13180,8 +13480,17 @@
   },
   "dk-libertarians": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2023-02-02 to 2026-02-02."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-ls": {
     "item": "Q12324381",
@@ -13216,8 +13525,17 @@
   },
   "dk-modern-socialists": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2024-08-28 to 2027-08-28."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-n": {
     "item": "Q1435460",
@@ -13246,8 +13564,17 @@
   },
   "dk-national-libertarian-alliance": {
     "fields": {
-      "organizationType": "political alliance"
-    }
+      "organizationType": "political alliance",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2024-02-20 to 2027-02-20."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-national-party": {
     "item": "Q19562415",
@@ -13308,8 +13635,17 @@
   },
   "dk-no-to-islam-in-denmark": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2021-06-15 to 2024-06-15."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/webtilgaengelig-kronologisk-oversigt",
+        "label": "Danish election authority · party names, 26 April 2022"
+      }
+    ]
   },
   "dk-nordic-strength": {
     "item": "Q107583784",
@@ -13377,8 +13713,19 @@
   },
   "dk-people-s-party-jfk21": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://jfk21.dk/",
+      "aliases": [
+        "JFK21",
+        "Jorden Frihed Kundskab"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://jfk21.dk/",
+        "label": "Organization website · Folkepartiet JFK21"
+      }
+    ]
   },
   "dk-people-s-socialist-alternative": {
     "fields": {
@@ -13418,18 +13765,52 @@
   },
   "dk-purple-front": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://www.lillafront.dk/hjem",
+      "position": "centre",
+      "historicalEvents": [
+        "Lilla Front dates its founding to 2022. The earlier Wikipedia list gave 2021.",
+        "Denmark’s party-name register listed an approval period from 2022-02-10 to 2025-02-10."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.lillafront.dk/hjem",
+        "label": "Organization website · Lilla Front"
+      },
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=3",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-radical-socialists": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2024-06-24 to 2027-06-24."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=4",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-revolutionary-socialists": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "On 17 March 2024 the congress of Revolutionære Socialister voted to establish Revolutionært Kommunistisk Parti."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://revosoc.dk/wp-content/uploads/2024/03/pressemeddelselse-vi-stifter-revolutionaert-kommunistisk-parti.pdf",
+        "label": "Revolutionære Socialister · 2024 congress decision"
+      }
+    ]
   },
   "dk-rkp": {
     "fields": {
@@ -13468,8 +13849,17 @@
   },
   "dk-senior-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2021-12-16 to 2024-12-16."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/webtilgaengelig-kronologisk-oversigt",
+        "label": "Danish election authority · party names, 26 April 2022"
+      }
+    ]
   },
   "dk-siad": {
     "item": "Q7619723",
@@ -13570,8 +13960,17 @@
   },
   "dk-the-social-liberals": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2023-02-02 to 2026-02-02."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=1",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-the-social-party-social-party": {
     "fields": {
@@ -13580,8 +13979,17 @@
   },
   "dk-the-socialists": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2022-08-31 to 2025-08-31."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=4",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "dk-the-synthetic-party": {
     "item": "Q116178667",
@@ -13661,13 +14069,31 @@
   },
   "dk-we-local-democrats": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2021-11-04 to 2024-11-04."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/webtilgaengelig-kronologisk-oversigt",
+        "label": "Danish election authority · party names, 26 April 2022"
+      }
+    ]
   },
   "dk-welfare-party-for-the-dignity-of-the-elderly": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "Denmark’s party-name register listed an approval period from 2023-11-02 to 2026-11-02."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf#page=5",
+        "label": "Danish election authority · party names, 18 December 2024"
+      }
+    ]
   },
   "ee-agrarian-center-party": {
     "fields": {
@@ -15700,8 +16126,24 @@
   },
   "epm-by-bya": {
     "fields": {
-      "organizationType": "Coordination Council electoral list"
-    }
+      "organizationType": "Coordination Council electoral list",
+      "aliases": [
+        "Беларусы дзеяння"
+      ],
+      "historicalEvents": [
+        "The 2026 Belarusian Coordination Council ballot draw assigned number 8 to this list of 12 candidates."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://coordinationcouncil.org/vybary-2026/pragramy",
+        "label": "Coordination Council · 2026 electoral programmes"
+      },
+      {
+        "url": "https://reform.news/be/vybarchaja-kamisija-pravjala-zharab-jo-ku-spisa-na-vybarah-u-kr/",
+        "label": "Reform.news · ballot draw, 9 April 2026"
+      }
+    ]
   },
   "epm-by-eurchoice": {
     "item": "Q134456670",
@@ -15714,18 +16156,66 @@
   },
   "epm-by-latushka": {
     "fields": {
-      "organizationType": "Coordination Council electoral list"
-    }
+      "organizationType": "Coordination Council electoral list",
+      "aliases": [
+        "Кааліцыя Латушка і Рух «За Свабоду»"
+      ],
+      "historicalEvents": [
+        "The 2026 Belarusian Coordination Council ballot draw assigned number 9 to this list of 38 candidates."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://coordinationcouncil.org/vybary-2026/pragramy",
+        "label": "Coordination Council · 2026 electoral programmes"
+      },
+      {
+        "url": "https://reform.news/be/vybarchaja-kamisija-pravjala-zharab-jo-ku-spisa-na-vybarah-u-kr/",
+        "label": "Reform.news · ballot draw, 9 April 2026"
+      }
+    ]
   },
   "epm-by-nastup": {
     "fields": {
-      "organizationType": "Coordination Council electoral list"
-    }
+      "organizationType": "Coordination Council electoral list",
+      "aliases": [
+        "Наступ"
+      ],
+      "historicalEvents": [
+        "The 2026 Belarusian Coordination Council ballot draw assigned number 6 to this list of 13 candidates."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://coordinationcouncil.org/vybary-2026/pragramy",
+        "label": "Coordination Council · 2026 electoral programmes"
+      },
+      {
+        "url": "https://reform.news/be/vybarchaja-kamisija-pravjala-zharab-jo-ku-spisa-na-vybarah-u-kr/",
+        "label": "Reform.news · ballot draw, 9 April 2026"
+      }
+    ]
   },
   "epm-by-nebojsia": {
     "fields": {
-      "organizationType": "Coordination Council electoral list"
-    }
+      "organizationType": "Coordination Council electoral list",
+      "aliases": [
+        "Хопіць баяцца!"
+      ],
+      "historicalEvents": [
+        "The 2026 Belarusian Coordination Council ballot draw assigned number 3 to this list of 13 candidates."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://coordinationcouncil.org/vybary-2026/pragramy",
+        "label": "Coordination Council · 2026 electoral programmes"
+      },
+      {
+        "url": "https://reform.news/be/vybarchaja-kamisija-pravjala-zharab-jo-ku-spisa-na-vybarah-u-kr/",
+        "label": "Reform.news · ballot draw, 9 April 2026"
+      }
+    ]
   },
   "epm-by-razam": {
     "item": "Q98825298",
@@ -15749,8 +16239,24 @@
   },
   "epm-by-tvajholas": {
     "fields": {
-      "organizationType": "Coordination Council electoral list"
-    }
+      "organizationType": "Coordination Council electoral list",
+      "aliases": [
+        "Ваш Голас"
+      ],
+      "historicalEvents": [
+        "The 2026 Belarusian Coordination Council ballot draw assigned number 1 to this list of 20 candidates."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://coordinationcouncil.org/vybary-2026/pragramy",
+        "label": "Coordination Council · 2026 electoral programmes"
+      },
+      {
+        "url": "https://reform.news/be/vybarchaja-kamisija-pravjala-zharab-jo-ku-spisa-na-vybarah-u-kr/",
+        "label": "Reform.news · ballot draw, 9 April 2026"
+      }
+    ]
   },
   "epm-by-ucp": {
     "item": "Q174439",
@@ -15774,8 +16280,24 @@
   },
   "epm-by-volya": {
     "fields": {
-      "organizationType": "Coordination Council electoral list"
-    }
+      "organizationType": "Coordination Council electoral list",
+      "aliases": [
+        "Рух «Воля»"
+      ],
+      "historicalEvents": [
+        "The 2026 Belarusian Coordination Council ballot draw assigned number 4 to this list of 28 candidates."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://coordinationcouncil.org/vybary-2026/pragramy",
+        "label": "Coordination Council · 2026 electoral programmes"
+      },
+      {
+        "url": "https://reform.news/be/vybarchaja-kamisija-pravjala-zharab-jo-ku-spisa-na-vybarah-u-kr/",
+        "label": "Reform.news · ballot draw, 9 April 2026"
+      }
+    ]
   },
   "epm-ch-al": {
     "item": "Q438524",
@@ -26387,8 +26909,18 @@
   },
   "es-overwhelmed-and-annoyed-citizens": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Ciudadanos Agobiados y Cabreados"
+      ],
+      "abbreviation": "CAyC"
+    },
+    "sources": [
+      {
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-7576",
+        "label": "Boletín Oficial del Estado · 2009 European election candidacies"
+      }
+    ]
   },
   "es-pacma": {
     "item": "Q82558",
@@ -34701,8 +35233,20 @@
   },
   "gb-socialists-for-the-independence-of-scotland": {
     "fields": {
-      "organizationType": "political organization"
-    }
+      "organizationType": "political organization",
+      "website": "https://socialistsforindependence.scot/",
+      "aliases": [
+        "Socialists for Independence",
+        "SFI"
+      ],
+      "founded": "2021"
+    },
+    "sources": [
+      {
+        "url": "https://socialistsforindependence.scot/who-we-are/",
+        "label": "Organization website · Socialists for the Independence of Scotland"
+      }
+    ]
   },
   "gb-something-new": {
     "item": "Q22080064",
@@ -35510,8 +36054,20 @@
   },
   "ge-alliance-of-democrats": {
     "fields": {
-      "organizationType": "political alliance"
-    }
+      "organizationType": "political alliance",
+      "aliases": [
+        "დემოკრატთა ალიანსი"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 17 May 2021 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80101008",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030460"
+      }
+    ]
   },
   "ge-apg": {
     "item": "Q22093572",
@@ -35559,8 +36115,25 @@
   },
   "ge-change-georgia": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "aliases": [
+        "შეცვალე საქართველო"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 2 July 2020 as the state registration date.",
+        "The list appeared as number 16 in Georgia’s parliamentary election on 26 October 2024, with Giorgi Gagnidze named on the electoral roster."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100850",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030317"
+      },
+      {
+        "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
+        "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      }
+    ]
   },
   "ge-charter-91": {
     "fields": {
@@ -35569,18 +36142,54 @@
   },
   "ge-choice-for-homeland": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "არჩევანი სამშობლოსათვის"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 3 July 2020 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100851",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030326"
+      }
+    ]
   },
   "ge-christian-conservative-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს ქრისტიან-კონსერვატიული პარტია"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 23 January 1998 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100266",
+        "label": "National Agency of Public Registry of Georgia · political organization 204909046"
+      }
+    ]
   },
   "ge-christian-democratic-people-s-movement": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "aliases": [
+        "სახალხო მოძრაობა ქრისტიან-დემოკრატები"
+      ],
+      "historicalEvents": [
+        "The 2020 parliamentary election roster named Ana Rekhviashvili as chair."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://gip.ge/wp-content/uploads/2020/12/Annex.pdf#page=3",
+        "label": "Georgian Institute of Politics · 2020 election roster, item 42"
+      }
+    ]
   },
   "ge-christian-democratic-union": {
     "fields": {
@@ -35717,8 +36326,20 @@
   },
   "ge-euro-atlantic-vector": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ევროატლანტიკური ვექტორი"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 August 2003 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100337",
+        "label": "National Agency of Public Registry of Georgia · political organization 202312728"
+      }
+    ]
   },
   "ge-european-georgia": {
     "item": "Q28408322",
@@ -35772,8 +36393,21 @@
   },
   "ge-for-god": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ზვიადის გზა",
+        "ზვიადის გზა (ღმერთის, სიმართლისა და ქვეყნისათვის)"
+      ],
+      "historicalEvents": [
+        "The list appeared in the roster for the 31 October 2020 parliamentary election."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://gip.ge/wp-content/uploads/2020/12/Annex.pdf#page=1",
+        "label": "Georgian Institute of Politics · 2020 election roster, item 1"
+      }
+    ]
   },
   "ge-for-justice": {
     "item": "Q97247306",
@@ -35795,8 +36429,20 @@
   },
   "ge-free-choice-new-alternative": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "თავისუფალი არჩევანი – ახალი ალტერნატივა"
+      ],
+      "historicalEvents": [
+        "The provisional September 2024 election roster listed the party under Giorgi Pataridze."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://sputnik-georgia.com/20240904/archevnebi-saqartveloshi-ramdeni-partia-daregistrirda-289730734.html",
+        "label": "Sputnik Georgia · provisional roster, 4 September 2024"
+      }
+    ]
   },
   "ge-free-democrats": {
     "item": "Q183331",
@@ -35834,8 +36480,20 @@
   },
   "ge-future-georgia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "მომავალი საქართველო"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 22 February 2008 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100231",
+        "label": "National Agency of Public Registry of Georgia · political organization 204550020"
+      }
+    ]
   },
   "ge-gd": {
     "item": "Q46516",
@@ -35863,23 +36521,71 @@
   },
   "ge-georgia-s-development": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს განვითარების პარტია"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 19 July 2020 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100928",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030406"
+      }
+    ]
   },
   "ge-georgia-s-euro-atlantic-way": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს ევროატლანტიკური გზა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 August 2003 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100353",
+        "label": "National Agency of Public Registry of Georgia · political organization 205011645"
+      }
+    ]
   },
   "ge-georgian-choice": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ქართული არჩევანი"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 8 July 2020 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100887",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030353"
+      }
+    ]
   },
   "ge-georgian-conservative-monarchist-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს კონსერვატიული (მონარქისტული) პარტია"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 14 August 1998 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100232",
+        "label": "National Agency of Public Registry of Georgia · political organization 203862212"
+      }
+    ]
   },
   "ge-georgian-freedom-and-unity-movement": {
     "fields": {
@@ -35918,13 +36624,37 @@
   },
   "ge-georgian-roots": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ქართული ფესვები"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 April 2020 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100827",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030291"
+      }
+    ]
   },
   "ge-georgian-social-democratic-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს სოციალ-დემოკრატიული პარტია"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 February 1998 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100359",
+        "label": "National Agency of Public Registry of Georgia · political organization 203853286"
+      }
+    ]
   },
   "ge-georgian-socialist-federalist-revolutionary": {
     "item": "Q5548046",
@@ -35942,8 +36672,20 @@
   },
   "ge-georgian-unity": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "aliases": [
+        "ქართველ ერთობა"
+      ],
+      "historicalEvents": [
+        "The list appeared as number 27 in Georgia’s parliamentary election on 26 October 2024, with Gaioz Mamaladze named on the electoral roster."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
+        "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      }
+    ]
   },
   "ge-girchi-mf": {
     "item": "Q104521954",
@@ -35960,8 +36702,20 @@
   },
   "ge-green-earth": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "მწვანე დედამიწა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 17 May 2021 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80101007",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030451"
+      }
+    ]
   },
   "ge-group-of-muslims-from-borchalo-district": {
     "fields": {
@@ -36035,8 +36789,25 @@
   },
   "ge-left-wing-alliance": {
     "fields": {
-      "organizationType": "political alliance"
-    }
+      "organizationType": "political alliance",
+      "aliases": [
+        "მემარცხენე ალიანსი"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 5 June 2013 as the state registration date.",
+        "The list appeared as number 26 in Georgia’s parliamentary election on 26 October 2024."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100273",
+        "label": "National Agency of Public Registry of Georgia · political organization 205318850"
+      },
+      {
+        "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
+        "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      }
+    ]
   },
   "ge-lelo-for-georgia": {
     "item": "Q84628662",
@@ -36067,8 +36838,20 @@
   },
   "ge-mamuli": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "მამული"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 20 February 1998 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100284",
+        "label": "National Agency of Public Registry of Georgia · political organization 200036068"
+      }
+    ]
   },
   "ge-merab-kostava-society": {
     "fields": {
@@ -36094,8 +36877,20 @@
   },
   "ge-national-christian-party-for-georgia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს ეროვნულ-ქრისტიანული პარტია"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 16 July 1999 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100295",
+        "label": "National Agency of Public Registry of Georgia · political organization 204410896"
+      }
+    ]
   },
   "ge-national-council-of-muslims": {
     "fields": {
@@ -36136,8 +36931,20 @@
   },
   "ge-new-christian-democrats": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ახალი ქრისტიან-დემოკრატები"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 26 July 2016 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100147",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030068"
+      }
+    ]
   },
   "ge-new-ossetia": {
     "item": "Q117272610",
@@ -36148,8 +36955,20 @@
   },
   "ge-new-power": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ახალი ძალა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 8 November 2019 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100728",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030237"
+      }
+    ]
   },
   "ge-nip": {
     "item": "Q30642509",
@@ -36333,8 +37152,25 @@
   },
   "ge-our-united-georgia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ჩვენი გაერთიანებული საქართველო"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 February 1998 as the state registration date.",
+        "The list appeared as number 12 in Georgia’s parliamentary election on 26 October 2024."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100466",
+        "label": "National Agency of Public Registry of Georgia · political organization 208152103"
+      },
+      {
+        "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
+        "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      }
+    ]
   },
   "ge-party-of-communists-of-the-republic-of-south": {
     "fields": {
@@ -36343,8 +37179,25 @@
   },
   "ge-party-of-georgian-unity-and-development": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს ერთობისა და განვითარების პარტია"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 24 July 2001 as the state registration date.",
+        "The list appeared as number 3 in Georgia’s parliamentary election on 26 October 2024, with Kamal Muradkhanov named on the electoral roster."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100321",
+        "label": "National Agency of Public Registry of Georgia · political organization 202181236"
+      },
+      {
+        "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
+        "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      }
+    ]
   },
   "ge-party-of-hope": {
     "fields": {
@@ -36358,8 +37211,20 @@
   },
   "ge-patriotic-order-homeland": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "მამულიშვილთა ორდენი „სამშობლო“"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 21 August 2001 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100318",
+        "label": "National Agency of Public Registry of Georgia · political organization 212798105"
+      }
+    ]
   },
   "ge-people-s-front": {
     "item": "Q7165561",
@@ -36377,13 +37242,37 @@
   },
   "ge-political-league-of-georgian-highlanders": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს მთიელთა პოლიტიკური ლიგა (კავშირი)"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 20 February 1998 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100400",
+        "label": "National Agency of Public Registry of Georgia · political organization 204918624"
+      }
+    ]
   },
   "ge-political-movement-of-veterans-of-the-armed": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "aliases": [
+        "საქართველოს ძალოვან ვეტერანთა და პატრიოტთა პოლიტიკური მოძრაობა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 17 September 2013 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100255",
+        "label": "National Agency of Public Registry of Georgia · political organization 202467712"
+      }
+    ]
   },
   "ge-progress-and-freedom": {
     "item": "Q107061409",
@@ -36398,8 +37287,20 @@
   },
   "ge-progressive-georgia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "პროგრესული საქართველო"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 2 April 2008 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100350",
+        "label": "National Agency of Public Registry of Georgia · political organization 206331067"
+      }
+    ]
   },
   "ge-radical-democratic-party-of-georgia": {
     "fields": {
@@ -36408,18 +37309,54 @@
   },
   "ge-reformer": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "რეფორმერი"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 8 July 2020 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100888",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030362"
+      }
+    ]
   },
   "ge-reformers": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "რეფორმატორები"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 8 April 2014 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100302",
+        "label": "National Agency of Public Registry of Georgia · political organization 205310956"
+      }
+    ]
   },
   "ge-regions-for-georgia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "რეგიონები საქართველოსთვის"
+      ],
+      "historicalEvents": [
+        "The movement announced in September 2024 that it would contest the parliamentary election with Chven, ballot number 23."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://batumelebi.netgazeti.ge/news/544964/",
+        "label": "Batumelebi · electoral cooperation, 17 September 2024"
+      }
+    ]
   },
   "ge-republican-party-of-georgia": {
     "item": "Q1429418",
@@ -36446,13 +37383,42 @@
   },
   "ge-rustavel-s-path": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "რუსთაველის გზა"
+      ],
+      "historicalEvents": [
+        "Akia Barbakadze and Kakha Gogidze announced plans for the party in May 2023."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://publika.ge/akia-barbaqadze-da-kakha-gogidze-akhal-partias-qmnian/",
+        "label": "Publika · party announcement, 20 May 2023"
+      }
+    ]
   },
   "ge-sakartvelo": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "aliases": [
+        "საქართველო"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 30 March 2016 as the state registration date.",
+        "The list appeared as number 17 in Georgia’s parliamentary election on 26 October 2024, with Giorgi Liluashvili named on the electoral roster."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100269",
+        "label": "National Agency of Public Registry of Georgia · political organization 205327396"
+      },
+      {
+        "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
+        "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      }
+    ]
   },
   "ge-sdd": {
     "item": "Q12869416",
@@ -36505,8 +37471,20 @@
   },
   "ge-social-justice": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "სოციალური სამართლიანობისათვის"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 8 October 2019 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100690",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030200"
+      }
+    ]
   },
   "ge-socialist-party": {
     "fields": {
@@ -36515,8 +37493,20 @@
   },
   "ge-socialist-workers-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "მშრომელთა სოციალისტური პარტია"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 9 July 1999 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100248",
+        "label": "National Agency of Public Registry of Georgia · political organization 211388425"
+      }
+    ]
   },
   "ge-solidarity-alliance-of-georgia": {
     "item": "Q97226505",
@@ -36600,8 +37590,20 @@
   },
   "ge-third-way": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "მესამე გზა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 14 July 2021 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80101067",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030512"
+      }
+    ]
   },
   "ge-towers": {
     "item": "Q136476817",
@@ -36612,13 +37614,37 @@
   },
   "ge-tribuna": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ტრიბუნა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 January 2020 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100807",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030255"
+      }
+    ]
   },
   "ge-tribune": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "aliases": [
+        "ტრიბუნა"
+      ],
+      "historicalEvents": [
+        "The list appeared as number 21 in Georgia’s parliamentary election on 26 October 2024, with Davit Chichinadze named on the electoral roster."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
+        "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      }
+    ]
   },
   "ge-u-nm": {
     "item": "Q130386204",
@@ -36634,8 +37660,20 @@
   },
   "ge-union-for-protection-of-the-georgian": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "საქართველოს პენსიონერთა უფლებათა დაცვის კავშირი"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 February 1998 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100355",
+        "label": "National Agency of Public Registry of Georgia · political organization 204907887"
+      }
+    ]
   },
   "ge-union-of-citizens-of-georgia": {
     "item": "Q639395",
@@ -36699,13 +37737,37 @@
   },
   "ge-unity-of-georgian-nationalists": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ქართველ ნაციონალისტთა ერთობა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 February 1998 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100356",
+        "label": "National Agency of Public Registry of Georgia · political organization 202219928"
+      }
+    ]
   },
   "ge-unity-of-iberians": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "იბერიელთა ერთობა"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 8 August 2019 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100668",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030193"
+      }
+    ]
   },
   "ge-unm": {
     "item": "Q1057495",
@@ -36745,18 +37807,54 @@
   },
   "ge-voice-of-mother-voice-of-nation": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "ხმა დედის და ხმა ერის"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 17 September 2009 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100317",
+        "label": "National Agency of Public Registry of Georgia · political organization 205289258"
+      }
+    ]
   },
   "ge-whites": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "თეთრები"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 27 July 2012 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100308",
+        "label": "National Agency of Public Registry of Georgia · political organization 205301635"
+      }
+    ]
   },
   "ge-xx-century": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "გრიგოლ ონიანი - XX საუკუნე"
+      ],
+      "historicalEvents": [
+        "Georgia’s public registry gives 16 June 2021 as the state registration date."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80101029",
+        "label": "National Agency of Public Registry of Georgia · political organization 415030488"
+      }
+    ]
   },
   "gg-forward": {
     "item": "Q100713139",
@@ -38515,8 +39613,17 @@
   },
   "hr-agrarna-stranka-akcija-za-promjene": {
     "fields": {
-      "englishName": "Agrarian Party – Action for Change"
-    }
+      "englishName": "Agrarian Party – Action for Change",
+      "historicalEvents": [
+        "In Croatia’s 2024 parliamentary election, Akcija za promjene and Agrarna stranka – Pokret za hrvatsku poljoprivredu submitted joint lists in constituencies VII and IX."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Kandidatura/Statistike/Kandidatura-statistika-Sabor%202024.%20DIP.pdf",
+        "label": "Croatian State Electoral Commission · parliamentary candidacies, section 3.2"
+      }
+    ]
   },
   "hr-alliance-for-croatia": {
     "item": "Q12641813",
@@ -38802,8 +39909,17 @@
   "hr-dp-coalition": {
     "fields": {
       "englishName": "Homeland Movement coalition",
-      "organizationType": "joint election list"
-    }
+      "organizationType": "joint election list",
+      "historicalEvents": [
+        "In Croatia’s 2024 parliamentary election, DP and Pravo i pravda submitted joint lists in constituencies I–X. Their additional partners varied by constituency."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Kandidatura/Statistike/Kandidatura-statistika-Sabor%202024.%20DIP.pdf",
+        "label": "Croatian State Electoral Commission · parliamentary candidacies, section 3.2"
+      }
+    ]
   },
   "hr-dsz": {
     "item": "Q8030873",
@@ -38934,8 +40050,17 @@
   "hr-hdz-coalition": {
     "fields": {
       "englishName": "Croatian Democratic Union coalition",
-      "organizationType": "joint election list"
-    }
+      "organizationType": "joint election list",
+      "historicalEvents": [
+        "In Croatia’s 2024 parliamentary election, HDZ, HSLS, HDS, HNS and HSU submitted joint lists in constituencies I–X."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Kandidatura/Statistike/Kandidatura-statistika-Sabor%202024.%20DIP.pdf",
+        "label": "Croatian State Electoral Commission · parliamentary candidacies, section 3.2"
+      }
+    ]
   },
   "hr-hgs": {
     "item": "Q1563417",
@@ -39030,8 +40155,17 @@
   },
   "hr-hsp-hb-hdss": {
     "fields": {
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "historicalEvents": [
+        "In Croatia’s 2024 parliamentary election, HSP, Hrvatsko bilo and HDSS submitted joint lists in constituencies I–X."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Kandidatura/Statistike/Kandidatura-statistika-Sabor%202024.%20DIP.pdf",
+        "label": "Croatian State Electoral Commission · parliamentary candidacies, section 3.2"
+      }
+    ]
   },
   "hr-hss": {
     "item": "Q638194",
@@ -39078,8 +40212,17 @@
   "hr-ids-coalition": {
     "fields": {
       "englishName": "Istrian Democratic Assembly coalition",
-      "organizationType": "joint election list"
-    }
+      "organizationType": "joint election list",
+      "historicalEvents": [
+        "In Croatia’s 2024 parliamentary election, the eight-party list in constituency VIII included IDS, PGS, Unija Kvarnera and ISU–PIP."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Kandidatura/Statistike/Kandidatura-statistika-Sabor%202024.%20DIP.pdf",
+        "label": "Croatian State Electoral Commission · parliamentary candidacies, section 3.2"
+      }
+    ]
   },
   "hr-istrian-social-democratic-forum": {
     "item": "Q543052",
@@ -39181,8 +40324,17 @@
   "hr-most-hrvatski-suverenisti": {
     "fields": {
       "englishName": "Bridge – Croatian Sovereignists",
-      "organizationType": "joint election list"
-    }
+      "organizationType": "joint election list",
+      "historicalEvents": [
+        "In Croatia’s 2024 parliamentary election, Most, Hrvatski suverenisti, HKS and Nezavisna lista mladih submitted joint lists in constituencies I–X."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Kandidatura/Statistike/Kandidatura-statistika-Sabor%202024.%20DIP.pdf",
+        "label": "Croatian State Electoral Commission · parliamentary candidacies, section 3.2"
+      }
+    ]
   },
   "hr-mozemo": {
     "item": "Q96099072",
@@ -39531,8 +40683,17 @@
   },
   "hr-uz-su-buz-dsu": {
     "fields": {
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "historicalEvents": [
+        "In Croatia’s 2024 parliamentary election, Umirovljenici zajedno, SU, BUZ and DSU submitted joint lists in constituencies I–X."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.izbori.hr/site/UserDocsImages/2024/Izbori_za_zastupnike_u_Hrvatski_sabor/Kandidatura/Statistike/Kandidatura-statistika-Sabor%202024.%20DIP.pdf",
+        "label": "Croatian State Electoral Commission · parliamentary candidacies, section 3.2"
+      }
+    ]
   },
   "hr-volt": {
     "fields": {
@@ -39932,8 +41093,15 @@
   },
   "hu-hp": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://ahazapartja.hu/"
+    },
+    "sources": [
+      {
+        "url": "https://ahazapartja.hu/",
+        "label": "Organization website"
+      }
+    ]
   },
   "hu-hrvati-horvatok": {
     "fields": {
@@ -42309,12 +43477,17 @@
       "organizationType": "electoral alliance",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Autonomies_and_Environment_Pact"
-      ]
+      ],
+      "website": "https://autonomieeambiente.eu/"
     },
     "sources": [
       {
         "label": "Wikipedia · organization type",
         "url": "https://en.wikipedia.org/wiki/Autonomies_and_Environment_Pact"
+      },
+      {
+        "url": "https://autonomieeambiente.eu/",
+        "label": "Autonomie e Ambiente · organization website"
       }
     ]
   },
@@ -49608,8 +50781,28 @@
   },
   "md-alianta-moldovenii": {
     "fields": {
-      "englishName": "Moldovans Alliance"
-    }
+      "englishName": "Moldovans Alliance",
+      "website": "https://aliantamoldovenii.md/md",
+      "aliases": [
+        "Partidul Politic Alianța “Moldovenii”",
+        "Partidul “Puterea Oamenilor”"
+      ],
+      "abbreviation": "AM",
+      "founded": "2021-02-28",
+      "historicalEvents": [
+        "The party used the name Puterea Oamenilor from 2021 until 2025."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://aliantamoldovenii.md/md",
+        "label": "Alianța Moldovenii · party website"
+      },
+      {
+        "url": "https://alegeri.md/w/Evolu%C8%9Bia_partidelor_politice_din_Republica_Moldova",
+        "label": "Alegeri.md · history of Moldovan political parties, entry 101"
+      }
+    ]
   },
   "md-alianta-pentru-unirea-romanilor": {
     "fields": {
@@ -50704,8 +51897,17 @@
   },
   "me-cep": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "headquarters": [
+        "Podgorica"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://antikorupcija.me/media/documents/Godi_konsolidovani_izvjestaj_-_CEP_redacted.pdf#page=2",
+        "label": "Agency for Prevention of Corruption · CEP annual report 2024"
+      }
+    ]
   },
   "me-cfs": {
     "item": "Q3443819",
@@ -50731,8 +51933,20 @@
   "me-da-mi-mozemo": {
     "fields": {
       "englishName": "Yes. We Can!",
-      "organizationType": "electoral list"
-    }
+      "organizationType": "electoral list",
+      "aliases": [
+        "Da, mi možemo za građansku Crnu Goru!"
+      ],
+      "historicalEvents": [
+        "Montenegro’s State Election Commission proclaimed the electoral list on 19 May 2023 under decision 624/9."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.dik.co.me/akti-komisije/rjesenja/rjesenja-o-utvrdivanju-i-proglasenju-izbornih-lista",
+        "label": "State Election Commission · decisions on electoral lists, 2023"
+      }
+    ]
   },
   "me-dc": {
     "item": "Q96376186",
@@ -50774,8 +51988,17 @@
   },
   "me-dpr": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "headquarters": [
+        "Podgorica"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://antikorupcija.me/media/documents/Godisnji_izvjestaj_-_Demokratska_partija_Roma.pdf",
+        "label": "Agency for Prevention of Corruption · Democratic Party of Roma, annual report 2024"
+      }
+    ]
   },
   "me-dps": {
     "item": "Q648211",
@@ -50811,8 +52034,15 @@
   "me-es": {
     "fields": {
       "englishName": "European Alliance",
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "website": "https://evropskisavez.me/"
+    },
+    "sources": [
+      {
+        "url": "https://evropskisavez.me/",
+        "label": "Organization website"
+      }
+    ]
   },
   "me-forca": {
     "item": "Q4800",
@@ -50883,8 +52113,17 @@
   "me-narodna-koalicija-slozno-i-tacka": {
     "fields": {
       "englishName": "People’s Coalition – United and That’s Final",
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "historicalEvents": [
+        "Montenegro’s State Election Commission proclaimed the electoral list on 21 May 2023 under decision 642/9."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.dik.co.me/akti-komisije/rjesenja/rjesenja-o-utvrdivanju-i-proglasenju-izbornih-lista",
+        "label": "State Election Commission · decisions on electoral lists, 2023"
+      }
+    ]
   },
   "me-ne-damo-crnu-goru": {
     "item": "Q107556628",
@@ -51002,8 +52241,21 @@
   },
   "me-pks": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Pokret vladavine prava",
+        "PVP"
+      ],
+      "historicalEvents": [
+        "On 19 October 2020 the main board adopted the name Patriotsko komitski savez and the abbreviation PKS, replacing Pokret vladavine prava (PVP)."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://wapi.gov.me/download/c2623bb1-2244-4eb5-8193-599a92ff2cd9?version=1.0",
+        "label": "Montenegrin Ministry of Public Administration · change of registered name"
+      }
+    ]
   },
   "me-pns": {
     "item": "Q7847503",
@@ -51022,8 +52274,20 @@
   "me-pravda-za-sve": {
     "fields": {
       "englishName": "Justice for All!",
-      "organizationType": "electoral list"
-    }
+      "organizationType": "electoral list",
+      "aliases": [
+        "Pravda za sve! – dr Vladimir Leposavić"
+      ],
+      "historicalEvents": [
+        "Montenegro’s State Election Commission proclaimed the electoral list on 14 May 2023 under decision 605/10."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.dik.co.me/akti-komisije/rjesenja/rjesenja-o-utvrdivanju-i-proglasenju-izbornih-lista",
+        "label": "State Election Commission · decisions on electoral lists, 2023"
+      }
+    ]
   },
   "me-rks": {
     "fields": {
@@ -51154,8 +52418,20 @@
   "me-zajedno-za-buducnost-koja-ti-pripada": {
     "fields": {
       "englishName": "Together! For the Future That Belongs to You",
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "aliases": [
+        "Zajedno! Za budućnost koja ti pripada – Danijel Živković (DPS, SD, DUA, LP)"
+      ],
+      "historicalEvents": [
+        "Montenegro’s State Election Commission proclaimed the electoral list on 17 May 2023 under decision 634/5."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.dik.co.me/akti-komisije/rjesenja/rjesenja-o-utvrdivanju-i-proglasenju-izbornih-lista",
+        "label": "State Election Commission · decisions on electoral lists, 2023"
+      }
+    ]
   },
   "me-zbcg": {
     "item": "Q98078617",
@@ -51468,8 +52744,17 @@
       "organizationType": "electoral alliance",
       "aliases": [
         "Koalicija za evropska idnina"
+      ],
+      "historicalEvents": [
+        "SDSM led the For a European Future coalition in the 2024 parliamentary election."
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook"
+      }
+    ]
   },
   "mk-party-2": {
     "fields": {
@@ -51477,13 +52762,38 @@
       "organizationType": "electoral alliance",
       "aliases": [
         "Hrabro za Makedonija"
+      ],
+      "historicalEvents": [
+        "GROM led this coalition with Integra and the Party for the Complete Emancipation of Roma in the 2024 parliamentary election."
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook"
+      }
+    ]
   },
   "mk-party-3": {
     "fields": {
-      "englishName": "Avaja"
-    }
+      "englishName": "Avaja",
+      "founded": "2024",
+      "headquarters": [
+        "Skopje"
+      ],
+      "aliases": [
+        "Avaja"
+      ],
+      "historicalEvents": [
+        "Avaja began as a civic movement in 2019 before becoming a political party in 2024."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook"
+      }
+    ]
   },
   "mk-party-4": {
     "fields": {
@@ -51512,25 +52822,69 @@
     "fields": {
       "englishName": "Macedonian Third Era",
       "aliases": [
-        "Makedonska treta era"
+        "Makedonska treta era",
+        "Makedonska era Treta"
+      ],
+      "founded": "2020",
+      "headquarters": [
+        "Bitola"
+      ],
+      "founders": [
+        "Goran Taskovski"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook"
+      }
+    ]
   },
   "mk-party-7": {
     "fields": {
       "englishName": "Democrats",
       "aliases": [
         "Demokrati"
-      ]
-    }
+      ],
+      "founded": "2018",
+      "headquarters": [
+        "Skopje"
+      ],
+      "website": "https://demokrati.mk/"
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook"
+      },
+      {
+        "url": "https://demokrati.mk/",
+        "label": "Organization website"
+      }
+    ]
   },
   "mk-party-8": {
     "fields": {
       "englishName": "Right",
       "aliases": [
         "Desna"
-      ]
-    }
+      ],
+      "founded": "2022",
+      "headquarters": [
+        "Skopje"
+      ],
+      "website": "https://desna.org.mk/"
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook"
+      },
+      {
+        "url": "https://desna.org.mk/",
+        "label": "Organization website"
+      }
+    ]
   },
   "mk-party-for-european-future": {
     "item": "Q3111716",
@@ -52998,8 +54352,20 @@
   },
   "nl-ouderen-politiek-actief": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "OPA Beweging"
+      ],
+      "historicalEvents": [
+        "The University of Groningen directory listed Dick Schouw as chair in September 2026."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.rug.nl/research/dnpp/politieke-partijen/opa/",
+        "label": "University of Groningen · OPA"
+      }
+    ]
   },
   "nl-party-for-sports": {
     "item": "Q110853886",
@@ -53397,8 +54763,20 @@
   },
   "nl-the-socialists": {
     "fields": {
-      "organizationType": "political organization"
-    }
+      "organizationType": "political organization",
+      "aliases": [
+        "Socialisten"
+      ],
+      "historicalEvents": [
+        "The party congress in Rotterdam voted to continue as the Revolutionair Socialistische Partij (RSP)."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://rsp.nu/posts/de-socialisten-gaat-verder-als-rsp/",
+        "label": "RSP · congress announcement on the name change"
+      }
+    ]
   },
   "nl-ucf": {
     "item": "Q106031686",
@@ -54187,8 +55565,17 @@
   },
   "no-save-nature": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Norwegian Central Coordinating Register for Legal Entities recorded registration on 2020-06-22. Its December 2026 entry lists the business address in Bærum."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://data.brreg.no/enhetsregisteret/api/enheter/825189432",
+        "label": "Brønnøysund Register Centre · 825189432"
+      }
+    ]
   },
   "no-si": {
     "item": "Q1778537",
@@ -54348,8 +55735,17 @@
   },
   "no-value-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Norwegian Central Coordinating Register for Legal Entities recorded registration on 2016-12-06. Its December 2026 entry lists the business address in Tinn."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://data.brreg.no/enhetsregisteret/api/enheter/918142630",
+        "label": "Brønnøysund Register Centre · 918142630"
+      }
+    ]
   },
   "no-volt": {
     "fields": {
@@ -55586,13 +56982,19 @@
   },
   "pl-rbc": {
     "fields": {
-      "organizationType": "Political party"
+      "organizationType": "Political party",
+      "leader": "Ewa Zajączkowska-Hernik",
+      "leaderAsOf": "2026-12"
     },
     "sources": [
       {
         "label": "Wikipedia · Patriots for Europe, member table (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Patriots_for_Europe",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "url": "https://www.radiomaryja.pl/informacje/zarejestrowano-partie-ruch-bialo-czerwoni/",
+        "label": "Radio Maryja · party registration and presidency, December 2026"
       }
     ]
   },
@@ -58246,13 +59648,20 @@
   },
   "rs-askalije-ali-zajedno": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 60 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/300/Izvestaj%20Askalije.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -58521,13 +59930,20 @@
   },
   "rs-demokratska-partija-bugara": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Serbian election commission recorded 203 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/306/Izvestaj%20Bugari.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -58618,13 +60034,20 @@
   },
   "rs-egipcani-srbije": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 75 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/315/Izvestaj%20Egipcani.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -58688,25 +60111,39 @@
   },
   "rs-grci-zajedno-rodifcis": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 59 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/318/Izvestaj%20Grci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-grci-zajedno-srcem": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 59 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/318/Izvestaj%20Grci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -58782,13 +60219,20 @@
   },
   "rs-iskreno-za-rusine": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 116 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/339/Izvestaj%20Rusini.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -58998,25 +60442,39 @@
   },
   "rs-makedonci-u-srbiji": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 92 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/324/Izvestaj%20Makedonci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-makedonci-zajedno": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 256 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/324/Izvestaj%20Makedonci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59095,13 +60553,20 @@
   },
   "rs-na-talasu-promena": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 144 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/339/Izvestaj%20Rusini.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59122,13 +60587,20 @@
   },
   "rs-nas-glas-nasa-buducnost": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 62 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/300/Izvestaj%20Askalije.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59148,13 +60620,20 @@
   },
   "rs-nek-se-znade": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 117 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/762/Izvestaj%20Bunjevci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59409,13 +60888,20 @@
   },
   "rs-poljska-sloga": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 63 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/330/Izvestaj%20Poljaci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59555,13 +61041,20 @@
   },
   "rs-rumuni-zajedno": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 251 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/336/Izvestaj%20Rumuni.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59579,13 +61072,20 @@
   },
   "rs-rusini-zajedno": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 87 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/339/Izvestaj%20Rusini.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59688,13 +61188,20 @@
   },
   "rs-senjuk": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 88 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/348/Izvestaj%20Ukrajinci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -59772,13 +61279,20 @@
   },
   "rs-slovaci-zajedno": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 417 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/342/Izvestaj%20Slovaci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -60076,13 +61590,20 @@
   },
   "rs-to-smo-mi": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 262 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/306/Izvestaj%20Bugari.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -60120,61 +61641,96 @@
   },
   "rs-ujedinjene-askalije": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 107 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/300/Izvestaj%20Askalije.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-ujedinjeni-grci": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 64 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/318/Izvestaj%20Grci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-ujedinjeni-romi": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 1933 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/333/Izvestaj%20Romi.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-ujedinjeni-ukrajinci": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 64 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/348/Izvestaj%20Ukrajinci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-ujedinjeni-vlasi": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 407 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/351/Izvestaj%20Vlasi.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -60267,37 +61823,58 @@
   },
   "rs-za-makedonce-pre-svega": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 122 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/324/Izvestaj%20Makedonci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-za-napredak-askalija": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 74 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/300/Izvestaj%20Askalije.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
   "rs-zajednicka-lista-podunavskih-nemaca": {
     "fields": {
-      "organizationType": "electoral list"
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Serbian election commission recorded 114 certified voter declarations for this list in the 2026 national minority council elections."
+      ]
     },
     "sources": [
       {
         "label": "Organization type",
         "url": "https://www.rik.parlament.gov.rs/extfile/sr/files/additionalDocuments/824/327/Izvestaj%20Nemci.pdf",
         "checkedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "url": "https://www.rik.parlament.gov.rs/tekst/101175/broj-overenih-izjava-biraca.php",
+        "label": "Republic Electoral Commission · 2026 national minority council elections · certified voter declarations"
       }
     ]
   },
@@ -60611,8 +62188,28 @@
   },
   "ru-cossack-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://kaprf.ru/",
+      "aliases": [
+        "Казачья партия Российской Федерации"
+      ],
+      "headquarters": [
+        "Moscow"
+      ],
+      "historicalEvents": [
+        "The party entered the Russian legal entities register on 25 January 2013."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://minjust.gov.ru/ru/documents/7797/",
+        "label": "Russian Ministry of Justice · party registration 1137799001350"
+      },
+      {
+        "url": "https://kaprf.ru/",
+        "label": "Казачья партия Российской Федерации · organization website"
+      }
+    ]
   },
   "ru-course-of-truth-and-unity": {
     "fields": {
@@ -63695,8 +65292,20 @@
   },
   "si-alliance-for-primorska": {
     "fields": {
-      "organizationType": "political alliance"
-    }
+      "organizationType": "political alliance",
+      "website": "https://zvezazaprimorsko.si/",
+      "abbreviation": "ZZP"
+    },
+    "sources": [
+      {
+        "url": "https://zvezazaprimorsko.si/",
+        "label": "Organization website"
+      },
+      {
+        "url": "https://zvezazaprimorsko.si/statut-stranke-zzp/",
+        "label": "Zveza za Primorsko · party statute"
+      }
+    ]
   },
   "si-alternative-for-slovenia": {
     "item": "Q138690777",
@@ -64613,8 +66222,17 @@
   },
   "sk-let-s-try-another-way": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Skúsme to inak"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      }
+    ]
   },
   "sk-life-national-party": {
     "item": "Q61748110",
@@ -64695,8 +66313,24 @@
   },
   "sk-mayors-and-independent-candidates": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Starostovia a nezávislí kandidáti"
+      ],
+      "headquarters": [
+        "Veľké Úľany"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153188",
+        "label": "Slovak Ministry of Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-mes": {
     "item": "Q118390984",
@@ -64752,13 +66386,31 @@
   },
   "sk-movement-citizen-nation-justice": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "aliases": [
+        "Hnutie Občan Národ Spravodlivosť"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      }
+    ]
   },
   "sk-nation-and-justice-our-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Národ a Spravodlivosť - naša strana"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      }
+    ]
   },
   "sk-new-democracy": {
     "item": "Q7006865",
@@ -64851,8 +66503,17 @@
   },
   "sk-party-of-modern-slovakia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Strana moderného Slovenska"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      }
+    ]
   },
   "sk-party-of-municipalities-and-cities-i-am": {
     "fields": {
@@ -64893,18 +66554,66 @@
   },
   "sk-party-of-the-roma-coalition": {
     "fields": {
-      "organizationType": "political alliance"
-    }
+      "organizationType": "political alliance",
+      "aliases": [
+        "Strana rómskej koalície"
+      ],
+      "website": "https://www.strana-srk.sk/",
+      "headquarters": [
+        "Košice"
+      ],
+      "abbreviation": "SRK"
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      },
+      {
+        "url": "https://www.strana-srk.sk/",
+        "label": "Organization website"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153184",
+        "label": "Slovak Ministry of Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-patriotic-bloc": {
     "fields": {
-      "organizationType": "political alliance"
-    }
+      "organizationType": "political alliance",
+      "aliases": [
+        "Vlastenecký blok"
+      ],
+      "headquarters": [
+        "Malženice"
+      ],
+      "abbreviation": "VLASTENCI SK"
+    },
+    "sources": [
+      {
+        "url": "https://www.zvolen.sk/download_file_f.php?id=2449609",
+        "label": "Zvolen · Slovak political party names and identifiers"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208945",
+        "label": "Slovak Ministry of Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-people-s-party-fortress-slovakia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Ľudová strana Pevnosť Slovensko"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      }
+    ]
   },
   "sk-peu": {
     "fields": {
@@ -65148,8 +66857,17 @@
   },
   "sk-srdce-slovak-national-unity-the-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "SRDCE - Slovenská národná jednota - strana vlastencov"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      }
+    ]
   },
   "sk-sso": {
     "item": "Q1581594",
@@ -65167,13 +66885,49 @@
   },
   "sk-the-work-of-the-slovak-nation": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Práca slovenského národa"
+      ],
+      "headquarters": [
+        "Ilava"
+      ],
+      "abbreviation": "PSN"
+    },
+    "sources": [
+      {
+        "url": "https://www.viglas.net/download_file_f.php?id=2020247",
+        "label": "Vígľaš · Ministry of Interior list of registered parties and movements"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153197",
+        "label": "Slovak Ministry of Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-together-citizens-of-slovakia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Spoločne občania Slovenska"
+      ],
+      "headquarters": [
+        "Rosina"
+      ],
+      "historicalEvents": [
+        "The register records the previous name VZDOR - strana práce through 2 May 2023."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.zvolen.sk/download_file_f.php?id=2449609",
+        "label": "Zvolen · Slovak political party names and identifiers"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153080",
+        "label": "Slovak Ministry of Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-true-slovak-national-party": {
     "item": "Q3488112",
@@ -65231,8 +66985,24 @@
   },
   "sk-weslovakia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "MySlovensko"
+      ],
+      "headquarters": [
+        "Bratislava"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.zvolen.sk/download_file_f.php?id=2449609",
+        "label": "Zvolen · Slovak political party names and identifiers"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=210781",
+        "label": "Slovak Ministry of Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-zipser-german-party": {
     "item": "Q8072685",
@@ -65411,8 +67181,17 @@
   },
   "sm-elego": {
     "fields": {
-      "organizationType": "political organization"
-    }
+      "organizationType": "political organization",
+      "historicalEvents": [
+        "On 31 January 2026 the movement’s congress approved its transition to the Partito Socialista Riformista Sammarinese (P.S.R.S.)."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.libertas.sm/elego-concluso-il-congresso-generale-confermata-la-transizione-da-movimento-a-partito-socialista-riformista-sammarinese-p-s-r-s/",
+        "label": "Libertas · congress report, 9 February 2026"
+      }
+    ]
   },
   "sm-eps": {
     "item": "Q5411492",
@@ -70711,8 +72490,20 @@
   },
   "no-nordmorslista": {
     "fields": {
-      "organizationType": "electoral list"
-    }
+      "organizationType": "electoral list",
+      "historicalEvents": [
+        "The Norwegian Central Coordinating Register for Legal Entities recorded registration on 2015-04-29. Its December 2026 entry lists the business address in Smøla."
+      ],
+      "headquarters": [
+        "Smøla"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://data.brreg.no/enhetsregisteret/api/enheter/915294057",
+        "label": "Brønnøysund Register Centre · 915294057"
+      }
+    ]
   },
   "no-sameeatnanlista": {
     "fields": {
@@ -70721,8 +72512,18 @@
   },
   "no-min-sapmi": {
     "fields": {
-      "organizationType": "parliamentary group"
-    }
+      "organizationType": "parliamentary group",
+      "historicalEvents": [
+        "The Norwegian Central Coordinating Register for Legal Entities recorded registration on 2025-10-20. Its December 2026 entry lists the business address in Karasjok."
+      ],
+      "founded": "2025-10-14"
+    },
+    "sources": [
+      {
+        "url": "https://data.brreg.no/enhetsregisteret/api/enheter/936404863",
+        "label": "Brønnøysund Register Centre · 936404863"
+      }
+    ]
   },
   "no-sami-avjovari-daloniid": {
     "fields": {
@@ -71003,8 +72804,17 @@
     "fields": {
       "searchTranslations": [
         "Abruzzo Insieme – Regional Council of Abruzzo"
+      ],
+      "aliases": [
+        "Abruzzo Insieme D’Amico Presidente"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://www.comune.controguerra.te.it/backend/media%2Fnews%2Ffiles%2F38%2FMANIFESTO%20140x100_TERAMO_REGIONALI%202024.pdf",
+        "label": "Abruzzo regional election, Teramo 2024 · list 12"
+      }
+    ]
   },
   "it-molise-che-vogliamo": {
     "fields": {
@@ -71024,8 +72834,17 @@
     "fields": {
       "searchTranslations": [
         "Gravina Presidente – Regional Council of Molise"
+      ],
+      "aliases": [
+        "Gravina Presidente 2023"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://www.isimbolidelladiscordia.it/2023/06/molise-simboli-e-curiosita-sulla-scheda.html",
+        "label": "I simboli della discordia · Molise election symbols, June 2023"
+      }
+    ]
   },
   "it-a-testa-alta": {
     "fields": {
@@ -71073,8 +72892,17 @@
     "fields": {
       "searchTranslations": [
         "Basilicata Casa Comune – Regional Council of Basilicata"
+      ],
+      "aliases": [
+        "Basilicata Casa Comune Angelo Chiorazzo"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://www.colobraro.basilicata.it/attachments/article/1327/MANIFESTO%20CANDIDATI.pdf",
+        "label": "Basilicata regional election, Matera 2024 · list 4"
+      }
+    ]
   },
   "it-basilicata-democratica": {
     "fields": {
@@ -71415,8 +73243,15 @@
   },
   "es-pancal-urci-2026": {
     "fields": {
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "website": "https://pancal-urci.es/"
+    },
+    "sources": [
+      {
+        "url": "https://pancal-urci.es/",
+        "label": "Party website"
+      }
+    ]
   },
   "es-eguzkilore": {
     "fields": {
@@ -71435,8 +73270,25 @@
   },
   "es-pdsje": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://pdsje-com.webnode.es/",
+      "headquarters": [
+        "Segur de Calafell, Tarragona"
+      ],
+      "aliases": [
+        "Partido Demócrata Social Jubilados Españoles y Europeos"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://pdsje-com.webnode.es/",
+        "label": "Party website"
+      },
+      {
+        "url": "https://pdsje-com.webnode.es/estatutos/",
+        "label": "PDSJE · name and national headquarters in the statutes"
+      }
+    ]
   },
   "es-ceus": {
     "fields": {
@@ -73313,8 +75165,22 @@
   },
   "gb-ec-pp7918": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://www.puttingcumbriafirst.co.uk/",
+      "aliases": [
+        "Cumbria First"
+      ],
+      "founded": "2018-03-17",
+      "historicalEvents": [
+        "Cumbria First launched publicly on 10 January 2019."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.puttingcumbriafirst.co.uk/",
+        "label": "Organization website · CumbriaFirst"
+      }
+    ]
   },
   "gb-ec-pp15257": {
     "fields": {
@@ -73479,8 +75345,15 @@
   },
   "gb-ec-pp18015": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://evolvedemocracy.uk/"
+    },
+    "sources": [
+      {
+        "url": "https://evolvedemocracy.uk/",
+        "label": "Organization website · Evolve Democracy"
+      }
+    ]
   },
   "gb-ec-pp10251": {
     "fields": {
@@ -74117,8 +75990,15 @@
   },
   "gb-ec-pp17518": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://www.knowlecommunityparty.com/"
+    },
+    "sources": [
+      {
+        "url": "https://www.knowlecommunityparty.com/",
+        "label": "Organization website · Knowle Community Party"
+      }
+    ]
   },
   "gb-ec-pp18352": {
     "fields": {
@@ -74554,8 +76434,17 @@
   },
   "gb-ec-pp18258": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://npalliance.org.uk/",
+      "founded": "2025-10",
+      "abbreviation": "NPA"
+    },
+    "sources": [
+      {
+        "url": "https://npalliance.org.uk/",
+        "label": "Organization website · Nottingham People’s Alliance"
+      }
+    ]
   },
   "gb-ec-pp2242": {
     "fields": {
@@ -75326,8 +77215,15 @@
   },
   "gb-ec-pp6322": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://templeandfarringdon.com/"
+    },
+    "sources": [
+      {
+        "url": "https://templeandfarringdon.com/",
+        "label": "Organization website · Temple and Farringdon Together"
+      }
+    ]
   },
   "gb-ec-pp661": {
     "fields": {
@@ -75426,8 +77322,15 @@
   },
   "gb-ec-pp10254": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://constitutionandreformparty.org/"
+    },
+    "sources": [
+      {
+        "url": "https://constitutionandreformparty.org/",
+        "label": "Organization website · The Constitution and Reform Party"
+      }
+    ]
   },
   "gb-ec-ppm6338": {
     "fields": {
@@ -75482,8 +77385,18 @@
       "organizationType": "political party",
       "historicalEvents": [
         "The Electoral Commission approved a change of registered name on 2012-05-03 (PP865)."
+      ],
+      "website": "https://jacparty.weebly.com/",
+      "aliases": [
+        "JAC Party"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://jacparty.weebly.com/",
+        "label": "Organization website · The Justice & Anti-Corruption Party"
+      }
+    ]
   },
   "gb-ec-pp15220": {
     "fields": {

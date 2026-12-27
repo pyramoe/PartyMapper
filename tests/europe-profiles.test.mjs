@@ -11,6 +11,25 @@ const profiles = readData('europe-profiles');
 const additions = [...transnationalRecords(readData('transnational-parties'), rows), ...coalitionCatalog(rows, [])];
 const roster = readData('ruling-list');
 
+test('European register events stay distinct from founding and dissolution dates', () => {
+  const { lookup } = mergeCatalog(rows, additions, {}, {}, readData('logo-index'), roster, profiles);
+  for (const id of ['de-agsd', 'de-bwunion', 'de-dhd']) {
+    const party = lookup(id);
+    assert.equal(party.status, 'defunct', id);
+    assert.ok(party.manualSelectable, id);
+    assert.ok(!party.dissolved, id);
+    assert.ok(party.historicalEvents.some(event => event.includes('citing dissolution')), id);
+  }
+  assert.equal(lookup('gb-ec-pp7918').founded, '2018-03-17');
+  assert.equal(lookup('dk-purple-front').founded, '2022');
+  assert.ok(lookup('dk-purple-front').historicalEvents.some(event => event.includes('2022-02-10')));
+  for (const id of ['ie-glor', 'ie-irb-home-affairs', 'ie-united-people']) {
+    const party = lookup(id);
+    assert.match(party.logoSource, /^https:\/\/www\.electoralcommission\.ie\//, id);
+    assert.match(party.evidence, /PPR \d{3}/, id);
+  }
+});
+
 test('European research covers the picker without changing selection scope or activity', () => {
   const europe = new Set(readData('geography').countries.filter(c => (c.continent ?? 'EU') === 'EU').map(c => c.id));
   for (const code of ['FO', 'AX', 'PMR']) europe.add(code);

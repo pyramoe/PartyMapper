@@ -1,5 +1,15 @@
 # Party data coverage
 
+## European register and election artwork review, 27 December 2026
+
+This pass checked the 472 active records still showing initials. Of those, 45 gained local artwork, three German parties moved to historical status and 424 remain active without verified artwork. The editor displays local marks for **2,981 of 3,405 active European records** and **5,235 of 7,790 across all statuses**. These counts supersede the earlier European reviews. Of the 424 remaining gaps, 203 lack founding dates, 375 lack websites, 143 lack ideology labels and 290 lack a political position. The largest artwork gaps are Georgia (53), the UK (50), Serbia (39), Denmark (26) and Spain (25).
+
+The [artwork index](data/logo-index.json) documents the source for every new mark. Examples include the [Irish party register](https://www.electoralcommission.ie/app/uploads/2026/12/Register-of-Political-Parties-December-26-Short.docx), [Belarusian Coordination Council factions](https://coordinationcouncil.org/factions-4), Italian ballot lists and party websites. Some images represent an election campaign, a past name or a website icon. Published artwork carries no presumption of permission to redistribute. The [RSP name change](https://rsp.nu/posts/de-socialisten-gaat-verder-als-rsp/) supports sharing the earlier Socialisten mark while keeping the existing Dutch IDs.
+
+The [German federal collection](https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf) gives dissolution as the reason for removing AGsD, BWUnion and DHD (table 1.1, entries 56, 111 and 135, footnote 1). The removal dates appear in the histories. Exact dissolution dates remain unknown. Other filing removals and two Cypriot deregistrations alone do not establish dissolution.
+
+The [2022 Danish register](https://www.valg.im.dk/partier-og-kandidater/partinavne/webtilgaengelig-kronologisk-oversigt) and [2024 register](https://www.valg.im.dk/Media/638701418656456767/Samlet%20fortegnelse%20alfabetisk%2018.12.2024.pdf) date name approvals. [Lilla Front](https://www.lillafront.dk/hjem) gives 2022 as its founding year, correcting the catalog's earlier 2021. Georgian registration dates and Serbian council nomination declarations are recorded separately from founding dates and votes. Possible duplicate Georgian profiles for Tribune and Tribuna, and Georgian Unity and Unity of Georgian Nationalists, still need identity review.
+
 ## Israel, 27 December 2026
 
 The two party catalogs contain 288 Israeli entries, including historical lists and parliamentary factions. This count excludes additional organization and affiliation records. Among these entries, 280 have a leader or list head, 256 have election results, 184 have a founding date, 160 have a color, 154 have ideology tags and 124 have a political position. A recorded list head describes the cited election. Election dates do not establish founding dates.

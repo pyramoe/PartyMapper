@@ -89442,15 +89442,15 @@
     "id": "de-agsd",
     "country": "DE",
     "regions": [],
-    "nativeName": "Germans Originating from all of Germany",
+    "nativeName": "Aus Gesamtdeutschland stammende Deutsche",
     "englishName": "Germans Originating from all of Germany",
     "abbreviation": "AGsD",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-27",
     "leader": "Horst Zaborowski",
     "ideologies": [
       "Nationalism",
@@ -89464,6 +89464,10 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 56"
       }
     ]
   },
@@ -90984,10 +90988,10 @@
     "abbreviation": "BWUnion",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-27",
     "ideologies": [
       "Liberalism",
       "Nationalism"
@@ -90999,6 +91003,10 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 111"
       }
     ]
   },
@@ -92375,10 +92383,10 @@
     "abbreviation": "DHD",
     "aliases": [],
     "formerNames": [],
-    "status": "active",
+    "status": "defunct",
     "manualSelectable": true,
     "quality": "source-checked",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-27",
     "leader": "Egbert Besler",
     "ideologies": [
       "Constitutionalism",
@@ -92392,6 +92400,10 @@
         "label": "English Wikipedia contributors · List of political parties in Germany (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392147345",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
+        "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 135"
       }
     ]
   },
@@ -106146,7 +106158,7 @@
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
-    "founded": "2021",
+    "founded": "2022",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "leader": "Lucas Nielsen",
@@ -106160,6 +106172,10 @@
         "label": "English Wikipedia contributors · List of political parties in Denmark (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392306984",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.lillafront.dk/hjem",
+        "label": "Lilla Front · founding year and political orientation"
       }
     ]
   },
@@ -172546,7 +172562,14 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q30646238?oldid=2555343818",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100358",
+        "label": "National Agency of Public Registry of Georgia · political organization 203863603"
       }
+    ],
+    "historicalEvents": [
+      "Georgia’s public registry gives 6 February 1998 as the state registration date."
     ]
   },
   {
@@ -172555,7 +172578,9 @@
     "regions": [],
     "nativeName": "Intellectuals League of Georgia",
     "englishName": "Intellectuals League of Georgia",
-    "aliases": [],
+    "aliases": [
+      "საქართველოს ინტელიგენციის კავშირი"
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
@@ -172578,6 +172603,10 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q6043756?oldid=2571804991",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100401",
+        "label": "National Agency of Public Registry of Georgia · political organization 211350688"
       }
     ],
     "results": [
@@ -172597,6 +172626,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1386327013",
         "checkedAt": "2026-12-24"
       }
+    ],
+    "historicalEvents": [
+      "Georgia’s public registry gives 20 February 1998 as the state registration date."
     ]
   },
   {
@@ -174096,7 +174128,8 @@
     "nativeName": "თავისუფლება",
     "englishName": "Tavisupleba",
     "aliases": [
-      "Freedom Movement"
+      "Freedom Movement",
+      "თავისუფლება-ზვიად გამსახურდიას გზა"
     ],
     "formerNames": [],
     "color": "#782038",
@@ -174131,6 +174164,10 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q660211?oldid=2555343792",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100233",
+        "label": "National Agency of Public Registry of Georgia · political organization 205082346"
       }
     ],
     "results": [
@@ -174187,6 +174224,9 @@
     ],
     "founders": [
       "Konstantine Gamsakhurdia"
+    ],
+    "historicalEvents": [
+      "Georgia’s public registry gives 1 September 2003 as the state registration date."
     ]
   },
   {
