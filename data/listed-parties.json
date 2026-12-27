@@ -263273,11 +263273,17 @@
         "url": "https://kawai-yusuke.info/about/leader/",
         "label": "日本大和党 · party leader’s statement and profile",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111762071",
+        "label": "Japanese Wikipedia contributors · 日本大和党 (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "color": "#E60012",
     "colorSource": "Wikipedia · Nihon Yamato Party",
-    "website": "https://kawai-yusuke.info/"
+    "website": "https://kawai-yusuke.info/",
+    "position": "right to far-right"
   },
   {
     "id": "jp-nrnt",
@@ -375784,13 +375790,19 @@
         "label": "Ministry of the Interior (Slovenia) · party register",
         "url": "http://mrrsp.gov.si/rdruobjave/ps/index.faces",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.rs-rs.si/fileadmin/user_upload/Datoteke/Revizije/2021/PolStr_PP20/ZZP/PolStr_PP20_ZZP_RevizijskoP.pdf#page=6",
+        "label": "Court of Audit of the Republic of Slovenia · Zveza za Primorsko foundation, p. 6",
+        "checkedAt": "2026-12-27"
       }
     ],
     "headquarters": [
       "Nova Gorica"
     ],
     "color": "#382C83",
-    "colorSource": "Approximate map color sampled from local artwork · 0a250b0a375ed2df64b1fc722d2a299353e495a73937778695da293989ff8b50.png"
+    "colorSource": "Approximate map color sampled from local artwork · 0a250b0a375ed2df64b1fc722d2a299353e495a73937778695da293989ff8b50.png",
+    "founded": "1994-11-05"
   },
   {
     "id": "si-demos",
@@ -407744,6 +407756,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391197549",
         "label": "English Wikipedia contributors · 2006 Alaska gubernatorial election (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://law.justia.com/cases/alaska/supreme-court/2006/147-p3d-728.html",
+        "label": "Supreme Court of Alaska · Green Party of Alaska v. State (2006)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "historicalEvents": [
@@ -407807,7 +407824,8 @@
         "sourceName": "English Wikipedia contributors · gubernatorial results by party (CC BY-SA 4.0)",
         "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "founded": "1990"
   },
   {
     "id": "us-gpri",
@@ -447598,6 +447616,11 @@
         "label": "Wikipedia contributors · Module:Political party · Harlow Alliance Party · reference map color (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Module:Political_party",
         "checkedAt": "2026-12-02"
+      },
+      {
+        "url": "https://www.yourharlow.com/2018/01/26/new-political-party-launches-in-harlow/",
+        "label": "Your Harlow · party launch and founding member on its broad political base",
+        "checkedAt": "2026-12-27"
       }
     ],
     "registrations": [
@@ -447612,7 +447635,12 @@
     ],
     "website": "https://harlowresidentsalliance.org/",
     "color": "#FF8B00",
-    "colorSource": "Wikipedia · Harlow Alliance Party"
+    "colorSource": "Wikipedia · Harlow Alliance Party",
+    "founded": "2018-01-26",
+    "formationPlaces": [
+      "Harlow"
+    ],
+    "position": "big tent"
   },
   {
     "id": "gb-ec-pp784",

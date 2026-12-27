@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## Active party review, round five, 27 December 2026
+
+Started with the 1,548 one-field profiles in the round-four report. Reconciled the research with `312d5210`, retaining the Commoners’ Party dissolution and the existing Dominican MPD and Nepal Family Party updates. The counts below exclude those overlapping changes.
+
+Filled 208 fields across 203 active profiles in 74 territories, including 111 web links, 48 dated activity checks, 28 artwork references, 11 founding years, seven ideology lists and three positions. This completed 138 profiles without changing status or reopening gaps relative to the updated main branch. See [coverage](COVERAGE.md) for the original priority list and current totals.
+
+The artwork pass covered election materials for Nigeria, Curaçao, Guyana, Suriname and Nepal, plus Mthwakazi Republic Party letterhead. Newly identified sites supplied the PACOREDO flag, NPCH site icon and El Socialista Centroamericano masthead. The web review excluded parked domains, gambling redirects and accounts identified with different national sections or factions. Social links carry account provenance separately from activity checks. The import preview reported no changes.
+
+Regenerated the catalog report after the last artwork additions. The reconciled catalog passed all 376 unit tests, all nine offline browser suites and the Pages build. The 28 new artwork files matched their recorded hashes in the bundle. Existing source links and nonempty profile values were preserved.
+
 ## Follow-up on 2,001 international artwork gaps, 27 December 2026
 
 Compared all previously missing entries against the editor catalog at 23806351, starting with 143 active parties. Located artwork for 23 of those records and nine other parties. The concurrent review at 664ce55d independently matched two of these images and added three others, bringing the priority group to 26. Reviewed profile data for 156 parties, including 45 in the priority group, and added the Argentine OST's native name, source and website. Its French roster name remains an alias. Thailand’s [Commoners’ Party](https://www.ect.go.th/ect_th/th/db_119_ect_th_cms_1/6849) remains available as a defunct party after the [2 October 2024 dissolution](https://www.matichon.co.th/politics/news_4824707).

@@ -1,5 +1,24 @@
 # Party data coverage
 
+## Active party review, round five, 27 December 2026
+
+Of the 1,548 profiles that needed a single field at the end of round four, 134 now pass the full check. Four other profiles that needed two fields also passed in this update. The editor now counts 4,568 complete and 4,341 incomplete profiles across 8,909 active parties. There are 1,464 current one-field profiles, including 50 outside the original priority list.
+
+| Missing field | Original one-field list still open | All active profiles missing the field |
+| --- | ---: | ---: |
+| Website | 834 | 3,427 |
+| Position | 285 | 1,623 |
+| Founding date | 116 | 1,340 |
+| Activity check | 80 | 402 |
+| Artwork | 62 | 1,923 |
+| Ideologies | 36 | 1,446 |
+| Source link | 1 | 6 |
+| Color | 0 | 726 |
+
+The last column counts overlapping gaps. Of the 111 new web links, 26 lead to sites including party publications and membership portals. The other 85 lead to social profiles. Of these, 61 are attributed to revision-pinned Wikidata records and 24 to account evidence in the artwork index. The sources identify the platform. Access may require signing in, and ongoing control of those accounts has not been independently confirmed. The website count measures field presence.
+
+All 6,687 distinct preferred artwork files for active parties passed path and hash checks. The new references include election symbols, a party flag, an organization site icon and a publication masthead. Reuse permissions remain unverified. Reports of dissolution or merger for `st-msd`, `jo-sharaka` and `jo-tayar` need further review. Their activity checks remain open.
+
 ## International artwork follow-up, 27 December 2026
 
 Run `node scripts/international-profile-coverage.mjs --artwork` to see which profiles still lack published images. Omit the option for all field gaps. The audit uses the editor’s preferred image and checks the local file hash. Initials and generated wordmarks are excluded.
