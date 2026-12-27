@@ -4864,6 +4864,11 @@
       {
         "url": "https://linkswende.org",
         "label": "Official website"
+      },
+      {
+        "label": "University of Siegen · Austrian IST organization, p. 116",
+        "url": "https://noah.nrw/ubsihs/download/pdf/3559851#page=116",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -4882,7 +4887,8 @@
     "europeanAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "contextQid": "Q1774986"
+    "contextQid": "Q1774986",
+    "founded": "1996"
   },
   {
     "id": "at-neos",
@@ -9241,6 +9247,11 @@
         "label": "Wikipedia (nl, CC BY-SA 4.0) · leader",
         "url": "https://nl.wikipedia.org/w/index.php?oldid=72396411",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "BX1 · single electoral proposal",
+        "url": "https://bx1.be/dossiers/9juin-2024/elementor-674306/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "qid": "Q126731779",
@@ -9257,7 +9268,8 @@
     "aliases": [],
     "formerNames": [],
     "leader": "Laurent Ryckaert",
-    "leaderAsOf": "2026-12-25"
+    "leaderAsOf": "2026-12-25",
+    "position": "single-issue"
   },
   {
     "id": "be-cd-v",
@@ -12556,6 +12568,11 @@
         "url": "https://www.facebook.com/mouvementdemain",
         "label": "Facebook page matched by name and description",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Pierre Eyben · formation of Demain from the merger of MG and VEGA",
+        "url": "https://pierre-eyben.org/militant-de-terrain/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -12571,7 +12588,8 @@
     "formerNames": [],
     "notes": "PEL · observer.",
     "website": "https://www.facebook.com/mouvementdemain",
-    "websiteEvidence": "Facebook page matched by name and description"
+    "websiteEvidence": "Facebook page matched by name and description",
+    "founded": "2017"
   },
   {
     "id": "be-vb",
@@ -31135,6 +31153,11 @@
       {
         "url": "https://intersoz.org",
         "label": "Official website"
+      },
+      {
+        "label": "Organization website · theme accent",
+        "url": "https://intersoz.org/wp-content/themes/intersoz3/assets/css/style.min.css",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -31154,7 +31177,9 @@
     "formerNames": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/International_Socialist_Organisation_(Germany)"
-    ]
+    ],
+    "color": "#C40D0D",
+    "colorSource": "Approximate map color sampled from website styling · https://intersoz.org/wp-content/themes/intersoz3/assets/css/style.min.css"
   },
   {
     "id": "de-ko",
@@ -31174,6 +31199,11 @@
       {
         "url": "https://kommunistische-organisation.de/",
         "label": "Official website"
+      },
+      {
+        "label": "KO · report to the third general assembly",
+        "url": "https://kommunistische-organisation.de/klaerungunddebatte/referat-zur-3-vollversammlung-der-ko/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -31191,7 +31221,8 @@
       "WAP / World Anti-Imperialist Platform"
     ],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2018"
   },
   {
     "id": "de-kp",
@@ -45994,6 +46025,11 @@
         "label": "Organization website · Kommunistisk Arbejderforbund",
         "url": "https://kaf2026.dk/",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "KAF · founding declaration, 30 August 2026",
+        "url": "https://kaf2026.dk/en/artikler?id=stiftende_erklaering",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -46006,7 +46042,8 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "website": "https://kaf2026.dk/"
+    "website": "https://kaf2026.dk/",
+    "founded": "2026"
   },
   {
     "id": "dk-m",
@@ -59683,6 +59720,11 @@
         "label": "Siyanie · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389041012",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Siyanie · coalition programme",
+        "url": "https://siyanie.bg/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceRecords": [
@@ -59714,7 +59756,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392658563",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "website": "https://siyanie.bg/"
   },
   {
     "id": "epm-bg-solb",
@@ -75000,7 +75043,10 @@
       "The Builders"
     ],
     "color": "#091E5D",
-    "ideologies": [],
+    "ideologies": [
+      "Gaullism",
+      "Conservatism"
+    ],
     "europeanAffiliations": [],
     "status": "active",
     "verifiedAt": "2026-12-26",
@@ -75029,6 +75075,11 @@
         "label": "La Dépêche · interview with Aurélien Pradié",
         "url": "https://www.ladepeche.fr/2026/06/09/entretien-une-equipe-capable-de-proposer-une-autre-offre-y-compris-a-lelection-presidentielle-le-depute-du-lot-qui-a-claque-la-porte-des-republicains-13409172.php",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Média Web · Gaullist political roots",
+        "url": "https://media-web.fr/aurelien-pradie-developpe-son-mouvement-politique-les-batisseurs/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceRecords": [
@@ -77008,6 +77059,11 @@
         "label": "Annuaire des entreprises (France) · party register",
         "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/917562175",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "Blast · political orientation",
+        "url": "https://www.blast-info.fr/articles/2023/ligue-du-midi-des-nervis-en-roue-libre-tSTKQ-_cRuSkt75TeJm6TA",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceRecords": [
@@ -77025,7 +77081,8 @@
     "leaderAsOf": "2026-12-25",
     "headquarters": [
       "Saint-Julien-de-la-Nef"
-    ]
+    ],
+    "position": "far-right"
   },
   {
     "id": "epm-fr-lfh",
@@ -85055,6 +85112,11 @@
         "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP11423",
         "label": "Electoral Commission · PP11423 · Great Britain · registered",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Rejoin EU · London campaign self-description",
+        "url": "https://www.crowdfunder.co.uk/p/londons-rejoining",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceRecords": [
@@ -85095,7 +85157,8 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "position": "single-issue"
   },
   {
     "id": "epm-gb-scon",
@@ -94911,6 +94974,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, position, ideologies, predecessors, identity, article",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389033554",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "La Civica · Trentino",
+        "url": "https://www.lacivica.net/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceRecords": [
@@ -94955,7 +95023,8 @@
     "predecessors": [
       "Trentino Civic List"
     ],
-    "distinctOrganization": true
+    "distinctOrganization": true,
+    "website": "https://www.lacivica.net/"
   },
   {
     "id": "epm-it-dsp",
@@ -97534,6 +97603,11 @@
         "label": "English Wikipedia contributors · party history and platform (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/Value_Jersey",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Island FM · party relaunch",
+        "url": "https://www.islandfm.com/news/jersey/value-jersey-the-government-has-their-head-in-the-sand/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceRecords": [
@@ -97548,7 +97622,8 @@
     "internationalAffiliations": [],
     "formerNames": [],
     "founded": "2025-10",
-    "notes": "Value Jersey promoted a shared manifesto. It was not a registered political party at the June 2026 election."
+    "notes": "Value Jersey promoted a shared manifesto. It was not a registered political party at the June 2026 election.",
+    "position": "centre-right"
   },
   {
     "id": "epm-kz-dck",
@@ -160258,7 +160333,9 @@
     "website": "https://unitecommuniste.fr",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "color": "#EF4D48",
+    "colorSource": "Approximate map color sampled from website styling · https://unitecommuniste.fr"
   },
   {
     "id": "fr-dlf",
@@ -161960,7 +162037,9 @@
     "founded": "2024",
     "formationPlaces": [
       "Ivry-sur-Seine"
-    ]
+    ],
+    "color": "#D32026",
+    "colorSource": "Approximate map color sampled from website styling · https://www.marxiste.org"
   },
   {
     "id": "fr-poc",
@@ -173753,7 +173832,9 @@
     "aliases": [],
     "formerNames": [],
     "qid": "Q8043420",
-    "founded": "1975"
+    "founded": "1975",
+    "color": "#CA2A2C",
+    "colorSource": "Approximate map color sampled from website styling · https://xekinima.org"
   },
   {
     "id": "hr-agrarna-stranka-akcija-za-promjene",
@@ -177472,6 +177553,11 @@
       {
         "url": "https://www.radnickaborba.org/",
         "label": "Official website"
+      },
+      {
+        "label": "Index.hr · founding in summer 2007 as part of SRP",
+        "url": "https://dev2.index.hr/vijesti/clanak/radnicka-borba-nakon-zalijevanja-hdza-spremamo-novu-akciju/540872.aspx",
+        "checkedAt": "2026-12-27"
       }
     ],
     "qid": "Q373721",
@@ -177493,7 +177579,8 @@
     "color": "#AA0000",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2007"
   },
   {
     "id": "hu-dk",
@@ -203598,6 +203685,11 @@
       {
         "url": "https://www.atlaselections.com/explore/countries/montenegro/parties",
         "label": "ATLAS active-party directory"
+      },
+      {
+        "label": "Evropski savez · alliance of the left, centre-left and liberals",
+        "url": "https://evropskisavez.me/index.php/2026/04/26/belan-i-cikotic-u-ljubljani-zelimo-crnu-goru-kao-pouzdanu-i-cvrstu-clanicu-eu/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -203609,7 +203701,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "position": "centre-left to left"
   },
   {
     "id": "me-forca",
@@ -205477,6 +205570,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "The Geopost · Desna party profile",
+        "url": "https://thegeopost.com/en/analiza/vrasjet-ne-rmv-dhe-instalimet-politike-ruse/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "transliteration": "Desna",
@@ -205485,7 +205583,8 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "position": "far-right"
   },
   {
     "id": "mk-rks",
@@ -226985,6 +227084,11 @@
         "url": "https://www.instagram.com/marks21_/",
         "label": "Instagram page matched by name and description",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Marks21 · organizational history",
+        "url": "https://marks21.info/o-nama/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -227001,7 +227105,8 @@
     "aliases": [],
     "formerNames": [],
     "website": "https://www.instagram.com/marks21_/",
-    "websiteEvidence": "Instagram page matched by name and description"
+    "websiteEvidence": "Instagram page matched by name and description",
+    "founded": "2008"
   },
   {
     "id": "rs-mi-gin",
@@ -280225,6 +280330,11 @@
         "label": "Federal Returning Officer · 2017 German federal election · final second votes and seats",
         "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2017/ergebnisse/bund-99.html",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "label": "Party statutes · single-issue organization",
+        "url": "https://verjuengungsforschung.de/satzung-2-2",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -280372,7 +280482,8 @@
     "membership": {
       "count": 348,
       "date": "2025-03"
-    }
+    },
+    "position": "single-issue"
   },
   {
     "id": "de-peto",
@@ -285784,6 +285895,11 @@
         "label": "Party of Regions of Moldova · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389032010",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "Romanian Wikipedia contributors · political position (CC BY-SA 4.0)",
+        "url": "https://ro.wikipedia.org/w/index.php?oldid=17555009",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -285806,7 +285922,8 @@
     "founders": [
       "Mihail Formuzal"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "position": "centre-left to left"
   },
   {
     "id": "md-people-s-party-of-the-republic-of-moldov",
@@ -303412,6 +303529,11 @@
         "label": "5.10 · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1392905013",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "label": "5.10 · party programme",
+        "url": "https://510.com.ua/_party/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -303419,7 +303541,8 @@
     "quality": "curated",
     "qid": "Q15972044",
     "leader": "Yuriy Konovalchuk",
-    "leaderAsOf": "2026-12-22"
+    "leaderAsOf": "2026-12-22",
+    "website": "https://510.com.ua/_party/"
   },
   {
     "id": "ua-internet-party-of-ukraine",
@@ -303919,7 +304042,8 @@
     ],
     "aliases": [
       "Abolish The Welsh Assembly Party"
-    ]
+    ],
+    "position": "single-issue"
   },
   {
     "id": "gb-alliance-for-workers-liberty",

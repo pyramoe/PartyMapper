@@ -44579,6 +44579,11 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1328164192",
         "label": "English Wikipedia contributors (CC BY-SA 4.0) · 1997 Mexican legislative election · Chamber of Deputies, party list votes and total seats",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Official website",
+        "url": "https://www.partidopopularsocialista.org.mx/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -44747,7 +44752,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1273614087",
         "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "website": "https://www.partidopopularsocialista.org.mx/"
   },
   {
     "id": "mx-ocr",
@@ -56158,11 +56164,17 @@
       {
         "url": "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election#Chamber_of_Deputies",
         "label": "Wikipedia (CC BY-SA 4.0) — 2024 Dominican Chamber of Deputies results"
+      },
+      {
+        "label": "Official website",
+        "url": "https://gens.do/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-03",
-    "quality": "curated"
+    "quality": "curated",
+    "website": "https://gens.do/"
   },
   {
     "id": "do-ped",
@@ -56371,6 +56383,11 @@
       {
         "url": "https://pronosticamedia.com/los-partidos-minoritarios-registraron-en-la-jce-750-mil-miembros-y-sobrepasan-el-padron-de-electores/",
         "label": "Pronosticamedia · membership rolls submitted to the JCE, party claims subject to disputed and overlapping registrations"
+      },
+      {
+        "label": "Official website",
+        "url": "https://partidopdi.do/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -56405,7 +56422,8 @@
       "count": 25189,
       "date": "2023-08-17",
       "qualifier": "claimed"
-    }
+    },
+    "website": "https://partidopdi.do/"
   },
   {
     "id": "do-udc",
@@ -71415,6 +71433,11 @@
         "url": "https://www.wikidata.org/wiki/Q121237305?oldid=2584470849",
         "label": "Wikidata (CC0) · organization type",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Sol Rojo · movement report on its change of name, September 2026",
+        "url": "https://solrojista.blogspot.com/2026/09/sol-rojo-mx-reporte-de-nuestra-semana.html",
+        "checkedAt": "2026-12-27"
       }
     ],
     "status": "active",
@@ -71429,7 +71452,8 @@
     "abbreviation": "CP-SR",
     "position": "far-left",
     "governmentRole": "extraparliamentary",
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "website": "https://solrojista.blogspot.com/"
   },
   {
     "id": "do-national-progressive-force",

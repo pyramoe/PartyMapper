@@ -1,5 +1,22 @@
 # Party data coverage
 
+## Active party review, round four, 27 December 2026
+
+Of the 1,707 parties missing one field in round three, 13 were complete on arrival at `23806351` and 174 more passed all checks this round. The original list still has 1,520 open profiles. Across all 8,910 active parties, 4,426 pass every field and artwork check and 4,484 have at least one gap. The 1,548 current one-field profiles include records that previously needed more than one field.
+
+| Missing field | Original one-field list still open | All active profiles missing the field |
+| --- | ---: | ---: |
+| Website | 916 | 3,546 |
+| Position | 275 | 1,626 |
+| Founding date | 116 | 1,353 |
+| Activity check | 102 | 452 |
+| Artwork | 67 | 1,972 |
+| Ideologies | 43 | 1,454 |
+| Source link | 1 | 6 |
+| Color | 0 | 726 |
+
+The last column counts overlapping gaps. The editor found 6,639 distinct local artwork files for active parties, all with matching SHA-256 digests. The 23 additions include 13 organization website marks, seven publication marks, two profile images and one ballot symbol. Reuse permissions remain unverified. Website checks measure presence, and the India Greens site responded intermittently. The Mexican Socialist Equality Group still lacks a source specific to that organization.
+
 ## International profile coverage, 27 December 2026
 
 The [profile audit](scripts/international-profile-coverage.mjs) uses the editor catalog, including historical records, participation, uncertain ties and label-only links. The counts measure field presence. Websites can be defunct or inapplicable and the verification date is separate from the date of research.

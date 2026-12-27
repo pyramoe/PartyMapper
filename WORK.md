@@ -1,5 +1,15 @@
 # PartyMapper work log
 
+## Active party review, round four, 27 December 2026
+
+Started with the 1,707 one-field gaps from round three, then checked the editor catalog on `23806351`. Filled 198 fields on 190 profiles across 56 territories. Of the 178 newly complete profiles, 174 came from the original priority list. No status changes or new gaps were needed. See [coverage](COVERAGE.md) for the remaining counts.
+
+The additions include 81 dated activity checks, 35 positions, 25 approximate map colors, 23 websites, 23 artwork files, ten founding years and one ideology list. Color references identify the local artwork or website styling used. Five ICL sections use the shared stylesheet accent and four monochrome emblems supply black map colors. The IRMT date refers to the organization’s 2008 founding conference, and ADES uses the formation of its predecessor GEA in 1982. The La Civica website belongs to Trentino. The South Tyrol entry remains separate.
+
+The import preview reported no changes. Normalization added the broader Conservatism category required for Gaullism. The active coverage check uses the final editor profiles, including parliamentary and transnational entries. The generated base catalog report remains separate.
+
+All 375 unit tests and all nine offline browser suites passed on the final catalog. The Cloudflare Pages build passed, and all 23 new artwork files matched their recorded hashes in the bundle. A comparison against the base commit found no overwritten nonempty profile fields or lost source links.
+
 ## Profiles linked to internationals, 27 December 2026
 
 Audited 3,574 linked parties across all statuses, 232 internationals and 1,653 other affiliate relationships. Reviewed and populated 952 fields across 894 party profiles and supplemental register details for 136 party IDs matched by article and territory. The groups overlap. The totals include matching fields from the concurrent active profile review. When a party has no listed sources, its existing research links now show the specific role recorded by the source. Local edits and curated values take priority.
