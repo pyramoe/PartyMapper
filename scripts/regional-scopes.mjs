@@ -1,3 +1,4 @@
+import { regionSplits } from '../web/region-splits.js';
 // Reviewed scope corrections. Keep the original snapshot IDs and activity evidence.
 const scopes = new Map([
   ['epm-gb-yorks', ['GB-YKS']],
@@ -30,4 +31,5 @@ export function correctRegionalScope(row) {
       .map(r => r.sourceId?.split(':')[0]).filter(id => ['IT-BZ', 'IT-TN'].includes(id));
     row.regions = provinces?.length ? [...new Set(provinces)] : ['IT-BZ', 'IT-TN'];
   }
+  if (row.regions?.length) row.regions = [...new Set(row.regions.flatMap(code => regionSplits[code] ?? [code]))];
 }

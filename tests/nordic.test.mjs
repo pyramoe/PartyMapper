@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mergeCatalog } from '../web/state.js';
+import { mergeCatalog, normalizeMap } from '../web/state.js';
 import { readData } from '../scripts/shared.mjs';
 
 const supplements = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties'];
@@ -92,8 +92,18 @@ test('Local council tables cover the expected jurisdictions and seats', () => {
 
 test('Norwegian county ballots inherit the previous map region independently of the Sámi layer', () => {
   const { regions } = readData('geography').countries.find(c => c.id === 'NO');
+  const map = normalizeMap({ regionSchema: 6, selections: {
+    'NO-0': 'national', 'NO-03': 'no-redd-ulleval', 'NO-15': 'no-nordmorslista', 'NO-SAMI': 'no-nsr',
+  } });
+  assert.equal(map.selections['NO-SAMI'], 'no-nsr');
+  assert.equal(map.selections['NO-0'], undefined);
+  assert.equal(map.selections['NO-56'], undefined);
+  for (const { id } of regions) {
+    if (!['NO-03', 'NO-15', 'NO-56'].includes(id)) assert.equal(map.selections[id], 'national', id);
+  }
   for (const [id, region] of [['no-redd-ulleval', 'NO-03'], ['no-nordmorslista', 'NO-15']]) {
     assert.deepEqual(catalog.lookup(id).regions, [region]);
+    assert.equal(map.selections[region], id);
     assert.equal(regions.find(r => r.id === region).previousRegion, 'NO-0');
   }
 });

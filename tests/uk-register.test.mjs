@@ -33,7 +33,7 @@ test('UK registration dates, organizational identity and map eligibility remain 
   assert.equal(profile('PP14009').status, 'uncertain');
   assert.equal(profile('PP2037').id, directory.lookup('gb-omg').id);
   assert.deepEqual(profile('PP305').regions, ['GB-NIR']);
-  assert.deepEqual(profile('PP38').regions, ['GB-ENG']);
+  assert.deepEqual(profile('PP38').regions, ['GB-NW','GB-NLN','GB-EM','GB-WM','GB-E','GB-LND','GB-SE','GB-GSW','GB-DS','GB-DEV']);
   assert.deepEqual(profile('PP356').regions, ['GB-YKS']);
   assert.deepEqual(profile('PP147').regions, ['GB-NE']);
   assert.deepEqual(profile('PP58').regions, ['GB-CON']);

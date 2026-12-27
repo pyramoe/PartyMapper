@@ -1,3 +1,4 @@
+import { regionSplits } from './region-splits.js';
 import { applyRulingList } from './ruling-list.js';
 import { linkAlliances } from './coalitions.js';
 import { isAssembly } from './assemblies.js';
@@ -15,7 +16,7 @@ export const defaults = Object.freeze({
 });
 
 export function newMap(name = 'Untitled map') {
-  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 6 };
+  return { id: crypto.randomUUID(), name, mode: 'national', selections: {}, nationalScopes: {}, subdivisions: {}, styles: {}, settings: { ...defaults }, regionSchema: 7 };
 }
 
 // These parties were national or Finnmark picks before their parliaments got a layer.
@@ -46,7 +47,26 @@ function splitDutchProvinces(map) {
     if (map.styles?.['NL-0']) map.styles[code] ??= { ...map.styles['NL-0'] };
     if (scope?.includes('NL-0') && !scope.includes(code)) scope.push(code);
   }
-  map.regionSchema = 6;
+  return splitRemainingRegions(map);
+}
+
+function splitRemainingRegions(map) {
+  for (const [parent, children] of Object.entries(regionSplits)) {
+    const country = parent.slice(0, 2);
+    const scope = map.nationalScopes?.[country];
+    if (scope?.includes(parent)) {
+      map.nationalScopes[country] = [...new Set(scope.flatMap(id => id === parent ? children : [id]))];
+    }
+    for (const id of children) {
+      if (map.selections[parent]) map.selections[id] ??= map.selections[parent];
+      if (map.styles?.[parent]) map.styles[id] ??= { ...map.styles[parent] };
+    }
+    if (!children.includes(parent)) {
+      delete map.selections[parent];
+      if (map.styles) delete map.styles[parent];
+    }
+  }
+  map.regionSchema = 7;
   return map;
 }
 
@@ -59,7 +79,8 @@ export function migrateRegionSelections(map) {
     map.settings.colourMode = defaults.colourMode;
   }
   const version = Number.isInteger(map.regionSchema) ? map.regionSchema : 0;
-  if (version >= 6) return map;
+  if (version >= 7) return map;
+  if (version === 6) return splitRemainingRegions(map);
   if (version === 5) return splitDutchProvinces(map);
   if (version === 4) return migrateAssemblySelections(map);
   // Switch the former default once. Keep maps explicitly limited to selection changes.
@@ -442,8 +463,8 @@ export function mergeCatalog(imported, curated, overrides, custom, logos = {}, r
   }
   // Expand old custom and overridden party scopes as well as saved map picks.
   for (const [id, party] of parties) {
-    if (party.regions?.includes('IT-32')) parties.set(id, { ...party,
-      regions: [...new Set(party.regions.flatMap(code => code === 'IT-32' ? ['IT-BZ', 'IT-TN'] : [code]))] });
+    if (party.regions?.some(code => code === 'IT-32' || regionSplits[code])) parties.set(id, { ...party,
+      regions: [...new Set(party.regions.flatMap(code => code === 'IT-32' ? ['IT-BZ', 'IT-TN'] : regionSplits[code] ?? [code]))] });
   }
   function lookup(id) { return parties.get(aliases.get(id) ?? id); }
   // Resolve the reverse links after aliases and local name edits. Keep the

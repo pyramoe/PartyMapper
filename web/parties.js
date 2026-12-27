@@ -99,7 +99,7 @@ const parliamentRule = (territory) => {
     chamber: (entry) => entry.region === id,
   };
   if (isAssembly(id)) return { election: (entry) => entry.assembly === id, chamber: (entry) => assemblyOf(entry) === id };
-  const rule = REGIONAL_PARLIAMENT_RULES[id];
+  const rule = REGIONAL_PARLIAMENT_RULES[id] ?? REGIONAL_PARLIAMENT_RULES[territory?.previousRegion];
   return rule ? { election: (entry) => rule.election.test(String(entry.election ?? "")), chamber: (entry) => rule.chamber.test(String(entry.chamber ?? "")) } : null;
 };
 // These legislatures are regional within a sovereign state but cover the

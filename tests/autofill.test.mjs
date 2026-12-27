@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { catalog } from '../scripts/catalog-coverage.mjs';
 import {
-  affiliationOptions, coalitionPartners, foundedIn, isInParliament, mostMembers, onSide, outermostInParliament,
+  coversHalfOfBallots, affiliationOptions, coalitionPartners, foundedIn, isInParliament, mostMembers, onSide, outermostInParliament,
   pickRankedForTerritory, pickMainGovernment, smallestInParliament, withRole,
 } from '../web/autofill.js';
 import { foundingPeriods, positionScore } from '../web/party-colors.js';
@@ -25,12 +25,13 @@ test('government and largest cover every target in both map modes', () => {
     for (const unit of targets.filter(u => !u.hideMarker)) {
       const t = territories.get(unit.selectionId);
       const list = parties.filter(p => partyIsAvailable(p,t) && (t.id !== t.country || !p.regions?.length ||
-        p.regions.length >= Math.ceil(t.regions.filter(r => !r.partyCountries).length/2)));
+        coversHalfOfBallots(p.regions, t.regions.filter(r => !r.partyCountries))));
       const governments = { JE:'je-reform', IM:'im-labour', HK:'hk-dab', LB:'lb-lf', YE:'ye-gpc', IQ:'iq-puk', 'IQ-0':'iq-rdc' };
-      if (governments[t.id]) assert.equal(pickMainGovernment(list,t)?.id, governments[t.id], t.id);
+      const ballot = t.previousRegion ?? t.id;
+      if (governments[ballot]) assert.equal(pickMainGovernment(list,t)?.id, governments[ballot], t.id);
       for (const pick of [pickMainGovernment(list,t),pickRankedForTerritory(list,t,0)]) {
         assert.ok(pick, mode+' '+t.id);
-        if (expected[t.id]) assert.equal(pick.id, expected[t.id],t.id);
+        if (expected[ballot]) assert.equal(pick.id, expected[ballot],t.id);
       }
     }
   }

@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## Individual regions in previously split countries
+
+Expanded 375 regions to 1,052 across the same 58 countries and territories. Schema 7 carries grouped selections, styles and national display scopes forward once. National autofill still counts the electoral areas that existed before subdivision. Independent territories and optional assemblies retain their ballots. The generator and offline inputs are documented in [Geographic coverage](docs/geography.md).
+
 ## Worldwide organizations in the sidebar
 
 Added an unchecked **Show worldwide organizations** option under Filters. The choice carries across territories until reload. Browser coverage checks the German section of Hizb ut-Tahrir and toggles worldwide rows before testing sort order.

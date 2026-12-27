@@ -206,13 +206,20 @@ test('supplements preserve scope, verification and distinct local identities', (
 test('Zug uses a separate ballot and inherits old regional picks only once', () => {
   const alg = catalog.lookup('ch-al-zug');
   assert.equal(partyIsAvailable(alg, {country:'CH', id:'CH-ZG'}), true);
-  assert.equal(partyIsAvailable(alg, {country:'CH', id:'CH-0'}), false);
+  for (const region of readData('geography').countries.find(c => c.id === 'CH').regions) {
+    assert.equal(partyIsAvailable(alg, { ...region, country: 'CH' }), region.id === 'CH-ZG', region.id);
+  }
   const map = normalizeMap({regionSchema:1, selections:{'CH-0':'ch-sp','FR-NAQ':'fr-poc'},
     nationalScopes:{CH:['CH-0']}, styles:{'CH-0':{color:'#112233'}}});
   assert.equal(map.selections['CH-ZG'], 'ch-sp');
   assert.equal(map.selections['FR-64'], undefined);
   assert.equal(map.styles['CH-ZG'].color, '#112233');
-  assert.deepEqual(map.nationalScopes.CH, ['CH-0','CH-ZG']);
+  const expected = 'VD VS BE FR SO NE JU BS BL AG ZH GL SH AR AI SG GR TG LU UR SZ NW ZG'.split(' ').map(code => 'CH-' + code);
+  assert.deepEqual([...map.nationalScopes.CH].sort(), expected.sort());
+  for (const id of expected) {
+    assert.equal(map.selections[id], 'ch-sp', id);
+    assert.equal(map.styles[id].color, '#112233', id);
+  }
   delete map.selections['CH-ZG'];
   assert.equal(normalizeMap(map).selections['CH-ZG'], undefined);
 });
@@ -304,7 +311,11 @@ test('regional and Sámi assemblies keep their parties in scope and count each l
   assert.equal(seats('md-psrm', "People's Assembly of Gagauzia"), 8);
   for (const id of ['st-umpp', 'st-mvdp']) {
     assert.ok(partyIsAvailable(catalog.lookup(id), { country: 'ST', id: 'ST-P' }), id);
-    assert.ok(!partyIsAvailable(catalog.lookup(id), { country: 'ST', id: 'ST-0' }), id);
+    const districts = readData('geography').countries.find(c => c.id === 'ST').regions.filter(r => r.id !== 'ST-P');
+    assert.ok(districts.length);
+    for (const district of districts) {
+      assert.ok(!partyIsAvailable(catalog.lookup(id), { ...district, country: 'ST' }), id + ' ' + district.id);
+    }
   }
   // Both profiles describe the 2026 Preševo Valley list, so only one carries its seats.
   assert.ok(!catalog.lookup('rs-ak').parliamentaryRepresentation?.length);

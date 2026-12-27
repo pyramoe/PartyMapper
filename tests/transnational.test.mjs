@@ -42,7 +42,8 @@ test('CWI directory resolves to distinct current sections and the listed Russian
   assert.equal(new URL(lookup('za-mwp').website).hostname, 'marxistworkersparty.net');
   for (const [region, id] of Object.entries({
     'GB-SCT': 'gb-sps', 'GB-NIR': 'gb-nir-militant-left',
-    'GB-ENG': 'gb-socialist-party-england-and-wales', 'GB-WLS': 'gb-socialist-party-england-and-wales',
+    ...Object.fromEntries(['GB-DEV', 'GB-DS', 'GB-E', 'GB-EM', 'GB-GSW', 'GB-LND', 'GB-NLN', 'GB-NW', 'GB-SE', 'GB-WM', 'GB-WLS']
+      .map(code => [code, 'gb-socialist-party-england-and-wales'])),
   })) {
     assert.deepEqual(current.filter(p => p.country === 'GB' && partyIsAvailable(p, territories.get(region)))
       .map(p => p.id), [id]);
@@ -104,7 +105,9 @@ test('bundled transnational entries resolve to the intended selectable ballot an
     assert.ok(!lookup(id).autofillMapCoverage, id);
   }
   assert.ok(!partyIsAvailable(lookup('fr-pnv'), { id: 'FR-NAQ', country: 'FR' }));
-  assert.ok(!partyIsAvailable(lookup('epm-gb-aontu'), { id: 'GB-ENG', country: 'GB' }));
+  for (const id of ['GB-DEV', 'GB-DS', 'GB-E', 'GB-EM', 'GB-GSW', 'GB-LND', 'GB-NLN', 'GB-NW', 'GB-SE', 'GB-WM']) {
+    assert.ok(!partyIsAvailable(lookup('epm-gb-aontu'), territories.get(id)), id);
+  }
 });
 
 test('Gulf movements have one historical choice per documented country and share names and art', () => {
@@ -229,7 +232,9 @@ test('maps saved before the French departments split carry their regional choice
     nationalScopes: { FR: ['FR-NAQ', 'FR-OCC'] },
     styles: { 'FR-NAQ': { color: '#123456' } },
   });
-  assert.deepEqual(old.nationalScopes.FR, ['FR-NAQ', 'FR-OCC', 'FR-64', 'FR-66']);
+  assert.deepEqual(new Set(old.nationalScopes.FR), new Set([
+    '24','33','40','47','19','23','87','16','17','79','86','09','11','12','30','31','32','34','48','46','65','81','82','64','66',
+  ].map(code => 'FR-' + code)));
   assert.equal(old.selections['FR-64'], 'fr-poc');
   assert.equal(old.selections['FR-66'], 'fr-uc');
   assert.equal(old.styles['FR-64'].color, '#123456');

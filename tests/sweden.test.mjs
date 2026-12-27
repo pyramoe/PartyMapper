@@ -68,7 +68,7 @@ test('Valmyndigheten returns reconcile for every Swedish election and council', 
 test('each regional council seat belongs to a profile with matching local returns', () => {
   const regions = readData('geography').countries.find(c => c.id === 'SE').regions;
   const ids = new Set(regions.map(r => r.id));
-  assert.equal(ids.size, 12);
+  assert.equal(ids.size, 21);
   for (const p of profiles) {
     for (const id of p.regions ?? []) assert.ok(id === 'SE-SAMI' || ids.has(id), p.id);
   }

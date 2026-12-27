@@ -2246,11 +2246,20 @@ function nutsRegions(id, reader) {
   });
 }
 
+if (process.argv[2] === '--all-regions') {
+  const { expandRegions } = await import('./expand-regions.mjs');
+  await expandRegions({ topologyReader, packRings, simplify, centroid, mainlandWindow });
+  process.exit(0);
+}
+
 if (process.argv[2] === '--party-regions') {
   const file = new URL('../data/geography.json', import.meta.url);
   const geography = JSON.parse(await readFile(file, 'utf8'));
   const { features } = JSON.parse(await readFile(process.argv[3], 'utf8'));
-  updatePartyRegions(geography.countries, features);
+  // A layer refresh must not replace the individual regions with legacy groups.
+  if (geography.countries.some(c => c.regions.some(r => r.id.endsWith('-0')))) {
+    updatePartyRegions(geography.countries, features);
+  }
   const boundaries = await Promise.all(process.argv.slice(4).map(async path => JSON.parse(await readFile(path, 'utf8')).features));
   updateAssemblies(geography.countries, features, boundaries.flat());
   await writeFile(file, JSON.stringify(geography) + '\n');
@@ -2349,6 +2358,5 @@ const raw = cachedPath ? JSON.parse(await readFile(cachedPath,'utf8')) : Object.
     return [name,await response.json()];
   })),
 );
-const geography = buildGeography(raw);
-await writeFile(new URL('../data/geography.json',import.meta.url),JSON.stringify(geography)+'\n');
-console.log('Generated geography for '+geography.countries.length+' territories.');
+const { expandRegions } = await import('./expand-regions.mjs');
+await expandRegions({ topologyReader, packRings, simplify, centroid, mainlandWindow }, buildGeography(raw), raw);

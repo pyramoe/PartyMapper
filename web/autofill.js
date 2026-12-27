@@ -1,3 +1,18 @@
+import { regionSplits } from './region-splits.js';
+
+// Keep the same national autofill threshold when one electoral area gains
+// several independently editable shapes. A partial ballot counts only once.
+const ballotOf = new Map(Object.entries(regionSplits).flatMap(([area, ids]) => ids.map(id => [id, area])));
+export function coversHalfOfBallots(codes, regions) {
+  const ballots = new Set(), covered = new Set();
+  for (const { id } of regions) {
+    const area = ballotOf.get(id) ?? id;
+    ballots.add(area);
+    if (codes.includes(id)) covered.add(area);
+  }
+  return ballots.size > 0 && covered.size * 2 >= ballots.size;
+}
+
 import { assemblyOf, assemblySeats, isAssembly } from './assemblies.js';
 import { internationalForLabel } from './internationals.js';
 import { partyIsBanned, partyIsOperatingLocally, partyIsWorldwide } from './parties.js';
@@ -55,7 +70,7 @@ const isIndependent = party => /^non-?partisan\b|^independents?$/i.test(party.en
 export function pickMainGovernment(list, territory) {
   const eligible = list.filter(p => !p.catalogOnly && (!isAssembly(territory) || p.regions?.includes(territory.id)));
   // A separately governed region or a different ballot has its own lead.
-  const local = leaders[territory?.id];
+  const local = leaders[territory?.id] ?? leaders[territory?.previousRegion];
   if (local && territory?.id !== territory?.country) {
     const match = eligible.find(p => p.id === local);
     if (match) return match;
@@ -103,7 +118,7 @@ export function pickRankedForTerritory(list, territory, rankIndex) {
     const hit = list.find(p => p.id === fallbackIds[rankIndex]);
     if (hit) return hit;
   }
-  if (territory?.id === 'IQ-KR') {
+  if (territory?.id === 'IQ-KR' || territory?.previousRegion === 'IQ-KR') {
     const krgSeats = p => {
       const reps = Array.isArray(p?.parliamentaryRepresentation) ? p.parliamentaryRepresentation : [];
       const hit = reps.find(r => /kurdistan region parliament/i.test(String(r?.chamber || '')) && Number.isFinite(r?.seats) && r.seats > 0);

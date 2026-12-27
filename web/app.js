@@ -1,3 +1,4 @@
+import { coversHalfOfBallots } from './autofill.js';
 import { enrichFromPpdb, ppdbCandidate } from './ppdb.js';
 import {
   affiliationOptions, coalitionPartners, foundedIn, isInParliament, mostMembers, onSide, outermostInParliament, partySeats,
@@ -932,7 +933,7 @@ function runAutofill(label, pickBest, options = {}) {
     const eligible = allActive.filter(p => {
       if (!partyIsAvailable(p, territory)) return false;
       if (isNational && Array.isArray(p.regions) && p.regions.length > 0) {
-        return regularRegions.length > 0 && p.regions.length >= Math.ceil(regularRegions.length / 2);
+        return coversHalfOfBallots(p.regions, regularRegions);
       }
       return true;
     });

@@ -1,5 +1,11 @@
 # Party data coverage
 
+## Individual regions in previously split countries
+
+All 58 previously subdivided entries use named units, with no remaining catch-all IDs. The other 180 entries remain national. [Source details and regeneration](docs/geography.md) cover the boundary snapshots. The catalog retains original evidence and applies the earlier regional eligibility to the constituent units.
+
+The map reflects the source dates. Algeria uses the 58-wilaya dataset. São Tomé and Príncipe and Palestine retain their two existing first-level areas. Halabja follows its earlier district boundary. Disputed ballots in Georgia and Moldova overlay nearby administrative boundaries. The Negros Island Region combines parts of former Philippine regions, so its initial saved choice follows the old general Philippine area. Check that choice when reopening a map with different Visayas picks.
+
 ## Worldwide organizations in the sidebar
 
 Country sections remain visible by default. The checkbox adds eligible worldwide records and respects existing country exclusions. It leaves the database, saved picks and auto-fill unchanged. No catalog records changed.

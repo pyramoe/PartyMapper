@@ -213,20 +213,20 @@ test('separate-ballot territories stay independent and never inherit parent nati
   const units = visibleTerritories(geography, config);
   const byId = new Map(units.map(u => [u.id, u]));
 
-  assert.equal(byId.get('DK-0')?.partyId, 'dk-a');
-  assert.equal(byId.get('DK-0')?.selectionId, 'DK');
+  assert.equal(byId.get('DK')?.partyId, 'dk-a');
+  assert.equal(byId.get('DK')?.selectionId, 'DK');
   assert.equal(byId.get('DK-GL')?.partyId, 'gl-ia');
   assert.equal(byId.get('DK-GL')?.selectionId, 'DK-GL');
   assert.equal(byId.get('DK-FO')?.partyId, null);
   assert.equal(byId.get('DK-FO')?.selectionId, 'DK-FO');
 
-  assert.equal(byId.get('FI-0')?.partyId, 'fi-sdp');
+  assert.equal(byId.get('FI')?.partyId, 'fi-sdp');
   assert.equal(byId.get('FI-AX')?.partyId, null);
 
-  assert.equal(byId.get('CY-0')?.partyId, 'cy-akel');
+  assert.equal(byId.get('CY')?.partyId, 'cy-akel');
   assert.equal(byId.get('CY-NC')?.partyId, null);
 
-  assert.equal(byId.get('MD-0')?.partyId, 'md-pas');
+  assert.equal(byId.get('MD')?.partyId, 'md-pas');
   assert.equal(byId.get('MD-PMR')?.partyId, null);
 
   // Even in regional mode, parent national selections do not bleed into separate territories.
@@ -343,30 +343,29 @@ test('Iran shares regional borders, includes Ardabil and encloses Fars without o
   const iran = countryById('IR');
   checkMergedOutline(iran);
   for (const [town,x,y,expected] of [
-    ['Ardabil',48.29,38.25,'IR-AZ'], ['Tabriz',46.29,38.08,'IR-AZ'],
-    ['Urmia',45.07,37.55,'IR-KR'], ['Khorramabad',48.36,33.49,'IR-LO'],
-    ['Shiraz',52.54,29.61,'IR-FA'], ['Gorgan',54.44,36.84,'IR-GO'],
-    ['Tehran',51.39,35.69,'IR-0'], ['Qeshm',55.8,26.8,'IR-0'],
-    ['Ahvaz',48.67,31.32,'IR-KZ'], ['Zahedan',60.86,29.5,'IR-SB'],
-    ['Kerman',57.08,30.28,'IR-0'], ['Bushehr',50.98,28.95,'IR-0'],
+    ['Ardabil',48.29,38.25,'IR-24'], ['Tabriz',46.29,38.08,'IR-03'],
+    ['Urmia',45.07,37.55,'IR-04'], ['Khorramabad',48.36,33.49,'IR-15'],
+    ['Shiraz',52.54,29.61,'IR-07'], ['Gorgan',54.44,36.84,'IR-27'],
+    ['Tehran',51.39,35.69,'IR-23'], ['Qeshm',55.8,26.8,'IR-22'],
+    ['Ahvaz',48.67,31.32,'IR-06'], ['Zahedan',60.86,29.5,'IR-11'],
+    ['Kerman',57.08,30.28,'IR-08'], ['Bushehr',50.98,28.95,'IR-18'],
   ]) assert.deepEqual(iran.regions.filter(r=>contains(r,x,y)).map(r=>r.id),[expected],town);
 });
 
-test('Iraq stops at the Gulf coast and both regions share one continuous border', () => {
+test('Iraq stops at the Gulf coast and governorates share borders', () => {
   const iraq = countryById('IQ');
-  const [federal,kurdistan] = ['IQ-0','IQ-KR'].map(id=>iraq.regions.find(r=>r.id===id));
-  for (const unit of [iraq,federal]) {
+  for (const unit of [iraq,iraq.regions.find(r => r.id === 'IQ-BA')]) {
     assert.ok(contains(unit,48.47,29.97),'Al-Faw peninsula');
     assert.ok(!contains(unit,48.60,29.80),'open Gulf');
   }
   for (const [town,x,y,expected] of [
-    ['Erbil',44.01,36.19,kurdistan], ['Dohuk',42.99,36.87,kurdistan],
-    ['Sulaymaniyah',45.44,35.56,kurdistan], ['Halabja',45.986,35.18,kurdistan],
-    ['Akre',43.89,36.74,kurdistan], ['Shekhan',43.35,36.69,kurdistan],
-    ['Bardarash',43.58,36.50,kurdistan], ['Kalar',45.32,34.63,kurdistan],
-    ['Kifri',44.97,34.69,kurdistan], ['Makhmur',43.61,35.78,federal],
-    ['Kirkuk',44.39,35.47,federal], ['Mosul',43.13,36.34,federal], ['Baghdad',44.37,33.31,federal],
-  ]) assert.deepEqual(iraq.regions.filter(r=>contains(r,x,y)).map(r=>r.id),[expected.id],town);
+    ['Erbil',44.01,36.19,'IQ-AR'], ['Dohuk',42.99,36.87,'IQ-DA'],
+    ['Sulaymaniyah',45.44,35.56,'IQ-SU'], ['Halabja',45.986,35.18,'IQ-HL'],
+    ['Akre',43.89,36.74,'IQ-DA'], ['Shekhan',43.35,36.69,'IQ-DA'],
+    ['Bardarash',43.58,36.50,'IQ-DA'], ['Kalar',45.32,34.63,'IQ-SU'],
+    ['Kifri',44.97,34.69,'IQ-SU'], ['Makhmur',43.61,35.78,'IQ-NI'],
+    ['Kirkuk',44.39,35.47,'IQ-KI'], ['Mosul',43.13,36.34,'IQ-NI'], ['Baghdad',44.37,33.31,'IQ-BG'],
+  ]) assert.deepEqual(iraq.regions.filter(r=>contains(r,x,y)).map(r=>r.id),[expected],town);
 
   checkMergedOutline(iraq);
 });

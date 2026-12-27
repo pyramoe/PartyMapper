@@ -1,3 +1,4 @@
+import { regionSplits } from '../web/region-splits.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { catalog } from '../scripts/catalog-coverage.mjs';
@@ -14,7 +15,7 @@ test('reviewed scopes match actual picker eligibility, including legacy parent f
   for (const [id, codes] of [
     ['epm-fr-ehbai','FR-64'], ['epm-fr-unser','FR-6AE'], ['fr-udb','FR-44 FR-BRE'],
     ['epm-gb-yorks','GB-YKS'], ['gb-mk','GB-CON'], ['gb-north-east-party','GB-NE'],
-    ['gb-grn','GB-CON GB-ENG GB-NE GB-WLS GB-YKS'],
+    ['gb-grn','GB-CON GB-DEV GB-DS GB-E GB-EM GB-GSW GB-LND GB-NE GB-NLN GB-NW GB-SE GB-WLS GB-WM GB-YKS'],
     ['it-svp','IT-BZ IT-TN'], ['epm-it-stf','IT-BZ'], ['epm-it-patt','IT-TN'],
   ]) {
     const party = catalog.lookup(id);
@@ -37,7 +38,9 @@ test('regional focus includes lost national contests and non-electoral movements
   assert.equal(regionalFocus({ regions: [], ideologies: ['Separatism'] }), '');
   assert.ok(signatures.get('CA-QC').includes('ca-bq'));
   assert.ok(signatures.get('GB-CON').includes('gb-mk'));
-  assert.ok(!signatures.get('GB-ENG').includes('gb-mk'));
+  for (const id of ['GB-DEV', 'GB-DS', 'GB-E', 'GB-EM', 'GB-GSW', 'GB-LND', 'GB-NLN', 'GB-NW', 'GB-SE', 'GB-WM']) {
+    assert.ok(!signatures.get(id).includes('gb-mk'), id);
+  }
 });
 
 const shared = (edges, a, b) => edges.some(e => e.owners.has(a) && e.owners.has(b));
@@ -46,20 +49,24 @@ test('political lines use shared edges, retain different picks and protect dispu
   const country = geo.countries.find(c => c.id === 'FR');
 
   const result = (lines, units = country.regions) => regionBoundaries(country, units, { signatures, lines });
-  assert.ok(shared(result('political').joins, 'FR-GES', 'FR-BFC'));
-  assert.ok(shared(result('political').boundaries, 'FR-GES', 'FR-6AE'));
-  assert.ok(shared(result('picks').joins, 'FR-GES', 'FR-6AE'));
+  assert.ok(shared(result('political').joins, 'FR-88', 'FR-BFC'));
+  assert.ok(shared(result('political').boundaries, 'FR-88', 'FR-6AE'));
+  assert.ok(shared(result('picks').joins, 'FR-88', 'FR-6AE'));
   const picked = country.regions.map(r => ({ ...r, partyId: 'one' }));
-  assert.ok(shared(result('all', picked).boundaries, 'FR-GES', 'FR-6AE'));
+  assert.ok(shared(result('all', picked).boundaries, 'FR-88', 'FR-6AE'));
   picked.find(r => r.id === 'FR-6AE').partyId = 'two';
-  assert.ok(shared(result('picks', picked).boundaries, 'FR-GES', 'FR-6AE'));
+  assert.ok(shared(result('picks', picked).boundaries, 'FR-88', 'FR-6AE'));
   picked.find(r => r.id === 'FR-BFC').disputed = true;
-  assert.ok(shared(result('picks', picked).boundaries, 'FR-GES', 'FR-BFC'));
+  assert.ok(shared(result('picks', picked).boundaries, 'FR-88', 'FR-BFC'));
 });
 
-test('schema 6 keeps the pick, style and scope of the Dutch provinces that got their own region', () => {
+test('successive Dutch province splits preserve picks, styles and scope', () => {
   const map = normalizeMap({ regionSchema: 5, nationalScopes: { NL: ['NL-0'] }, selections: { 'NL-0': 'nl-d66', 'NL-ZE': 'nl-pvz' }, styles: { 'NL-0': { color: '#112233' } } });
-  assert.deepEqual(map.nationalScopes.NL, ['NL-0', 'NL-GR', 'NL-DR', 'NL-ZE', 'NL-NB']);
+  assert.deepEqual([...map.nationalScopes.NL].sort(), ['NL-DR', 'NL-FL', 'NL-GE', 'NL-GR', 'NL-LI', 'NL-NB', 'NL-NH', 'NL-OV', 'NL-UT', 'NL-ZE', 'NL-ZH']);
+  assert.equal(map.selections['NL-0'], undefined);
+  assert.equal(map.styles['NL-0'], undefined);
+  assert.equal(map.selections['NL-UT'], 'nl-d66');
+  assert.equal(map.styles['NL-UT'].color, '#112233');
   assert.equal(map.selections['NL-NB'], 'nl-d66');
   assert.equal(map.selections['NL-ZE'], 'nl-pvz');
   assert.equal(map.styles['NL-GR'].color, '#112233');
@@ -78,6 +85,8 @@ test('schema 3 expands saved scopes once without replacing explicit styles or se
   assert.equal(map.styles['IT-BZ'].color, '#abcdef');
   assert.equal(map.styles['IT-TN'].color, '#112233');
   assert.equal(map.selections['GB-CON'], 'green');
+  assert.equal(map.selections['GB-DEV'], 'green');
+  assert.equal(map.selections['GB-ENG'], undefined);
   assert.equal(map.selections['FR-44'], 'breton');
   delete map.selections['GB-CON'];
   assert.equal(normalizeMap(map).selections['GB-CON'], undefined);
@@ -107,7 +116,10 @@ test('complete regions show shared lines and migrate grouped picks once', () => 
   assert.equal(map.selections['US-0'], undefined);
   assert.deepEqual(map.nationalScopes.US, ['US-IA','US-NE']);
   assert.equal(map.styles['US-NE'].color, '#113355');
-  for (const [id,count] of Object.entries({US:51,AU:8,DE:16,ES:19,FR:17,IT:21,CZ:14,AT:2})) {
+  for (const [id,count] of Object.entries({
+    US:51, AU:8, DE:16, ES:19, FR:48, IT:21, CZ:14, AT:9, CH:26, DK:7, FI:19, GB:16, HR:21,
+    LV:5, NL:12, NO:17, PL:16, RO:42, SE:21, CY:6, GE:13, MD:36, PT:20, MT:2,
+  })) {
     const country = geo.countries.find(c => c.id === id);
     assert.equal(new Set(country.regions.map(r => r.id)).size, count, id);
     assert.ok(country.regions.every(r => r.paths.length), id);
@@ -117,4 +129,42 @@ test('complete regions show shared lines and migrate grouped picks once', () => 
   const { boundaries } = regionBoundaries(us, units, { lines: map.settings.regionalLines });
   assert.ok(shared(boundaries, 'US-IA', 'US-NE'));
   assert.ok(shared(boundaries, 'US-DC', 'US-MD'));
+});
+
+test('only previously divided countries have regions and every region has its own geometry', () => {
+  const counts = {
+    AT:9, BE:4, BA:3, HR:21, CY:6, CZ:14, DK:7, FI:19, FR:48, GE:13, DE:16, IT:21, LV:5, MT:2,
+    MD:36, NL:12, NO:17, PL:16, PT:20, RO:42, RS:4, ES:19, SE:21, CH:26, GB:16, CA:13, US:51,
+    MX:32, NI:17, AG:8, KN:14, TT:15, BQ:3, AU:8, JP:47, AR:24, BO:9, PG:22, ID:38, MU:11,
+    ST:2, MY:16, PH:18, ZA:9, YE:22, PS:2, IQ:19, SY:14, IR:31, TJ:5, DZ:58, SD:18, CN:31,
+    PK:7, BD:8, IN:36, SO:13, ET:14,
+  };
+  for (const { id, regions } of geo.countries) {
+    assert.equal(regions.length, counts[id] ?? 0, id);
+    assert.equal(new Set(regions.map(r => r.id)).size, regions.length, id);
+    for (const r of regions) {
+      assert.doesNotMatch(r.id, /-0$/);
+      assert.doesNotMatch(r.name, /rest of |other departments|outside /i);
+      assert.ok(r.paths.length && r.paths.every(p => p.length >= 6 && p.every(Number.isFinite)), r.id);
+      assert.ok(!r.selectionId || r.selectionId === r.id, r.id);
+    }
+  }
+});
+
+test('schema 7 expands each saved ballot once and keeps explicit exceptions', () => {
+  const valid = new Set(geo.countries.flatMap(c => c.regions.map(r => r.id)));
+  for (const [parent, children] of Object.entries(regionSplits)) {
+    const id = parent.slice(0, 2);
+    const map = normalizeMap({ regionSchema: 6, selections: { [parent]: 'old' },
+      nationalScopes: { [id]: [parent] }, styles: { [parent]: { color: '#123456' } } });
+    assert.deepEqual(map.nationalScopes[id], children);
+    assert.deepEqual(Object.keys(map.selections).sort(), [...children].sort());
+    for (const key of children) {
+      assert.ok(valid.has(key), key);
+      assert.equal(map.styles[key].color, '#123456');
+      assert.equal(map.selections[key], 'old');
+    }
+    delete map.selections[children[0]];
+    assert.equal(normalizeMap(map).selections[children[0]], undefined);
+  }
 });

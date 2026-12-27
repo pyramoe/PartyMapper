@@ -74,7 +74,10 @@ export function visibleTerritories(geography, config) {
     const regional = country.regions.map(region => ({
       ...region, ...assignment(region, country, config), country, regional: true,
     }));
-    if (country.regions.some(isSeparateTerritory)) return regional;
+    if (country.regions.some(isSeparateTerritory)) {
+      if (subdivisionEnabled(config, country) || config.nationalScopes?.[country.id] || country.regions.every(isSeparateTerritory)) return regional;
+      return [{ ...country, ...national, country, regional: false }, ...regional.filter(isSeparateTerritory)];
+    }
     if (config.nationalScopes?.[country.id] && regional.length) return regional;
     const matchesNational = regional.every(region => (
       region.partyId === national.partyId && region.color === national.color &&
