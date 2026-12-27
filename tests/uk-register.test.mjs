@@ -1,5 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { readData, sha256 } from '../scripts/shared.mjs';
+import { preferredLogo } from '../web/logo-style.js';
 import { directory } from '../scripts/catalog-coverage.mjs';
 import { registrations } from '../web/uk-register.js';
 
@@ -48,6 +51,25 @@ test('emblem references cover the Commission snapshot independently of local art
   assert.equal(current.flatMap(r => r.emblems).length, 518);
   assert.equal(current.filter(r => r.emblems.length).length, 333);
   for (const [id] of registrations.flatMap(r => r.emblems)) assert.ok(Number.isInteger(id) && id > 0);
+});
+
+test('bundled UK ballot emblems match the party, registration and approval date', () => {
+  const index = readData('logo-index');
+  const seen = new Set();
+  for (const [id, mark] of Object.entries(index)) {
+    if (!mark.emblemId) continue;
+    assert.equal(preferredLogo(directory.lookup(id)), mark.logo, id);
+    for (const image of [mark, ...mark.logoVariants]) {
+      const registration = current.find(r => r.id === image.registrationId);
+      assert.equal(registration?.party, id, id);
+      assert.ok(registration.emblems.some(([number, date]) =>
+        number === image.emblemId && date === image.approved), id);
+      assert.equal(image.logoSource, 'https://search.electoralcommission.org.uk/Api/Registrations/Emblems/' + image.emblemId);
+      assert.equal(sha256(readFileSync('.' + (image.logo ?? image.src))), image.sha256, id);
+      seen.add(image.emblemId);
+    }
+  }
+  assert.ok(seen.size >= 316);
 });
 
 test('historic Northern Ireland returns account for party labels without assigning independents', async () => {

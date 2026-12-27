@@ -1,5 +1,13 @@
 # Party data coverage
 
+## Active European artwork follow-up, 27 December 2026
+
+Of the 743 active European records that previously showed initials, 271 now display sourced artwork offline. The editor shows local marks for **2,936 of 3,408 active records** and **5,190 of 7,790 across all statuses**. These figures supersede the review below. The largest remaining active gaps are the UK (55), Georgia (53), Serbia (39), Denmark (29), Spain (27), Italy (23) and Germany (21). The 472 active gaps and 2,128 gaps in other statuses retain initials.
+
+The [UK register](web/uk-register.js) provides 316 ballot emblems for 227 of those profiles. Each match requires the same registration number and catalog ID in the December 26 snapshot. The newest approval is the default, with the larger emblem number breaking ties. The index retains all 89 additional emblem records. Four repeat the same artwork for the same party, leaving 85 distinct alternatives. An approved ballot emblem need not be the party's everyday brand. Registration [does not establish copyright clearance](https://www.electoralcommission.org.uk/how-register-your-political-party/how-we-assess-your-identity-marks/copyright-and-trade-marks). This pass bundles those public emblems for identification, replacing the earlier link-only treatment. The [artwork index](data/logo-index.json) records the source, approval, hashes and conversion details. It also documents 44 marks from organization websites, including site icons. Reuse permissions remain unverified. No Wikipedia-only fair-use files were imported.
+
+Party details now show the register's candidate permissions separately from local map restrictions. The profiles record 58 name-change approvals and 14 website references including one Czech link in Sources. [Residents of Wilmslow](https://residentsofwilmslow.com/about-us/) dates its community group to 2011, before the electoral registration. Three Slovak profiles gained aliases and office cities from party and registry sources. No status or selection eligibility changed.
+
 ## International affiliations, 27 December 2026
 
 Across 232 organizations, 5,456 of 5,643 pairs have a source or roster entry (96.7%). The [coverage report](scripts/international-coverage.mjs) identifies 187 labels without party-specific evidence and 130 inconclusive records. These sets are separate. Of the original 869 labels, 552 have a specific finding, including negative findings and personal links.

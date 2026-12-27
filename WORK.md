@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Active European artwork follow-up, 27 December 2026
+
+Matched 227 UK profiles to 316 Electoral Commission ballot emblems. Preserved alternate designs, decoded 36 static GIFs to PNG, reduced four oversized images and used file signatures for four mislabeled responses. Added 44 website marks, including all eight remaining active Swedish entries. The UK register test checks the displayed artwork, registration identity, approval date, source and file digest for each bundled emblem. The details panel now reads fielding permissions from existing registrations.
+
+Added profile evidence for name changes, websites, local history and registered offices. The [coverage notes](COVERAGE.md#active-european-artwork-follow-up-27-december-2026) track the 472 active gaps and the limits of artwork attribution.
+
 ## International affiliations, 27 December 2026
 
 Reviewed 76 relationships across 11 networks. Added evidence to 41 labels, revised six inconclusive assessments and added 29 pairs. All six earlier observations remain attached. Three new cases remain inconclusive, involving the two Botswana fronts and the conflicting expansion of Burkina Faso’s UPR. Across the catalog, 187 labels still lack evidence and 130 relationships remain inconclusive.

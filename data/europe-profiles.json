@@ -3464,12 +3464,17 @@
       "organizationType": "political platform",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/Croatian_National_Assembly"
-      ]
+      ],
+      "website": "https://hnsbih.ba/"
     },
     "sources": [
       {
         "label": "Wikipedia · organization type",
         "url": "https://en.wikipedia.org/wiki/Croatian_National_Assembly"
+      },
+      {
+        "url": "https://hnsbih.ba/",
+        "label": "Hrvatski narodni sabor Bosne i Hercegovine · organization website"
       }
     ]
   },
@@ -3743,8 +3748,15 @@
   },
   "ba-people-s-front": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://narodnifront.org/"
+    },
+    "sources": [
+      {
+        "url": "https://narodnifront.org/",
+        "label": "Народни Фронт · organization website"
+      }
+    ]
   },
   "ba-peu": {
     "fields": {
@@ -8778,7 +8790,13 @@
       "aliases": [
         "Chodovské hnutí pro Prahu"
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://www.hpp11.cz/",
+        "label": "Hnutí pro Prahu 11 · organization website"
+      }
+    ]
   },
   "cz-independent-communist-party": {
     "fields": {
@@ -9900,8 +9918,15 @@
   },
   "de-association-for-freedom-and-humanity": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://bund-fuer-freiheit-und-humanitaet.de/"
+    },
+    "sources": [
+      {
+        "url": "https://bund-fuer-freiheit-und-humanitaet.de/",
+        "label": "BUND FÜR FREIHEIT UND HUMANITÄT · organization website"
+      }
+    ]
   },
   "de-association-of-free-democrats": {
     "item": "Q880561",
@@ -11479,8 +11504,15 @@
   },
   "de-nm": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://neuemitte.org/"
+    },
+    "sources": [
+      {
+        "url": "https://neuemitte.org/",
+        "label": "Die Neue Mitte - Zurück zur Vernunft · organization website"
+      }
+    ]
   },
   "de-nnp": {
     "item": "Q124255374",
@@ -12216,8 +12248,15 @@
   },
   "de-the-libertarians": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://www.die-libertaeren.de/"
+    },
+    "sources": [
+      {
+        "url": "https://www.die-libertaeren.de/",
+        "label": "Die Libertären · organization website"
+      }
+    ]
   },
   "de-the-modernity": {
     "fields": {
@@ -51451,8 +51490,15 @@
       "englishName": "Your Party",
       "aliases": [
         "Tvoja partija"
-      ]
-    }
+      ],
+      "website": "https://tvoja.org.mk/"
+    },
+    "sources": [
+      {
+        "url": "https://tvoja.org.mk/",
+        "label": "Твоја партија · organization website"
+      }
+    ]
   },
   "mk-party-5": {
     "fields": {
@@ -64730,8 +64776,27 @@
   },
   "sk-ods-civic-democrats-of-slovakia": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://ds-ods.sk/",
+      "aliases": [
+        "Demokratická strana - Občianski demokrati Slovenska",
+        "ODS - Občianski demokrati Slovenska",
+        "DS-ODS"
+      ],
+      "headquarters": [
+        "Bratislava"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://ds-ods.sk/",
+        "label": "Demokratická strana - Občianski demokrati Slovenska · organization website"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208879",
+        "label": "Slovak Ministry of the Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-odu": {
     "item": "Q12042074",
@@ -64791,8 +64856,30 @@
   },
   "sk-party-of-municipalities-and-cities-i-am": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://somslovensko.sk/",
+      "aliases": [
+        "SOM SLOVENSKO - Strana obcí a miest",
+        "Strana obcí a miest - SOM SLOVENSKO",
+        "SOM SLOVENSKO"
+      ],
+      "headquarters": [
+        "Bratislava"
+      ],
+      "historicalEvents": [
+        "Registered on 10 August 2022 as Strana obcí a miest - SOM SLOVENSKO."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://somslovensko.sk/",
+        "label": "SOM SLOVENSKO - Strana obcí a miest · organization website"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228392",
+        "label": "Slovak Ministry of the Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-party-of-the-democratic-left": {
     "item": "Q3079712",
@@ -64978,8 +65065,29 @@
   },
   "sk-slovak-revival-movement": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "website": "https://sho.sk/",
+      "aliases": [
+        "Slovenské Hnutie Obrody",
+        "SHO"
+      ],
+      "headquarters": [
+        "Nitra"
+      ],
+      "historicalEvents": [
+        "Registered as a political movement on 15 May 2019."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://sho.sk/",
+        "label": "Slovenské Hnutie Obrody · organization website"
+      },
+      {
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=223281",
+        "label": "Slovak Ministry of the Interior · register of political parties and movements"
+      }
+    ]
   },
   "sk-slovakia": {
     "item": "Q372043",
@@ -71817,13 +71925,18 @@
   },
   "de-team-freiheit": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "website": "https://team-freiheit.de/"
     },
     "sources": [
       {
         "label": "Federal Agency for Civic Education · state election profile",
         "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580584/team-freiheit/",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://team-freiheit.de/",
+        "label": "Team Freiheit · organization website"
       }
     ]
   },
@@ -71832,25 +71945,35 @@
       "organizationType": "political party",
       "headquarters": [
         "Gotha"
-      ]
+      ],
+      "website": "https://www.handwerkerparteideutschland.com/"
     },
     "sources": [
       {
         "label": "Federal Returning Officer · filed party statutes",
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/a0f015ad-e5cf-4709-8611-5f7efb48ef89/handwerkerpartei_deutschland.pdf",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.handwerkerparteideutschland.com/",
+        "label": "Handwerker Partei Deutschland · organization website"
       }
     ]
   },
   "de-pdr": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "website": "https://partei-der-rentner.de/"
     },
     "sources": [
       {
         "label": "Federal Agency for Civic Education · state election profile",
         "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/baden-wuerttemberg-2026/575074/partei-der-rentner/",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://partei-der-rentner.de/",
+        "label": "Partei der Rentner · organization website"
       }
     ]
   },
@@ -72672,7 +72795,10 @@
   },
   "gb-ec-pp7919": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-12-11 (PP7919)."
+      ]
     },
     "sources": [
       {
@@ -72751,7 +72877,10 @@
   },
   "gb-ec-pp2567": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2017-09-13 (PP2567)."
+      ]
     },
     "sources": [
       {
@@ -72792,7 +72921,10 @@
   },
   "gb-ec-pp6709": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2024-10-25 (PP6709)."
+      ]
     },
     "sources": [
       {
@@ -72838,7 +72970,10 @@
   },
   "gb-ec-pp6844": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2018-12-12 (PP6844)."
+      ]
     }
   },
   "gb-ec-pp18239": {
@@ -72986,7 +73121,10 @@
   },
   "gb-ec-pp2883": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2017-05-04 (PP2883)."
+      ]
     },
     "sources": [
       {
@@ -73031,7 +73169,10 @@
   },
   "gb-ec-pp2302": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2020-08-20 (PP2302)."
+      ]
     },
     "sources": [
       {
@@ -73046,7 +73187,10 @@
   },
   "gb-ec-pp1891": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2021-10-19 (PP1891)."
+      ]
     }
   },
   "gb-ec-pp396": {
@@ -73113,7 +73257,10 @@
   },
   "gb-ec-pp367": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2011-09-07 (PP367)."
+      ]
     },
     "sources": [
       {
@@ -73171,7 +73318,10 @@
   },
   "gb-ec-pp15257": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2025-09-03 (PP15257)."
+      ]
     },
     "sources": [
       {
@@ -73223,7 +73373,10 @@
   },
   "gb-ec-pp12": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2014-01-22 (PP12)."
+      ]
     },
     "sources": [
       {
@@ -73287,7 +73440,10 @@
   },
   "gb-ec-pp59": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-02 (PP59)."
+      ]
     },
     "sources": [
       {
@@ -73309,7 +73465,10 @@
   },
   "gb-ec-pp6885": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2023-10-23 (PP6885)."
+      ]
     },
     "sources": [
       {
@@ -73351,7 +73510,10 @@
   },
   "gb-ec-pp2663": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2015-04-07 (PP2663)."
+      ]
     },
     "sources": [
       {
@@ -73401,7 +73563,10 @@
   },
   "gb-ec-pp2299": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2015-02-18 (PP2299)."
+      ]
     },
     "sources": [
       {
@@ -73417,7 +73582,10 @@
   },
   "gb-ec-pp12925": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2024-01-08 (PP12925)."
+      ]
     },
     "sources": [
       {
@@ -73543,7 +73711,10 @@
   },
   "gb-ec-pp96": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-02 (PP96)."
+      ]
     },
     "sources": [
       {
@@ -73565,7 +73736,10 @@
   },
   "gb-ec-pp6415": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-09-15 (PP6415)."
+      ]
     },
     "sources": [
       {
@@ -73601,7 +73775,10 @@
   },
   "gb-ec-pp199": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2011-09-12 (PP199)."
+      ]
     },
     "sources": [
       {
@@ -73631,7 +73808,10 @@
   },
   "gb-ec-pp15": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-02-13 (PP15)."
+      ]
     },
     "sources": [
       {
@@ -73768,7 +73948,11 @@
   },
   "gb-ec-pp6662": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2024-05-22 (PP6662).",
+        "The Electoral Commission approved a change of registered name on 2024-11-01 (PP6664)."
+      ]
     },
     "sources": [
       {
@@ -74049,12 +74233,18 @@
   },
   "gb-ec-pp149": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2019-03-04 (PP149)."
+      ]
     }
   },
   "gb-ec-pp492": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2012-12-14 (PP492)."
+      ]
     }
   },
   "gb-ec-pp17848": {
@@ -74130,7 +74320,10 @@
   },
   "gb-ec-pp23": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-02 (PP23)."
+      ]
     },
     "sources": [
       {
@@ -74170,7 +74363,10 @@
   },
   "gb-ec-pp1713": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2011-08-25 (PP1713)."
+      ]
     },
     "sources": [
       {
@@ -74467,7 +74663,10 @@
   },
   "gb-ec-pp2": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-02 (PP2)."
+      ]
     },
     "sources": [
       {
@@ -74489,7 +74688,10 @@
   },
   "gb-ec-pp4039": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2022-12-07 (PP4039)."
+      ]
     },
     "sources": [
       {
@@ -74515,7 +74717,10 @@
   },
   "gb-ec-pp18243": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-09-16 (PP18243)."
+      ]
     },
     "sources": [
       {
@@ -74587,7 +74792,10 @@
   },
   "gb-ec-pp6655": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-11-30 (PP6655)."
+      ]
     },
     "sources": [
       {
@@ -74651,7 +74859,10 @@
   },
   "gb-ec-pp17614": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-01-22 (PP17614)."
+      ]
     },
     "sources": [
       {
@@ -74677,12 +74888,18 @@
   },
   "gb-ec-pp2806": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2018-03-02 (PP2806)."
+      ]
     }
   },
   "gb-ec-pp86": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-02 (PP86)."
+      ]
     },
     "sources": [
       {
@@ -74704,7 +74921,10 @@
   },
   "gb-ec-pp74": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-02 (PP74)."
+      ]
     },
     "sources": [
       {
@@ -74749,8 +74969,16 @@
   },
   "gb-ec-pp8038": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://residentsofwilmslow.com/",
+      "founded": "2011"
+    },
+    "sources": [
+      {
+        "url": "https://residentsofwilmslow.com/about-us/",
+        "label": "Residents of Wilmslow · origins as a community group"
+      }
+    ]
   },
   "gb-ec-pp836": {
     "fields": {
@@ -74795,7 +75023,10 @@
   },
   "gb-ec-pp205": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2011-09-07 (PP205)."
+      ]
     },
     "sources": [
       {
@@ -74895,7 +75126,10 @@
   },
   "gb-ec-pp28": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-07-24 (PP28)."
+      ]
     },
     "sources": [
       {
@@ -74906,7 +75140,10 @@
   },
   "gb-ec-pp12793": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2025-10-20 (PP12793)."
+      ]
     },
     "sources": [
       {
@@ -74936,7 +75173,10 @@
   },
   "gb-ec-pp896": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2023-11-22 (PP896)."
+      ]
     },
     "sources": [
       {
@@ -74984,7 +75224,10 @@
   },
   "gb-ec-pp7948": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2021-03-02 (PP7948)."
+      ]
     },
     "sources": [
       {
@@ -75051,7 +75294,10 @@
   },
   "gb-ec-pp12940": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2023-07-18 (PP12940)."
+      ]
     },
     "sources": [
       {
@@ -75062,7 +75308,10 @@
   },
   "gb-ec-pp141": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2019-10-02 (PP141)."
+      ]
     },
     "sources": [
       {
@@ -75087,7 +75336,10 @@
   },
   "gb-ec-pp48": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2019-03-19 (PP48)."
+      ]
     },
     "sources": [
       {
@@ -75102,7 +75354,10 @@
   },
   "gb-ec-pp64": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-08 (PP64)."
+      ]
     },
     "sources": [
       {
@@ -75146,7 +75401,10 @@
   },
   "gb-ec-pp6810": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2020-10-19 (PP6810)."
+      ]
     },
     "sources": [
       {
@@ -75207,7 +75465,10 @@
   },
   "gb-ec-pp1912": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-11-27 (PP1912)."
+      ]
     },
     "sources": [
       {
@@ -75218,7 +75479,10 @@
   },
   "gb-ec-pp865": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2012-05-03 (PP865)."
+      ]
     }
   },
   "gb-ec-pp15220": {
@@ -75245,7 +75509,10 @@
   },
   "gb-ec-pp20": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2012-02-02 (PP20)."
+      ]
     },
     "sources": [
       {
@@ -75260,7 +75527,10 @@
   },
   "gb-ec-pp1871": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2021-09-13 (PP1871)."
+      ]
     },
     "sources": [
       {
@@ -75293,7 +75563,10 @@
   },
   "gb-ec-pp886": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2011-03-14 (PP886)."
+      ]
     },
     "sources": [
       {
@@ -75323,7 +75596,10 @@
   },
   "gb-ec-pp378": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2012-05-03 (PP378)."
+      ]
     },
     "sources": [
       {
@@ -75375,7 +75651,10 @@
   },
   "gb-ec-pp1722": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2012-01-05 (PP1722)."
+      ]
     }
   },
   "gb-ec-pp17924": {
@@ -75409,7 +75688,10 @@
   },
   "gb-ec-pp4048": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2022-03-22 (PP4048)."
+      ]
     },
     "sources": [
       {
@@ -75420,7 +75702,10 @@
   },
   "gb-ec-pp2027": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2017-09-13 (PP2027)."
+      ]
     },
     "sources": [
       {
@@ -75472,7 +75757,10 @@
   },
   "gb-ec-pp75": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2012-03-22 (PP75)."
+      ]
     },
     "sources": [
       {
@@ -75528,7 +75816,10 @@
   },
   "gb-ec-pp6711": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-03-09 (PP6711)."
+      ]
     },
     "sources": [
       {
@@ -75584,7 +75875,10 @@
   },
   "gb-ec-pp30": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2001-02-02 (PP30)."
+      ]
     },
     "sources": [
       {
@@ -75621,7 +75915,10 @@
   },
   "gb-ec-pp15214": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2026-02-24 (PP15214)."
+      ]
     },
     "sources": [
       {
@@ -75773,7 +76070,10 @@
   },
   "gb-ec-pp12747": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2022-01-24 (PP12747)."
+      ]
     },
     "sources": [
       {
@@ -75811,7 +76111,10 @@
   },
   "gb-ec-pp2601": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The Electoral Commission approved a change of registered name on 2019-08-07 (PP2601)."
+      ]
     },
     "sources": [
       {

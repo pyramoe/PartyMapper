@@ -770,7 +770,8 @@ function showPartyDetails(party, parties, relatedTo, regionNames) {
   if (party.registrations?.length) {
     add("Electoral Commission", party.registrations.map(r => el("div", {},
       sourceLink("https://search.electoralcommission.org.uk/api/pdf/Registrations/" + r.id, r.id),
-      " · " + r.register + " · Registered " + r.approved + (r.ended ? " · Deregistered " + r.ended : ""))));
+      " · " + r.register + " · Registered " + r.approved + (r.ended ? " · Deregistered " + r.ended : ""),
+      !r.ended && r.areas?.length ? " · May field candidates in " + r.areas.join(", ") : "")));
   }
   add("Catalog category", party.organizationType);
   if (party.relatedTerritories?.length) {
