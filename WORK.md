@@ -4409,3 +4409,11 @@ Updated 229 profiles and added 228 results, including 171 Central American legis
 Added artwork for 60 more records across Canada (17), the Caribbean (25), Mexico and Central America (14) and the United States (4). Historical campaign material is identified in the index. The former Workers Party of the United States has a proposed design on file, but adoption could not be established. Its profile links to the proposal without displaying it as an adopted mark.
 
 The expanded profile audit still finds 1,017 missing images and five missing source links. Namesakes, low-quality scans and images carrying only a Wikipedia-specific reuse rationale remain research leads. See the [directory audit](COVERAGE.md#north-american-directory-audit) for the field inventory and limitations.
+
+### Third North America review
+
+Added sourced local artwork for 33 active records across the United States (10), Canada (3), Mexico and Central America (16) and the Caribbean (4). The index records the source and reuse evidence for each image, including printed ballot symbols and publication mastheads. Several have no documented open license. Seven more records entered the directory upstream, including Alternative socialiste in Quebec with its own artwork.
+
+Updated 431 profiles, including 221 active ones. Added 1,393 election results for 395 organizations, of which 258 previously had no returns. These include 426 US gubernatorial results, 300 Canadian results, 593 Caribbean results and 74 from Mexico and Central America. Regional returns retain their geographic scope. The review kept registration changes separate from dissolution and left activity classifications unchanged.
+
+The [directory audit](COVERAGE.md#north-american-directory-audit) lists the remaining field gaps. Of the 990 records without artwork, 177 are active. Five organizations still need source links.
