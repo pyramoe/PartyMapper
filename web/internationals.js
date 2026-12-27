@@ -155,13 +155,23 @@ export function withInternationalProfile(party, byLabel, evidence, edited) {
 }
 
 // `evidence` maps party IDs to the reviewed records of data/ideology-evidence.json.
-export function applyInternationals(parties, list, evidence = {}, edited = {}) {
+export function applyInternationals(parties, list, evidence = {}, edited = {}, profiles = {}) {
   const byLabel = internationalIndex(list);
   registryIndex = byLabel;
   if (!byLabel.size) return parties;
-  for (const [id, party] of parties) {
+  for (const [id, original] of parties) {
+    // Published fields and personal edits take precedence over register observations.
+    const party = Object.hasOwn(profiles, id) ? { ...profiles[id], ...original } : original;
+    if (party !== original) parties.set(id, party);
     if (party?.rosterLinks?.length || party?.internationalAffiliations?.length || party?.europeanAffiliations?.length || evidence[id]) {
-      parties.set(id, withInternationalProfile(party, byLabel, evidence[id], edited[id]));
+      const profile = withInternationalProfile(party, byLabel, evidence[id], edited[id]);
+      // Preserve the exact role when the directory is the only published source.
+      if (!profile.sources?.length && !Object.hasOwn(edited[id] ?? {}, 'sources')) {
+        const sources = (profile.internationalTies ?? []).filter(tie => tie.url && tie.role)
+          .map(({ international, role, url, checkedAt }) => ({ label: international.name + ' · ' + role, url, checkedAt }));
+        if (sources.length) profile.sources = sources;
+      }
+      parties.set(id, profile);
     }
   }
   return parties;
@@ -171,7 +181,7 @@ export function applyInternationals(parties, list, evidence = {}, edited = {}) {
 // columns, so a historical role never disappears behind a newer listing.
 export function internationalDirectory(parties, registry, history = {}, review = {}) {
   const organizations = [...registry, ...history.organizations ?? []].map(entry => ({
-    ...entry, linkedParties: 0, labelsOnly: 0,
+    ...review.internationalProfiles?.[entry.id], ...entry, linkedParties: 0, labelsOnly: 0,
   }));
   const index = internationalIndex(organizations);
   const links = [];
@@ -245,5 +255,7 @@ export function internationalDirectory(parties, registry, history = {}, review =
       (record.references ??= []).push(reference);
     }
   }
+  // The same local ID can refer to different groups in different directories.
+  for (const [key, record] of byAffiliate) Object.assign(record, review.affiliateProfiles?.[key]);
   return { organizations, links, affiliates, register };
 }

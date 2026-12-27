@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## Profiles linked to internationals, 27 December 2026
+
+Audited 3,574 linked parties across all statuses, 232 internationals and 1,653 other affiliate relationships. Reviewed and populated 952 fields across 894 party profiles and supplemental register details for 136 party IDs matched by article and territory. The groups overlap. The totals include matching fields from the concurrent active profile review. When a party has no listed sources, its existing research links now show the specific role recorded by the source. Local edits and curated values take priority.
+
+Added artwork columns to three database collections and included directory files in the static build. Checked source images and hashes, added offline browser checks and refreshed the catalog report. Run `node scripts/international-profile-coverage.mjs` to list outstanding fields and verify the images. See [coverage](COVERAGE.md) for scope and unresolved rights and identity questions.
+
 ## Active party review, round three, 27 December 2026
 
 Compared the round-two gap report with main at `8f897789`. Intervening updates had already added artwork for 71 active parties and completed 11 profiles. This pass filled 228 fields on 207 profiles across 58 territories. Another 79 profiles now pass the full check. No active records changed status or acquired new gaps.

@@ -1,5 +1,21 @@
 # Party data coverage
 
+## International profile coverage, 27 December 2026
+
+The [profile audit](scripts/international-profile-coverage.mjs) uses the editor catalog, including historical records, participation, uncertain ties and label-only links. The counts measure field presence. Websites can be defunct or inapplicable and the verification date is separate from the date of research.
+
+| Records | Total | With published artwork | Missing artwork | With every checked field |
+| --- | ---: | ---: | ---: | ---: |
+| Linked parties, distinct IDs | 3,574 | 3,039 | 535 | 1,950 |
+| International organizations | 232 | 131 | 101 | 117 |
+| Other affiliates, counted per international | 1,653 | 288 | 1,365 | 55 |
+
+Including the concurrent active profile review at 40900de2, party coverage rose from 2,970 images and 1,911 profiles with all checked fields. Of 535 remaining artwork gaps, 143 are active. Other party gaps include 1,031 websites, 670 verification dates, 531 founding dates, 244 colors, 161 positions, 136 ideology lists and six source links. These overlap. The party additions include 749 Wikidata classifications, 32 social contacts with evidence labels and 62 colors, of which five were independently added in the concurrent review. Five swatches come from [Wikipedia contributors’ political party module](https://en.wikipedia.org/wiki/Module:Political_party) under CC BY-SA 4.0. The other 57 are display estimates sampled from published artwork.
+
+The [directory data](data/international-roster-review.json) retain the Organizations register IDs and article sources. The supplemental entries cover 142 internationals and 1,210 affiliate relationships. Register classifications, directory locations, undated reported membership and cited profile fields do not establish active status. Suspected namesakes and conflicting parent or successor matches were excluded. Among the affiliates, 1,415 lack websites and 1,471 lack founding dates. No organization was invented for an unnamed delegation.
+
+Published images include flags, electoral marks, mastheads and site icons. See the [party index](data/logo-index.json) and individual directory records for sources, including [IFLRY](https://iflry.org/en/members) and [LYMEC](https://www.lymec.eu/full-members). Three new party images have English Wikipedia non-free notices. Many directory images have no verified reuse license. The database shows initials where artwork is unavailable.
+
 ## Active party review, round three, 27 December 2026
 
 The editor has 8,910 active parties. Of these, 4,235 pass the field and local artwork checks and 4,675 still have gaps. Run `node scripts/active-coverage.mjs` to list missing fields by ID. The editor includes coalition and other runtime records beyond the base catalog.

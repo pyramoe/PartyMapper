@@ -142,11 +142,13 @@ export function partyTable(parties, { territories, chambers, favorites, canonica
   return { rows, columns, defaults: [...columns.keys()].slice(0, 8) };
 }
 
-export function records(data) {
+export function records(data, { artwork = false } = {}) {
   const rows = (Array.isArray(data) ? data : Object.entries(data ?? {}).map(([recordKey, value]) =>
     value && typeof value === 'object' && !Array.isArray(value) ? { recordKey, ...value } : { recordKey, value }))
     .map(raw => ({ raw }));
-  const columns = schema(rows);
+  const columns = schema(rows, artwork ? {
+    $logo: field('Artwork', r => preferredLogo(r.raw) ? 'Image' : 'Monogram', 82),
+  } : {});
   const keys = [...columns.keys()].filter(k => !k.includes('.'));
   const priority = ['recordKey','id','name','nativeName','englishName','abbreviation','country','party','chamber','status','seats','date','voteShare'];
   return { rows, columns, defaults: [...new Set([...priority.filter(k => columns.has(k)), ...keys])].slice(0, 7) };

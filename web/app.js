@@ -74,16 +74,21 @@ function browseDatabase() {
       canonical: id => catalog.aliases.get(id) ?? id }),
     PPDB: () => records(ppdbProfiles),
     Internationals: () => ({
-      ...records(internationalData().organizations),
-      defaults: ['name', 'abbreviation', 'status', 'category', 'linkedParties', 'labelsOnly', 'founded'],
+      ...records(internationalData().organizations, { artwork: true }),
+      defaults: ['$logo', 'name', 'abbreviation', 'status', 'category', 'linkedParties', 'labelsOnly', 'founded'],
     }),
     'International affiliations': () => ({
-      ...records(internationalData().links),
-      defaults: ['international', 'partyName', 'country', 'role', 'period', 'evidence', 'party'],
+      ...records(internationalData().links.map(link => {
+        const party = catalog.parties.get(link.party);
+        const { abbreviation, founded, website, headquarters, position, ideologies, status, logoSource, profileSource } = party;
+        return { ...link, internationalAbbreviation: link.abbreviation, abbreviation, founded, website, headquarters, position, ideologies,
+          status, logo: preferredLogo(party), logoSource, profileSource };
+      }), { artwork: true }),
+      defaults: ['$logo', 'international', 'partyName', 'country', 'role', 'period', 'evidence', 'party'],
     }),
     'Other international affiliates': () => ({
-      ...records(internationalData().affiliates),
-      defaults: ['international', 'name', 'country', 'role', 'period', 'url'],
+      ...records(internationalData().affiliates, { artwork: true }),
+      defaults: ['$logo', 'international', 'name', 'country', 'role', 'period', 'website', 'url'],
     }),
     'International roster audit': () => ({
       ...records(internationalData().register),
@@ -196,7 +201,7 @@ function rebuildCatalog() {
     const party = merged.parties.get(id);
     if (party) merged.parties.set(id, enrichFromPpdb(party, row, state.overrides[id]));
   }
-  applyInternationals(merged.parties, internationals, ideologyEvidence, { ...state.overrides, ...custom });
+  applyInternationals(merged.parties, internationals, ideologyEvidence, { ...state.overrides, ...custom }, internationalReview?.partyProfiles);
   applyIdeologies(merged.parties, { ...state.overrides, ...custom });
   applyRepresentation(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.chambers, { ...state.overrides, ...custom });
   linkOrganizations(merged.parties, id => merged.parties.get(merged.aliases.get(id) ?? id), seatData.organizations, seatData.chambers, { ...state.overrides, ...custom });

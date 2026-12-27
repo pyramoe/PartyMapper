@@ -79,7 +79,9 @@ const logoIndex = JSON.parse(fs.readFileSync(path.join(root, 'data', 'logo-index
 const referenced = new Set();
 const ppdb = JSON.parse(fs.readFileSync(path.join(root, 'data', 'ppdb.json'), 'utf8'));
 const directoryArt = ppdb.flatMap(row => [row, row.referenceArtwork, ...(row.pastArtwork ?? [])]);
-for (const entry of [...Object.values(logoIndex), ...directoryArt]) {
+const review = JSON.parse(fs.readFileSync(path.join(root, 'data', 'international-roster-review.json'), 'utf8'));
+for (const entry of [...Object.values(logoIndex), ...directoryArt,
+  ...Object.values(review.internationalProfiles), ...Object.values(review.affiliateProfiles)]) {
   if (!entry || typeof entry !== 'object') continue;
   for (const field of ['logo', 'mapLogo', 'mapLogoBase']) {
     const val = entry[field];

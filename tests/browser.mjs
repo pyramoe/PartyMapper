@@ -175,6 +175,14 @@ await withPage(async ({ call, run, query, click, button, change, persisted, curr
   await eventually(async () => (await databaseCount()).startsWith('0 matching parties'), 'empty database count');
   await click('#database .db-reset');
   assert.equal(await databaseCount(), filteredCount.split(' · ')[1].replace(' total', ' parties'));
+  await change('#database [aria-label="Collection"]', 'Other international affiliates');
+  await change('#database [aria-label="Search database"]', 'tr-youth-3h', 'input');
+  await eventually(() => run(() => document.querySelector('#database tbody [data-column="$logo"] img')?.naturalWidth > 0),
+    'offline youth affiliate artwork');
+  await change('#database [aria-label="Collection"]', 'Internationals');
+  await change('#database [aria-label="Search database"]', 'IMCWP', 'input');
+  await eventually(() => run(() => [...document.querySelectorAll('#database tbody [data-column="$logo"] img')]
+    .some(img => img.naturalWidth && img.src.includes('/data/logos/'))), 'offline international artwork');
   await change('#database [aria-label="Collection"]', 'International affiliations');
   for (const [terms, role] of [['Daesh af-isisk', 'Khorasan Province'], ['Cominform fr-pcf', 'Founding party in 1947']]) {
     await change('#database [aria-label="Search database"]', terms, 'input');

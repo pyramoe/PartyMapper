@@ -9702,6 +9702,11 @@
         "label": "Communist Party of Denmark · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391462625",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1393520577",
+        "label": "Communist Party of Denmark · English Wikipedia infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "quality": "verified",
@@ -9749,7 +9754,11 @@
           }
         ]
       }
-    ]
+    ],
+    "membership": {
+      "count": 200,
+      "date": "2025"
+    }
   },
   {
     "id": "dk-kommunistisk-parti",
@@ -17907,6 +17916,11 @@
         "label": "Wikidata · linked party identity",
         "url": "https://www.wikidata.org/wiki/Q1938537",
         "checkedAt": "2026-12-18"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389000473",
+        "label": "Belarusian Green Party · English Wikipedia infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "website": "https://belgreens.net/en",
@@ -17921,7 +17935,10 @@
       ]
     },
     "preReviewStatus": "active",
-    "previousQid": "Q2363206"
+    "previousQid": "Q2363206",
+    "founders": [
+      "Oleg Gromyko"
+    ]
   },
   {
     "id": "ba-rkp-bih",
@@ -48130,7 +48147,9 @@
         "checkedAt": "2026-12-21"
       }
     ],
-    "notes": "The directory links to Octubre Rojo. Continuity with Organización Revolucionaria is unconfirmed."
+    "notes": "The directory links to Octubre Rojo. Continuity with Organización Revolucionaria is unconfirmed.",
+    "color": "#CB0101",
+    "colorSource": "Display estimate sampled from published artwork · https://octubrerojoorg.wordpress.com/"
   },
   {
     "id": "ar-org-1338",
@@ -48963,7 +48982,9 @@
     ],
     "position": "far-left",
     "notes": "The international manifesto lists organizers in Belgium. The June 2026 bpost statement is attributed to the European team. Separate Belgian organization remains unverified. The international emblem is not treated as a distinct Belgian logo.",
-    "website": "https://coriqi.com/"
+    "website": "https://coriqi.com/",
+    "color": "#CE0000",
+    "colorSource": "Display estimate sampled from published artwork · https://coriqi.com/"
   },
   {
     "id": "be-org-651",
@@ -49225,7 +49246,9 @@
       "UIT-CI / International Workers' Unity – Fourth International"
     ],
     "website": "https://uit-ci.org/index.php/2020/06/04/bolivia-arpt-alternativa-revolucionaria-del-pueblo-trabajador-fuerza/",
-    "notes": "A June 2026 UIT-CI article places its members inside the Partido de los Trabajadores. No separate activity was found."
+    "notes": "A June 2026 UIT-CI article places its members inside the Partido de los Trabajadores. No separate activity was found.",
+    "color": "#ED1B24",
+    "colorSource": "Display estimate sampled from published artwork · https://uit-ci.org/index.php/2020/06/04/bolivia-arpt-alternativa-revolucionaria-del-pueblo-trabajador-fuerza/"
   },
   {
     "id": "bo-org-2956",
@@ -49511,7 +49534,9 @@
     "founded": "2023",
     "position": "far-left",
     "website": "https://partidocomunista.org/",
-    "notes": "Formed by Liga Comunista, Liga Socialista and Liga Marxista. Liga Comunista dated to 2010 and used the name Frente Comunista dos Trabalhadores from 2015 to 2021."
+    "notes": "Formed by Liga Comunista, Liga Socialista and Liga Marxista. Liga Comunista dated to 2010 and used the name Frente Comunista dos Trabalhadores from 2015 to 2021.",
+    "color": "#FE0200",
+    "colorSource": "Display estimate sampled from published artwork · https://web.archive.org/web/20240420060748/https://www.partidocomunista.org/"
   },
   {
     "id": "br-org-830",
@@ -50044,7 +50069,9 @@
     "founded": "2025",
     "notes": "MPR and MRS formed Partido Revolução. The new party confirmed the end of MPR and its newspaper on 10 December 2026.",
     "dissolved": "2026",
-    "mapSelectable": true
+    "mapSelectable": true,
+    "color": "#6A4532",
+    "colorSource": "Display estimate sampled from published artwork · https://www.youtube.com/@MPR_Nacional"
   },
   {
     "id": "br-org-1030",
@@ -50205,7 +50232,9 @@
     "verifiedAt": "2026-12-21",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Brazilian organization of the Trotskyist current Socialismo o Barbarie."
-    ]
+    ],
+    "color": "#B31921",
+    "colorSource": "Display estimate sampled from published artwork · https://esquerdaweb.com/"
   },
   {
     "id": "br-org-2910",
@@ -50899,7 +50928,9 @@
     ],
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Ideology field of the linked Spanish Wikipedia article. Founding signatory of the Maoist ICL."
-    ]
+    ],
+    "color": "#DF1308",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:Fracci%C3%B3n_Roja_del_Partido_Comunista_de_Chile.svg"
   },
   {
     "id": "cn-org-196",
@@ -51087,7 +51118,9 @@
     "website": "https://grupobifurcacion.wordpress.com/quienessomos/",
     "headquarters": [
       "Bogotá"
-    ]
+    ],
+    "color": "#A75756",
+    "colorSource": "Display estimate sampled from published artwork · https://grupobifurcacion.wordpress.com/quienessomos/"
   },
   {
     "id": "co-org-2889",
@@ -51253,7 +51286,9 @@
     "website": "https://www.facebook.com/MovEcosocialistaColombia/",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Self-described in its name."
-    ]
+    ],
+    "color": "#FB0102",
+    "colorSource": "Display estimate sampled from published artwork · https://www.facebook.com/MovEcosocialistaColombia"
   },
   {
     "id": "co-org-833",
@@ -51590,7 +51625,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "notes": "It announced its founding on 1 May 2024. No later statement was found."
+    "notes": "It announced its founding on 1 May 2024. No later statement was found.",
+    "founded": "2024"
   },
   {
     "id": "dk-org-81",
@@ -52297,7 +52333,9 @@
     ],
     "position": "far-left",
     "website": "https://anticapitalisme-et-revolution.blogspot.com/",
-    "notes": "The latest post found dates from 8 April 2024. The NPA-R congress declaration of February 2025 does not mention this current."
+    "notes": "The latest post found dates from 8 April 2024. The NPA-R congress declaration of February 2025 does not mention this current.",
+    "color": "#DF2228",
+    "colorSource": "Display estimate sampled from published artwork · https://anticapitalisme-et-revolution.blogspot.com/"
   },
   {
     "id": "fr-org-1955",
@@ -52482,7 +52520,9 @@
       "Étincelle"
     ],
     "website": "https://www.convergencesrevolutionnaires.org/",
-    "notes": "Expelled from Lutte ouvrière in 2008. Later organized within the NPA."
+    "notes": "Expelled from Lutte ouvrière in 2008. Later organized within the NPA.",
+    "color": "#E5241D",
+    "colorSource": "Display estimate sampled from published artwork · https://www.convergencesrevolutionnaires.org/"
   },
   {
     "id": "fr-org-509",
@@ -52884,7 +52924,9 @@
       "National Association of Communists"
     ],
     "englishName": "National Association of Communists",
-    "mapSelectable": true
+    "mapSelectable": true,
+    "color": "#CF151A",
+    "colorSource": "Display estimate sampled from published artwork · https://le-manifeste.org/"
   },
   {
     "id": "fr-org-836",
@@ -52951,6 +52993,11 @@
         "url": "https://redherald.org/2026/12/09/icl-declaration-on-youth-rebellion/",
         "label": "International Communist League · declaration, December 2026",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q104186796?oldid=2405163987",
+        "label": "Wikidata (CC0) · predecessors",
+        "checkedAt": "2026-12-27"
       }
     ],
     "aliases": [
@@ -52965,7 +53012,13 @@
       "https://pt.wikipedia.org/wiki/Partido_Comunista_Mao%C3%ADsta_(Fran%C3%A7a)",
       "https://zh.wikipedia.org/wiki/%E6%AF%9B%E4%B8%BB%E4%B9%89%E5%85%B1%E4%BA%A7%E5%85%9A_(%E6%B3%95%E5%9B%BD)"
     ],
-    "website": "https://web.archive.org/web/20170518225302/https://www.pcmaoiste.org/nos-publications/notre-programme/4-notre-ideologie-le-marxisme-leninisme-maoisme/"
+    "website": "https://web.archive.org/web/20170518225302/https://www.pcmaoiste.org/nos-publications/notre-programme/4-notre-ideologie-le-marxisme-leninisme-maoisme/",
+    "predecessors": [
+      "Red Bloc (Unification of the Maoists)",
+      "French Maoist Communist Party"
+    ],
+    "color": "#CE0000",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:Parti_communiste_mao%C3%AFste_Logo_02.png"
   },
   {
     "id": "fr-org-912",
@@ -53082,7 +53135,9 @@
     "mapSelectable": true,
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. The organization states that it draws on Marxist–Leninist teachings."
-    ]
+    ],
+    "color": "#E3001B",
+    "colorSource": "Display estimate sampled from published artwork · https://rassemblementcommuniste.fr/"
   },
   {
     "id": "fr-org-3129",
@@ -53293,7 +53348,9 @@
     "position": "far-left",
     "dissolved": "2013",
     "website": "https://fractioncommuniste.org/",
-    "notes": "The FGCI and the Canadian Communistes internationalistes–Klasbatalo dissolved in 2013 to form the Groupe international de la gauche communiste."
+    "notes": "The FGCI and the Canadian Communistes internationalistes–Klasbatalo dissolved in 2013 to form the Groupe international de la gauche communiste.",
+    "color": "#D61114",
+    "colorSource": "Display estimate sampled from published artwork · https://fractioncommuniste.org/"
   },
   {
     "id": "fr-org-774",
@@ -53441,7 +53498,9 @@
     "qid": "Q15985203",
     "wikipedia": [
       "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E5%B7%A5%E4%BA%BA%E8%81%94%E7%9B%9F_(%E5%BE%B7%E5%9B%BD)"
-    ]
+    ],
+    "color": "#FFEF61",
+    "colorSource": "Display estimate sampled from published artwork · https://www.dasrotetuch.org/"
   },
   {
     "id": "de-org-837",
@@ -53545,7 +53604,9 @@
     "notes": "The former domain now carries unrelated content.",
     "headquarters": [
       "Cologne"
-    ]
+    ],
+    "color": "#FF0000",
+    "colorSource": "Display estimate sampled from published artwork · https://de.wikipedia.org/wiki/Datei:Isl.svg"
   },
   {
     "id": "de-org-1007",
@@ -54066,7 +54127,9 @@
     "founded": "1994",
     "headquarters": [
       "Mannheim"
-    ]
+    ],
+    "color": "#FF0000",
+    "colorSource": "Display estimate sampled from published artwork · https://de.wikipedia.org/wiki/Datei:RSB.svg"
   },
   {
     "id": "de-org-936",
@@ -54277,7 +54340,9 @@
     "mapSelectable": true,
     "headquarters": [
       "Dortmund"
-    ]
+    ],
+    "color": "#C63733",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:United_Socialist_Party_(Germany).svg"
   },
   {
     "id": "gr-org-475",
@@ -55068,7 +55133,9 @@
       "WSM / World Socialist Movement"
     ],
     "abbreviation": "WSP(I)",
-    "position": "far-left"
+    "position": "far-left",
+    "color": "#78E7F8",
+    "colorSource": "Display estimate sampled from published artwork · https://www.worldsocialism.org/wspi/"
   },
   {
     "id": "ir-org-191",
@@ -55620,7 +55687,9 @@
     ],
     "englishName": "Socialist Struggle Movement",
     "website": "https://socialiststruggle.org/",
-    "verifiedAt": "2026-12-21"
+    "verifiedAt": "2026-12-21",
+    "color": "#AC0200",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:SSM_LOGO.webp"
   },
   {
     "id": "it-org-2862",
@@ -56563,7 +56632,9 @@
         "label": "Sahara Médias · Mauritanian coalition statement, 12 March 2025",
         "checkedAt": "2026-12-21"
       }
-    ]
+    ],
+    "color": "#572677",
+    "colorSource": "Display estimate sampled from published artwork · https://fr.saharamedias.net/"
   },
   {
     "id": "mx-org-838",
@@ -57016,7 +57087,9 @@
     "abbreviation": "ALS",
     "website": "https://agrupaciondeluchasocialistablog.wordpress.com/",
     "position": "far-left",
-    "notes": "The latest post found dates from 3 December 2022."
+    "notes": "The latest post found dates from 3 December 2022.",
+    "color": "#AA1300",
+    "colorSource": "Display estimate sampled from published artwork · https://agrupaciondeluchasocialistablog.wordpress.com/"
   },
   {
     "id": "md-org-2877",
@@ -57308,7 +57381,9 @@
     ],
     "abbreviation": "RSV",
     "website": "https://revolutionarysocialistvanguard.wordpress.com/",
-    "position": "far-left"
+    "position": "far-left",
+    "color": "#C70400",
+    "colorSource": "Display estimate sampled from published artwork · https://revolutionarysocialistvanguard.wordpress.com/"
   },
   {
     "id": "no-org-523",
@@ -58066,7 +58141,12 @@
     "founded": "1969",
     "founders": [
       "Abimael Guzmán"
-    ]
+    ],
+    "splitFrom": [
+      "Peruvian Communist Party – Red Flag"
+    ],
+    "color": "#D40000",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:Emblem_of_the_PCP-Shining_Path.svg"
   },
   {
     "id": "pe-org-784",
@@ -58222,7 +58302,9 @@
     "mapSelectable": true,
     "headquarters": [
       "Lima"
-    ]
+    ],
+    "color": "#48A84E",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:Tierra_y_Libertad_Cusco.svg"
   },
   {
     "id": "ph-org-940",
@@ -58377,7 +58459,9 @@
     ],
     "wikipedia": [
       "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E5%B7%A6%E7%BF%BC_(%E8%91%A1%E8%90%84%E7%89%99)"
-    ]
+    ],
+    "color": "#BE1D2D",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:Socialismo-Revolucion%C3%A1rio.png"
   },
   {
     "id": "pr-org-1613",
@@ -59164,7 +59248,9 @@
     "notes": "Wikipedia says the International Socialists of South Africa later became Keep Left, which has its own profile. No date is given.",
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Former group of the International Socialist Tendency, a Trotskyist international."
-    ]
+    ],
+    "color": "#C1000C",
+    "colorSource": "Display estimate sampled from published artwork · https://web.archive.org/web/20190821121819/https://keepleft.org.za/"
   },
   {
     "id": "za-org-941",
@@ -59338,7 +59424,9 @@
     "aliases": [
       "Workers International Vanguard League"
     ],
-    "website": "https://www.workersinternational.org.za/"
+    "website": "https://www.workersinternational.org.za/",
+    "color": "#FF3817",
+    "colorSource": "Display estimate sampled from published artwork · https://www.workersinternational.org.za/"
   },
   {
     "id": "za-org-530",
@@ -59389,7 +59477,9 @@
       "https://en.wikipedia.org/wiki/Workers_Organisation_for_Socialist_Action",
       "https://zh.wikipedia.org/wiki/%E4%BA%89%E5%8F%96%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E8%A1%8C%E5%8A%A8%E5%B7%A5%E4%BA%BA%E7%BB%84%E7%BB%87"
     ],
-    "qid": "Q8034791"
+    "qid": "Q8034791",
+    "color": "#FF0000",
+    "colorSource": "Display estimate sampled from published artwork · https://en.wikipedia.org/wiki/File:WOSA_logo.svg"
   },
   {
     "id": "cl-org-1477",
@@ -59627,7 +59717,9 @@
       "Socialism",
       "Revolutionary Marxism"
     ],
-    "notes": "Organized within Izquierda Unida from 1998. Reconstituted as Izquierda Anticapitalista in 2008."
+    "notes": "Organized within Izquierda Unida from 1998. Reconstituted as Izquierda Anticapitalista in 2008.",
+    "color": "#F60300",
+    "colorSource": "Display estimate sampled from published artwork · https://web.archive.org/web/20070103183259/http://www.espacioalternativo.org/"
   },
   {
     "id": "es-org-1346",
@@ -59861,7 +59953,9 @@
     ],
     "position": "far-left",
     "notes": "The Liga was constituted in Granada and Valladolid in 2018. The international founding congress followed in Llerena in June 2019.",
-    "founded": "2018"
+    "founded": "2018",
+    "color": "#FF0000",
+    "colorSource": "Display estimate sampled from published artwork · https://emancipacion.marxismo.school/"
   },
   {
     "id": "es-org-786",
@@ -60579,7 +60673,9 @@
     "formerNames": [
       "Föreningen Socialisten"
     ],
-    "notes": "The association adopted the name Socialistiska Nätverket on 12 April 2014. It published Socialisten and reported groups in Stockholm, Dalarna and Gävle."
+    "notes": "The association adopted the name Socialistiska Nätverket on 12 April 2014. It published Socialisten and reported groups in Stockholm, Dalarna and Gävle.",
+    "color": "#DC0405",
+    "colorSource": "Display estimate sampled from published artwork · https://socialistiskanatverket.wordpress.com/"
   },
   {
     "id": "ch-org-3137",
@@ -60717,7 +60813,9 @@
     "website": "https://web.archive.org/web/20210126095727/http://www.gauche-anticapitaliste.ch/",
     "wikipedia": [
       "https://zh.wikipedia.org/wiki/%E5%8F%8D%E8%B5%84%E6%9C%AC%E4%B8%BB%E4%B9%89%E5%B7%A6%E7%BF%BC_(%E7%91%9E%E5%A3%AB)"
-    ]
+    ],
+    "color": "#C42D38",
+    "colorSource": "Display estimate sampled from published artwork · https://web.archive.org/web/20210126095727/http://www.gauche-anticapitaliste.ch/"
   },
   {
     "id": "ch-org-538",
@@ -61244,7 +61342,9 @@
       "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Devrimci_Kom%C3%BCnist_Partisi",
       "https://zh.wikipedia.org/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%9D%A9%E5%91%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
     ],
-    "qid": "Q1642518"
+    "qid": "Q1642518",
+    "color": "#E30013",
+    "colorSource": "Display estimate sampled from published artwork · https://commons.wikimedia.org/wiki/File:TDKP_Logo.svg"
   },
   {
     "id": "tr-org-958",
@@ -61757,7 +61857,9 @@
       "Revolutionary Marxism",
       "Marxism",
       "Socialism"
-    ]
+    ],
+    "color": "#C90600",
+    "colorSource": "Display estimate sampled from published artwork · https://rcitbritain.wordpress.com/"
   },
   {
     "id": "gb-org-3145",
@@ -61996,7 +62098,9 @@
       "Ideology reviewed 22 December 2026. Its website presents Trotskyist politics under the heading Revolutionary Socialism."
     ],
     "notes": "The first issue of Socialist Fight announced the launch in winter/spring 2009.",
-    "founded": "2009"
+    "founded": "2009",
+    "color": "#DC0000",
+    "colorSource": "Display estimate sampled from published artwork · https://socialistfight.com/"
   },
   {
     "id": "gb-org-543",
@@ -62060,7 +62164,9 @@
       "https://en.wikipedia.org/wiki/Socialist_Resistance",
       "https://es.wikipedia.org/wiki/Resistencia_Socialista"
     ],
-    "position": "far-left"
+    "position": "far-left",
+    "color": "#EF412B",
+    "colorSource": "Display estimate sampled from published artwork · https://web.archive.org/web/20210105163936/https://socialistresistance.org/"
   },
   {
     "id": "gb-org-942",
@@ -62522,7 +62628,9 @@
     ],
     "position": "far-left",
     "notes": "The website has one post from 2019 and the rest from 2009.",
-    "website": "https://humboldtanarchist.wordpress.com/"
+    "website": "https://humboldtanarchist.wordpress.com/",
+    "color": "#744823",
+    "colorSource": "Display estimate sampled from published artwork · https://www.facebook.com/humboldtgrassroots"
   },
   {
     "id": "us-org-1229",
@@ -63792,8 +63900,17 @@
         "label": "Paris Internationalist Meetings · roster evidence",
         "url": "https://npa-revolutionnaires.org/conference-de-paris-2026/",
         "checkedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.facebook.com/hadaraina",
+        "label": "Facebook page matched by name and description",
+        "checkedAt": "2026-12-27"
       }
-    ]
+    ],
+    "color": "#CE1010",
+    "colorSource": "Display estimate sampled from published artwork · https://www.facebook.com/hadaraina",
+    "website": "https://www.facebook.com/hadaraina",
+    "websiteEvidence": "Facebook page matched by name and description"
   },
   {
     "id": "gb-org-1311",
@@ -64415,7 +64532,9 @@
       }
     ],
     "website": "https://la-marx-mexico.webnode.mx/",
-    "notes": "The founding team reports leaving the site in January 2026. A different team continued publishing under the name. A formal 2025 dissolution is unconfirmed."
+    "notes": "The founding team reports leaving the site in January 2026. A different team continued publishing under the name. A formal 2025 dissolution is unconfirmed.",
+    "color": "#AC4E46",
+    "colorSource": "Display estimate sampled from published artwork · https://www.instagram.com/lamarxdigital/"
   },
   {
     "id": "ve-org-2801",
@@ -64671,7 +64790,9 @@
     ],
     "sourceNotes": [
       "Ideology reviewed 22 December 2026. Its founding statement places it in the Marxist tradition."
-    ]
+    ],
+    "color": "#DD3838",
+    "colorSource": "Display estimate sampled from published artwork · https://web.archive.org/web/20130115163504/http://internationalsocialist.org.uk/"
   },
   {
     "id": "affiliation-check-de-kpd",
@@ -81091,6 +81212,11 @@
         "label": "Wikipedia (hu, CC BY-SA 4.0) · leader, website",
         "url": "https://hu.wikipedia.org/w/index.php?oldid=27593335",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389022085",
+        "label": "Hungarian Social Green Party · English Wikipedia infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "quality": "curated",
@@ -81111,7 +81237,12 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392915523",
         "checkedAt": "2026-12-25"
       }
-    ]
+    ],
+    "splitFrom": [
+      "Green Party of Hungary"
+    ],
+    "color": "#8CCD11",
+    "colorSource": "Display estimate sampled from published artwork · https://en.wikipedia.org/wiki/File:MSZZP_logo.JPG"
   },
   {
     "id": "be-nation",
@@ -85654,7 +85785,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1390694925",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "kr-dlp-2000",
@@ -85708,6 +85840,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q484125?oldid=2517972604",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q484125?oldid=2588572786",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -85749,7 +85886,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391111823",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "kr-pfp",
@@ -85815,7 +85953,8 @@
     "color": "#FF66CC",
     "founders": [
       "Shim Dae-pyeong"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "kr-people-2016",
@@ -85908,7 +86047,8 @@
     "leader": "Ahn Cheol-soo",
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "kr-fha",
@@ -85981,7 +86121,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1389040636",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "kr-lkp",
@@ -86061,6 +86202,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q20916?oldid=2559655366",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q20916?oldid=2588696061",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceNotes": [
@@ -86128,7 +86274,8 @@
       "Soon Cho",
       "Park Geun-hye",
       "In Myung-jin"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "jp-dpj",
@@ -86492,12 +86639,19 @@
       {
         "url": "https://www.wikidata.org/wiki/Q3651346?oldid=2555343748",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391949628",
+        "label": "Wikipedia contributors · Module:Political party (CC BY-SA 4.0) · display color",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceNotes": [
       "Current activity was not confirmed."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "color": "#881532",
+    "colorSource": "Wikipedia · Christian-Democratic Movement (Georgia)"
   },
   {
     "id": "kg-akjol",
@@ -86539,6 +86693,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, founders, headquarters, predecessors, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389000560",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q413561?oldid=2555344771",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -86564,7 +86723,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1375215085",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "ki-btk",
@@ -86603,6 +86763,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, split from, color, founded, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979561",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q546130?oldid=2518371917",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -86658,7 +86823,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1391871653",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "ki-mtm",
@@ -86699,6 +86865,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · dissolved, successors, color, results, leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388979570",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1254124?oldid=2583776939",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -86749,7 +86920,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "leader": "Roniti Teiwaki"
+    "leader": "Roniti Teiwaki",
+    "organizationType": "political party"
   },
   {
     "id": "uz-fidokorlar",
@@ -86792,6 +86964,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · founded, leader, headquarters, split from, position, abbreviation, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1390652393",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q2945416?oldid=2555344733",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -86825,7 +87002,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1367573966",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "ws-sdup",
@@ -86862,6 +87040,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · color, results, leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1384670572",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1564615?oldid=2017751987",
+        "label": "Wikidata (CC0) · organization type, predecessors",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -86878,7 +87061,12 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "leader": "Asiata Sale'imoa Va'ai"
+    "leader": "Asiata Sale'imoa Va'ai",
+    "organizationType": "political party",
+    "predecessors": [
+      "Samoan United Independents Political Party",
+      "Samoan National Development Party"
+    ]
   },
   {
     "id": "np-ncd",
@@ -86936,7 +87124,8 @@
     ],
     "splitFrom": [
       "Nepali Congress"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "np-rppn",
@@ -87019,7 +87208,8 @@
     ],
     "founders": [
       "Kamal Thapa"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "np-mjfn",
@@ -87104,7 +87294,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1387137354",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "np-fsfn",
@@ -87189,7 +87380,8 @@
     "leader": "Upendra Yadav",
     "founders": [
       "Upendra Yadav"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "az-alp",
@@ -87297,6 +87489,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · leader, headquarters, split from, color, results",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389003530",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q7165457?oldid=2027931803",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -87319,7 +87516,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1392518381",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "cy-famagusta",
@@ -87434,6 +87632,11 @@
         "label": "Diario Libre · 12 January 2020 · leader",
         "url": "https://www.diariolibre.com/actualidad/politica/presidente-ad-vitam-del-ptd-espera-tc-rechace-candidatura-de-leonel-AN16390321",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5290856?oldid=2389002414",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -87442,7 +87645,8 @@
       "Proletarian Flag"
     ],
     "color": "#177245",
-    "leader": "José González Espinosa"
+    "leader": "José González Espinosa",
+    "organizationType": "political party"
   },
   {
     "id": "gt-convergencia",
@@ -87516,7 +87720,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "headquarters": "Guatemala City"
+    "headquarters": "Guatemala City",
+    "organizationType": "political party"
   },
   {
     "id": "gt-ann",
@@ -87599,7 +87804,8 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1304701079",
         "checkedAt": "2026-12-24"
       }
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "py-ppl",
@@ -87647,6 +87853,11 @@
       {
         "url": "https://www.wikidata.org/wiki/Q7140545?oldid=2451521652",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392654520",
+        "label": "Wikipedia contributors · Module:Political party (CC BY-SA 4.0) · display color",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceNotes": [
@@ -87655,7 +87866,10 @@
     "verifiedAt": "2026-12-22",
     "headquarters": [
       "Asunción"
-    ]
+    ],
+    "organizationType": "political party",
+    "color": "#013068",
+    "colorSource": "Wikipedia · Partido Patria Libre"
   },
   {
     "id": "pe-pueblo",
@@ -87821,7 +88035,8 @@
     "headquarters": [
       "Guatemala City"
     ],
-    "leader": "Vinicio Cerezo"
+    "leader": "Vinicio Cerezo",
+    "organizationType": "political party"
   },
   {
     "id": "ro-dsf",
@@ -88250,7 +88465,8 @@
     ],
     "headquarters": [
       "Seoul"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "np-rppd",
@@ -88335,7 +88551,8 @@
     "founders": [
       "Pashupati SJB Rana"
     ],
-    "leader": "Pashupati Shumsher Rana"
+    "leader": "Pashupati Shumsher Rana",
+    "organizationType": "political party"
   },
   {
     "id": "sg-singfirst",
@@ -88399,7 +88616,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "position": "centre"
+    "position": "centre",
+    "organizationType": "political party"
   },
   {
     "id": "kg-sdpk",
@@ -88443,6 +88661,11 @@
         "label": "English Wikipedia (CC BY-SA 4.0) · dissolved, founders, headquarters, color, results, leader",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388986937",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q24511?oldid=2571947372",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceNotes": [
@@ -88517,7 +88740,8 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "leader": "Almazbek Atambayev"
+    "leader": "Almazbek Atambayev",
+    "organizationType": "political party"
   },
   {
     "id": "affiliation-add-ahln-tn-afek",
@@ -89501,12 +89725,27 @@
       {
         "url": "https://www.wikidata.org/wiki/Q97357344?oldid=2171626868",
         "label": "Wikidata (CC0) · wikipedia"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389029769",
+        "label": "Civic Platform (Serbia) · English Wikipedia infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1391949628",
+        "label": "Wikipedia contributors · Module:Political party (CC BY-SA 4.0) · display color",
+        "checkedAt": "2026-12-27"
       }
     ],
     "sourceNotes": [
       "Boycotted the 2020 and 2022 elections. No later activity was confirmed."
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-22",
+    "splitFrom": [
+      "Enough is Enough"
+    ],
+    "color": "#002899",
+    "colorSource": "Wikipedia · Civic Platform (Serbia)"
   },
   {
     "id": "es-partido-pirata",
@@ -89800,7 +90039,8 @@
     "verifiedAt": "2026-12-22",
     "founders": [
       "Moses Maladina"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "sb-idp",
@@ -90665,6 +90905,11 @@
         "label": "Wikipedia (es, CC BY-SA 4.0) · Agrupación de los Republicanos · headquarters",
         "url": "https://es.wikipedia.org/w/index.php?oldid=163551708",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1392552998",
+        "label": "Wikipedia contributors · Module:Political party (CC BY-SA 4.0) · display color",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-22",
@@ -90676,7 +90921,13 @@
     ],
     "founders": [
       "Djéni Kobina"
-    ]
+    ],
+    "splitFrom": [
+      "Democratic Party of Côte d'Ivoire"
+    ],
+    "organizationType": "political party",
+    "color": "#FF9933",
+    "colorSource": "Wikipedia · Rally of the Republicans"
   },
   {
     "id": "ke-tna",
@@ -90730,6 +90981,11 @@
         "label": "Italian Wikipedia (CC BY-SA 4.0) · leader",
         "url": "https://it.wikipedia.org/w/index.php?oldid=126543678",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q7193584?oldid=2536069246",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-24",
@@ -90737,7 +90993,8 @@
       "Lawrence Nginyo Kariuki"
     ],
     "color": "#F5051C",
-    "leader": "Uhuru Kenyatta"
+    "leader": "Uhuru Kenyatta",
+    "organizationType": "political party"
   },
   {
     "id": "lr-congress-for-democratic-change",
@@ -90797,7 +91054,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Monrovia"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "affiliation-add-adafp-sz-audp",
@@ -92165,6 +92423,11 @@
         "label": "Wikipedia contributors · 2004 European Parliament election in Spain · Spanish Phalanx of the CNSO (FE de las JONS) (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1391330304",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1389866905",
+        "label": "Falange Española de las JONS (1976) · English Wikipedia infobox (CC BY-SA 4.0)",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-25",
@@ -93005,6 +93268,9 @@
         "source": "https://en.wikipedia.org/wiki/1977_Spanish_general_election",
         "checkedAt": "2026-12-26"
       }
+    ],
+    "splitFrom": [
+      "FET y de las JONS"
     ]
   },
   {
@@ -98003,6 +98269,11 @@
         "label": "Wikidata · identifier",
         "url": "https://www.wikidata.org/wiki/Q5348395",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q5348395?oldid=2379877188",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "formerInternationalAffiliations": [
@@ -98011,7 +98282,8 @@
     "transliteration": "Al-Hizb al-Shuyui al-Masri",
     "historicalEvents": [
       "The Egyptian Socialist Party took the communist name after joining the Comintern. Its branches fragmented after the 1924 crackdown. A Comintern report counted 467 dues-paying members and gave conflicting totals of 600 and 650."
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "country": "NP",

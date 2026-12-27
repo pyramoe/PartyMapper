@@ -12551,6 +12551,11 @@
         "label": "PEL · observer",
         "url": "https://www.european-left.org/about-us/our-parties/",
         "checkedAt": "2026-12-19"
+      },
+      {
+        "url": "https://www.facebook.com/mouvementdemain",
+        "label": "Facebook page matched by name and description",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -12564,7 +12569,9 @@
     "internationalAffiliations": [],
     "aliases": [],
     "formerNames": [],
-    "notes": "PEL · observer."
+    "notes": "PEL · observer.",
+    "website": "https://www.facebook.com/mouvementdemain",
+    "websiteEvidence": "Facebook page matched by name and description"
   },
   {
     "id": "be-vb",
@@ -14135,7 +14142,8 @@
         "url": "https://en.wikipedia.org/w/index.php?oldid=1388745389"
       }
     ],
-    "governmentRole": "opposition"
+    "governmentRole": "opposition",
+    "organizationType": "political coalition"
   },
   {
     "id": "bg-dps",
@@ -14575,7 +14583,8 @@
     "epGroup": "EPP",
     "governmentRole": "main-opposition",
     "leader": "Boyko Borisov",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "organizationType": "parliamentary group"
   },
   {
     "id": "bg-itn",
@@ -15360,7 +15369,8 @@
     "leader": "Kiril Petkov",
     "headquarters": [
       "Sofia"
-    ]
+    ],
+    "organizationType": "political coalition"
   },
   {
     "id": "bg-the-left",
@@ -22395,7 +22405,11 @@
     "founders": [
       "Mehmet Çakıcı"
     ],
-    "organizationType": "political party"
+    "organizationType": "political party",
+    "predecessors": [
+      "Peace and Democracy Movement",
+      "Communal Liberation Party"
+    ]
   },
   {
     "id": "cy-nc-ubp",
@@ -44120,6 +44134,11 @@
         "label": "2026 Danish general election (Greenland) · Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q753751?oldid=2582591459",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "representation": {
@@ -44209,7 +44228,8 @@
       "Arqalo Abelsen",
       "Ole Berglund",
       "Otto Steenholdt"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "dk-gl-d",
@@ -44269,6 +44289,11 @@
         "label": "2026 Danish general election (Greenland) · Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q1090630?oldid=2540337299",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "representation": {
@@ -44362,7 +44387,8 @@
     "leaderAsOf": "2026-12-01",
     "founders": [
       "Per Berthelsen"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "dk-gl-s",
@@ -44422,6 +44448,11 @@
         "label": "2026 Danish general election (Greenland) · Wikipedia (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q571175?oldid=2519375769",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "representation": {
@@ -44516,7 +44547,8 @@
       "Jonathan Motzfeldt",
       "Moses Olsen",
       "Lars-Emil Johansen"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "dk-h",
@@ -45709,7 +45741,8 @@
     "leaderAsOf": "2026-12-13",
     "founders": [
       "Aqqaluk Lynge"
-    ]
+    ],
+    "organizationType": "political party"
   },
   {
     "id": "dk-is",
@@ -126453,6 +126486,11 @@
         "label": "Wikipedia contributors · 2019 Valencian regional election · Commitment: Bloc–Initiative–Greens Equo (Compromís) (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1393051570",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.wikidata.org/wiki/Q927193?oldid=2587073301",
+        "label": "Wikidata (CC0) · organization type",
+        "checkedAt": "2026-12-27"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -126569,7 +126607,8 @@
       }
     ],
     "leader": "Amparo Piquer, Carles Esteve, Paula Espinosa (spokespersons)",
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "organizationType": "political coalition"
   },
   {
     "id": "es-crt",
@@ -130491,6 +130530,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "url": "https://www.facebook.com/marx21.net",
+        "label": "Facebook page matched by name and description",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -130508,7 +130552,9 @@
     "color": "#0D47A1",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.facebook.com/marx21.net",
+    "websiteEvidence": "Facebook page matched by name and description"
   },
   {
     "id": "es-mes",
@@ -162958,6 +163004,11 @@
       {
         "url": "https://en.wikipedia.org/wiki/A_Manca",
         "label": "Wikipedia"
+      },
+      {
+        "url": "https://www.facebook.com/mancacorsica",
+        "label": "Facebook page linked by the organization or its international",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -162977,7 +163028,9 @@
     "color": "#4A148C",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.facebook.com/mancacorsica",
+    "websiteEvidence": "Facebook page linked by the organization or its international"
   },
   {
     "id": "fr-udb",
@@ -176314,7 +176367,8 @@
       "count": 495,
       "date": "2024"
     },
-    "leaderAsOf": "2026-12-19"
+    "leaderAsOf": "2026-12-19",
+    "organizationType": "political party"
   },
   {
     "id": "hr-nps",
@@ -186042,7 +186096,8 @@
     "leaderAsOf": "2026-12-01",
     "headquarters": [
       "Rome"
-    ]
+    ],
+    "organizationType": "electoral alliance"
   },
   {
     "id": "it-az-iv",
@@ -219771,7 +219826,8 @@
       "Nuno Melo",
       "Gonçalo da Câmara Pereira"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "organizationType": "political coalition"
   },
   {
     "id": "pt-adn",
@@ -223268,6 +223324,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "url": "https://www.facebook.com/toupeiravermelha",
+        "label": "Facebook page linked by the organization or its international",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -223284,7 +223345,9 @@
     "color": "#880E4F",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.facebook.com/toupeiravermelha",
+    "websiteEvidence": "Facebook page linked by the organization or its international"
   },
   {
     "id": "pt-rir",
@@ -224313,6 +224376,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "url": "https://www.instagram.com/grupul_cwi_in_romania/",
+        "label": "Instagram page linked by the organization or its international",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -224329,7 +224397,9 @@
     "color": "#006064",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.instagram.com/grupul_cwi_in_romania/",
+    "websiteEvidence": "Instagram page linked by the organization or its international"
   },
   {
     "id": "ro-labour-militants",
@@ -226910,6 +226980,11 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "url": "https://www.instagram.com/marks21_/",
+        "label": "Instagram page matched by name and description",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -226924,7 +226999,9 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.instagram.com/marks21_/",
+    "websiteEvidence": "Instagram page matched by name and description"
   },
   {
     "id": "rs-mi-gin",
@@ -264302,6 +264379,11 @@
       {
         "url": "https://tr.wikipedia.org/wiki/Sosyalist_Demokrasi_i%C3%A7in_Yeniyol",
         "label": "Wikipedia"
+      },
+      {
+        "url": "https://www.facebook.com/SDYeniyol",
+        "label": "Facebook page linked by the organization or its international",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -264318,7 +264400,9 @@
     "color": "#B71C1C",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.facebook.com/SDYeniyol",
+    "websiteEvidence": "Facebook page linked by the organization or its international"
   },
   {
     "id": "tr-yrp",

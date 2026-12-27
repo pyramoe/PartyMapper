@@ -19,7 +19,7 @@ export function appCatalog(imported = rowsOf('parties'), review = rowsOf('review
   const { parties, aliases } = mergeCatalog([...imported, ...review.filter(party => party.mergedInto)], curated, {}, {}, logos, readData('ruling-list'), readData('europe-profiles'));
   for (const [id, row] of ppdb) if (parties.has(id)) parties.set(id, enrichFromPpdb(parties.get(id), row));
   const lookup = id => parties.get(aliases.get(id) ?? id), chambers = readData('parliaments'), organizations = readData('affiliates');
-  applyInternationals(parties, readData('internationals'), readData('ideology-evidence'));
+  applyInternationals(parties, readData('internationals'), readData('ideology-evidence'), {}, readData('international-roster-review').partyProfiles);
   applyIdeologies(parties, {});
   applyRepresentation(parties, lookup, chambers);
   linkOrganizations(parties, lookup, organizations, chambers);

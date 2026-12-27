@@ -1,3 +1,4 @@
+import { artworkGap } from '../scripts/artwork-gap.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { internationalDirectory } from '../web/internationals.js';
@@ -307,4 +308,29 @@ test('roster notes, namesakes and youth organizations keep their distinct identi
   assert.equal(get('AFF-03018').relationship, 'partner');
   assert.equal(affiliates.filter(row => row.internationalId === 'widf').length, 128);
   assert.equal(affiliates.filter(row => row.internationalId === 'wfsw' && row.relationship === 'affiliate').length, 24);
+});
+
+test('directory profiles resolve to existing records and offline artwork with provenance', () => {
+  const review = readData('international-roster-review');
+  for (const id of Object.keys(review.partyProfiles)) {
+    assert.ok(links.some(link => link.party === id), id);
+    assert.ok(catalog.lookup(id).profileSource, id);
+  }
+  for (const [profiles, rows, key] of [
+    [review.internationalProfiles, organizations, row => row.id],
+    [review.affiliateProfiles, affiliates, row => row.internationalId + '/' + row.id],
+  ]) {
+    const byId = new Map(rows.map(row => [key(row), row]));
+    for (const [id, profile] of Object.entries(profiles)) {
+      const row = byId.get(id);
+      assert.ok(row, id);
+      if (!profile.logo) continue;
+      assert.equal(row.logo, profile.logo, id);
+      assert.match(row.logoSource, /^https?:\/\//, id);
+      assert.equal(row.logo.split('/').pop().split('.')[0], row.sha256, id);
+      assert.equal(artworkGap(row), undefined, id);
+    }
+  }
+  assert.ok(organizations.find(row => row.id === 'imcwp').logo);
+  assert.ok(affiliates.filter(row => row.internationalId === 'lymec').every(row => row.logo));
 });
