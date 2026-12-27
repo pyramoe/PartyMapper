@@ -1,5 +1,13 @@
 # Party data coverage
 
+## European artwork and profile review, 27 December 2026
+
+Of the 424 active European records previously showing initials, 42 now display published artwork. Four of these came from the concurrent review at 68c38a69, including Waltham Forest Independent Socialists. The editor selects local artwork for 3,022 of 3,404 active records and 5,276 of 7,798 across all statuses. This scope includes Åland, the Faroe Islands and Transnistria. The 382 remaining active gaps span 39 territories, led by Georgia (52), the UK (47) and Serbia (38). Among those 382, 332 lack websites, 263 lack political positions, 194 lack founding dates and 130 lack ideologies. Counts overlap. Active is a catalog classification, including organizations and alliances. Reports of dissolution or a future closure need separate status review.
+
+The 38 additional matches use 37 distinct files, including 29 new files. They include [Andorra’s joint campaign mark](https://www.psa.ad/recursos/programa-eg2023.pdf#page=1), Moldovan ballot symbols, a Belarusian party flag and assets matched by full names in the [party directory](https://platelru.github.io/ppdb/party/czMourek/). Some Moldovan symbols are only 24 or 32 pixels wide. Check the [artwork index](data/logo-index.json) for provenance and rights. Some reuse terms remain unverified. The Polish White-Red Movement file has conflicting rights information and is recorded as non-free.
+
+The worldwide [active audit](scripts/active-coverage.mjs) now finds 4,149 complete records among 8,910 and 2,072 missing artwork. It verified 6,546 distinct files. The following entries describe earlier snapshots.
+
 ## Follow-up on active party gaps, 27 December 2026
 
 The [editor audit](scripts/active-coverage.mjs) started with 4,880 incomplete active records at ae8e355c. Of those, 531 gained at least one field and 114 now have every checked field. The 590 additions comprise 312 map colors, 76 websites, 72 verification dates, 57 images, 37 founding dates, 26 ideology fields and 10 positions. The [Jordanian election commission](https://www.iec.jo/ar/archive/news/المستقلة-للانتخاب-حل-حزب-الغد-الأردني) reported the judicial dissolution of Al-Ghad on 30 September 2026. Its ID remains in history. This accounts for one fewer active entry and is excluded from the additions.

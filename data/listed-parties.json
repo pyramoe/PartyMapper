@@ -93083,11 +93083,13 @@
     "regions": [],
     "nativeName": "Die Deutschen Konservativen",
     "englishName": "Die Deutschen Konservativen",
-    "aliases": [],
+    "aliases": [
+      "Die Deutschen Konservativen e. V."
+    ],
     "formerNames": [],
     "status": "active",
     "manualSelectable": true,
-    "founded": "1986",
+    "founded": "1986-09-17",
     "quality": "source-checked",
     "verifiedAt": "2026-12-24",
     "ideologies": [],
@@ -93108,8 +93110,20 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q1211958?oldid=2549930586",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://de.wikipedia.org/w/index.php?oldid=272256804",
+        "label": "Wikipedia contributors · Die Deutschen Konservativen (CC BY-SA 4.0)"
+      },
+      {
+        "url": "https://www.konservative.de/",
+        "label": "Die Deutschen Konservativen e. V. · website"
       }
-    ]
+    ],
+    "headquarters": [
+      "Hamburg"
+    ],
+    "website": "https://www.konservative.de/"
   },
   {
     "id": "de-die-rechte",
@@ -119974,12 +119988,14 @@
     "regions": [],
     "nativeName": "Partido Cannabis por la Legalización y Normalización",
     "englishName": "Cannabis Party",
-    "aliases": [],
+    "aliases": [
+      "Partido Cannabis por la Legalización y la Normalización"
+    ],
     "formerNames": [],
     "color": "#428600",
     "status": "active",
     "manualSelectable": true,
-    "founded": "2003",
+    "founded": "2003-04",
     "quality": "source-checked",
     "verifiedAt": "2026-12-25",
     "headquarters": [
@@ -120008,6 +120024,10 @@
         "label": "English Wikipedia contributors · 2004 European Parliament election in Spain · initial seat allocation (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/wiki/2004_European_Parliament_election_in_Spain",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://es.wikipedia.org/w/index.php?oldid=176897794",
+        "label": "Wikipedia contributors · Partido Cannábico (CC BY-SA 4.0)"
       }
     ],
     "results": [
@@ -120031,6 +120051,13 @@
         "checkedAt": "2026-12-25",
         "voteShare": 0.07
       }
+    ],
+    "formationPlaces": [
+      "Valencia"
+    ],
+    "abbreviation": "PCLYN",
+    "historicalEvents": [
+      "The party did not field candidates in the 2007 municipal elections. The Spanish account describes a subsequent de facto end to its activity."
     ]
   },
   {
@@ -133576,6 +133603,10 @@
         "label": "Wikipedia contributors · 2011 Ceuta Assembly election · Democratic and Social Party of Ceuta (PDSC) (CC BY-SA 4.0)",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1370711934",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://es.wikipedia.org/w/index.php?oldid=170271862",
+        "label": "Wikipedia contributors · Partido Democrático y Social de Ceuta (CC BY-SA 4.0)"
       }
     ],
     "results": [
@@ -133653,6 +133684,9 @@
         "seats": 1,
         "totalSeats": 25
       }
+    ],
+    "historicalEvents": [
+      "The Spanish party history reports dissolution after the 2019 election."
     ]
   },
   {
@@ -222371,7 +222405,10 @@
       }
     ],
     "notes": "Public discussion and transparency campaign group. Its meetings do not imply that it fields election candidates.",
-    "founded": "2006-11"
+    "founded": "2006-11",
+    "founders": [
+      "Roger Tomlinson"
+    ]
   },
   {
     "id": "in-abjp",
@@ -339309,7 +339346,9 @@
     "nativeName": "Inicjatywa Obywatelska",
     "englishName": "Civic Initiative",
     "abbreviation": "IO",
-    "aliases": [],
+    "aliases": [
+      "KW Inicjatywa Obywatelska Powiatu Tarnogórskiego"
+    ],
     "formerNames": [],
     "color": "#3E7697",
     "status": "active",
@@ -339353,6 +339392,10 @@
         "label": "Wikidata · identifier (CC0)",
         "url": "https://www.wikidata.org/wiki/Q121811795?oldid=2170001307",
         "checkedAt": "2026-12-24"
+      },
+      {
+        "url": "https://inicjatywa-obywatelska.eu/",
+        "label": "KW Inicjatywa Obywatelska Powiatu Tarnogórskiego · organization website"
       }
     ],
     "website": "http://inicjatywa-obywatelska.eu"
@@ -360843,7 +360886,9 @@
     "nativeName": "Национально-патриотические силы России",
     "englishName": "National Patriotic Forces of Russia",
     "abbreviation": "NPSR",
-    "aliases": [],
+    "aliases": [
+      "Left-wing Patriotic Forces"
+    ],
     "formerNames": [],
     "color": "#CC0000",
     "status": "active",
@@ -360894,7 +360939,10 @@
         "checkedAt": "2026-12-24"
       }
     ],
-    "leader": "Gennady Zyuganov"
+    "leader": "Gennady Zyuganov",
+    "historicalEvents": [
+      "A permanent conference of these groups emerged in 2012."
+    ]
   },
   {
     "id": "ru-npzzhr",
@@ -435982,7 +436030,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Michael Benfield (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18259",
@@ -436118,7 +436168,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Connie Adu-Poku (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18482",
@@ -437020,7 +437072,9 @@
           "Northern Ireland"
         ]
       }
-    ]
+    ],
+    "leader": "Dirk Hazell (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18239",
@@ -437497,7 +437551,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Kevin R Coyne (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp381",
@@ -437612,7 +437668,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Peter Roberts (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp14006",
@@ -437711,7 +437769,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Stuart Haycock (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp2883",
@@ -437991,7 +438051,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Roger Keech (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp396",
@@ -438157,7 +438219,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Graham Cartmell (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp844",
@@ -438484,7 +438548,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Charles Hamilton (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp12685",
@@ -439001,7 +439067,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Chris Mitchell (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp675",
@@ -439166,7 +439234,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Robin Tilbrook (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18358",
@@ -439216,7 +439286,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Syed Jafari (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp59",
@@ -439430,7 +439502,9 @@
           "Northern Ireland"
         ]
       }
-    ]
+    ],
+    "leader": "Tim Hallett (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp10251",
@@ -439729,7 +439803,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Jonathan Davies (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp17735",
@@ -440139,7 +440215,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Emma King (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18373",
@@ -440191,7 +440269,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Deep Singh (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18495",
@@ -441141,7 +441221,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Craig Buckley (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18145",
@@ -442260,7 +442342,9 @@
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-26",
-    "ideologies": [],
+    "ideologies": [
+      "Localism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -442268,6 +442352,10 @@
         "url": "https://search.electoralcommission.org.uk/api/pdf/Registrations/PP17518",
         "label": "Electoral Commission · PP17518 · Great Britain · registered",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.knowlecommunityparty.com/what-we-stand-for",
+        "label": "Knowle Community Party · local decision making"
       }
     ],
     "registrations": [
@@ -442279,7 +442367,10 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Gareth Hopkins (registered leader)",
+    "leaderAsOf": "2026-12-27",
+    "abbreviation": "KCP"
   },
   {
     "id": "gb-ec-pp18352",
@@ -442680,7 +442771,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Andy Perris (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp15256",
@@ -442777,7 +442870,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "John Raymond Davies (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp492",
@@ -442829,7 +442924,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "James Christopher Rooney (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp17848",
@@ -443280,7 +443377,9 @@
         ]
       }
     ],
-    "website": "https://nationaldemocraticparty.co.uk/"
+    "website": "https://nationaldemocraticparty.co.uk/",
+    "leader": "Roger Hill (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-ppm12944",
@@ -443568,7 +443667,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Thomas Wood (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp6791",
@@ -443620,7 +443721,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Andrew Osborne (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-ppm18606",
@@ -443974,7 +444077,9 @@
           "Northern Ireland"
         ]
       }
-    ]
+    ],
+    "leader": "John Synnott (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp17707",
@@ -444589,7 +444694,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Colin Henshaw (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp2642",
@@ -445341,7 +445448,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Maxi Gorynski (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp8002",
@@ -445608,7 +445717,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Cllr James Tasker (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp2674",
@@ -445874,7 +445985,9 @@
         ]
       }
     ],
-    "website": "https://redbridgetradeunionparty.wordpress.com/"
+    "website": "https://redbridgetradeunionparty.wordpress.com/",
+    "leader": "Andy Walker (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp86",
@@ -448090,7 +448203,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Thomas Fox (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-ppm6338",
@@ -448138,7 +448253,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "George Hadjipateras (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp1813",
@@ -448190,7 +448307,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Matthew Ward (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp1983",
@@ -448242,7 +448361,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Gwinyayi Gabriel Nyagowa (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp19746",
@@ -449129,7 +449250,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Steve Freeman (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp17924",
@@ -449296,7 +449419,9 @@
           "England"
         ]
       }
-    ]
+    ],
+    "leader": "Peter Saxton (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp4048",
@@ -449657,7 +449782,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Lisa Hopkins (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp296",
@@ -449751,7 +449878,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "David Gomadza (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp6431",
@@ -449809,7 +449938,9 @@
         ]
       }
     ],
-    "website": "https://www.touchloveworldwide.com/touchloveworldwideukparty.html"
+    "website": "https://www.touchloveworldwide.com/touchloveworldwideukparty.html",
+    "leader": "Harriet Gore (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18216",
@@ -450408,7 +450539,12 @@
         ]
       }
     ],
-    "website": "https://wfis.community-languages.org.uk/"
+    "website": "https://wfis.community-languages.org.uk/",
+    "leader": "Aysha Rafique (registered leader)",
+    "leaderAsOf": "2026-12-27",
+    "historicalEvents": [
+      "The group campaigned for Susan Catten and Connor Rosoman in Cathall ward in May 2026."
+    ]
   },
   {
     "id": "gb-ec-ppm18387",
@@ -450847,7 +450983,9 @@
     "manualSelectable": true,
     "quality": "source-checked",
     "verifiedAt": "2026-12-26",
-    "ideologies": [],
+    "ideologies": [
+      "Localism"
+    ],
     "internationalAffiliations": [],
     "europeanAffiliations": [],
     "sources": [
@@ -450860,6 +450998,10 @@
         "url": "https://www.whyteleafe.org.uk/",
         "label": "Whyteleafe Residents Group · official website",
         "checkedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.whyteleafe.org.uk/constitution",
+        "label": "Whyteleafe Residents Group · local priorities and resident empowerment"
       }
     ],
     "registrations": [
@@ -450872,7 +451014,9 @@
         ]
       }
     ],
-    "website": "https://www.whyteleafe.org.uk/"
+    "website": "https://www.whyteleafe.org.uk/",
+    "leader": "Deano Cline (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp6679",
@@ -451124,7 +451268,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Nurul Islam (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp2601",
@@ -451221,7 +451367,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Brendan Donnelly (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp6533",
@@ -451273,7 +451421,9 @@
           "Wales"
         ]
       }
-    ]
+    ],
+    "leader": "Colin Rankine (registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-ec-pp18226",

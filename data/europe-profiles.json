@@ -189,8 +189,21 @@
   "ad-ps-sdp": {
     "fields": {
       "englishName": "Social Democratic Party – Social Democracy and Progress",
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "aliases": [
+        "Partit Socialdemòcrata – Progressistes SDP",
+        "PS-SDP"
+      ],
+      "historicalEvents": [
+        "The alliance published a joint programme for the 2023 general election."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.psa.ad/recursos/programa-eg2023.pdf",
+        "label": "Partit Socialdemòcrata and Progressistes SDP · 2023 electoral programme"
+      }
+    ]
   },
   "ad-rd": {
     "item": "Q3775933",
@@ -1785,6 +1798,12 @@
       "organizationType": "electoral alliance",
       "wikipedia": [
         "https://en.wikipedia.org/wiki/United_Platform_of_Democratic_Forces"
+      ],
+      "headquarters": [
+        "Yerevan"
+      ],
+      "formationPlaces": [
+        "Yerevan"
       ]
     },
     "sources": [
@@ -4962,8 +4981,29 @@
   },
   "be-vcd": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "aliases": [
+        "Vrije Christen Democraten",
+        "VVCD",
+        "Vlaamse Christen Partij",
+        "VCP"
+      ],
+      "headquarters": [
+        "Sint-Michiels"
+      ],
+      "historicalEvents": [
+        "The party used the name Vrije Vlaamse Christen Democraten in 2011 and returned to Vrije Christen Democraten in 2012. It became Vlaamse Christen Partij in 2014."
+      ],
+      "wikipedia": [
+        "https://nl.wikipedia.org/wiki/Vlaamse_Christen_Partij"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://nl.wikipedia.org/w/index.php?oldid=68994756",
+        "label": "Wikipedia contributors · Vlaamse Christen Partij (CC BY-SA 4.0)"
+      }
+    ]
   },
   "be-vlaams-blok": {
     "item": "Q597900",
@@ -5726,8 +5766,30 @@
   },
   "bg-just-bulgaria-united-patriots": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "founded": "2012-06-24",
+      "headquarters": [
+        "Sofia"
+      ],
+      "abbreviation": "СБОР",
+      "aliases": [
+        "SBOR",
+        "Нова алтернатива"
+      ],
+      "historicalEvents": [
+        "The party adopted its original statutes as Nova Alternativa in June 2012 and amended them at a national conference on 19 March 2022."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://platelru.github.io/ppdb/party/bgSBOR/",
+        "label": "PPDB · bgSBOR"
+      },
+      {
+        "url": "https://sgs.justice.bg/upload/78474/624-12-2.pdf#page=1",
+        "label": "Sofia City Court · party statute, articles 1–3"
+      }
+    ]
   },
   "bg-kpb": {
     "item": "Q2351908",
@@ -9728,8 +9790,28 @@
   },
   "cz-tabby-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://www.voltemourka.cz/",
+      "aliases": [
+        "Mourek",
+        "Mourek – politická strana",
+        "Libeňský mourek"
+      ],
+      "abbreviation": "Mourek",
+      "historicalEvents": [
+        "The group began in 2020 as a satirical Facebook project about Prague 8. Its organizers formed a political party in 2022."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://platelru.github.io/ppdb/party/czMourek/",
+        "label": "PPDB · czMourek"
+      },
+      {
+        "url": "https://www.voltemourka.cz/strana",
+        "label": "Mourek · party history"
+      }
+    ]
   },
   "cz-top-09": {
     "item": "Q651129",
@@ -10509,8 +10591,15 @@
   },
   "de-dgk": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://www.dieglasklar.de/"
+    },
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:DieGlasklar_Partei_Logo.png",
+        "label": "Wikimedia Commons · organization website credited for the party logo"
+      }
+    ]
   },
   "de-dhd": {
     "fields": {
@@ -10984,12 +11073,25 @@
   "de-future": {
     "fields": {
       "organizationType": "political party",
-      "founded": "2017-01-15"
+      "founded": "2017-01-15",
+      "aliases": [
+        "Zukunft.Schleswig-Holstein"
+      ],
+      "formationPlaces": [
+        "Sylt"
+      ],
+      "wikipedia": [
+        "https://de.wikipedia.org/wiki/Zukunft.Schleswig-Holstein"
+      ]
     },
     "sources": [
       {
         "url": "https://www.bundeswahlleiterin.de/dam/jcr/a9f8dd9d-8cde-48ad-9915-4cdf030636b5/ausgewaehlte_daten_politischer_vereinigungen.pdf",
         "label": "Federal Returning Officer · 2025 overview of political organizations, table 1.1, entry 666"
+      },
+      {
+        "url": "https://de.wikipedia.org/w/index.php?oldid=266813731",
+        "label": "Wikipedia contributors · Zukunft.Schleswig-Holstein (CC BY-SA 4.0)"
       }
     ]
   },
@@ -11173,8 +11275,17 @@
   },
   "de-good-people-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "headquarters": [
+        "Berlin"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://gut-menschen-partei.de/impressum",
+        "label": "Gut-Menschen-Partei · imprint"
+      }
+    ]
   },
   "de-grune": {
     "item": "Q49766",
@@ -14481,8 +14592,15 @@
   },
   "ee-plaan-b": {
     "fields": {
-      "organizationType": "political movement"
-    }
+      "organizationType": "political movement",
+      "website": "https://www.plaanb.ee/"
+    },
+    "sources": [
+      {
+        "url": "https://www.plaanb.ee/erakond/",
+        "label": "Plaan B · 2025 campaign and membership page"
+      }
+    ]
   },
   "ee-pro-patria-national-coalition-party": {
     "item": "Q3896837",
@@ -24725,11 +24843,20 @@
         "https://es.wikipedia.org/wiki/Convergencia_Regionalista_de_Extremadura"
       ],
       "leader": "Tomás Martín Tamayo",
-      "color": "#808080"
+      "color": "#808080",
+      "aliases": [
+        "Convergencia Regional de Extremadura"
+      ],
+      "founders": [
+        "Tomás Martín Tamayo"
+      ],
+      "historicalEvents": [
+        "The party entered Spain’s register of political parties in July 1992."
+      ]
     },
     "sources": [
       {
-        "label": "Wikipedia (es, CC BY-SA 4.0) · leader",
+        "label": "Wikipedia (es, CC BY-SA 4.0) · leader and party history",
         "url": "https://es.wikipedia.org/w/index.php?oldid=166290341",
         "checkedAt": "2026-12-25"
       }
@@ -27806,11 +27933,17 @@
         "https://es.wikipedia.org/wiki/Partido_Regionalista_Extreme%C3%B1o",
         "https://ca.wikipedia.org/wiki/Partido_Regionalista_Extreme%C3%B1o"
       ],
-      "color": "#808080"
+      "color": "#808080",
+      "founders": [
+        "Estanislao Martín Martín"
+      ],
+      "historicalEvents": [
+        "The party entered Spain’s register of political parties in January 1990."
+      ]
     },
     "sources": [
       {
-        "label": "Wikipedia (es, CC BY-SA 4.0) · color",
+        "label": "Wikipedia (es, CC BY-SA 4.0) · color and party history",
         "url": "https://es.wikipedia.org/w/index.php?oldid=162898196",
         "checkedAt": "2026-12-25"
       }
@@ -32319,8 +32452,15 @@
   },
   "fr-theorie-communiste": {
     "fields": {
-      "organizationType": "journal and editorial collective"
-    }
+      "organizationType": "journal and editorial collective",
+      "website": "https://www.theoriecommuniste.org/"
+    },
+    "sources": [
+      {
+        "url": "https://www.theoriecommuniste.org/la-revue/",
+        "label": "Théorie Communiste · journal website"
+      }
+    ]
   },
   "fr-thermidorians": {
     "item": "Q1092773",
@@ -35314,8 +35454,15 @@
   },
   "gb-srp": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "website": "https://linktr.ee/swrp_links"
+    },
+    "sources": [
+      {
+        "url": "https://linktr.ee/swrp_links",
+        "label": "Scottish Revolutionary Party · official links"
+      }
+    ]
   },
   "gb-srsm": {
     "item": "Q7437939",
@@ -36122,7 +36269,8 @@
       ],
       "historicalEvents": [
         "Georgia’s public registry gives 2 July 2020 as the state registration date.",
-        "The list appeared as number 16 in Georgia’s parliamentary election on 26 October 2024, with Giorgi Gagnidze named on the electoral roster."
+        "The list appeared as number 16 in Georgia’s parliamentary election on 26 October 2024, with Giorgi Gagnidze named on the electoral roster.",
+        "The Central Election Commission recorded 12,528 votes for the list in Georgia’s parliamentary election on 26 October 2024."
       ]
     },
     "sources": [
@@ -36133,6 +36281,10 @@
       {
         "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
         "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      },
+      {
+        "url": "https://matsne.gov.ge/ka/document/view/6309474",
+        "label": "Georgia’s Central Election Commission · 2024 parliamentary election protocol"
       }
     ]
   },
@@ -36678,13 +36830,18 @@
         "ქართველ ერთობა"
       ],
       "historicalEvents": [
-        "The list appeared as number 27 in Georgia’s parliamentary election on 26 October 2024, with Gaioz Mamaladze named on the electoral roster."
+        "The list appeared as number 27 in Georgia’s parliamentary election on 26 October 2024, with Gaioz Mamaladze named on the electoral roster.",
+        "The Central Election Commission recorded 4,500 votes for the list in Georgia’s parliamentary election on 26 October 2024."
       ]
     },
     "sources": [
       {
         "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
         "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      },
+      {
+        "url": "https://matsne.gov.ge/ka/document/view/6309474",
+        "label": "Georgia’s Central Election Commission · 2024 parliamentary election protocol"
       }
     ]
   },
@@ -36796,7 +36953,8 @@
       ],
       "historicalEvents": [
         "Georgia’s public registry gives 5 June 2013 as the state registration date.",
-        "The list appeared as number 26 in Georgia’s parliamentary election on 26 October 2024."
+        "The list appeared as number 26 in Georgia’s parliamentary election on 26 October 2024.",
+        "The Central Election Commission recorded 1,260 votes for the list in Georgia’s parliamentary election on 26 October 2024."
       ]
     },
     "sources": [
@@ -36807,6 +36965,10 @@
       {
         "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
         "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      },
+      {
+        "url": "https://matsne.gov.ge/ka/document/view/6309474",
+        "label": "Georgia’s Central Election Commission · 2024 parliamentary election protocol"
       }
     ]
   },
@@ -37159,7 +37321,8 @@
       ],
       "historicalEvents": [
         "Georgia’s public registry gives 27 February 1998 as the state registration date.",
-        "The list appeared as number 12 in Georgia’s parliamentary election on 26 October 2024."
+        "The list appeared as number 12 in Georgia’s parliamentary election on 26 October 2024.",
+        "The Central Election Commission recorded 1,845 votes for the list in Georgia’s parliamentary election on 26 October 2024."
       ]
     },
     "sources": [
@@ -37170,6 +37333,10 @@
       {
         "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
         "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      },
+      {
+        "url": "https://matsne.gov.ge/ka/document/view/6309474",
+        "label": "Georgia’s Central Election Commission · 2024 parliamentary election protocol"
       }
     ]
   },
@@ -37186,7 +37353,8 @@
       ],
       "historicalEvents": [
         "Georgia’s public registry gives 24 July 2001 as the state registration date.",
-        "The list appeared as number 3 in Georgia’s parliamentary election on 26 October 2024, with Kamal Muradkhanov named on the electoral roster."
+        "The list appeared as number 3 in Georgia’s parliamentary election on 26 October 2024, with Kamal Muradkhanov named on the electoral roster.",
+        "The Central Election Commission recorded 3,892 votes for the list in Georgia’s parliamentary election on 26 October 2024."
       ]
     },
     "sources": [
@@ -37197,6 +37365,10 @@
       {
         "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
         "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      },
+      {
+        "url": "https://matsne.gov.ge/ka/document/view/6309474",
+        "label": "Georgia’s Central Election Commission · 2024 parliamentary election protocol"
       }
     ]
   },
@@ -37407,7 +37579,8 @@
       ],
       "historicalEvents": [
         "Georgia’s public registry gives 30 March 2016 as the state registration date.",
-        "The list appeared as number 17 in Georgia’s parliamentary election on 26 October 2024, with Giorgi Liluashvili named on the electoral roster."
+        "The list appeared as number 17 in Georgia’s parliamentary election on 26 October 2024, with Giorgi Liluashvili named on the electoral roster.",
+        "The Central Election Commission recorded 2,780 votes for the list in Georgia’s parliamentary election on 26 October 2024."
       ]
     },
     "sources": [
@@ -37418,6 +37591,10 @@
       {
         "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
         "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      },
+      {
+        "url": "https://matsne.gov.ge/ka/document/view/6309474",
+        "label": "Georgia’s Central Election Commission · 2024 parliamentary election protocol"
       }
     ]
   },
@@ -37637,13 +37814,18 @@
         "ტრიბუნა"
       ],
       "historicalEvents": [
-        "The list appeared as number 21 in Georgia’s parliamentary election on 26 October 2024, with Davit Chichinadze named on the electoral roster."
+        "The list appeared as number 21 in Georgia’s parliamentary election on 26 October 2024, with Davit Chichinadze named on the electoral roster.",
+        "The Central Election Commission recorded 2,483 votes for the list in Georgia’s parliamentary election on 26 October 2024."
       ]
     },
     "sources": [
       {
         "url": "https://1tv.ge/news/saqartveloshi-saparlamento-archevnebi-mimdinareobs-2/",
         "label": "Georgian Public Broadcaster · election roster, 26 October 2024"
+      },
+      {
+        "url": "https://matsne.gov.ge/ka/document/view/6309474",
+        "label": "Georgia’s Central Election Commission · 2024 parliamentary election protocol"
       }
     ]
   },
@@ -37827,16 +38009,22 @@
     "fields": {
       "organizationType": "political party",
       "aliases": [
-        "თეთრები"
+        "თეთრები",
+        "Tetrebi"
       ],
       "historicalEvents": [
         "Georgia’s public registry gives 27 July 2012 as the state registration date."
-      ]
+      ],
+      "website": "https://www.tetrebi.org/"
     },
     "sources": [
       {
         "url": "https://pareg.napr.gov.ge/v2/engine/pareg_subject.php?lp_id=80100308",
         "label": "National Agency of Public Registry of Georgia · political organization 205301635"
+      },
+      {
+        "url": "https://www.tetrebi.org/",
+        "label": "თეთრები · organization website"
       }
     ]
   },
@@ -41095,12 +41283,35 @@
   "hu-hp": {
     "fields": {
       "organizationType": "political party",
-      "website": "https://ahazapartja.hu/"
+      "website": "https://ahazapartja.hu/",
+      "founded": "2012-09",
+      "formationPlaces": [
+        "Békéscsaba"
+      ],
+      "aliases": [
+        "Rendszerváltó Mozgalom Párt",
+        "RVMP",
+        "A Haza Nem Eladó Mozgalom Párt"
+      ],
+      "historicalEvents": [
+        "The party was formed in September 2012 and registered on 26 November. It adopted the short name A Haza Pártja in 2016."
+      ],
+      "headquarters": [
+        "Gyula"
+      ]
     },
     "sources": [
       {
         "url": "https://ahazapartja.hu/",
         "label": "Organization website"
+      },
+      {
+        "url": "https://ahazapartja.hu/tortenetunk/",
+        "label": "A Haza Pártja · party history"
+      },
+      {
+        "url": "https://ahazapartja.hu/images/Alapszabaly_AHP_2017.pdf",
+        "label": "A Haza Pártja · 2017 statute, article 1"
       }
     ]
   },
@@ -49307,8 +49518,17 @@
   },
   "lt-pirate-party-of-lithuania": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "In March 2012 the movement announced plans to organize informally and sit out that year’s parliamentary election."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.15min.lt/verslas/naujiena/mokslas-it/lietuvoje-kuriasi-piratu-partija-1290-202168",
+        "label": "15min · interview with organizers, 13 March 2012"
+      }
+    ]
   },
   "lt-plt": {
     "item": "Q17457805",
@@ -50943,8 +51163,17 @@
   },
   "md-cub": {
     "fields": {
-      "englishName": "Coalition for Unity and Welfare"
-    }
+      "englishName": "Coalition for Unity and Welfare",
+      "historicalEvents": [
+        "The coalition registered 59 candidates for the parliamentary election of 28 September 2025."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://alegeri.md/w/Alegerile_parlamentare_din_2025_%C3%AEn_Republica_Moldova",
+        "label": "Alegeri.md · 2025 parliamentary election"
+      }
+    ]
   },
   "md-democratic-agrarian-party": {
     "item": "Q5255541",
@@ -52611,8 +52840,17 @@
   },
   "mk-edp": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "historicalEvents": [
+        "The party joined the DUI-led European Front coalition for the 2024 parliamentary election."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf#page=64",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook, p. 63"
+      }
+    ]
   },
   "mk-european-front": {
     "fields": {
@@ -53088,8 +53326,17 @@
       "organizationType": "community organization",
       "aliases": [
         "Unija na Romi"
+      ],
+      "historicalEvents": [
+        "The party joined the DUI-led European Front coalition for the 2024 parliamentary election."
       ]
-    }
+    },
+    "sources": [
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf#page=64",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook, p. 63"
+      }
+    ]
   },
   "mk-union-of-roma-in-macedonia": {
     "item": "Q7886701",
@@ -58695,13 +58942,27 @@
   },
   "ro-dsf": {
     "fields": {
-      "organizationType": "Political party"
+      "organizationType": "Political party",
+      "headquarters": [
+        "Bucharest"
+      ],
+      "aliases": [
+        "Partidul Dreptate și Frăție",
+        "P.D.F."
+      ],
+      "historicalEvents": [
+        "On 9 July 2025 the Bucharest Tribunal ordered registration under the short name P.D.F."
+      ]
     },
     "sources": [
       {
         "label": "Mediafax · founding of the party",
         "url": "https://www.mediafax.ro/stirile-zilei/luis-lazarus-si-a-infiintat-partidul-dreptate-si-fratie-un-partid-creat-pentru-romanul-simplu-obidit-23739211",
         "checkedAt": "2026-12-22"
+      },
+      {
+        "url": "https://tribunalulbucuresti.ro/images/articole/politice-partide/poz-370_1.pdf",
+        "label": "Bucharest Tribunal · register entry 370 and statute annex"
       }
     ]
   },
@@ -60315,8 +60576,17 @@
   },
   "rs-ks": {
     "fields": {
-      "organizationType": "political organization"
-    }
+      "organizationType": "political organization",
+      "historicalEvents": [
+        "The party dates the merger that formed Komunisti Srbije to 19 April 2008."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.komunistisrbije.rs/18-godina-od-osnivanja-partije-komunisti-srbije/",
+        "label": "Komunisti Srbije · eighteenth anniversary statement"
+      }
+    ]
   },
   "rs-kuirs": {
     "item": "Q15985209",
@@ -63340,7 +63610,13 @@
   },
   "ru-party-of-freedom-and-justice": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "aliases": [
+        "Российская партия свободы и справедливости",
+        "Russian Party of Freedom and Justice",
+        "РПСС",
+        "RPFJ"
+      ]
     }
   },
   "ru-party-of-good-deeds": {
@@ -63551,8 +63827,20 @@
   },
   "ru-political-party-of-social-protection": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "abbreviation": "ПСЗ",
+      "aliases": [
+        "Party of Social Protection",
+        "PSP"
+      ],
+      "website": "https://www.pszrf.ru/"
+    },
+    "sources": [
+      {
+        "url": "https://www.pszrf.ru/",
+        "label": "Party of Social Protection · website"
+      }
+    ]
   },
   "ru-popular-socialists": {
     "item": "Q954933",
@@ -66365,8 +66653,17 @@
   "sk-modri-most-hid": {
     "fields": {
       "englishName": "The Blues, Bridge",
-      "organizationType": "electoral alliance"
-    }
+      "organizationType": "electoral alliance",
+      "historicalEvents": [
+        "The joint list appeared as number 9 in the National Council election on 30 September 2023."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_09.pdf",
+        "label": "Slovak Ministry of Interior · 2023 National Council ballot, list 9"
+      }
+    ]
   },
   "sk-mos": {
     "item": "Q56949109",
@@ -66589,7 +66886,8 @@
       "headquarters": [
         "Malženice"
       ],
-      "abbreviation": "VLASTENCI SK"
+      "abbreviation": "VLASTENCI SK",
+      "website": "https://www.vlasteneckyblok.sk/"
     },
     "sources": [
       {
@@ -66599,6 +66897,14 @@
       {
         "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208945",
         "label": "Slovak Ministry of Interior · register of political parties and movements"
+      },
+      {
+        "url": "https://platelru.github.io/ppdb/party/skVB/",
+        "label": "PPDB · skVB"
+      },
+      {
+        "url": "https://www.vlasteneckyblok.sk/",
+        "label": "Party website"
       }
     ]
   },
@@ -66917,7 +67223,8 @@
       ],
       "historicalEvents": [
         "The register records the previous name VZDOR - strana práce through 2 May 2023."
-      ]
+      ],
+      "website": "https://www.sosstrana.sk/vedenie-strany/"
     },
     "sources": [
       {
@@ -66927,6 +67234,14 @@
       {
         "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153080",
         "label": "Slovak Ministry of Interior · register of political parties and movements"
+      },
+      {
+        "url": "https://platelru.github.io/ppdb/party/skSOS/",
+        "label": "PPDB · skSOS"
+      },
+      {
+        "url": "https://www.sosstrana.sk/vedenie-strany/",
+        "label": "Party website"
       }
     ]
   },
@@ -66992,7 +67307,8 @@
       ],
       "headquarters": [
         "Bratislava"
-      ]
+      ],
+      "website": "https://myslovensko.sk/"
     },
     "sources": [
       {
@@ -67002,6 +67318,14 @@
       {
         "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=210781",
         "label": "Slovak Ministry of Interior · register of political parties and movements"
+      },
+      {
+        "url": "https://platelru.github.io/ppdb/party/skMy/",
+        "label": "PPDB · skMy"
+      },
+      {
+        "url": "https://myslovensko.sk/",
+        "label": "Party website"
       }
     ]
   },
@@ -67172,8 +67496,21 @@
   },
   "sm-ds": {
     "fields": {
-      "englishName": "Solidarity Democracy"
-    }
+      "englishName": "Solidarity Democracy",
+      "website": "https://www.demos.sm/",
+      "headquarters": [
+        "Domagnano"
+      ],
+      "aliases": [
+        "DEMOS – Democrazia Solidale"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.demos.sm/wp-content/uploads/2024/05/Statuto-Demos-sito.pdf",
+        "label": "DEMOS · statutes, articles 1 and 2"
+      }
+    ]
   },
   "sm-dsm": {
     "fields": {
@@ -68000,8 +68337,17 @@
   },
   "tr-cumhur": {
     "fields": {
-      "organizationType": "electoral coalition"
-    }
+      "organizationType": "electoral coalition",
+      "historicalEvents": [
+        "For the 2019 local elections, the alliance’s campaign instructions expressly ruled out a separate alliance logo."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.mhp.org.tr/usr_img/genelgeler/secim_isleri/2019/mahalliidarelersecimi/genelge_22-_31_mart_2019_mahallI_Idareler_genel_seCImlerInde_uyulmasi_gereken_hususlar.pdf",
+        "label": "MHP · alliance campaign guidance for the March 2019 elections, point 5"
+      }
+    ]
   },
   "tr-cup": {
     "item": "Q1559352",
@@ -69899,7 +70245,11 @@
   },
   "ua-all-ukrainian-union-community-platform": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "aliases": [
+        "ПГ",
+        "PH"
+      ]
     }
   },
   "ua-all-ukrainian-union-democrats": {
@@ -70004,7 +70354,11 @@
   },
   "ua-cherkashchany": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "aliases": [
+        "Всеукраїнське об’єднання «Черкащани»",
+        "All-Ukrainian Union \"Cherkashchany\""
+      ]
     }
   },
   "ua-christian-democratic-union": {
@@ -71146,7 +71500,11 @@
   },
   "ua-solutions": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "aliases": [
+        "За конкретні справи",
+        "For Tangible Solutions"
+      ]
     }
   },
   "ua-sotsialnyi-rukh": {
@@ -71217,7 +71575,11 @@
   },
   "ua-together": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "aliases": [
+        "Блок Світличної «Разом!»",
+        "Svitlychna Bloc — Together!"
+      ]
     }
   },
   "ua-trust-the-deeds": {
@@ -71286,8 +71648,24 @@
   },
   "ua-ukrainian-cossack-party": {
     "fields": {
-      "organizationType": "political party"
-    }
+      "organizationType": "political party",
+      "abbreviation": "КУП",
+      "aliases": [
+        "Козацька Українська Партія"
+      ],
+      "wikipedia": [
+        "https://uk.wikipedia.org/wiki/Козацька_українська_партія"
+      ],
+      "historicalEvents": [
+        "Ukraine’s Ministry of Justice registered the party on 10 June 2008."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://uk.wikipedia.org/w/index.php?oldid=49154134",
+        "label": "Ukrainian Wikipedia contributors · Козацька українська партія (CC BY-SA 4.0)"
+      }
+    ]
   },
   "ua-ukrainian-galician-party": {
     "item": "Q20097078",
@@ -71417,7 +71795,11 @@
   },
   "ua-united": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "aliases": [
+        "Партія Володимира Буряка «Єднання»",
+        "Volodymyr Buryak — United"
+      ]
     }
   },
   "ua-united-alternative": {
@@ -71466,7 +71848,11 @@
   },
   "ua-vilkul-bloc": {
     "fields": {
-      "organizationType": "political alliance"
+      "organizationType": "political alliance",
+      "aliases": [
+        "Блок Вілкула «Українська Перспектива»",
+        "Vilkul Bloc — Ukrainian Perspective"
+      ]
     }
   },
   "ua-vilkul-bloc-ukrainian-perspective": {
@@ -71487,7 +71873,10 @@
   },
   "ua-volodymyr-buryak-united": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "aliases": [
+        "Єднання"
+      ]
     }
   },
   "ua-volodymyr-saldo-bloc": {
@@ -72493,7 +72882,8 @@
     "fields": {
       "organizationType": "electoral list",
       "historicalEvents": [
-        "The Norwegian Central Coordinating Register for Legal Entities recorded registration on 2015-04-29. Its December 2026 entry lists the business address in Smøla."
+        "The Norwegian Central Coordinating Register for Legal Entities recorded registration on 2015-04-29. Its December 2026 entry lists the business address in Smøla.",
+        "On 10 June 2026 the group confirmed its March decision to skip the 2027 election and dissolve after the current electoral term."
       ],
       "headquarters": [
         "Smøla"
@@ -73750,13 +74140,24 @@
   },
   "de-wfg": {
     "fields": {
-      "organizationType": "political party"
+      "organizationType": "political party",
+      "founded": "2024-10-28",
+      "formationPlaces": [
+        "Hamburg"
+      ],
+      "wikipedia": [
+        "https://de.wikipedia.org/wiki/Die_Wahl_f%C3%BCr_Frieden_und_soziale_Gerechtigkeit"
+      ]
     },
     "sources": [
       {
         "label": "Federal Agency for Civic Education · state election profile",
         "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/hamburg-2025/558594/die-wahl-fur-frieden-und-soziale-gerechtigkeit/",
         "checkedAt": "2026-12-26"
+      },
+      {
+        "url": "https://de.wikipedia.org/w/index.php?oldid=259419532",
+        "label": "Wikipedia contributors · Die Wahl für Frieden und soziale Gerechtigkeit (CC BY-SA 4.0)"
       }
     ]
   },

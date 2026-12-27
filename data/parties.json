@@ -13,6 +13,10 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "url": "https://ca.wikipedia.org/w/index.php?oldid=34796629",
+        "label": "Wikipedia contributors · Acció Comunal d'Ordino (CC BY-SA 4.0)"
       }
     ],
     "ideologies": [
@@ -23,7 +27,10 @@
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "historicalEvents": [
+      "In its first municipal election in 2007, ACO won in Ordino with 39% of the vote."
+    ]
   },
   {
     "id": "ad-ae",
@@ -842,13 +849,20 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "url": "https://elperiodic.ad/politica/sant-julia-organitzara-una-reunio-de-poble-per-la-tirolina/",
+        "label": "El Periòdic d’Andorra · 31 May 2019"
       }
     ],
     "color": "#E65100",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "historicalEvents": [
+      "Desperta Laurèdia began as a civic discussion group in late 2018."
+    ]
   },
   {
     "id": "al-adr",
@@ -202710,6 +202724,10 @@
       {
         "url": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election",
         "label": "Wikipedia (CC BY-SA 4.0) · 2025 parliamentary vote totals"
+      },
+      {
+        "url": "https://alegeri.md/w/Alegerile_parlamentare_din_2025_%C3%AEn_Republica_Moldova",
+        "label": "Alegeri.md · 2025 parliamentary election"
       }
     ],
     "qid": "Q4322443",
@@ -202742,7 +202760,10 @@
     ],
     "founded": "1996-12-06",
     "leader": "Gabriel Călin (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "historicalEvents": [
+      "The union registered 53 candidates for the parliamentary election of 28 September 2025."
+    ]
   },
   {
     "id": "me-aa",
@@ -205157,6 +205178,10 @@
         "label": "Wikipedia (mk, CC BY-SA 4.0) · leader, founded, headquarters",
         "url": "https://mk.wikipedia.org/w/index.php?oldid=5687649",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "url": "https://izbornaarhiva.mk/wp-content/uploads/2024/05/belegexemplar-2024-handbook-on-2024-parliamentary-elections-eng-version.pdf#page=78",
+        "label": "IDSCS and Konrad Adenauer Foundation · 2024 parliamentary election handbook, p. 77"
       }
     ],
     "transliteration": "Nova alternativa",
@@ -205172,13 +205197,18 @@
     "color": "#0A0E4C",
     "europeanAffiliations": [],
     "internationalAffiliations": [],
-    "aliases": [],
+    "aliases": [
+      "Nova Alternativa"
+    ],
     "formerNames": [],
     "leader": "Danela Arsovska",
     "leaderAsOf": "2026-12-25",
     "founded": "2007-11",
     "headquarters": [
       "Skopje"
+    ],
+    "historicalEvents": [
+      "Nova Alternativa joined SDSM-led coalitions from 2008 and ran its own lists in the first four electoral districts in 2024."
     ]
   },
   {
@@ -269804,7 +269834,10 @@
     "verifiedAt": "2026-12-07",
     "quality": "curated",
     "qid": "Q4728607",
-    "position": "centre-left"
+    "position": "centre-left",
+    "aliases": [
+      "Pan-Armenian Workers’ Party"
+    ]
   },
   {
     "id": "am-armenian-liberal-party",
@@ -276811,7 +276844,7 @@
     "nativeName": "Folkebevægelsen Ret- & Velfærd",
     "englishName": "People's Movement for Justice and Welfare",
     "color": "#204A87",
-    "founded": "2006",
+    "founded": "2006-12-21",
     "ideologies": [
       "Social Individualism"
     ],
@@ -277162,7 +277195,7 @@
     "nativeName": "Social Balance",
     "englishName": "Social Balance",
     "color": "#64748B",
-    "founded": "2012",
+    "founded": "2012-06-06",
     "ideologies": [],
     "wikipedia": [
       "https://en.wikipedia.org/wiki/Social_Balance"
@@ -277184,7 +277217,11 @@
     "quality": "curated",
     "qid": "Q20990745",
     "leader": "Mette Valentin",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "founders": [
+      "Mette Valentin",
+      "John Hyrup Jensen"
+    ]
   },
   {
     "id": "dk-the-synthetic-party",
@@ -285756,6 +285793,10 @@
         "label": "Republican Party of Moldova · Wikipedia infobox",
         "url": "https://en.wikipedia.org/w/index.php?oldid=1389009959",
         "checkedAt": "2026-12-23"
+      },
+      {
+        "url": "https://alegeri.md/w/Lista_partidelor_politice_din_Republica_Moldova",
+        "label": "Alegeri.md · political party directory"
       }
     ],
     "status": "active",
@@ -285763,7 +285804,8 @@
     "quality": "curated",
     "qid": "Q3622212",
     "leader": "Andrei Stratan (president)",
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "abbreviation": "PRM"
   },
   {
     "id": "md-social-democratic-party",
@@ -285882,12 +285924,20 @@
       {
         "label": "Wikidata (CC0) · founded",
         "url": "https://www.wikidata.org/wiki/Q15980787?oldid=2553457851"
+      },
+      {
+        "url": "https://alegeri.md/w/Lista_partidelor_politice_din_Republica_Moldova",
+        "label": "Alegeri.md · political party directory"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q15980787"
+    "qid": "Q15980787",
+    "abbreviation": "MRRM",
+    "aliases": [
+      "Mișcarea Romilor din Republica Moldova"
+    ]
   },
   {
     "id": "md-working-people-s-party",
@@ -288074,7 +288124,10 @@
     "headquarters": [
       "Żarów"
     ],
-    "leaderAsOf": "2026-12-03"
+    "leaderAsOf": "2026-12-03",
+    "founders": [
+      "Zygmunt Worsa"
+    ]
   },
   {
     "id": "pl-union-of-christian-families",
@@ -288439,7 +288492,10 @@
     "headquarters": [
       "Pszczyna"
     ],
-    "leaderAsOf": "2026-12-01"
+    "leaderAsOf": "2026-12-01",
+    "historicalEvents": [
+      "The party held its first formal meeting on 1 October 2018 ahead of the local elections."
+    ]
   },
   {
     "id": "pl-jurassic-silesian-association-european-h",
@@ -298279,6 +298335,9 @@
         "source": "https://en.wikipedia.org/w/index.php?oldid=1393002065",
         "checkedAt": "2026-12-26"
       }
+    ],
+    "aliases": [
+      "Los Verdes Ecopacifistas de Centro Moderado"
     ]
   },
   {
@@ -308020,7 +308079,9 @@
     ],
     "aliases": [
       "Communist League Election Campaign"
-    ]
+    ],
+    "leader": "Jonathan Silberman (Communist League Election Campaign registered leader)",
+    "leaderAsOf": "2026-12-27"
   },
   {
     "id": "gb-cpb-ml",
@@ -308311,12 +308372,19 @@
       {
         "label": "Wikidata (CC0) · wikipedia",
         "url": "https://www.wikidata.org/wiki/Q12809202?oldid=2549839741"
+      },
+      {
+        "url": "https://tr.wikipedia.org/w/index.php?oldid=38678891",
+        "label": "Wikipedia contributors · Devrimci Halk Partisi (CC BY-SA 4.0)"
       }
     ],
     "status": "active",
     "verifiedAt": "2026-12-07",
     "quality": "curated",
-    "qid": "Q12809202"
+    "qid": "Q12809202",
+    "historicalEvents": [
+      "The Turkish account reports that the party leadership merged with a breakaway group from the PKK in 1999 under the name PKK/DÇS."
+    ]
   },
   {
     "id": "gr-eko",

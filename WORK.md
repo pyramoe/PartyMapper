@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## European active records, 27 December 2026
+
+Reviewed the 424 active European artwork gaps in four parallel groups. Updated 118 distinct IDs with 38 artwork matches in 16 territories and 113 profile updates in 27 territories. Retained previous artwork, stable IDs, scope and status. Added 44 UK registered leaders, 12 websites, 12 headquarters entries, founder details and election history. The [UK register](https://search.electoralcommission.org.uk/api/pdf/Registrations/PP18365) identifies legal roles. The [Georgian election protocol](https://matsne.gov.ge/ka/document/view/6309474) supports seven historical vote counts. The 2018 start of Desperta Laurèdia’s civic group is recorded in its history only.
+
+The import preview preserved existing IDs. Regenerated the base coverage report and checked all additions in the assembled catalog. All 372 unit tests and nine isolated offline browser suites passed on the combined catalog. The Pages build contained byte-identical copies of all 37 artwork files. [Coverage](COVERAGE.md) details the 382 active records still showing initials and rights limitations.
+
 ## Second active profile review, 27 December 2026
 
 Compared the 4,880 IDs in the previous gap report with the current editor catalog. Preserved IDs, geographic scope, existing colors and personal overrides. Added fields to 531 active records, corrected Al-Ghad's status and removed four repurposed website links. The [coverage notes](COVERAGE.md) distinguish those corrections from filled fields and document the outstanding gaps and artwork limitations.
