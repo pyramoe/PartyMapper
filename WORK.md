@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## Active party review, round six, 27 December 2026
+
+Compared the 1,464 one-field records in the round-five report with the editor catalog at `b54731e6`. Filled 94 fields across 90 active profiles in 39 territories. The changes include 33 web links, 15 positions, 14 artwork references, 14 approximate colors, eight ideology lists, seven founding years and three activity checks. No existing gap reopened. See [coverage](COVERAGE.md) for the remaining work and artwork licenses.
+
+Color sources distinguish local artwork from website styling, including the shared ICL section stylesheet. Some big tent and localist classifications rely on explicit statements about participation across party lines or local control. The Norwegian KPML listings retain separate IDs. The [Norwegian register](https://data.brreg.no/enhetsregisteret/api/enheter/891175302) records formation on 7 March 2007.
+
+Left the activity check for `jo-resalah` open because the [Jordanian party monitor](https://jppm.info/political_party/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%80%D9%80%D9%80%D9%80%D9%8A/) reports dissolution in May 2023. No party status changed. The Ugandan register was inaccessible during the artwork review.
+
 ## Active party review, round five, 27 December 2026
 
 Started with the 1,548 one-field profiles in the round-four report. Reconciled the research with `312d5210`, retaining the Commoners’ Party dissolution and the existing Dominican MPD and Nepal Family Party updates. The counts below exclude those overlapping changes.

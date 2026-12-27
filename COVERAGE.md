@@ -1,5 +1,24 @@
 # Party data coverage
 
+## Active party review, round six, 27 December 2026
+
+Of the 1,464 profiles missing one field after round five, 50 now pass the full check. Three profiles that needed two fields also passed. Another 18 now need just one field, bringing the current one-field queue to 1,432. The editor counts 4,621 complete and 4,288 incomplete profiles across 8,909 active parties.
+
+| Missing field | Original one-field list still open | All active profiles missing the field |
+| --- | ---: | ---: |
+| Website | 830 | 3,394 |
+| Position | 275 | 1,608 |
+| Founding date | 118 | 1,333 |
+| Activity check | 83 | 399 |
+| Artwork | 65 | 1,909 |
+| Ideologies | 42 | 1,438 |
+| Source link | 1 | 6 |
+| Color | 0 | 712 |
+
+The last column counts overlapping gaps. The 33 web links include 20 sites or organization pages, 12 social accounts and a Linktree page. Some social accounts require sign-in. Field presence does not guarantee continued access or party control. The historical domains for Forward Guernsey and Partitu di a Nazione Corsa led to unrelated content and were excluded.
+
+All 6,700 distinct preferred artwork files for active parties passed path and hash checks. The 14 new references use 13 additional files, including six Mauritian election symbols. One image carries CC BY-SA 3.0 attribution, two are marked non-free on Arabic Wikipedia and reuse terms remain unverified for the other 11 references. The index retains the prior artwork and source evidence.
+
 ## Active party review, round five, 27 December 2026
 
 Of the 1,548 profiles that needed a single field at the end of round four, 134 now pass the full check. Four other profiles that needed two fields also passed in this update. The editor now counts 4,568 complete and 4,341 incomplete profiles across 8,909 active parties. There are 1,464 current one-field profiles, including 50 outside the original priority list.

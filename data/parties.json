@@ -8516,6 +8516,11 @@
       {
         "url": "https://komunizam.org",
         "label": "Official website"
+      },
+      {
+        "label": "RKS · founding congress, 26 May 2024",
+        "url": "https://komunizam.org/osnivacki-kongres-revolucionarnog-komunistickog-saveza/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -8534,7 +8539,10 @@
     "aliases": [
       "Crveni"
     ],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "2024",
+    "color": "#D90000",
+    "colorSource": "Approximate map color sampled from website styling · https://komunizam.org"
   },
   {
     "id": "ba-sda",
@@ -11583,6 +11591,11 @@
         "label": "Membership · RCI national section reports, Revolution (Sweden)",
         "url": "https://marxist.se/10-000-revolutionara-kommunister/",
         "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "OCR · announcement of the Brussels launch on 9 November 2024",
+        "url": "https://marxiste.be/lancement-de-lorganisation-communiste-rvolutionnaire-rejoignez-nous-bruxelles-le-9-novembre/",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -11606,7 +11619,8 @@
     "membership": {
       "count": 100,
       "date": "2026-12"
-    }
+    },
+    "founded": "2024"
   },
   {
     "id": "be-open-vld",
@@ -25077,6 +25091,11 @@
       {
         "url": "https://socsol.cz/",
         "label": "Official website"
+      },
+      {
+        "label": "Aleš Holeček · VŠERS · origins of Socialistická Solidarita, p. 28",
+        "url": "https://bakalarky.vsers.cz/2017/kombinovan%C3%A9/BP%C4%8C/Hole%C4%8Dek%20Ale%C5%A1/Bakal%C3%A1%C5%99sk%C3%A1%20pr%C3%A1ce/bpc_ks_holecek_ales.pdf.pdf#page=28",
+        "checkedAt": "2026-12-27"
       }
     ],
     "qid": "Q7551757",
@@ -25099,7 +25118,8 @@
     "color": "#DB3B22",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "founded": "1990"
   },
   {
     "id": "cz-spd",
@@ -35371,7 +35391,9 @@
     "website": "https://arbeit-zukunft.de",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "color": "#D21C23",
+    "colorSource": "Approximate map color sampled from website styling · https://arbeit-zukunft.de"
   },
   {
     "id": "de-zentrum",
@@ -215172,6 +215194,16 @@
       {
         "url": "https://www.wikidata.org/",
         "label": "European Party Directory (2026-12-02)"
+      },
+      {
+        "label": "Kommunistisk plattform · organization and contact details",
+        "url": "https://www.revolusjon.no/om-revolusjon/kp-ml",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "label": "Brønnøysundregistrene · KPML formation on 7 March 2007",
+        "url": "https://data.brreg.no/enhetsregisteret/api/enheter/891175302",
+        "checkedAt": "2026-12-27"
       }
     ],
     "ideologies": [
@@ -215187,7 +215219,9 @@
     "color": "#A81414",
     "europeanAffiliations": [],
     "aliases": [],
-    "formerNames": []
+    "formerNames": [],
+    "website": "https://www.revolusjon.no/om-revolusjon/kp-ml",
+    "founded": "2007"
   },
   {
     "id": "no-pasientfokus",
