@@ -7,7 +7,7 @@ import { appCatalog } from './app-catalog.mjs';
 const history = readData('international-history');
 const catalog = appCatalog();
 const registry = readData('internationals');
-const { links, organizations } = internationalDirectory(catalog.parties.values(), registry, history, readData('international-roster-review'));
+const { links, organizations, affiliates } = internationalDirectory(catalog.parties.values(), registry, history, readData('international-roster-review'));
 
 test('the archive has sourced records and no current tags or inheritance', () => {
   const ids = new Set(organizations.map(org => org.id));
@@ -205,5 +205,53 @@ test('dated preparatory events stay distinct from founding years', () => {
     assert.ok(org.foundingNote.includes(String(year)));
     assert.ok(org.sources.length >= 2);
     assert.notEqual(org.founded, String(year));
+  }
+});
+
+test('published youth directories include affiliate tiers without creating parent party memberships', () => {
+  const keys = new Set();
+  for (const row of affiliates) {
+    const key = row.internationalId + '/' + row.id;
+    assert.ok(!keys.has(key), key);
+    keys.add(key);
+    assert.ok(row.name && row.country && row.role && row.checkedAt, key);
+    assert.match(row.url, /^https?:\/\//, key);
+    assert.equal(catalog.lookup(row.id), undefined, key);
+    for (const region of row.regions ?? []) {
+      const area = catalog.geography.countries.find(c => c.id === row.country);
+      assert.ok(area.regions.some(r => r.id === region), key);
+    }
+  }
+  for (const [id, total] of [['lymec', 57], ['iflry', 115]]) {
+    const parties = links.filter(row => row.internationalId === id);
+    const others = affiliates.filter(row => row.internationalId === id);
+    assert.equal(parties.length + others.length, total, id);
+    assert.ok(parties.some(row => row.party === 'ru-vesna'), id);
+  }
+  const associates = affiliates.filter(row => row.internationalId === 'lymec' && row.relationship === 'associate');
+  assert.deepEqual(associates.map(row => row.id).sort(), [
+    'dk-youth-unge-moderater', 'gr-youth-neon', 'it-youth-nova', 'no-youth-nlsf', 'tr-youth-3h', 'xk-youth-rdk',
+  ]);
+  assert.deepEqual(affiliates.find(row => row.id === 'gb-youth-alliance-youth').regions, ['GB-NIR']);
+  assert.deepEqual(catalog.lookup('ca-qc-alternative-socialiste').regions, ['CA-QC']);
+  assert.notEqual(catalog.lookup('ca-qc-alternative-socialiste').id, catalog.lookup('ca-salt').id);
+});
+
+test('roster links distinguish observers, contact listings and historical affiliations', () => {
+  for (const [international, party, relationship, period] of [
+    ['iflry', 'tw-youth-dpp-youth', 'observer', 'current'],
+    ['isl', 'pk-jknsf', 'listed', 'current'],
+    ['iwl-fi', 'pa-lts', 'associate', 'current'],
+    ['london-bureau', 'de-kpd-o', 'observer', 'historical'],
+    ['london-bureau', 'pl-nspp', 'member', 'historical'],
+    ['iwusp', 'pl-nspp', 'associate', 'historical'],
+    ['lsi', 'pl-nspp', 'associate', 'historical'],
+    ['kai', 'nl-kapn', 'associate', 'historical'],
+    ['efa', 'epm-it-stf', 'member', 'historical'],
+  ]) {
+    const row = links.find(link => link.internationalId === international && link.party === party);
+    const observations = row?.observations ?? affiliates.filter(a => a.internationalId === international && a.id === party);
+    assert.ok(observations.some(tie => tie.relationship === relationship && tie.period === period && tie.url),
+      international + '/' + party);
   }
 });

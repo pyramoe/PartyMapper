@@ -1,5 +1,19 @@
 # Party data coverage
 
+## International roster comparison, 27 December 2026
+
+Across 232 organizations, 5,525 of 5,712 party pairs have some roster or source evidence. The 187 labels without party-specific evidence remain open. There are also 189 separate affiliate records. These figures include historical, disputed and indirect links. They cannot establish that all current members are present.
+
+| Directory | Comparison with this catalog |
+| --- | --- |
+| [European Liberal Youth full members](https://www.lymec.eu/full-members) and [associates](https://www.lymec.eu/associate-members) | 51 distinct full and six associate entries. Counted Vesna once. |
+| [IFLRY](https://iflry.org/en/members) | 58 full, 43 associate, ten observer and four regional entries. Five use existing party profiles. Acronyms without a reliable expansion retain the source label. |
+| [European Left Alliance](https://leftalliance.eu/), [Party of the European Left](https://www.european-left.org/about-us/our-parties/) and [Nordic Green Left](https://nordicgreenleft.com/en/info-3/) | The 11, 40 and ten named entries respectively already had links. |
+| [London Bureau](https://en.wikipedia.org/wiki/International_Revolutionary_Marxist_Centre#Member_parties) and [Labour and Socialist International](https://en.wikipedia.org/wiki/Labour_and_Socialist_International#List_of_members_of_the_LSI) | Historical roster matches, including parties in exile. Some short-lived factions, unions and ambiguous predecessors still lack a confirmed match. No membership dates inferred from a successor. |
+| [WFDY](https://www.yclsa.org.za/yclsa-political-statement-on-the-outcomes-of-the-21-st-general-assembly-of-the-world-federation-of-youth-from-the-20-to-25-may-2025-windhoek-namibia/) | Added 12 organizations named in council and headquarters election results. The wider membership remains open. |
+
+Run `node scripts/international-coverage.mjs` to compare each organization's workbook figure with catalog connections. In 79 cases the workbook figure exceeds the combined party and other affiliate counts. The workbook can include participants, aliases and non-party bodies. A higher catalog count also cannot rule out omissions. IMCWP participation, the full CIPOML roster, historical Posadist sections and the identities behind some student and civic listings still need review. The [2024 EFA rules](https://e-f-a.org/wp-content/uploads/2024/09/RIO_OF_EFA_24_REVISED_EN.pdf#page=25) support a historical listing for South Tyrolean Freedom. Panama’s LTS and Pakistan’s Women Democratic Front remain manually available with uncertain current activity.
+
 ## France — LFI and the New Popular Front
 
 France has one fewer selectable record. LFI keeps its party results and the group’s source links. Nouveau Front populaire (NFP) remains a separate electoral alliance. The original group profile is retained for attribution.

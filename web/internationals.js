@@ -218,5 +218,10 @@ export function internationalDirectory(parties, registry, history = {}, review =
       });
     }
   }
-  return { organizations, links };
+  // A directory may list a youth wing, institute or regional federation in
+  // its own right. Keep those rows out of party totals and inheritance.
+  const affiliates = organizations.flatMap(org => (org.affiliatedOrganizations ?? []).map(row => ({
+    international: org.name, internationalId: org.id, ...row,
+  })));
+  return { organizations, links, affiliates };
 }

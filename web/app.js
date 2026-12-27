@@ -81,6 +81,10 @@ function browseDatabase() {
       ...records(internationalData().links),
       defaults: ['international', 'partyName', 'country', 'role', 'period', 'evidence', 'party'],
     }),
+    'Other international affiliates': () => ({
+      ...records(internationalData().affiliates),
+      defaults: ['international', 'name', 'country', 'role', 'period', 'url'],
+    }),
     ...Object.fromEntries(Object.entries(collections).map(([name, data]) =>
       [name, () => records(typeof data === 'function' ? data() : data)])),
   }, party => {

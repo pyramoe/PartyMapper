@@ -1,5 +1,13 @@
 # PartyMapper work log
 
+## International members and affiliates, 27 December 2026
+
+Added 13 catalog profiles and 69 party–international pairs. The archive now connects the London Bureau to 21 profiles and the Labour and Socialist International to 49. Preserved observer status for the German Communist Party Opposition and kept the Quebec section of Socialist Alternative distinct from the Canadian organization.
+
+The database now shows **Other international affiliates** alongside **International affiliations**. Its 189 rows cover 150 organizations, including institutes, youth wings and regional federations. A separate row lets readers inspect the source without giving the parent party a membership, ideology or ballot entry. The tests cover the published LYMEC and IFLRY totals across both views, grades, regional scope and archived memberships.
+
+The [coverage script](scripts/international-coverage.mjs) reports the workbook count and separate affiliate count alongside party links for each international. Public rosters remain incomplete. See [coverage notes](COVERAGE.md) for the scope of the comparison.
+
 ## France — LFI and the New Popular Front
 
 Redirected the LFI-NFP parliamentary group ID to fr-lfi. Saved picks and searches for the group name now lead to La France insoumise. Added a regression check for the redirect and the separate NFP alliance.
