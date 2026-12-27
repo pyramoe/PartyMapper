@@ -1,5 +1,21 @@
 # Party data coverage
 
+## International affiliations, 27 December 2026
+
+Across 232 organizations, 5,456 of 5,643 pairs have a source or roster entry (96.7%). The [coverage report](scripts/international-coverage.mjs) identifies 187 labels without party-specific evidence and 130 inconclusive records. These sets are separate. Of the original 869 labels, 552 have a specific finding, including negative findings and personal links.
+
+| Network | Pairs | Without evidence | Inconclusive |
+| --- | ---: | ---: | ---: |
+| International Peoples’ Assembly | 68 | 6 | 0 |
+| Africa Liberal Network | 80 | 13 | 1 |
+| IDC.Africa | 26 | 5 | 3 |
+| IMCWP | 152 | 6 | 2 |
+| World League for Freedom and Democracy | 31 | 7 | 0 |
+
+The [Lisbon admissions](https://idc-cdi.com/archive-events/executive-committee-idc-africa/) establish three historical memberships. The Botswana name conflicts with the [2019 registration report](https://dailynews.gov.bw/news-detail/50496). The [Paris declaration](https://idc-cdi.com/staging/wp-content/uploads/2024/09/20240620110612514.pdf#page=2) groups participants and members together. Its signatures establish endorsement only.
+
+Founding years remain open for 15 organizations. Eight histories now include additional evidence, among them the [2002 ANC conference report](https://anc.co.za/documents/Reports/51st-national-conference-report-of-the-secretary-general.html), a [Greek communiqué from 2006](https://www.rizospastis.gr/story.do?id=3506950) and an [Arabic account of a 2012 meeting](https://alnnour.com/archives/70244). None identifies a founding event for the corresponding body.
+
 ## Individual regions in previously split countries
 
 All 58 previously subdivided entries use named units, with no remaining catch-all IDs. The other 180 entries remain national. [Source details and regeneration](docs/geography.md) cover the boundary snapshots. The catalog retains original evidence and applies the earlier regional eligibility to the constituent units.

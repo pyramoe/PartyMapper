@@ -76,7 +76,7 @@ test('the follow-up review preserves the original 869 cases and qualifies the ev
     }
   }
   assert.equal(reviewed + missing, 869);
-  assert.ok(reviewed >= 641);
+  assert.ok(reviewed >= 682);
   assert.deepEqual(byKey.get('si/gp-ps').evidence, ['Indirect']);
   assert.deepEqual(byKey.get('icapp/af-jamiat').evidence, ['Uncertain']);
   assert.deepEqual(byKey.get('odca/pa-alianza').relationship, ['member']);
@@ -100,7 +100,7 @@ test('each international has a catalog connection and a date or documented date 
 test('new sources qualify earlier labels without erasing the earlier evidence', () => {
   const tie = (org, id) => links.find(row => row.internationalId === org && row.party === id).observations[0];
   const revised = links.flatMap(row => row.observations.filter(item => item.previousObservation));
-  assert.ok(revised.length >= 88);
+  assert.ok(revised.length >= 94);
   for (const item of revised) {
     const prior = item.previousObservation;
     assert.equal(prior.international, item.international.id);
@@ -118,6 +118,26 @@ test('new sources qualify earlier labels without erasing the earlier evidence', 
   assert.equal(tie('fpva', 'pe-pvp').relationship, 'non-member');
   assert.equal(tie('fpva', 'ca-qc-climat').relationship, 'observer');
   assert.equal(tie('gg', 'ca-pvq').relationship, 'alignment');
+});
+
+test('regional admissions, signatures and personal contacts retain their distinct scope', () => {
+  const tie = (org, party) => links.find(row => row.internationalId === org && row.party === party).observations[0];
+  for (const id of ['mw-mcp', 'gn-pedn', 'ke-wiper']) {
+    const admission = tie('idc-africa', id);
+    assert.equal(admission.relationship, 'member');
+    assert.equal(admission.period, 'historical');
+  }
+  for (const id of ['bw-bnf', 'bw-bpf', 'bf-upr']) {
+    const disputed = tie('idc-africa', id);
+    assert.equal(disputed.relationship, 'uncertain');
+    assert.ok(disputed.additionalSource && disputed.additionalSource !== disputed.url);
+  }
+  assert.equal(tie('idc-africa', 'mg-mmm').relationship, 'signatory');
+  assert.equal(tie('ipa', 'mx-morena').relationship, 'individual');
+  assert.equal(tie('aln', 'eg-fep').relationship, 'informal');
+  assert.equal(tie('imcwp', 'ar-united-left').relatedParty, 'ar-pca');
+  assert.equal(tie('wlfd', 'hr-hop').previousObservation.relationship, 'uncertain');
+  assert.equal(tie('wlfd', 'hr-hop').period, 'historical');
 });
 
 test('network events, historical membership and negative findings retain distinct grades', () => {

@@ -1,5 +1,11 @@
 # PartyMapper work log
 
+## International affiliations, 27 December 2026
+
+Reviewed 76 relationships across 11 networks. Added evidence to 41 labels, revised six inconclusive assessments and added 29 pairs. All six earlier observations remain attached. Three new cases remain inconclusive, involving the two Botswana fronts and the conflicting expansion of Burkina Faso’s UPR. Across the catalog, 187 labels still lack evidence and 130 relationships remain inconclusive.
+
+Separated IPA personal signatures, ALN advocacy, IDC.Africa admissions, IMCWP delegation histories and historical WACL membership. The [Croatian study](https://ojs.srce.hr/rch/article/view/39673) documents HOP’s admission in 1970. Added regression checks for scope, historical status and conflicting sources. Rechecked the 15 missing founding years and expanded eight histories without assigning dates from the first available record.
+
 ## Individual regions in previously split countries
 
 Expanded 375 regions to 1,052 across the same 58 countries and territories. Schema 7 carries grouped selections, styles and national display scopes forward once. National autofill still counts the electoral areas that existed before subdivision. Independent territories and optional assemblies retain their ballots. The generator and offline inputs are documented in [Geographic coverage](docs/geography.md).
