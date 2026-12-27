@@ -1,5 +1,9 @@
 # Party data coverage
 
+## France — LFI and the New Popular Front
+
+France has one fewer selectable record. LFI keeps its party results and the group’s source links. Nouveau Front populaire (NFP) remains a separate electoral alliance. The original group profile is retained for attribution.
+
 ## European register and election artwork review, 27 December 2026
 
 This pass checked the 472 active records still showing initials. Of those, 45 gained local artwork, three German parties moved to historical status and 424 remain active without verified artwork. The editor displays local marks for **2,981 of 3,405 active European records** and **5,235 of 7,790 across all statuses**. These counts supersede the earlier European reviews. Of the 424 remaining gaps, 203 lack founding dates, 375 lack websites, 143 lack ideology labels and 290 lack a political position. The largest artwork gaps are Georgia (53), the UK (50), Serbia (39), Denmark (26) and Spain (25).

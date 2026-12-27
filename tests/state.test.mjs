@@ -32,6 +32,12 @@ test('bundled duplicate IDs resolve to the correct selectable parties', () => {
   const imported = [...readData('parties'), ...readData('review').filter(party => party.mergedInto)];
   const curated = ['territory-parties', 'north-america-parties', 'world-parties', 'curated-left', 'listed-parties'].flatMap(readData);
   const catalog = mergeCatalog(imported, curated, {}, {});
+  const lfi = catalog.lookup('fr-lfi');
+  assert.equal(catalog.lookup('fr-la-france-insoumise-new-popular-front'), lfi);
+  assert.ok(lfi.aliases.includes('LFI-NFP'));
+  const nfp = catalog.parties.get('fr-new-people-s-front');
+  assert.equal(nfp.abbreviation, 'NFP');
+  assert.equal(nfp.organizationType, 'Electoral alliance');
   for (const party of [...imported, ...curated].filter(party => party.mergedInto)) {
     assert.equal(catalog.lookup(party.id)?.id, party.mergedInto, party.id);
     assert.equal(catalog.parties.has(party.id), false, party.id);

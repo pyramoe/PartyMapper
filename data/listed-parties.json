@@ -150709,12 +150709,13 @@
     "nativeName": "La France Insoumise – Nouveau Front Populaire",
     "englishName": "La France Insoumise – New Popular Front",
     "aliases": [
-      "La France Insoumise group"
+      "La France Insoumise group",
+      "LFI-NFP",
+      "La France Insoumise – New Popular Front"
     ],
     "formerNames": [],
     "color": "#C84529",
     "status": "active",
-    "manualSelectable": true,
     "founded": "2017-06-27",
     "quality": "source-checked",
     "verifiedAt": "2026-12-26",
@@ -150792,7 +150793,7 @@
       "Paris"
     ],
     "abbreviation": "LFI-NFP",
-    "distinctOrganization": true,
+    "mergedInto": "fr-lfi",
     "parliamentaryRepresentation": [
       {
         "chamber": "National Assembly",

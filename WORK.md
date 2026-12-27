@@ -1,5 +1,9 @@
 # PartyMapper work log
 
+## France — LFI and the New Popular Front
+
+Redirected the LFI-NFP parliamentary group ID to fr-lfi. Saved picks and searches for the group name now lead to La France insoumise. Added a regression check for the redirect and the separate NFP alliance.
+
 ## European active-party evidence review, 27 December 2026
 
 Updated 199 distinct records from the 472 active European artwork gaps. Added 45 artwork assignments across 16 countries and profile evidence for 190 records, including 50 in Georgia. Preserved previous marks and source links. Corrected Lilla Front's founding year and reconciled three documented German dissolutions while retaining manual selection. Added tests for those histories, the difference between name approval and founding, and the Irish register emblems.
